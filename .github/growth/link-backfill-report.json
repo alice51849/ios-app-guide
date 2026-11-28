@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T17:39:11Z",
+ "generated": "2026-11-28T23:46:25Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 102,
-  "ok_backfilled_earlier": 149,
+  "ok_backfilled_earlier": 151,
   "unknown_app": 47,
-  "ok_store_only": 582,
+  "ok_store_only": 580,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3351,11 +3351,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctdBJxEXP4",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee Lite: Πλάνο ταξιδιού Ένα ταξίδι, όμορφα οργανωμένο Δώστε όλη σας την προσοχή στο επόμενο ταξίδι. Το TripBee Lite είναι ένας ήρεμος κ",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18149943724576176",
+   "at": "2026-11-28T23:44:04Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3675,16 +3680,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctdRaMlTxi",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid Lite Διάγνωση δικτύου με στοιχεία Βρείτε το πραγματικό πρόβλημα. Κάθε εργαλείο: μία δωρεάν πλήρης χρήση. Προαιρετικό ξεκλείδωμα εφ'",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18138322159668891",
-   "at": "2026-11-28T17:36:41Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4034,11 +4034,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctdGbJDsyH",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Trip Planet: Ταξίδια Οικογενειακή περιπέτεια ταξιδι Γυρίστε \"είμαστε ακόμα εκεί;\" στη διασκέδαση. Ταξιδιωτικές αποστολές εκτός σύνδεσης",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18021619775974577",
+   "at": "2026-11-28T23:44:04Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4822,16 +4827,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctdLq6FFAz",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid: Εντοπισμός βλαβών Διάγνωση δικτύου με στοιχεία Βρείτε την πιθανότερη αιτία με ανεξάρτητους ελέγχους διαδρομών, DNS, TCP, TLS, χρόν",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18025780424951555",
-   "at": "2026-11-28T17:36:41Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

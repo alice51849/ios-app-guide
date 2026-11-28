@@ -18,7 +18,7 @@ publisher: "Lumi Studio"
 - 免帳號
 - 無廣告
 - App Store · 免費
-- ★ 5.0/5 · 2
+- ★ 5.0/5 · 3
 
 [在 App Store 取得 Lumi Math Planet →](https://apps.apple.com/tw/app/id6778269699?pt=118326163&ct=geo_pick&mt=8)
 

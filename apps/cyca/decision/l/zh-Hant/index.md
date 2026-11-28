@@ -21,7 +21,7 @@ publisher: "Lumi Studio"
 - 無追蹤
 - 隱私優先／裝置端
 - App Store · 免費
-- ★ 4.7/5 · 3
+- ★ 4.8/5 · 4
 
 [在 App Store 取得 Cyca →](https://apps.apple.com/tw/app/id6782251621?pt=118326163&ct=geo_pick&mt=8)
 

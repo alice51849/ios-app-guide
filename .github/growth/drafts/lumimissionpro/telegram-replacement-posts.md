@@ -18,7 +18,7 @@
 {
   "lang": "en",
   "app": "6779745474",
-  "text": "✅ Lumi Mission Planet Pro — five daily missions (meals, tooth brushing, sleep, tidy-up and school prep), unlimited custom missions with your own icon and scene, six buddies and 100 achievement stickers. No ads, no in-app purchases, no subscription, no account. One purchase with Family Sharing. 50 interface languages, switchable inside the app. Want to try first? The free Lumi Mission Planet includes meals, brushing, sleep and tidy-up.",
+  "text": "✅ Lumi Mission Planet Pro — five daily missions (meals, tooth brushing, sleep, tidy-up and school prep), unlimited custom missions with your own icon and scene, six buddies and 100 achievement stickers. No ads, no in-app purchases, no subscription, no account. One purchase with Family Sharing. 50 interface languages, switchable inside the app. The free Lumi Mission Planet includes meals, brushing, sleep and tidy-up.",
   "url": "https://apps.apple.com/app/id6779745474?pt=118326163&ct=telegram&mt=8"
 }
 ```
@@ -29,7 +29,7 @@
 {
   "lang": "en",
   "app": "6779745474",
-  "text": "⭐ Hectic mornings before school? Lumi Mission Planet Pro includes a school-prep mission: your child taps each small win and Lumi, a space bear, cheers on the spot. Finish a mission and the whole planet celebrates. No ads, no in-app purchases, no account; one purchase covers the family with Family Sharing. 50 interface languages, switchable inside the app. Prefer to start free? Try Lumi Mission Planet.",
+  "text": "⭐ Hectic mornings before school? Lumi Mission Planet Pro includes a school-prep mission: your child taps each small win and Lumi, a space bear, cheers on the spot. Finish a mission and the whole planet celebrates. No ads, no in-app purchases, no account; one purchase covers the family with Family Sharing. 50 interface languages, switchable inside the app. There's also the free Lumi Mission Planet.",
   "url": "https://apps.apple.com/app/id6779745474?pt=118326163&ct=telegram&mt=8"
 }
 ```
@@ -40,7 +40,7 @@
 {
   "lang": "zh-Hant",
   "app": "6779745474",
-  "text": "⭐ 【Lumi 任務星球 Pro】吃飯、刷牙、睡覺、收玩具、上學準備五個每日任務：孩子每完成一小步就點一下，太空小熊 Lumi 立刻歡呼，任務完成全星球一起慶祝。可無限自訂任務，每個都能選圖示與場景。無廣告、無內購、無訂閱、無帳號，一次購買支援家人共享。介面 50 種語言，可在 App 內切換。想先免費試試，可以從 Lumi 任務星球開始。",
+  "text": "⭐ 【Lumi 任務星球 Pro】吃飯、刷牙、睡覺、收玩具、上學準備五個每日任務：孩子每完成一小步就點一下，太空小熊 Lumi 立刻歡呼，任務完成全星球一起慶祝。可無限自訂任務，每個都能選圖示與場景。無廣告、無內購、無訂閱、無帳號，一次購買支援家人共享。介面 50 種語言，可在 App 內切換。也有基本任務免費的 Lumi 任務星球。",
   "url": "https://apps.apple.com/app/id6779745474?pt=118326163&ct=telegram&mt=8"
 }
 ```
@@ -51,7 +51,7 @@
 {
   "lang": "ja",
   "app": "6779745474",
-  "text": "⭐ Lumiミッション星 Pro — ごはん・はみがき・ねんね・おかたづけ・登園準備の5つの毎日のミッション入り。できたら1タップで宇宙のくまLumiがその場で大よろこび。アイコンと背景を選べるカスタムミッションは無制限。広告なし・アプリ内課金なし・サブスクなし・アカウント不要、1回の購入でファミリー共有に対応。表示言語は50言語からアプリ内で切り替えられます。まず無料で試すなら「Lumiミッション星」から。",
+  "text": "⭐ Lumiミッション星 Pro — ごはん・はみがき・ねんね・おかたづけ・登園準備の5つの毎日のミッション入り。できたら1タップで宇宙のくまLumiがその場で大よろこび。アイコンと背景を選べるカスタムミッションは無制限。広告なし・アプリ内課金なし・サブスクなし・アカウント不要、1回の購入でファミリー共有に対応。表示言語は50言語からアプリ内で切り替えられます。基本ミッションが無料の「Lumiミッション星」もあります。",
   "url": "https://apps.apple.com/app/id6779745474?pt=118326163&ct=telegram&mt=8"
 }
 ```

@@ -101,7 +101,7 @@ Would the group allow a developer to share their own work once? I'd say who I am
 ・家庭—教師交接包：老師勾本週教過的項目，家裡照 10 分鐘流程練
 ・注音符號表：37 個注音依課本順序，可顯示拼音對照
 
-我的 App「Lumi注音星球 Pro」是 3–7 歲的注音完整版：五種遊戲（含注音釣魚、星際競賽）、弱點複習、家長頁；一次購買，沒有廣告和內購，不需要網路。介面可以在 App 內切換成 50 種語言，爸媽用英文看懂選單，孩子學的仍是注音。想先試，同名免費版「Lumi注音星球」可以先玩。
+我的 App「Lumi注音星球 Pro」是 3–7 歲的注音完整版：五種遊戲（含注音釣魚、星際競賽）、弱點複習、家長頁；一次購買，沒有廣告和內購，不需要網路。介面可以在 App 內切換成 50 種語言，爸媽用英文看懂選單，孩子學的仍是注音。另有同名免費版「Lumi注音星球」。
 
 連結依社團規定放在留言。有問題直接留言問我。
 ```
@@ -144,11 +144,11 @@ D 段的 zh-Hant 版：直接用 A 段正文，把第一段改成「我是 Guan 
 ## 代碼版附加段落（只有在 ASC 已產生老師試用代碼後才用）
 
 ```text
-如果老師想自己先試用 Pro，我可以寄一組試用代碼給老師本人（每位老師一組，只供老師自己評估使用）。使用與否、使用後的看法都不需要回報，也與任何評分或推薦無關。
+如果老師想自己先看看 Pro，我可以寄一組兌換代碼給老師本人（每位老師一組，只供老師自己評估使用）。使用與否、使用後的看法都不需要回報，也與任何評分或推薦無關。
 ```
 
 ```text
-If a teacher would like to try Pro personally before deciding anything, I can send one review code for their own use. There's no obligation to report back, rate, or recommend anything.
+If a teacher would like to look at Pro personally before deciding anything, I can send one review code for their own use. There's no obligation to report back, rate, or recommend anything.
 ```
 
 ---

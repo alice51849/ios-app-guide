@@ -21,10 +21,10 @@
 ## 貼入佇列用 JSON（與現有條目格式相同，一行一則）
 
 ```json
-{"lang": "zh-Hant", "app": "6778748533", "text": "🌐 介面 50 種語言，可在 App 內切換，不必改手機語言。\n🔤【Lumi 字母星球 Lite】先聽字母名和發音，再沿著筆順和十字輔助線描大寫、小寫，聽聲音點字母，一路收集 26 位字母夥伴。免費下載先試玩，喜歡再一次購買解鎖 26 個字母和 14 顆星球，沒有訂閱；解鎖後可一鍵匯出 PDF 學習單，印出來在紙上再練。完全無廣告、不收集資料、可離線，購買入口在家長關卡後面。", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
-{"lang": "ja", "app": "6778748533", "text": "🌐 画面の言語は50言語。スマホの設定はそのままで、アプリ内で切り替えられます。\n🔤 Lumi レター Lite（3〜7歳のABCアプリ）：文字の名前と音を聞いて、大文字・小文字を書き順と十字ガイドでなぞり、音を聞いて文字をタップ。26人の文字のなかまを集めます。無料で始めて、気に入ったら一回の購入で26文字と14の星を解放、サブスクなし。解放後はその日に練習した文字のPDFプリントを書き出せます。広告なし、データ収集なし、オフラインOK、購入は保護者ゲートの奥。", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
-{"lang": "ko", "app": "6778748533", "text": "🌐 화면 언어 50개, 휴대폰 언어 설정은 그대로 두고 앱 안에서 바꿀 수 있어요.\n🔤 Lumi 레터 Lite(3~7세 ABC 앱): 글자 이름과 소리를 듣고, 대문자·소문자를 획순과 십자 가이드로 따라 쓰고, 소리를 듣고 글자를 눌러요. 26명의 글자 친구를 모아요. 무료로 먼저 놀아 보고, 마음에 들면 한 번 구매로 26글자와 14개 행성 해제, 구독 없음. 해제 후엔 그날 연습한 글자로 PDF 학습지를 내보낼 수 있어요. 광고·데이터 수집 없음, 오프라인 가능, 구매 입구는 부모 확인 뒤에.", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
-{"lang": "en", "app": "6778748533", "text": "🌐 50 interface languages, switchable inside the app without changing your phone's language.\n🔤 Lumi Letters Lite (ABC for ages 3–7): hear each letter's name and sound, trace uppercase and lowercase with stroke order and crosshair guides, tap the letter you hear, and collect 26 letter friends. Free to download and try; one purchase unlocks all 26 letters and 14 planets, no subscription. Once unlocked, export a PDF worksheet of the letters practised today. No ads, no data collected, works offline, purchase behind a parent gate.", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
+{"lang": "zh-Hant", "app": "6778748533", "text": "🌐 介面 50 種語言，可在 App 內切換，不必改手機語言。\n🔤【Lumi 字母星球 Lite】先聽字母名和發音，再沿著筆順和十字輔助線描大寫、小寫，聽聲音點字母，一路收集 26 位字母夥伴。免費版開放字母 A 和第一顆星球，一次購買即可解鎖全部 26 個字母和 14 顆星球，沒有訂閱；解鎖後可一鍵匯出 PDF 學習單，印出來在紙上再練。完全無廣告、不收集資料、可離線，購買入口在家長關卡後面。", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
+{"lang": "ja", "app": "6778748533", "text": "🌐 画面の言語は50言語。スマホの設定はそのままで、アプリ内で切り替えられます。\n🔤 Lumi レター Lite（3〜7歳のABCアプリ）：文字の名前と音を聞いて、大文字・小文字を書き順と十字ガイドでなぞり、音を聞いて文字をタップ。26人の文字のなかまを集めます。無料版では「A」と最初の星で遊べます。一回の購入で26文字と14の星をすべて解放、サブスクなし。解放後はその日に練習した文字のPDFプリントを書き出せます。広告なし、データ収集なし、オフラインOK、購入は保護者ゲートの奥。", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
+{"lang": "ko", "app": "6778748533", "text": "🌐 화면 언어 50개, 휴대폰 언어 설정은 그대로 두고 앱 안에서 바꿀 수 있어요.\n🔤 Lumi 레터 Lite(3~7세 ABC 앱): 글자 이름과 소리를 듣고, 대문자·소문자를 획순과 십자 가이드로 따라 쓰고, 소리를 듣고 글자를 눌러요. 26명의 글자 친구를 모아요. 무료 버전에서는 알파벳 A와 첫 번째 행성을 이용할 수 있어요. 한 번 구매로 26글자와 14개 행성 모두 해제, 구독 없음. 해제 후엔 그날 연습한 글자로 PDF 학습지를 내보낼 수 있어요. 광고·데이터 수집 없음, 오프라인 가능, 구매 입구는 부모 확인 뒤에.", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
+{"lang": "en", "app": "6778748533", "text": "🌐 50 interface languages, switchable inside the app without changing your phone's language.\n🔤 Lumi Letters Lite (ABC for ages 3–7): hear each letter's name and sound, trace uppercase and lowercase with stroke order and crosshair guides, tap the letter you hear, and collect 26 letter friends. The free version includes the letter A and the first planet; one purchase unlocks all 26 letters and 14 planets, no subscription. Once unlocked, export a PDF worksheet of the letters practised today. No ads, no data collected, works offline, purchase behind a parent gate.", "url": "https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8"}
 ```
 
 ## 純文字版（人工貼到頻道時用）
@@ -33,7 +33,7 @@
 
 ```text
 🌐 介面 50 種語言，可在 App 內切換，不必改手機語言。
-🔤【Lumi 字母星球 Lite】先聽字母名和發音，再沿著筆順和十字輔助線描大寫、小寫，聽聲音點字母，一路收集 26 位字母夥伴。免費下載先試玩，喜歡再一次購買解鎖 26 個字母和 14 顆星球，沒有訂閱；解鎖後可一鍵匯出 PDF 學習單，印出來在紙上再練。完全無廣告、不收集資料、可離線，購買入口在家長關卡後面。
+🔤【Lumi 字母星球 Lite】先聽字母名和發音，再沿著筆順和十字輔助線描大寫、小寫，聽聲音點字母，一路收集 26 位字母夥伴。免費版開放字母 A 和第一顆星球，一次購買即可解鎖全部 26 個字母和 14 顆星球，沒有訂閱；解鎖後可一鍵匯出 PDF 學習單，印出來在紙上再練。完全無廣告、不收集資料、可離線，購買入口在家長關卡後面。
 https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 ```
 
@@ -41,7 +41,7 @@ https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 
 ```text
 🌐 画面の言語は50言語。スマホの設定はそのままで、アプリ内で切り替えられます。
-🔤 Lumi レター Lite（3〜7歳のABCアプリ）：文字の名前と音を聞いて、大文字・小文字を書き順と十字ガイドでなぞり、音を聞いて文字をタップ。26人の文字のなかまを集めます。無料で始めて、気に入ったら一回の購入で26文字と14の星を解放、サブスクなし。解放後はその日に練習した文字のPDFプリントを書き出せます。広告なし、データ収集なし、オフラインOK、購入は保護者ゲートの奥。
+🔤 Lumi レター Lite（3〜7歳のABCアプリ）：文字の名前と音を聞いて、大文字・小文字を書き順と十字ガイドでなぞり、音を聞いて文字をタップ。26人の文字のなかまを集めます。無料版では「A」と最初の星で遊べます。一回の購入で26文字と14の星をすべて解放、サブスクなし。解放後はその日に練習した文字のPDFプリントを書き出せます。広告なし、データ収集なし、オフラインOK、購入は保護者ゲートの奥。
 https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 ```
 
@@ -49,7 +49,7 @@ https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 
 ```text
 🌐 화면 언어 50개, 휴대폰 언어 설정은 그대로 두고 앱 안에서 바꿀 수 있어요.
-🔤 Lumi 레터 Lite(3~7세 ABC 앱): 글자 이름과 소리를 듣고, 대문자·소문자를 획순과 십자 가이드로 따라 쓰고, 소리를 듣고 글자를 눌러요. 26명의 글자 친구를 모아요. 무료로 먼저 놀아 보고, 마음에 들면 한 번 구매로 26글자와 14개 행성 해제, 구독 없음. 해제 후엔 그날 연습한 글자로 PDF 학습지를 내보낼 수 있어요. 광고·데이터 수집 없음, 오프라인 가능, 구매 입구는 부모 확인 뒤에.
+🔤 Lumi 레터 Lite(3~7세 ABC 앱): 글자 이름과 소리를 듣고, 대문자·소문자를 획순과 십자 가이드로 따라 쓰고, 소리를 듣고 글자를 눌러요. 26명의 글자 친구를 모아요. 무료 버전에서는 알파벳 A와 첫 번째 행성을 이용할 수 있어요. 한 번 구매로 26글자와 14개 행성 모두 해제, 구독 없음. 해제 후엔 그날 연습한 글자로 PDF 학습지를 내보낼 수 있어요. 광고·데이터 수집 없음, 오프라인 가능, 구매 입구는 부모 확인 뒤에.
 https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 ```
 
@@ -57,6 +57,6 @@ https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 
 ```text
 🌐 50 interface languages, switchable inside the app without changing your phone's language.
-🔤 Lumi Letters Lite (ABC for ages 3–7): hear each letter's name and sound, trace uppercase and lowercase with stroke order and crosshair guides, tap the letter you hear, and collect 26 letter friends. Free to download and try; one purchase unlocks all 26 letters and 14 planets, no subscription. Once unlocked, export a PDF worksheet of the letters practised today. No ads, no data collected, works offline, purchase behind a parent gate.
+🔤 Lumi Letters Lite (ABC for ages 3–7): hear each letter's name and sound, trace uppercase and lowercase with stroke order and crosshair guides, tap the letter you hear, and collect 26 letter friends. The free version includes the letter A and the first planet; one purchase unlocks all 26 letters and 14 planets, no subscription. Once unlocked, export a PDF worksheet of the letters practised today. No ads, no data collected, works offline, purchase behind a parent gate.
 https://apps.apple.com/app/id6778748533?pt=118326163&ct=telegram&mt=8
 ```

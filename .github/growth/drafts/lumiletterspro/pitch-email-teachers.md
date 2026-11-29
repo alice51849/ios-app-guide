@@ -31,7 +31,7 @@ https://open.cait518.cc/ios-app-guide/tools/letter-tracing-worksheet.html
 
 App 的順序是先聽字母名與字母音，再練開頭音、結尾音、中間音，最後看圖拼讀；26 個字母大小寫都能描。沒有廣告、不收集個資、可以離線；介面可在 App 內切換成 50 種語言，新住民家長也看得懂選單。
 
-有兩個版本：Lite 免費下載先玩，一次購買解鎖全部，購買入口在家長關卡後面；Pro 是一次付費、裡面沒有任何購買入口，適合班上共用的裝置。家長想先試，用 Lite 就好。
+有兩個版本：Lite 免費下載，一次購買解鎖全部，購買入口在家長關卡後面；Pro 是一次付費、裡面沒有任何購買入口，適合班上共用的裝置。家長想用免費的，選 Lite 就好。
 
 您不需要回信，也不需要告訴我是否使用；我不提供任何回饋或交換條件。不希望再收到信，回一句即可，我不會再寄。
 
@@ -60,7 +60,7 @@ What it does, briefly:
 
 It's a one-time purchase with no subscription, no in-app purchases and no ads. It collects no data, keeps progress on the device and works offline. The interface can be switched inside the app to 50 languages, which some multilingual families find useful; the content is still English letters and sounds.
 
-There's also a free version, Lumi Letters Lite, that families can try first and unlock with one purchase. And if you only need printable tracing sheets, I made a free browser tool that needs no app or account: https://open.cait518.cc/ios-app-guide/tools/letter-tracing-worksheet.html
+There's also a free version, Lumi Letters Lite, that families can download for free and unlock with one purchase. And if you only need printable tracing sheets, I made a free browser tool that needs no app or account: https://open.cait518.cc/ios-app-guide/tools/letter-tracing-worksheet.html
 
 I'm not offering payment or asking for a review. If it's useful to your readers, great; if not, no reply needed.
 
@@ -77,11 +77,11 @@ Lumi Studio
 ## 試用代碼附加段落（只有在 ASC 已產生代碼後才用）
 
 ```text
-如果老師想自己先試用 Pro，我可以寄一組試用代碼給老師本人。使用後不需要回報，也與任何評分或推薦無關。
+如果老師想自己先看看 Pro，我可以寄一組兌換代碼給老師本人。使用後不需要回報，也與任何評分或推薦無關。
 ```
 
 ```text
-If you'd like to try Pro yourself, I can send a single code for your own use. There's no expectation of coverage, and if you do write about it, please follow your usual disclosure practice.
+If you'd like to look at Pro yourself, I can send a single code for your own use. There's no expectation of coverage, and if you do write about it, please follow your usual disclosure practice.
 ```
 
 ---

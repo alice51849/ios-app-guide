@@ -39,7 +39,7 @@ The app is Lumi Letters Pro. What it does:
 
 It's a one-time purchase: no subscription, no in-app purchases, no ads. No data collected, progress stays on the device, and it works offline. The interface can be switched inside the app to 50 languages if another language is easier for a grandparent or co-teacher; the content stays English letters and sounds.
 
-If you'd rather try before paying, there's a free version, Lumi Letters Lite, which you can unlock later with one purchase.
+There's also a free version, Lumi Letters Lite, which unlocks fully with one purchase.
 
 Happy to answer questions here.
 ```
@@ -50,7 +50,7 @@ Happy to answer questions here.
 
 **Q: How much is it?**
 ```text
-It's a one-time purchase, priced in your local App Store, with no subscription or in-app purchases after that. If you want to try first, the free Lite version unlocks the same content with one purchase.
+It's a one-time purchase, priced in your local App Store, with no subscription or in-app purchases after that. There's also a free Lite version that unlocks the same content with one purchase.
 ```
 
 **Q: What's the difference between Lite and Pro?**

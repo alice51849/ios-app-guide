@@ -537,7 +537,7 @@
   },
   "current_inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "973e6656b9b3726e65d444696071d694849e0437527933c18130e8ecc2cab142",
+    "copy_sha256": "6d9799e5c67ff9f469c71b06d6160e44749236b31854253fdc4d8d56c9db4f98",
     "missing_route_app_keys": [],
     "missing_route_app_keys_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "public_apps": 61
@@ -545,7 +545,7 @@
   "dataset": "Lumi Studio High-Intent Decision Routes",
   "inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "973e6656b9b3726e65d444696071d694849e0437527933c18130e8ecc2cab142",
+    "copy_sha256": "6d9799e5c67ff9f469c71b06d6160e44749236b31854253fdc4d8d56c9db4f98",
     "official_locales_sha256": "e26dabf9370286ad8fd12034270cfcade92b2db4f4a0eecc19324203ce84d5bd",
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
@@ -822,7 +822,7 @@
     ],
     "minimum_content_units": 202
   },
-  "release_contract_digest": "c68cf8e27ce6557cab4b26e3fa70ad167a969005497843338e127271144de1a5",
+  "release_contract_digest": "ea40cb0c658c714a05a50f8cad14bb34bdca253da63503e6d391df9c3e6a8d39",
   "release_state": "exact",
   "schema_version": 1
 }

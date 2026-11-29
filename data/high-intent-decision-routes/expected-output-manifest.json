@@ -5,7 +5,7 @@
   "creative_count": 61,
   "current_inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "973e6656b9b3726e65d444696071d694849e0437527933c18130e8ecc2cab142",
+    "copy_sha256": "6d9799e5c67ff9f469c71b06d6160e44749236b31854253fdc4d8d56c9db4f98",
     "missing_route_app_keys": [],
     "missing_route_app_keys_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "public_apps": 61
@@ -24,7 +24,7 @@
       "relative_path": "data/high-intent-decision-routes/conversion-contracts.schema.json"
     },
     {
-      "generated_sha256": "ddd7a402d13da753039ecc8c5220e189adc66cdbabd7759a6d480da1d3ed24d2",
+      "generated_sha256": "e7c77a199ea35ef07028639b723e72e86e29e6973a5c9f433c1414bd54946411",
       "kind": "coverage_report",
       "relative_path": "data/high-intent-decision-routes/coverage.json"
     },
@@ -457,14 +457,14 @@
   "fallback_records": 0,
   "inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "973e6656b9b3726e65d444696071d694849e0437527933c18130e8ecc2cab142",
+    "copy_sha256": "6d9799e5c67ff9f469c71b06d6160e44749236b31854253fdc4d8d56c9db4f98",
     "official_locales_sha256": "e26dabf9370286ad8fd12034270cfcade92b2db4f4a0eecc19324203ce84d5bd",
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
   },
-  "manifest_digest": "d7f5ca222eb463c370266b648ec094cb3b78fb33ace909120f5926e4e7153caa",
+  "manifest_digest": "ead2f1d31efba374824f7f4a61c67d9a9c16883237c54d09e72ffc46d8d02e51",
   "owner": "high_intent_decision_routes",
-  "release_contract_digest": "c68cf8e27ce6557cab4b26e3fa70ad167a969005497843338e127271144de1a5",
+  "release_contract_digest": "ea40cb0c658c714a05a50f8cad14bb34bdca253da63503e6d391df9c3e6a8d39",
   "release_state": "exact",
   "route_count": 83,
   "routes": [
@@ -1882,5 +1882,5 @@
   ],
   "schema_version": 2,
   "site": "https://open.cait518.cc/ios-app-guide",
-  "source_contract_digest": "2e94c593e9c90fa0a1ebd5a08cd2aa43324342a1d07b90e7effec41cc87b8aa1"
+  "source_contract_digest": "318476c5ce5866c3f46068c20281ea34042e006f0d5d150c982d70f17e3826e2"
 }

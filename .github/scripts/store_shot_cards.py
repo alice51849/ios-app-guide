@@ -103,9 +103,47 @@ def recent(posts, day, days, prefix=KEY_PREFIX):
 SHOT_REVIEWED = HERE.parent / "growth" / "shot_fallback_reviewed.json"
 
 
+# 2026-11-29 native review (00_GrowthEngine scratch ig_feed_fix_1129): carousel-only text fixes. clips.json is
+# rewritten by the planner from the storyboards (whose lines are also the Reels' on-screen text), so a fix that only
+# the carousel needs - a card line that must match the screenshot it sits on, the live store name, a cleaner keyword
+# line or hashtags - lives here, keyed by "feed/<app>/<locale>": the key level applies to every variant, a variant
+# entry ("a", "b", "c") to that variant only. "cards" pins card i to a line (null keeps the default rotation). Other
+# channels never read this file; the hold list above still decides what may go out (a fix changes the text digest).
+SHOT_TEXT = HERE.parent / "growth" / "shot_card_text.json"
+CLIP_FIELDS = ("name", "keyline", "tags")
+HOOK_FIELDS = ("lead", "benefit")
+
+
+def feed_text(clip, variant=None, path=None):
+    """(clip, variant) with the carousel-only fixes of shot_card_text.json; unchanged when there are none."""
+    try:
+        entries = json.loads(Path(path or SHOT_TEXT).read_text(encoding="utf-8")).get("texts") or {}
+    except (OSError, ValueError, AttributeError):
+        return clip, variant
+    entry = entries.get(f"{KEY_PREFIX}{clip.get('app')}/{clip.get('locale')}") if isinstance(entries, dict) else None
+    if not isinstance(entry, dict):
+        return clip, variant
+    own = (entry.get("variants") or {}).get((variant or {}).get("id")) or {}
+    clip = dict(clip)
+    for level in (entry, own):
+        clip.update({k: level[k] for k in CLIP_FIELDS if k in level})
+    if variant is not None:
+        cards = list(entry.get("cards") or [])
+        for i, line in enumerate(own.get("cards") or []):
+            cards += [None] * (i + 1 - len(cards))
+            cards[i] = line if line is not None else cards[i]
+        variant = dict(variant, **{k: own[k] for k in HOOK_FIELDS if k in own}, **({"cards": cards} if cards else {}))
+    return clip, variant
+
+
+def alt(clip, variant):
+    clip, variant = feed_text(clip, variant)
+    return SC.alt_text(clip, variant)
+
+
 def shot_text_sha(clip, variant):
     lines = [card_lines(clip, variant, i) for i in range(CARDS_MAX)]
-    blob = json.dumps([lines, caption(clip, variant), SC.alt_text(clip, variant)], ensure_ascii=False)
+    blob = json.dumps([lines, caption(clip, variant), alt(clip, variant)], ensure_ascii=False)
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()[:16]
 
 
@@ -189,7 +227,12 @@ def palette(img):
 
 
 def card_lines(clip, variant, index):
-    """Headline per card: the problem line, then the benefit, then the keyline, then the search line."""
+    """Headline per card: the problem line, then the benefit, then the keyline, then the search line (a line
+    shot_card_text.json pins for this card first)."""
+    clip, variant = feed_text(clip, variant)
+    pinned = variant.get("cards") or []
+    if index < len(pinned) and pinned[index]:
+        return pinned[index]
     t = clip_posts.text_for(clip["locale"])
     pool = [SC.tidy(variant.get("lead", "")), SC.tidy(variant.get("benefit", "")), clip.get("keyline", ""),
             t["search"].format(s=SC.clip_search(clip))]
@@ -249,6 +292,7 @@ def app_of_key(key):
 
 
 def caption(clip, variant):
+    clip, variant = feed_text(clip, variant)
     return clip_posts.caption(clip, "instagram", variant, tag=FEED_CT)
 
 
@@ -569,6 +613,7 @@ def make(out_dir, day, slot, data=None, posts=None, fetcher=fetch):
         return None
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    shown, _ = feed_text(clip, variant)  # the store name on the cards and in the plan (shot_card_text.json)
     cards = []
     for i, url in enumerate(urls[:CARDS_MAX]):
         try:
@@ -579,13 +624,13 @@ def make(out_dir, day, slot, data=None, posts=None, fetcher=fetch):
                 data_bytes = fetcher(re.sub(rf"/{re.escape(SHOT_SIZE)}$", "/320x480bb.jpg", url))
             except Exception:
                 continue
-        cards.append(compose(data_bytes, card_lines(clip, variant, i), clip, out_dir / f"{i + 1:02d}.jpg").name)
+        cards.append(compose(data_bytes, card_lines(clip, variant, i), shown, out_dir / f"{i + 1:02d}.jpg").name)
     if len(cards) < CARDS_MIN:
         print(f"feed: only {len(cards)} cards could be drawn; skipped")
         return None
     plan = {"key": key, "app": clip["app"], "locale": clip["locale"], "slot": slot, "date": day.isoformat(),
             "variant": variant["id"], "cards": cards, "caption": caption(clip, variant), "store_url": clip["store_url"],
-            "name": clip.get("name", ""), "alt": SC.alt_text(clip, variant)}
+            "name": shown.get("name", ""), "alt": alt(clip, variant)}
     (out_dir / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     return plan
 

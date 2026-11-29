@@ -1,0 +1,312 @@
+{
+ "note": "Instagram 截圖輪播專用文字修正（2026-11-29 在地審 FAIL 原因：字圖錯位、名稱與線上不符、硬塞關鍵字、標點與 hashtag）。只有 store_shot_cards.py 讀這份；clips.json 由 00_GrowthEngine schedule_posts.py 從分鏡重產（分鏡也是短片畫面字），所以輪播要的修正放這裡。key 層套用到全部版本、variants 層只套該版本；cards 第 i 格釘第 i 張截圖的卡片字（null＝照原本輪替）。改這份會改 text_sha，要重新在地審並寫入 shot_fallback_reviewed.json 才會發。依據：各款 iTunes lookup 線上名稱與截圖（11-29 讀回）、商店描述。",
+ "texts": {
+  "feed/lumibopomofo/en": {
+   "variants": {
+    "b": {
+     "name": "Lumi Bopomofo: Learn Zhuyin",
+     "lead": "Listen, then pick the right symbol",
+     "benefit": "Ride the Tone Coaster to hear the tones"
+    }
+   }
+  },
+  "feed/ledmovingtext/en": {
+   "variants": {
+    "c": {
+     "lead": "Type a message, hold up your phone",
+     "benefit": "Seen from the back of the crowd"
+    },
+    "b": {
+     "lead": "Picking someone up? Let them spot you first",
+     "benefit": "Seen from the back of the crowd",
+     "cards": [
+      null,
+      null,
+      "Type it, see it live in color",
+      null
+     ]
+    }
+   }
+  },
+  "feed/onepageppt/en": {
+   "variants": {
+    "b": {
+     "lead": "Turn your notes into one slide",
+     "benefit": "Paste notes, PDFs, screenshots",
+     "cards": [
+      null,
+      null,
+      "Export it as an editable PPTX",
+      null
+     ]
+    }
+   }
+  },
+  "feed/zipbox/en": {
+   "variants": {
+    "b": {
+     "lead": "Open RAR and 7z right on your iPhone",
+     "benefit": "Look inside before you extract"
+    },
+    "c": {
+     "lead": "ZIP, RAR, 7z and 10 more formats",
+     "benefit": "Look inside first, extract only what you need"
+    }
+   }
+  },
+  "feed/tripplanet/en": {
+   "name": "Trip Planet: Kids Travel Games",
+   "cards": [
+    null,
+    null,
+    "Mom & Dad plan the trip together",
+    "Flight-day missions in one tap"
+   ],
+   "variants": {
+    "a": {
+     "lead": "“Are we there yet?” Make it a quest",
+     "benefit": "Their adventure lights up a star map"
+    },
+    "b": {
+     "lead": "Turn travel into a kids' adventure",
+     "benefit": "Missions light up a magical star map"
+    },
+    "c": {
+     "lead": "Tiny missions, big smiles",
+     "benefit": "Follow the adventure on a star map"
+    }
+   }
+  },
+  "feed/wifiaidlite/en": {
+   "tags": [
+    "#WiFiAidLite",
+    "#NetworkCheck",
+    "#WiFiTroubleshooting",
+    "#InternetDown"
+   ],
+   "variants": {
+    "c": {
+     "lead": "Find the cause and what to try next",
+     "benefit": "Wi-Fi, DNS or internet?"
+    }
+   }
+  },
+  "feed/duowallpaperstudio/en": {
+   "variants": {
+    "a": {
+     "lead": "Closed: a close-up. Open: the whole scene",
+     "benefit": "Widgets in the same colors as your wallpaper"
+    },
+    "c": {
+     "lead": "Wallpapers made in pairs for both screens",
+     "benefit": "Widgets in the same colors as your wallpaper",
+     "cards": [
+      null,
+      null,
+      null,
+      "Turn your own photo into a pair"
+     ]
+    }
+   }
+  },
+  "feed/easyam/en": {
+   "variants": {
+    "b": {
+     "lead": "Holidays skipped automatically",
+     "benefit": "Your next alarm, right on your widgets",
+     "cards": [
+      null,
+      null,
+      "Add time off, vacations stay quiet",
+      null
+     ]
+    }
+   }
+  },
+  "feed/snapport/zh-Hant": {
+   "keyline": "選尺寸、對齊、換背景，都在手機上完成",
+   "cards": [
+    null,
+    null,
+    "頭頂、眼睛、下巴，有參考線幫你對齊",
+    "背景換成白色，灰、藍、紅也行"
+   ],
+   "variants": {
+    "a": {
+     "lead": "護照照片，在家就能拍",
+     "benefit": "各國護照、簽證常見尺寸，直接套用"
+    },
+    "b": {
+     "lead": "證件照在家拍，也有專業質感",
+     "benefit": "護照、簽證、證件照，常見尺寸都有"
+    },
+    "c": {
+     "lead": "全程在 iPhone 處理，不上傳",
+     "benefit": "各國護照、簽證常見尺寸，直接套用"
+    }
+   }
+  },
+  "feed/battai/zh-Hant": {
+   "name": "BattAI: 電池健康度・檢測分數",
+   "tags": [
+    "#BattAI",
+    "#電池健康度",
+    "#電池檢測",
+    "#最大容量"
+   ],
+   "cards": [
+    null,
+    null,
+    "截一張圖，讀出最大容量和循環次數",
+    "充到你要的電量，準時提醒你"
+   ],
+   "variants": {
+    "a": {
+     "lead": "電池健康度，哪天掉到 80%？",
+     "benefit": "養電池分數，看出哪個充電習慣在扣分"
+    },
+    "b": {
+     "lead": "最大容量怎麼變，一路記下來",
+     "benefit": "睡前到起床掉多少電，也看得到"
+    },
+    "c": {
+     "lead": "送修、二手轉賣，都用得上的電池報告",
+     "benefit": "養電池分數，看出哪個充電習慣在扣分"
+    }
+   },
+   "keyline": "看懂電池健康度，也養好充電習慣"
+  },
+  "feed/lumiweather/zh-Hant": {
+   "keyline": "0 到 100 外出指數，一眼判斷",
+   "tags": [
+    "#LumiWeather",
+    "#天氣預報",
+    "#今天穿什麼",
+    "#Lumi天氣星球"
+   ],
+   "cards": [
+    null,
+    null,
+    "外出指數怎麼算的，每個因素都講清楚",
+    "逐時預報，找出最適合出門的時段"
+   ],
+   "variants": {
+    "a": {
+     "lead": "今天要不要擦防曬？",
+     "benefit": "穿什麼、帶什麼，直接告訴你"
+    },
+    "b": {
+     "lead": "穿什麼、帶什麼，直接告訴你",
+     "benefit": "出門清單幫你列好，不怕漏帶"
+    },
+    "c": {
+     "lead": "今天適合出門嗎？打開就知道",
+     "benefit": "穿什麼、帶什麼，直接告訴你"
+    }
+   }
+  },
+  "feed/wordmate/ja": {
+   "name": "Wordmate：英単語・44言語の単語帳",
+   "tags": [
+    "#Wordmate",
+    "#英単語",
+    "#単語帳",
+    "#例文"
+   ],
+   "cards": [
+    null,
+    null,
+    "学びたい言語を、44言語から選べる",
+    "自然な例文で、使い方まで覚える"
+   ],
+   "variants": {
+    "a": {
+     "lead": "アプリを開かずに、単語学習",
+     "benefit": "ホーム画面のウィジェットで、次の単語へ"
+    },
+    "b": {
+     "lead": "空港やホテルで使う単語を、例文と発音で",
+     "benefit": "ウィジェットで確認して、そのまま保存"
+    },
+    "c": {
+     "lead": "14の生活テーマで、毎日の単語学習",
+     "benefit": "ホーム画面のウィジェットで、次の単語へ"
+    }
+   }
+  },
+  "feed/claudeusagemini/ja": {
+   "keyline": "5時間・週間の上限とリセットまでの残り時間",
+   "cards": [
+    null,
+    null,
+    "すべての上限を、ひと目で",
+    null
+   ],
+   "variants": {
+    "a": {
+     "lead": "作業の途中で、またAIの上限？",
+     "benefit": "ロック画面でも、使用量がわかる"
+    },
+    "b": {
+     "lead": "Claude・Codex・Copilot・Geminiをまとめて",
+     "benefit": "ロック画面でも、残りがすぐわかる"
+    },
+    "c": {
+     "lead": "どのAIが、あとどれだけ使える？",
+     "benefit": "ロック画面でも、使用量がわかる"
+    }
+   }
+  },
+  "feed/lumibopomofo/ja": {
+   "tags": [
+    "#LumiBopomofo",
+    "#注音符号",
+    "#台湾華語",
+    "#Lumiボポモフォ"
+   ],
+   "variants": {
+    "a": {
+     "lead": "注音符号を、ゲームで学ぼう",
+     "benefit": "声調コースターで、四声を聞き分け"
+    },
+    "b": {
+     "lead": "音を聞いて、正しい記号を選ぶ",
+     "benefit": "声調コースターで、四声を聞き分け"
+    },
+    "c": {
+     "lead": "37の仲間を集めよう",
+     "benefit": "四声の違いを、耳で覚えよう"
+    }
+   }
+  },
+  "feed/wordmate/ko": {
+   "keyline": "위젯으로 단어 확인, 즐겨찾기로 복습",
+   "tags": [
+    "#Wordmate",
+    "#영단어",
+    "#단어장",
+    "#외국어공부"
+   ],
+   "cards": [
+    null,
+    null,
+    "배우고 싶은 언어를 44개 중에서 골라요",
+    null
+   ],
+   "variants": {
+    "a": {
+     "lead": "앱을 열지 않고 단어 공부",
+     "benefit": "홈 화면 위젯에서 다음 단어로"
+    },
+    "b": {
+     "lead": "공항, 호텔 단어를 예문과 발음으로",
+     "benefit": "위젯에서 확인하고 바로 저장"
+    },
+    "c": {
+     "lead": "생활 주제 14개로 매일 단어 공부",
+     "benefit": "홈 화면 위젯에서 다음 단어로"
+    }
+   }
+  }
+ }
+}

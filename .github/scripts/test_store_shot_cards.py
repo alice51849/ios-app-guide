@@ -20,6 +20,8 @@ import volume_ramp as R  # noqa: E402
 
 REAL_HOLD = S.SHOT_REVIEWED
 S.SHOT_REVIEWED = Path(__file__).resolve().parent / "no-such-hold-list.json"  # the 11-25 hold has its own tests below
+REAL_TEXT = S.SHOT_TEXT
+S.SHOT_TEXT = Path(__file__).resolve().parent / "no-such-text-fixes.json"  # the 11-29 carousel text fixes: tests below
 
 
 TEXT = {"zh-Hant": ("待辦清單也可以這麼可愛", "每天打勾更開心", "可愛待辦清單"),
@@ -483,6 +485,87 @@ class ShotFallbackHoldTest(unittest.TestCase):
             self.assertRegex(e["key"], r"^feed/[^/]+/[^/]+$")
             self.assertRegex(e["text_sha"], r"^[0-9a-f]{16}$")
             self.assertRegex(e["shots_sha"], r"^[0-9a-f]{16}$")
+
+
+class CarouselTextFixTest(unittest.TestCase):
+    """2026-11-29: carousel-only text fixes (shot_card_text.json) - cards, caption, alt and digest; other channels not."""
+
+    def fixes(self, tmp, doc):
+        path = Path(tmp) / "fixes.json"
+        path.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        return mock.patch.object(S, "SHOT_TEXT", path)
+
+    def test_fixes_reach_cards_caption_alt_and_the_digest_of_the_carousel_only(self):
+        c = clip("mochi", "en", hooks=[{"id": "a", "lead": "Old lead", "benefit": "Old benefit"},
+                                       {"id": "b", "lead": "Lead b", "benefit": "Benefit b"}])
+        va, vb = S.SC.variants(c)
+        other = clip("cyca", "en")
+        doc = {"texts": {"feed/mochi/en": {"name": "Mochi: Live Store Name", "keyline": "Fixed keyline",
+                                           "cards": [None, None, "Card three on screenshot three"],
+                                           "variants": {"a": {"lead": "New lead", "benefit": "New benefit",
+                                                              "cards": [None, None, None, "Card four"]}}}}}
+        with mock.patch.object(S.SC, "_terms", return_value={}), mock.patch.object(S.clip_posts.duo_line, "line",
+                                                                                  return_value=""):
+            before = (S.shot_text_sha(c, va), S.shot_text_sha(c, vb), S.shot_text_sha(other, other["hooks"][0]))
+            reels = S.clip_posts.caption(c, "instagram", va)
+            with tempfile.TemporaryDirectory() as tmp, self.fixes(tmp, doc):
+                self.assertEqual([S.card_lines(c, va, i) for i in range(4)],
+                                 ["New lead", "New benefit", "Card three on screenshot three", "Card four"])
+                self.assertEqual([S.card_lines(c, vb, i) for i in range(4)],     # key level only: lead, benefit kept
+                                 ["Lead b", "Benefit b", "Card three on screenshot three",
+                                  "Search “mochi” on the App Store"])
+                cap = S.caption(c, va)
+                self.assertIn("New lead\nNew benefit\nFixed keyline\nMochi: Live Store Name", cap)
+                self.assertNotIn("Old lead", cap)
+                self.assertEqual(S.alt(c, va), "Mochi: Live Store Name — New lead — New benefit — Fixed keyline")
+                after = (S.shot_text_sha(c, va), S.shot_text_sha(c, vb), S.shot_text_sha(other, other["hooks"][0]))
+                self.assertNotEqual(after[:2], before[:2])                      # a fix needs a new native review
+                self.assertEqual(after[2], before[2])                           # a pair without fixes keeps its digest
+                self.assertEqual(S.clip_posts.caption(c, "instagram", va), reels)  # Reels and the rest: untouched
+                self.assertEqual(c["name"], "mochi name")                       # the clips.json entry is not mutated
+            with tempfile.TemporaryDirectory() as tmp:
+                bad = Path(tmp) / "fixes.json"
+                bad.write_text("not json", encoding="utf-8")
+                with mock.patch.object(S, "SHOT_TEXT", bad):
+                    self.assertEqual(S.shot_text_sha(c, va), before[0])         # unreadable: the plain text
+
+    def test_make_draws_and_plans_the_fixed_store_name(self):
+        d = data(("mochi", "en"))
+        day = dt.date(2026, 10, 17)
+        urls = ["https://x/1.jpg", "https://x/2.jpg"]
+        names = []
+        with tempfile.TemporaryDirectory() as tmp, \
+                self.fixes(tmp, {"texts": {"feed/mochi/en": {"name": "Mochi: Live Store Name"}}}), \
+                mock.patch.object(S, "compose", side_effect=lambda b, h, cl, out: names.append(cl["name"]) or Path(out)), \
+                mock.patch.object(S.volume_ramp, "room", return_value=(1, 0, 1)), \
+                mock.patch.object(S, "make_queued", return_value=None), \
+                mock.patch.object(S, "shot_urls", return_value=urls), mock.patch("sys.stdout"):
+            plan = S.make(Path(tmp) / "a", day, 19, data=d, posts=[], fetcher=lambda u: shot_png())
+        self.assertEqual(names, ["Mochi: Live Store Name"] * 2)
+        self.assertEqual(plan["name"], "Mochi: Live Store Name")
+        self.assertTrue(plan["alt"].startswith("Mochi: Live Store Name — "))
+        self.assertIn("Mochi: Live Store Name", plan["caption"])
+
+    def test_the_committed_text_fixes_are_well_formed_and_promise_nothing_off_store(self):
+        doc = json.loads(REAL_TEXT.read_text(encoding="utf-8"))
+        words = re.compile(r"\bfree\b|\bpro\b|\btrial\b|premium|\$|NT\$|¥|円|元|₩|免費|試用|無料|体験版|무료|체험|"
+                           r"\bbest\b|最好|最強|第一|No\.1|1위", re.I)
+        self.assertTrue(doc["texts"])
+        for key, entry in doc["texts"].items():
+            self.assertRegex(key, r"^feed/[^/]+/[^/]+$")
+            self.assertLessEqual(set(entry), {*S.CLIP_FIELDS, "cards", "variants"})
+            for vid, own in (entry.get("variants") or {}).items():
+                self.assertIn(vid, ("a", "b", "c"))
+                self.assertLessEqual(set(own), {*S.CLIP_FIELDS, *S.HOOK_FIELDS, "cards"})
+            for level in [entry, *(entry.get("variants") or {}).values()]:
+                self.assertLessEqual(len(level.get("cards") or []), S.CARDS_MAX)
+                lines = [level.get(k) for k in ("name", "keyline", "lead", "benefit")] + list(level.get("cards") or [])
+                for line in filter(None, lines):
+                    self.assertEqual(line, line.strip())
+                    self.assertNotRegex(line, words, f"{key}: {line}")
+                    self.assertNotRegex(line, r"https?://|  |・ | ・", f"{key}: {line}")
+                for tag in level.get("tags") or []:
+                    self.assertRegex(tag, r"^#\w+$", f"{key}: {tag}")
 
 
 if __name__ == "__main__":

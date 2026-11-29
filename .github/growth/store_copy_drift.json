@@ -25,8 +25,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "es-ES": {
@@ -53,8 +53,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "pt-BR": {
@@ -74,8 +74,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     }
    },
@@ -416,27 +416,20 @@
     "CountDaysNow"
    ],
    "live_updated": "2026-11-28",
-   "live_version": "1.0.6",
+   "live_version": "1.0.7",
    "locales": {
     "de-DE": {
-     "added": [
-      "Tagesfokus",
-      "Seitdem · Heute · Voraus",
-      "Zähle die Tage bis zu dem, was vor dir liegt, behalte den heutigen Tag im Blick und sieh, wie viel Zeit seit besonderen Momenten vergangen ist.",
-      "CountDaysNow wurde dafür entwickelt, deine persönliche Zeitleiste ohne Konto, Werbung oder Tracking auf deinen Geräten zu behalten."
-     ],
-     "dropped": [
-      "Zähle die Tage bis zu dem, was vor dir liegt, behalte den heutigen Tag im Blick und sieh, wie viel Zeit seit besonderen Momenten vergangen ist. Lege für jedes Ereignis Vorbereitungsschritte an, jeweils fällig eine festgelegte Anzahl von Tagen vorher."
-     ],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
+     "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "en-US": {
@@ -482,33 +475,21 @@
      "same": true
     },
     "zh-Hans": {
-     "added": [
-      "每日聚焦",
-      "过去 · 今天 · 未来 — 保存",
-      "为即将到来的日子倒数,标记今天正在发生的时刻,也看见珍贵回忆已经走过多久。"
-     ],
-     "dropped": [
-      "为即将到来的日子倒数,标记今天正在发生的时刻,也看见珍贵回忆已经走过多久。还能给每个日子加上准备步骤,每一步都能设定在当天的几天前到期。"
-     ],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "每日焦點",
-      "過往 · 今天 · 未來 — 儲存",
-      "為即將到來的日子倒數、記下今天正在發生的時刻,也看見珍貴回憶已經走過多久。"
-     ],
-     "dropped": [
-      "為即將到來的日子倒數、記下今天正在發生的時刻,也看見珍貴回憶已經走過多久。還能替每個日子加上準備步驟,每一步都能設定在當天的幾天前到期。"
-     ],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "cvdesk": {
    "blocked_terms": [],
@@ -537,8 +518,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "es-ES": {
@@ -586,8 +567,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     }
    },
@@ -932,81 +913,115 @@
     "摺疊手機桌布",
     "折叠屏壁纸"
    ],
-   "live_updated": "2026-11-22",
-   "live_version": "1.0.7",
+   "live_updated": "2026-11-29",
+   "live_version": "1.0.8",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
+     "added": [
+      "One wallpaper rarely fits both screens of a foldable, so Foldable Wallpaper Studio makes pairs: a close-up for the tall cover screen and the full panorama for the wide inner screen, cut from the same scene. Every pair is designed for iPhone Duo and saved at exact pixel sizes, so each image fits its screen exactly.",
+      "A close-up outside and the whole view inside, from one scene",
+      "Exact pixel export in HD: 1398 x 2034 for the cover screen and 2853 x 2007 for the inner screen, saved as two images to Photos with add-only access. On other models, iOS scales the images.",
+      "A short guide in the Settings tab for setting the cover and inner screens. iOS does not let apps change your wallpaper automatically, so the last step takes a few taps in Settings."
+     ],
+     "dropped": [
+      "One wallpaper rarely fits both screens of a foldable, so Foldable Wallpaper Studio makes pairs: a close-up for the tall cover screen and the full panorama for the wide inner screen, cut from the same scene. Every pair is designed for iPhone Duo.",
+      "A close-up for the cover screen and the whole view for the inner screen, from one scene",
+      "HD export: 1398 x 2034 for the cover screen plus a matching inner-screen image, saved as two images to Photos with add-only access. On other models, iOS scales the images.",
+      "iOS does not let apps change your wallpaper automatically, so you set the saved images as your wallpaper yourself with a few taps in Settings."
+     ],
      "live_updated": "2026-11-22",
      "live_version": "1.0.7",
-     "same": true
+     "same": false
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
+     "added": [
+      "Wallpapers made in pairs for the two screens of iPhone Duo. Close it: a close-up on the cover screen. Open it: the whole scene on the inner screen, both cut from the same original artwork.",
+      "Most wallpapers fit one screen, but a foldable has two, so Foldable Wallpaper Studio makes them in pairs: a close-up for the cover screen and the full scene for the inner screen, cut from the same original artwork at the exact pixel sizes of iPhone Duo.",
+      "A quiet night sky for work, a cute 3D scene for the weekend, or a pure black glow that looks great on OLED. Or a travel photo: the close-up on the cover screen, the full landscape inside. Add a matching clock, calendar or text card, and your Home Screen and Lock Screen look like one design.",
+      "Pixel-exact export: 1398 x 2034 for the cover screen and 2853 x 2007 for the inner screen, saved as two images to Photos with add-only access. On other models, iOS scales the image",
+      "Setup guide: iOS does not let apps change your wallpaper automatically, so after you save, the Settings tab shows how to set each screen in a few steps"
+     ],
+     "dropped": [
+      "Wallpapers made in pairs for iPhone Duo: one image in the cover screen's proportions and one in the inner screen's, both cut from the same original artwork and saved to Photos for you to apply in iOS wallpaper settings.",
+      "Most wallpapers fit one screen, but a foldable has two, so Foldable Wallpaper Studio makes them in pairs: a close-up for the cover screen and the full scene for the inner screen, cut from the same original artwork.",
+      "A quiet night sky for work, a cute 3D scene for the weekend, or a pure black glow that looks great on OLED. Or a travel photo: a close-up for the cover screen and the full landscape for the inner screen. Add a matching clock, calendar or text card, and your Home Screen and Lock Screen look like one design.",
+      "HD export: 1398 x 2034 for the cover screen plus a matching inner-screen image, saved as two images to Photos with add-only access. On other models, iOS scales the image",
+      "iOS does not let apps change your wallpaper automatically, so after you save, you apply the saved images yourself in iOS wallpaper settings"
+     ],
      "live_updated": "2026-11-22",
      "live_version": "1.0.7",
-     "same": true
+     "same": false
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     },
     "fr-FR": {
-     "added": [],
-     "dropped": [],
+     "added": [
+      "Des fonds d'écran en paires pour les deux écrans de l'iPhone Duo : fermé, un gros plan sur l'écran externe ; ouvert, toute la scène sur l'écran interne, tirés de la même œuvre originale.",
+      "Un seul fond d'écran s'adapte mal aux deux écrans d'un pliable : trop rogné sur l'un, trop étiré sur l'autre. Foldable Wallpaper Studio crée de vraies paires pour les deux écrans de l'iPhone Duo : un gros plan pour l'écran externe, toute la scène pour l'écran interne, tirés de la même image et exportés au pixel près.",
+      "Fermé, l'écran externe montre un détail. Ouvert, l'écran interne révèle la scène entière. Changez d'ambiance au fil des saisons, accordez vos widgets à votre fond d'écran, de l'écran d'accueil à l'écran de verrouillage, ou faites d'une photo de voyage une paire qui se dévoile à chaque ouverture.",
+      "Export au pixel près : écran externe 1398 x 2034, écran interne 2853 x 2007, enregistrés en deux images dans Photos avec une autorisation d'ajout uniquement. Sur les autres modèles, iOS adapte l'image.",
+      "iOS ne permet pas à une app de changer le fond d'écran automatiquement : un court guide dans l'app montre comment régler l'écran externe et l'écran interne."
+     ],
+     "dropped": [
+      "Des fonds d'écran en paires pour l'iPhone Duo : une image au format de l'écran externe et une au format de l'écran interne, tirées de la même œuvre originale et enregistrées dans Photos, à appliquer vous-même dans les réglages de fond d'écran d'iOS.",
+      "Un seul fond d'écran s'adapte mal aux deux écrans d'un pliable : trop rogné sur l'un, trop étiré sur l'autre. Foldable Wallpaper Studio crée de vraies paires pour les deux écrans de l'iPhone Duo : un gros plan pour l'écran externe, toute la scène pour l'écran interne, tirés de la même image.",
+      "Chaque paire réunit une image au format de l'écran externe et une au format de l'écran interne, à appliquer vous-même dans les réglages d'iOS. Changez d'ambiance au fil des saisons, accordez vos widgets à votre fond d'écran, de l'écran d'accueil à l'écran de verrouillage, ou faites d'une photo de voyage une paire d'images aux formats des deux écrans.",
+      "Export HD : une image de 1398 x 2034 pour l'écran externe et une image pour l'écran interne, enregistrées dans Photos avec une autorisation d'ajout uniquement. Sur les autres modèles, iOS adapte l'image.",
+      "iOS ne permet pas à une app de changer le fond d'écran automatiquement : vous définissez vous-même les images enregistrées comme fond d'écran dans les réglages d'iOS."
+     ],
      "live_updated": "2026-11-22",
      "live_version": "1.0.7",
-     "same": true
+     "same": false
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "easyam": {
    "blocked_terms": [],
@@ -1519,8 +1534,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "es-ES": {
@@ -1547,8 +1562,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "pt-BR": {
@@ -1568,8 +1583,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     }
    },
@@ -2018,8 +2033,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "es-ES": {
@@ -2046,8 +2061,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "pt-BR": {
@@ -2060,8 +2075,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     }
    },
@@ -2183,8 +2198,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "es-ES": {
@@ -2211,8 +2226,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "pt-BR": {
@@ -2225,8 +2240,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     }
    },
@@ -2266,8 +2281,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "es-ES": {
@@ -2294,8 +2309,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "pt-BR": {
@@ -2308,8 +2323,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     }
    },
@@ -2345,8 +2360,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "es-ES": {
@@ -2373,8 +2388,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "pt-BR": {
@@ -2387,8 +2402,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     }
    },
@@ -2435,8 +2450,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "es-ES": {
@@ -2463,8 +2478,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "pt-BR": {
@@ -2484,8 +2499,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     }
    },
@@ -2529,8 +2544,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "es-ES": {
@@ -2557,8 +2572,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "pt-BR": {
@@ -2578,8 +2593,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     }
    },
@@ -3097,11 +3112,15 @@
      "same": false
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "The free version includes one project with up to 5 entries. Lifetime Pro is a one-time purchase that unlocks unlimited projects, entries and tags, plus CSV, PDF and photo export and backup & restore."
+     ],
+     "dropped": [
+      "Free · 1 project · 5 entries left. Unlimited projects, tags and reports — one purchase, yours forever. Export CSV · Export PDF · Export Photo · Backup & restore."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "es-ES": {
      "added": [
@@ -3166,11 +3185,15 @@
      "same": false
     },
     "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "免費版可使用 1 個專案、最多記 5 筆。一次購買專業版,即可無限新增專案、記錄與標籤,並解鎖匯出 CSV、PDF、相片以及備份與還原。"
+     ],
+     "dropped": [
+      "免費版 · 1 個專案 · 還可記 5 筆. 無限專案、標籤與報表,一次購買永久使用. 匯出 CSV · 匯出 PDF · 匯出相片 · 備份與還原."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     }
    },
    "status": "red"
@@ -3360,11 +3383,15 @@
      "same": true
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
-     "same": true
+     "added": [
+      "40+ languages with instant in-app switching"
+     ],
+     "dropped": [
+      "50 languages with instant in-app switching"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -3413,11 +3440,15 @@
      "same": false
     },
     "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
-     "same": true
+     "added": [
+      "支援 40 多種語言,可在 App 內即時切換介面語言"
+     ],
+     "dropped": [
+      "支援 50 種語言,可在 App 內即時切換介面語言"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
+     "same": false
     }
    },
    "status": "red"
@@ -3697,11 +3728,15 @@
      "same": false
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "Download free — scanning, photo import and on-device text search are unlimited for everyone. Your first 3 PDF exports are on us (free exports carry a watermark). A single one-time purchase unlocks unlimited PDF exports, removes the watermark for good and opens every advanced export — OCR text export, password-encrypted PDFs and the ID-card layout. No subscription, no ads."
+     ],
+     "dropped": [
+      "Download free — scanning, photo import and on-device text search are unlimited for everyone. Your first 3 PDF exports are on us (free exports carry a watermark). A single one-time purchase unlocks unlimited PDF exports, removes the watermark for good and opens every advanced export — OCR text export, password-encrypted PDFs and the ID-card layout. No subscription, no ads, no trial that quietly starts charging."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "es-ES": {
      "added": [
@@ -3762,11 +3797,15 @@
      "same": true
     },
     "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "免費下載,掃描、匯入照片與裝置上的文字搜尋人人都能無限使用。PDF 匯出前 3 次免費(免費匯出會帶浮水印)。只要一次買斷,即可無限匯出 PDF、永久移除浮水印,並解鎖全部進階匯出——OCR 文字匯出、密碼加密 PDF 與證件雙面版面。沒有訂閱、沒有廣告。"
+     ],
+     "dropped": [
+      "免費下載,掃描、匯入照片與裝置上的文字搜尋人人都能無限使用。PDF 匯出前 3 次免費(免費匯出會帶浮水印)。只要一次買斷,即可無限匯出 PDF、永久移除浮水印,並解鎖全部進階匯出——OCR 文字匯出、密碼加密 PDF 與證件雙面版面。沒有訂閱、沒有廣告、沒有偷偷轉收費的試用。"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     }
    },
    "status": "red"
@@ -4365,8 +4404,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "es-ES": {
@@ -4393,8 +4432,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "pt-BR": {
@@ -4414,8 +4453,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     }
    },
@@ -4528,8 +4567,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "es-ES": {
@@ -4556,8 +4595,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "pt-BR": {
@@ -4577,8 +4616,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     }
    },
@@ -5207,6 +5246,6 @@
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-11-29T04:09:15Z",
+ "generated_at": "2026-11-29T17:22:50Z",
  "schema": "growth.store-copy-drift/v1"
 }

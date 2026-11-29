@@ -5,21 +5,21 @@
    "brands": [
     "AI Brief"
    ],
-   "live_updated": "2026-11-16",
-   "live_version": "1.0.8",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.9",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "en-US": {
@@ -32,22 +32,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "ko": {
@@ -60,15 +60,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-16",
-     "live_version": "1.0.8",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.9",
      "same": true
     },
     "zh-Hant": {
@@ -415,15 +415,22 @@
    "brands": [
     "CountDaysNow"
    ],
-   "live_updated": "2026-11-15",
+   "live_updated": "2026-11-28",
    "live_version": "1.0.6",
    "locales": {
     "de-DE": {
-     "added": [],
-     "dropped": [],
+     "added": [
+      "Tagesfokus",
+      "Seitdem · Heute · Voraus",
+      "Zähle die Tage bis zu dem, was vor dir liegt, behalte den heutigen Tag im Blick und sieh, wie viel Zeit seit besonderen Momenten vergangen ist.",
+      "CountDaysNow wurde dafür entwickelt, deine persönliche Zeitleiste ohne Konto, Werbung oder Tracking auf deinen Geräten zu behalten."
+     ],
+     "dropped": [
+      "Zähle die Tage bis zu dem, was vor dir liegt, behalte den heutigen Tag im Blick und sieh, wie viel Zeit seit besonderen Momenten vergangen ist. Lege für jedes Ereignis Vorbereitungsschritte an, jeweils fällig eine festgelegte Anzahl von Tagen vorher."
+     ],
      "live_updated": "2026-11-15",
      "live_version": "1.0.6",
-     "same": true
+     "same": false
     },
     "en-GB": {
      "added": [],
@@ -435,61 +442,73 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.6",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.7",
      "same": true
     },
     "zh-Hans": {
-     "added": [],
-     "dropped": [],
+     "added": [
+      "每日聚焦",
+      "过去 · 今天 · 未来 — 保存",
+      "为即将到来的日子倒数,标记今天正在发生的时刻,也看见珍贵回忆已经走过多久。"
+     ],
+     "dropped": [
+      "为即将到来的日子倒数,标记今天正在发生的时刻,也看见珍贵回忆已经走过多久。还能给每个日子加上准备步骤,每一步都能设定在当天的几天前到期。"
+     ],
      "live_updated": "2026-11-15",
      "live_version": "1.0.6",
-     "same": true
+     "same": false
     },
     "zh-Hant": {
-     "added": [],
-     "dropped": [],
+     "added": [
+      "每日焦點",
+      "過往 · 今天 · 未來 — 儲存",
+      "為即將到來的日子倒數、記下今天正在發生的時刻,也看見珍貴回憶已經走過多久。"
+     ],
+     "dropped": [
+      "為即將到來的日子倒數、記下今天正在發生的時刻,也看見珍貴回憶已經走過多久。還能替每個日子加上準備步驟,每一步都能設定在當天的幾天前到期。"
+     ],
      "live_updated": "2026-11-15",
      "live_version": "1.0.6",
-     "same": true
+     "same": false
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "cvdesk": {
    "blocked_terms": [],
@@ -498,21 +517,21 @@
     "CV Desk ATS 简历制作",
     "CV Desk"
    ],
-   "live_updated": "2026-11-10",
-   "live_version": "1.4.11",
+   "live_updated": "2026-11-28",
+   "live_version": "1.4.12",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "en-US": {
@@ -525,22 +544,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "ko": {
@@ -553,15 +572,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "zh-Hant": {
@@ -1480,21 +1499,21 @@
    "brands": [
     "HoursTag Lite"
    ],
-   "live_updated": "2026-11-24",
-   "live_version": "1.1.9",
+   "live_updated": "2026-11-28",
+   "live_version": "1.1.10",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "en-US": {
@@ -1507,22 +1526,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "ko": {
@@ -1535,15 +1554,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.1.9",
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.10",
      "same": true
     },
     "zh-Hant": {
@@ -1979,21 +1998,21 @@
     "Чжуинь",
     "주음부호"
    ],
-   "live_updated": "2026-11-14",
-   "live_version": "1.0.27",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.28",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "en-US": {
@@ -2006,22 +2025,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "ko": {
@@ -2034,8 +2053,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-14",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "zh-Hant": {
@@ -2144,21 +2163,21 @@
     "Lumi レター Pro",
     "Lumi 레터 Pro"
    ],
-   "live_updated": "2026-11-26",
-   "live_version": "1.3.11",
+   "live_updated": "2026-11-28",
+   "live_version": "1.3.12",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "en-US": {
@@ -2171,22 +2190,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "ko": {
@@ -2199,8 +2218,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.3.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.3.12",
      "same": true
     },
     "zh-Hant": {
@@ -2227,21 +2246,21 @@
     "Lumi 수학 행성",
     "Lumi數學星球"
    ],
-   "live_updated": "2026-11-26",
-   "live_version": "1.0.27",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.28",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "en-US": {
@@ -2254,22 +2273,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "ko": {
@@ -2282,8 +2301,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.27",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.28",
      "same": true
     },
     "zh-Hant": {
@@ -2306,21 +2325,21 @@
     "Lumi 数学星球",
     "Lumi 數學星球"
    ],
-   "live_updated": "2026-11-26",
-   "live_version": "1.0.20",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.21",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "en-US": {
@@ -2333,22 +2352,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "ko": {
@@ -2361,8 +2380,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.21",
      "same": true
     },
     "zh-Hant": {
@@ -2396,21 +2415,21 @@
     "Lumi 任務星球",
     "Lumi 미션 별"
    ],
-   "live_updated": "2026-11-26",
-   "live_version": "1.4.12",
+   "live_updated": "2026-11-28",
+   "live_version": "1.4.13",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "en-US": {
@@ -2423,22 +2442,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "ko": {
@@ -2451,15 +2470,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.4.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.13",
      "same": true
     },
     "zh-Hant": {
@@ -2490,21 +2509,21 @@
     "Lumi 任務星球 Pro",
     "Lumi 미션 별 Pro"
    ],
-   "live_updated": "2026-11-26",
-   "live_version": "1.0.18",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.19",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "en-US": {
@@ -2517,22 +2536,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "ko": {
@@ -2545,15 +2564,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "zh-Hant": {
@@ -3052,22 +3071,30 @@
    "brands": [
     "MoneyTag"
    ],
-   "live_updated": "2026-11-21",
-   "live_version": "1.1.7",
+   "live_updated": "2026-11-28",
+   "live_version": "1.1.8",
    "locales": {
     "de-DE": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "Die Gratisversion umfasst ein Projekt mit bis zu 5 Einträgen. Lifetime Pro ist ein einmaliger Kauf und schaltet unbegrenzt viele Projekte, Einträge und Tags frei, dazu den Export als CSV, PDF oder Bild sowie Backup und Wiederherstellung."
+     ],
+     "dropped": [
+      "Gratis · 1 Projekt · noch 5 Einträge. Unbegrenzt Projekte, Tags und Berichte — einmal kaufen, für immer. Als CSV · Als PDF · Als Bild · Sichern & Wiederherstellen."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "The free version includes one project with up to 5 entries. Lifetime Pro is a one-time purchase that unlocks unlimited projects, entries and tags, plus CSV, PDF and photo export and backup & restore."
+     ],
+     "dropped": [
+      "Free · 1 project · 5 entries left. Unlimited projects, tags and reports — one purchase, yours forever. Export CSV · Export PDF · Export Photo · Backup & restore."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "en-US": {
      "added": [],
@@ -3077,25 +3104,37 @@
      "same": true
     },
     "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "La versión gratuita incluye un proyecto con hasta 5 apuntes. Lifetime Pro es un pago único que desbloquea proyectos, apuntes y etiquetas ilimitados, además de la exportación a CSV, PDF o imagen y la copia de seguridad con restauración."
+     ],
+     "dropped": [
+      "Gratis · 1 proyecto · quedan 5 apuntes. Proyectos, etiquetas e informes ilimitados: un solo pago, para siempre. Exportar CSV · Exportar PDF · Exportar imagen · Copia y restauración."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "La version gratuite comprend un projet et jusqu’à 5 écritures. Lifetime Pro, un achat unique, débloque les projets, écritures et tags illimités, ainsi que l’export en CSV, PDF ou image et la sauvegarde avec restauration."
+     ],
+     "dropped": [
+      "Gratuit · 1 projet · 5 écritures restantes. Projets, tags et rapports illimités — un seul achat, à vie. Exporter en CSV · Exporter en PDF · Exporter en image · Sauvegarde et restauration."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "無料版では、プロジェクト 1 件・記録 5 件まで使えます。買い切りの Lifetime Pro を購入すると、プロジェクト・記録・タグが無制限になり、CSV・PDF・画像での書き出しとバックアップ・復元も使えるようになります。"
+     ],
+     "dropped": [
+      "無料版 · プロジェクト 1 件 · 残り 5 件. プロジェクト・タグ・レポートが無制限。買い切りでずっと使えます. CSV書き出し · PDF書き出し · 画像を書き出す · バックアップと復元."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "ko": {
      "added": [],
@@ -3105,18 +3144,26 @@
      "same": true
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "A versão gratuita inclui um projeto com até 5 lançamentos. O Lifetime Pro é uma compra única que libera projetos, lançamentos e etiquetas ilimitados, além da exportação em CSV, PDF ou imagem e do backup com restauração."
+     ],
+     "dropped": [
+      "Grátis · 1 projeto · restam 5 lançamentos. Projetos, etiquetas e relatórios ilimitados — uma compra, para sempre. Exportar CSV · Exportar PDF · Exportar imagem · Backup e restauração."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "zh-Hans": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "免费版可使用 1 个项目、最多记 5 笔。一次购买专业版,即可无限新增项目、记录与标签,并解锁导出 CSV、PDF、图片以及备份与还原。"
+     ],
+     "dropped": [
+      "免费版 · 1 个项目 · 还可记 5 笔. 无限项目、标签与报表,一次购买永久使用. 导出 CSV · 导出 PDF · 导出图片 · 备份与还原."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
@@ -3126,7 +3173,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "notesstudio100": {
    "blocked_terms": [],
@@ -3295,21 +3342,21 @@
    "brands": [
     "PhotoCream Pro"
    ],
-   "live_updated": "2026-11-15",
-   "live_version": "1.0.18",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.19",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "en-US": {
@@ -3322,22 +3369,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "ko": {
@@ -3350,16 +3397,20 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "zh-Hans": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
-     "same": true
+     "added": [
+      "支持 40 多种语言,可在应用内实时切换界面语言"
+     ],
+     "dropped": [
+      "支持 50 种语言,可在应用内实时切换界面语言"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
@@ -3369,7 +3420,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "picclear": {
    "blocked_terms": [],
@@ -3620,22 +3671,30 @@
    "brands": [
     "ScanTo Pro"
    ],
-   "live_updated": "2026-11-10",
-   "live_version": "1.2.12",
+   "live_updated": "2026-11-28",
+   "live_version": "1.2.13",
    "locales": {
     "de-DE": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "Lade die App kostenlos – Scannen, Fotoimport und die Textsuche auf dem Gerät sind für alle unbegrenzt. Die ersten 3 PDF-Exporte gehen aufs Haus (kostenlose Exporte tragen ein Wasserzeichen). Ein einziger Einmalkauf schaltet unbegrenzte PDF-Exporte frei, entfernt das Wasserzeichen dauerhaft und öffnet jeden erweiterten Export – OCR-Textexport, passwortgeschützte PDFs und das ID-Karten-Layout. Kein Abo, keine Werbung."
+     ],
+     "dropped": [
+      "Lade die App kostenlos – Scannen, Fotoimport und die Textsuche auf dem Gerät sind für alle unbegrenzt. Die ersten 3 PDF-Exporte gehen aufs Haus (kostenlose Exporte tragen ein Wasserzeichen). Ein einziger Einmalkauf schaltet unbegrenzte PDF-Exporte frei, entfernt das Wasserzeichen dauerhaft und öffnet jeden erweiterten Export – OCR-Textexport, passwortgeschützte PDFs und das ID-Karten-Layout. Kein Abo, keine Werbung, keine Testphase, die heimlich zur Zahlung wird."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "Unlimited scanning, always free; your first 3 PDF exports are free, then a one-off purchase unlocks unlimited PDF exports, removes the watermark and adds advanced exports — no subscription"
+     ],
+     "dropped": [
+      "Unlimited scanning, always free; 3 free PDF exports to try, then a one-off purchase unlocks unlimited PDF exports, removes the watermark and adds advanced exports — no subscription"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "en-US": {
      "added": [],
@@ -3645,25 +3704,37 @@
      "same": true
     },
     "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "Descarga gratis: escanear, importar fotos y buscar texto en el dispositivo son funciones ilimitadas para todos. Tus 3 primeras exportaciones en PDF corren de nuestra cuenta (las exportaciones gratuitas llevan marca de agua). Una sola compra única desbloquea exportaciones en PDF ilimitadas, quita la marca de agua para siempre y abre todas las exportaciones avanzadas: exportar texto OCR, PDF cifrados y el formato para documento de identidad. Sin suscripción, sin anuncios."
+     ],
+     "dropped": [
+      "Descarga gratis: escanear, importar fotos y buscar texto en el dispositivo son funciones ilimitadas para todos. Tus 3 primeras exportaciones en PDF corren de nuestra cuenta (las exportaciones gratuitas llevan marca de agua). Una sola compra única desbloquea exportaciones en PDF ilimitadas, quita la marca de agua para siempre y abre todas las exportaciones avanzadas: exportar texto OCR, PDF cifrados y el formato para documento de identidad. Sin suscripción, sin anuncios, sin prueba que empieza a cobrar a escondidas."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "Téléchargez gratuitement : la numérisation, l’import de photos et la recherche de texte sur l’appareil sont illimités pour tous. Vos 3 premiers exports PDF sont offerts (les exports gratuits portent un filigrane). Un seul achat unique débloque les exports PDF illimités, retire le filigrane définitivement et ouvre tous les exports avancés — export de texte OCR, PDF chiffrés et format carte d’identité. Sans abonnement, sans publicité."
+     ],
+     "dropped": [
+      "Téléchargez gratuitement : la numérisation, l’import de photos et la recherche de texte sur l’appareil sont illimités pour tous. Vos 3 premiers exports PDF sont offerts (les exports gratuits portent un filigrane). Un seul achat unique débloque les exports PDF illimités, retire le filigrane définitivement et ouvre tous les exports avancés — export de texte OCR, PDF chiffrés et format carte d’identité. Sans abonnement, sans publicité, sans essai qui se transforme en paiement."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "無料でダウンロード。スキャン、写真の読み込み、端末内の文字検索は誰でも無制限に使えます。PDF の書き出しは最初の3回まで無料(無料の書き出しには透かしが入ります)。一度の購入で PDF の書き出しが無制限になり、透かしを永久に除去。さらにOCRテキスト書き出し・パスワード付きPDF・IDカード版面などの高度な書き出しもすべて使えます。サブスクなし、広告なし。"
+     ],
+     "dropped": [
+      "無料でダウンロード。スキャン、写真の読み込み、端末内の文字検索は誰でも無制限に使えます。PDF の書き出しは最初の3回まで無料(無料の書き出しには透かしが入ります)。一度の購入で PDF の書き出しが無制限になり、透かしを永久に除去。さらにOCRテキスト書き出し・パスワード付きPDF・IDカード版面などの高度な書き出しもすべて使えます。サブスクなし、広告なし、いつの間にか課金される無料体験もなし。"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "ko": {
      "added": [],
@@ -3673,17 +3744,21 @@
      "same": true
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "Digitalização ilimitada e sempre grátis; as 3 primeiras exportações em PDF são grátis e uma compra única libera exportações em PDF ilimitadas, remove a marca d’água e adiciona exportações avançadas, sem assinatura"
+     ],
+     "dropped": [
+      "Digitalização ilimitada e sempre grátis; teste 3 exportações em PDF grátis e uma compra única libera exportações em PDF ilimitadas, remove a marca d’água e adiciona exportações avançadas, sem assinatura"
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
      "same": true
     },
     "zh-Hant": {
@@ -3694,7 +3769,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "sereno": {
    "blocked_terms": [],
@@ -4270,21 +4345,21 @@
     "TripBee Pro",
     "TripBee"
    ],
-   "live_updated": "2026-11-09",
-   "live_version": "1.0.10",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.11",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-US": {
@@ -4297,22 +4372,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "ko": {
@@ -4325,15 +4400,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hant": {
@@ -4433,21 +4508,21 @@
    "brands": [
     "TripBee Lite"
    ],
-   "live_updated": "2026-11-09",
-   "live_version": "1.0.10",
+   "live_updated": "2026-11-28",
+   "live_version": "1.0.11",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-US": {
@@ -4460,22 +4535,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "ko": {
@@ -4488,15 +4563,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.10",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hant": {
@@ -5127,11 +5202,11 @@
   "gb"
  ],
  "counts": {
-  "green": 61,
-  "red": 0,
+  "green": 57,
+  "red": 4,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-11-28T17:40:12Z",
+ "generated_at": "2026-11-29T04:09:15Z",
  "schema": "growth.store-copy-drift/v1"
 }

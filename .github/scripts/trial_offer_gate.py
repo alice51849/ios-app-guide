@@ -1,0 +1,284 @@
+#!/usr/bin/env python3
+"""Trial-offer phrase check for the daily 今日焦點 rotation (rule 4.4).
+
+The phrases are a copy of threads-autopilot ``trial_offer_phrases.json``
+(generated there by ``natural_cta.trial_offer_catalogue``); the guide never
+fetches that repo at run time. ``trial_offer_phrases.json`` next to this file
+keeps only the fields the check reads, and ``_source`` records the source
+commit, the source file's sha256 and ``fields_sha256`` (the digest of the
+copied fields). ``--check-source`` compares the copy with a source file,
+``--sync-from`` rewrites the copy from one.
+
+``trial_offer_match`` says the same as ``natural_cta.has_trial_offer``
+(phrase list, "try … free" within ``word_gap`` characters of one sentence,
+the locale's ``base_try``/``base_free`` wording, a cut-off start of one before
+an ellipsis), and returns what matched. Single words such as 體驗 or 免費版 are
+not phrases of the catalogue and are not blocked on their own.
+"""
+from __future__ import annotations
+
+import argparse
+import functools
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CATALOGUE_PATH = HERE / "trial_offer_phrases.json"
+SOURCE_REPO = "alice51849/threads-autopilot"
+SOURCE_PATH = "trial_offer_phrases.json"
+# Fields of the source catalogue the check reads; locales keep only "bases".
+COPIED_FIELDS = (
+    "handwritten_phrases",
+    "try_words",
+    "free_words",
+    "word_gap",
+    "gap_stops",
+    "ellipses",
+    "name_exemptions",
+    "min_truncated_prefix",
+    "punctuation_fold",
+)
+
+
+def copied_fields(document):
+    """The part of a source catalogue (or of the copy) the check reads."""
+    fields = {key: document[key] for key in COPIED_FIELDS}
+    fields["locales"] = {
+        locale: {"bases": list(entry.get("bases") or [])}
+        for locale, entry in sorted((document.get("locales") or {}).items())
+    }
+    return fields
+
+
+def fields_sha256(document):
+    canonical = json.dumps(
+        copied_fields(document), ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    )
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def text_sha256(text):
+    return hashlib.sha256(str(text or "").strip().encode("utf-8")).hexdigest()
+
+
+class TrialOfferCatalogue:
+    def __init__(self, document):
+        self.document = document
+        self._fold_table = str.maketrans(dict(document["punctuation_fold"]))
+        self.exemptions = [self.fold(name) for name in document["name_exemptions"]]
+        # Word-spaced phrases match whole words only ("try free" is not inside
+        # "country free"); CJK phrases have no word boundary to check.
+        self.handwritten = [
+            (
+                phrase,
+                re.compile(
+                    re.escape(phrase)
+                    if ord(phrase[0]) >= 0x3000
+                    else rf"(?<![^\W_]){re.escape(phrase)}(?![^\W_])"
+                ),
+            )
+            for phrase in document["handwritten_phrases"]
+        ]
+
+        def alternatives(words):
+            return "|".join(re.escape(word) for word in sorted(words, key=len, reverse=True))
+
+        tries = alternatives(document["try_words"])
+        frees = alternatives(document["free_words"])
+        gap = f"[^{re.escape(document['gap_stops'])}]{{0,{int(document['word_gap'])}}}?"
+        lead = r"(?<![^\W_])"
+        self.gap = re.compile(
+            rf"{lead}(?:{tries}){gap}(?:{frees})|{lead}(?:{frees}){gap}(?:{tries})"
+        )
+        self.ellipses = list(document["ellipses"])
+        self.min_prefix = int(document["min_truncated_prefix"])
+        self.locales = document.get("locales") or {}
+
+    def fold(self, value):
+        return str(value).translate(self._fold_table).casefold()
+
+    def bases(self, locale):
+        """The locale's bases; a bare language code ("en") takes all its regions'."""
+        locale = str(locale or "")
+        if locale in self.locales:
+            names = [locale]
+        else:
+            names = sorted(name for name in self.locales if name.split("-")[0] == locale)
+        seen = []
+        for name in names:
+            for base in self.locales[name].get("bases") or []:
+                folded = self.fold(base)
+                if folded not in seen:
+                    seen.append(folded)
+        return seen
+
+    def match(self, locale, text):
+        """What in ``text`` says a free-trial offer, or None."""
+        folded = self.fold(str(text or "")).casefold()
+        for name in self.exemptions:
+            folded = folded.replace(name, " ")
+        for phrase, pattern in self.handwritten:
+            if pattern.search(folded):
+                return phrase
+        found = self.gap.search(folded)
+        if found:
+            return found.group(0)
+        bases = self.bases(locale)
+        for base in bases:
+            if base in folded:
+                return base
+        return self._truncated(folded, bases)
+
+    def _truncated(self, folded, bases):
+        for ellipsis in self.ellipses:
+            start = folded.find(ellipsis)
+            while start >= 0:
+                head = folded[:start].rstrip()
+                for base in bases:
+                    minimum = min(len(base), max(self.min_prefix, len(base) // 2))
+                    for length in range(len(base) - 1, minimum - 1, -1):
+                        prefix = base[:length].rstrip()
+                        if head.endswith(prefix):
+                            return prefix + ellipsis
+                start = folded.find(ellipsis, start + 1)
+        return None
+
+
+def load_document(path=CATALOGUE_PATH):
+    with Path(path).open(encoding="utf-8") as source:
+        return json.load(source)
+
+
+@functools.lru_cache(maxsize=None)
+def _catalogue_at(path):
+    return TrialOfferCatalogue(load_document(path))
+
+
+def catalogue(path=None):
+    return _catalogue_at(str(path or CATALOGUE_PATH))
+
+
+def trial_offer_match(locale, text):
+    return catalogue().match(locale, text)
+
+
+def hold_reason(post):
+    """The post's structured ``hold`` (true or a reason string), or None.
+
+    Absent, null, false and "" mean not held; any other value holds the post.
+    """
+    value = post.get("hold")
+    if value is None or value is False or value == "":
+        return None
+    if value is True:
+        return "true"
+    return str(value)
+
+
+SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+
+
+def load_allowed(path):
+    """text_sha256 → entry of the reviewed allow-list (exact text only).
+
+    A row counts only with a 64-hex text_sha256 and a non-empty review (where
+    the 2.7 review is recorded) and added date; other rows are ignored with a
+    warning, so a bare hash cannot open the check.
+    """
+    path = Path(path)
+    if not path.is_file():
+        return {}
+    try:
+        with path.open(encoding="utf-8") as source:
+            document = json.load(source)
+        rows = document.get("allow") or []
+        if not isinstance(rows, list):
+            raise TypeError("allow is not a list")
+    except (OSError, ValueError, TypeError, AttributeError) as error:
+        # A broken allow-list never stops the digest; blocked posts stay blocked.
+        print(f"::warning::trial-offer allow-list unreadable ({path.name}: {error}); none allowed")
+        return {}
+    allowed = {}
+    for index, row in enumerate(rows):
+        digest = str(row.get("text_sha256") or "") if isinstance(row, dict) else ""
+        if (
+            not SHA256_RE.match(digest)
+            or not str(row.get("review") or "").strip()
+            or not str(row.get("added") or "").strip()
+        ):
+            print(
+                f"::warning::trial-offer allow-list row {index} ignored ({path.name}): "
+                "needs a 64-hex text_sha256 and non-empty review and added"
+            )
+            continue
+        allowed[digest] = row
+    return allowed
+
+
+def check_source(source_path, copy_path=CATALOGUE_PATH):
+    """(same, message) for the copy against a source catalogue file."""
+    source = load_document(source_path)
+    copy = load_document(copy_path)
+    recorded = (copy.get("_source") or {}).get("fields_sha256")
+    actual_copy = fields_sha256(copy)
+    actual_source = fields_sha256(source)
+    raw = Path(source_path).read_bytes()
+    same = recorded == actual_copy == actual_source
+    message = (
+        f"copy fields_sha256={actual_copy} recorded={recorded} "
+        f"source fields_sha256={actual_source} source file sha256={hashlib.sha256(raw).hexdigest()} "
+        f"(recorded {(copy.get('_source') or {}).get('sha256')})"
+    )
+    return same, message
+
+
+def sync_from(source_path, commit, read_at, copy_path=CATALOGUE_PATH):
+    source = load_document(source_path)
+    raw = Path(source_path).read_bytes()
+    document = {
+        "_source": {
+            "repo": SOURCE_REPO,
+            "path": SOURCE_PATH,
+            "commit": commit,
+            "generated_by": "natural_cta.trial_offer_catalogue",
+            "sha256": hashlib.sha256(raw).hexdigest(),
+            "read_at": read_at,
+            "fields_sha256": fields_sha256(source),
+        },
+        "note": (
+            "Copy of the fields trial_offer_gate.py reads from threads-autopilot "
+            "trial_offer_phrases.json (locales keep only bases). Do not edit by hand: "
+            "rewrite with trial_offer_gate.py --sync-from and check with --check-source."
+        ),
+        **copied_fields(source),
+    }
+    Path(copy_path).write_text(
+        json.dumps(document, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+    )
+    return document
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser()
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--check-source", metavar="SOURCE_JSON")
+    group.add_argument("--sync-from", metavar="SOURCE_JSON")
+    parser.add_argument("--commit", help="threads-autopilot commit of SOURCE_JSON (with --sync-from)")
+    parser.add_argument("--read-at", help="date read, YYYY-MM-DD (with --sync-from)")
+    args = parser.parse_args(argv)
+    if args.check_source:
+        same, message = check_source(args.check_source)
+        print(("same: " if same else "DIFFERENT: ") + message)
+        return 0 if same else 1
+    if not args.commit or not args.read_at:
+        parser.error("--sync-from needs --commit and --read-at")
+    document = sync_from(args.sync_from, args.commit, args.read_at)
+    print(f"wrote {CATALOGUE_PATH.name}: fields_sha256={document['_source']['fields_sha256']}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

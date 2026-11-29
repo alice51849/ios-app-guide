@@ -1,0 +1,480 @@
+{
+ "_source": {
+  "repo": "alice51849/threads-autopilot",
+  "path": "trial_offer_phrases.json",
+  "commit": "3b16f1166aad4f21c56ed2ba95c49e88c0f1fe18",
+  "generated_by": "natural_cta.trial_offer_catalogue",
+  "sha256": "3486cc72c87de1b47cf01955e4345c95a050e0ea0c496b8e09c7292334d9849f",
+  "read_at": "2026-11-29",
+  "fields_sha256": "9032bead57d8470fe94a6891d0ce1b3466c220219f6bfdb9c336d30a29c3d421"
+ },
+ "note": "Copy of the fields trial_offer_gate.py reads from threads-autopilot trial_offer_phrases.json (locales keep only bases). Do not edit by hand: rewrite with trial_offer_gate.py --sync-from and check with --check-source.",
+ "handwritten_phrases": [
+  "体験版",
+  "無料体験",
+  "お試し",
+  "トライアル",
+  "체험판",
+  "무료 체험",
+  "先試",
+  "先试",
+  "試玩",
+  "试玩",
+  "免費測試",
+  "免费测试",
+  "免費試",
+  "免费试",
+  "ทดลองใช้",
+  "dùng thử",
+  "free trial",
+  "先免费试",
+  "試用",
+  "试用",
+  "uji coba gratis",
+  "ücretsiz deneyin",
+  "prova gratis",
+  "免費試玩",
+  "先免費開始",
+  "無料で試",
+  "try free",
+  "free to try"
+ ],
+ "try_words": [
+  "try",
+  "trying",
+  "test",
+  "essayez",
+  "essayer",
+  "essaie",
+  "prøv",
+  "prova",
+  "provar",
+  "provalo",
+  "provare",
+  "kokeile",
+  "kokeilla",
+  "cuba",
+  "cubalah",
+  "prueba",
+  "pruébalo",
+  "pruébala",
+  "pruebalo",
+  "probar",
+  "probarlo",
+  "probá",
+  "teste",
+  "testar",
+  "testa",
+  "testen",
+  "experimente",
+  "experimentar",
+  "deneyin",
+  "dene",
+  "denemek",
+  "ausprobieren",
+  "probieren",
+  "probeer",
+  "proberen",
+  "uitproberen",
+  "wypróbuj",
+  "przetestuj",
+  "vyzkoušej",
+  "vyzkoušejte",
+  "vyskúšaj",
+  "vyskúšajte",
+  "isprobaj",
+  "isprobajte",
+  "isprobati",
+  "preizkusi",
+  "preizkusite",
+  "próbáld",
+  "kipróbál",
+  "coba",
+  "cobain",
+  "thử",
+  "попробуй",
+  "спробуй",
+  "δοκίμασ",
+  "încearcă",
+  "incearca",
+  "încercați",
+  "testează",
+  "jarrib",
+  "prøve",
+  "pröva",
+  "جرب",
+  "جرّب",
+  "נסו",
+  "נסה",
+  "ลอง",
+  "आज़माएं",
+  "आजमाएं",
+  "आज़माइए"
+ ],
+ "free_words": [
+  "free",
+  "gratis",
+  "gratuit",
+  "grátis",
+  "gratuït",
+  "maksutta",
+  "ilmai",
+  "percuma",
+  "ücretsiz",
+  "kostenlos",
+  "umsonst",
+  "zdarma",
+  "zadarmo",
+  "besplatn",
+  "brezplačn",
+  "ingyen",
+  "za darmo",
+  "bezpłatn",
+  "δωρεάν",
+  "бесплатн",
+  "безкоштовн",
+  "miễn phí",
+  "ฟรี",
+  "مجان",
+  "مفت",
+  "חינם",
+  "בחינם",
+  "मुफ़्त",
+  "मुफ्त"
+ ],
+ "word_gap": 40,
+ "gap_stops": "\n.!?。！？",
+ "ellipses": [
+  "…",
+  "..."
+ ],
+ "name_exemptions": [
+  "Lumi算数プラネット：体験版",
+  "Lumi 수학 행성: 체험판",
+  "Try the free version"
+ ],
+ "min_truncated_prefix": 6,
+ "punctuation_fold": {
+  "´": "'",
+  "־": "-",
+  "‑": "-",
+  "–": "-",
+  "—": "-",
+  "‘": "'",
+  "’": "'"
+ },
+ "locales": {
+  "ar-SA": {
+   "bases": [
+    "جرّبه مجانًا أولًا، وإن أعجبك ادفع شراء لمرة واحدة بلا اشتراك",
+    "جرّبه مجانًا أولًا"
+   ]
+  },
+  "bn-BD": {
+   "bases": [
+    "আগে ফ্রিতে দেখে নিন, পছন্দ হলে একবারের Lifetime Pro কেনা—সাবস্ক্রিপশন নেই",
+    "আগে ফ্রিতে দেখে নিন, পছন্দ হলে একবারের আজীবন কেনা—সাবস্ক্রিপশন নেই",
+    "আগে ফ্রিতে দেখে নিন, পছন্দ হলে একবারের কেনা—সাবস্ক্রিপশন নেই",
+    "আগে ফ্রিতে দেখে নিন"
+   ]
+  },
+  "ca": {
+   "bases": [
+    "el pots provar gratis i, si t’agrada, pagues una compra única sense subscripció",
+    "el pots provar gratis"
+   ]
+  },
+  "cs": {
+   "bases": [
+    "můžeš to nejdřív zkusit zdarma a když sedne, zaplatíš jediným nákupem bez předplatného",
+    "můžeš to nejdřív zkusit zdarma"
+   ]
+  },
+  "da": {
+   "bases": [
+    "du kan prøve det gratis først og betale ét køb uden abonnement, hvis du kan lide det",
+    "du kan prøve det gratis først"
+   ]
+  },
+  "de-DE": {
+   "bases": [
+    "du kannst es erst kostenlos ausprobieren, danach ist es ein Einmalkauf, kein Abo",
+    "du kannst es erst kostenlos ausprobieren"
+   ]
+  },
+  "el": {
+   "bases": [
+    "μπορείς να το δοκιμάσεις δωρεάν και μετά είναι εφάπαξ αγορά, χωρίς συνδρομή",
+    "μπορείς να το δοκιμάσεις δωρεάν"
+   ]
+  },
+  "en-AU": {
+   "bases": [
+    "you can try it free first, then it’s one purchase and no subscription",
+    "you can try it free first"
+   ]
+  },
+  "en-CA": {
+   "bases": [
+    "you can try it free first, then it’s one purchase and no subscription",
+    "you can try it free first"
+   ]
+  },
+  "en-GB": {
+   "bases": [
+    "you can try it free first, then it’s one purchase and no subscription",
+    "you can try it free first"
+   ]
+  },
+  "en-US": {
+   "bases": [
+    "you can try it free first, then it’s one purchase and no subscription",
+    "you can try it free first"
+   ]
+  },
+  "es-ES": {
+   "bases": [
+    "puedes probarlo gratis primero y luego es un único pago, sin suscripción",
+    "puedes probarlo gratis primero"
+   ]
+  },
+  "es-MX": {
+   "bases": [
+    "lo puedes probar gratis primero y luego es solo pago una vez, sin suscripción",
+    "lo puedes probar gratis primero"
+   ]
+  },
+  "fi": {
+   "bases": [
+    "voit kokeilla ensin ilmaiseksi ja maksaa sitten kertaostoksella, ei tilausta",
+    "voit kokeilla ensin ilmaiseksi"
+   ]
+  },
+  "fr-CA": {
+   "bases": [
+    "tu peux l’essayer gratuitement, puis c’est un seul achat, aucun abonnement",
+    "tu peux l’essayer gratuitement"
+   ]
+  },
+  "fr-FR": {
+   "bases": [
+    "on peut l’essayer gratuitement, puis c’est un seul achat, aucun abonnement",
+    "on peut l’essayer gratuitement"
+   ]
+  },
+  "gu-IN": {
+   "bases": [
+    "પહેલાં મફતમાં અજમાવી શકો, ગમે તો એક જ Lifetime Pro ખરીદી—સબ્સ્ક્રિપ્શન નથી",
+    "પહેલાં મફતમાં અજમાવી શકો, ગમે તો એક જ આજીવન ખરીદી—સબ્સ્ક્રિપ્શન નથી",
+    "પહેલાં મફતમાં અજમાવી શકો, ગમે તો એક જ ખરીદી—સબ્સ્ક્રિપ્શન નથી",
+    "પહેલાં મફતમાં અજમાવી શકો"
+   ]
+  },
+  "he": {
+   "bases": [
+    "אפשר לנסות בחינם ואם מתחבר, זו רכישה חד־פעמית ללא מנוי",
+    "אפשר לנסות בחינם"
+   ]
+  },
+  "hi": {
+   "bases": [
+    "पहले मुफ़्त में देख लीजिए, पसंद आए तो Lifetime Pro के लिए एक बार के पैसे—सदस्यता नहीं",
+    "पहले मुफ़्त में देख लीजिए, पसंद आए तो एक बार के लाइफ़टाइम पैसे—सदस्यता नहीं",
+    "पहले मुफ़्त में देख लीजिए, पसंद आए तो एक बार के आजीवन पैसे—सदस्यता नहीं",
+    "पहले मुफ़्त में देख लीजिए, पसंद आए तो एक बार के पैसे—सदस्यता नहीं",
+    "पहले मुफ़्त में देख लीजिए"
+   ]
+  },
+  "hr": {
+   "bases": [
+    "možeš prvo isprobati besplatno, a ako ti sjedne platiš jednom kupnjom bez pretplate",
+    "možeš prvo isprobati besplatno"
+   ]
+  },
+  "hu": {
+   "bases": [
+    "előbb ingyen kipróbálhatod, utána egyetlen vásárlással a tiéd, nincs előfizetés",
+    "előbb ingyen kipróbálhatod"
+   ]
+  },
+  "id": {
+   "bases": [
+    "bisa dicoba gratis dulu, kalau cocok tinggal sekali beli, tanpa langganan",
+    "bisa dicoba gratis dulu"
+   ]
+  },
+  "it": {
+   "bases": [
+    "puoi provarlo gratis e poi resta un unico acquisto, nessun abbonamento",
+    "puoi provarlo gratis"
+   ]
+  },
+  "ja": {
+   "bases": [
+    "まず無料で試せて、気に入ったら買い切り。サブスクはありません",
+    "まず無料で試せます"
+   ]
+  },
+  "kn-IN": {
+   "bases": [
+    "ಮೊದಲು ಉಚಿತವಾಗಿ ನೋಡಿ, ಇಷ್ಟವಾದರೆ ಒಂದೇ ಜೀವಮಾನ ಪ್ರವೇಶ ಖರೀದಿ—ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ",
+    "ಮೊದಲು ಉಚಿತವಾಗಿ ನೋಡಿ, ಇಷ್ಟವಾದರೆ ಒಂದೇ Lifetime Pro ಖರೀದಿ—ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ",
+    "ಮೊದಲು ಉಚಿತವಾಗಿ ನೋಡಿ, ಇಷ್ಟವಾದರೆ ಒಂದೇ ಆಜೀವ ಖರೀದಿ—ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ",
+    "ಮೊದಲು ಉಚಿತವಾಗಿ ನೋಡಿ, ಇಷ್ಟವಾದರೆ ಒಂದೇ ಖರೀದಿ—ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ",
+    "ಮೊದಲು ಉಚಿತವಾಗಿ ನೋಡಿ"
+   ]
+  },
+  "ko": {
+   "bases": [
+    "먼저 무료로 써보고 마음에 들면 한 번 구매하면 돼요. 구독 없음",
+    "먼저 무료로 써볼 수 있어요"
+   ]
+  },
+  "ml-IN": {
+   "bases": [
+    "ആദ്യം സൗജന്യമായി നോക്കാം, ഇഷ്ടപ്പെട്ടാൽ ഒറ്റത്തവണ Lifetime Pro വാങ്ങൽ—സബ്‌സ്‌ക്രിപ്ഷൻ ഇല്ല",
+    "ആദ്യം സൗജന്യമായി നോക്കാം, ഇഷ്ടപ്പെട്ടാൽ ഒറ്റ ആജീവനാന്ത വാങ്ങൽ—സബ്‌സ്‌ക്രിപ്ഷൻ ഇല്ല",
+    "ആദ്യം സൗജന്യമായി നോക്കാം, ഇഷ്ടപ്പെട്ടാൽ ഒറ്റത്തവണ വാങ്ങൽ—സബ്‌സ്‌ക്രിപ്ഷൻ ഇല്ല",
+    "ആദ്യം സൗജന്യമായി നോക്കാം"
+   ]
+  },
+  "mr-IN": {
+   "bases": [
+    "आधी फुकट वापरून बघा, आवडलं तर एकदाच खरेदी—सदस्यता नाही",
+    "आधी फुकट वापरून बघा"
+   ]
+  },
+  "ms": {
+   "bases": [
+    "boleh cuba percuma dulu, kalau berkenan bayar sekali sahaja, tiada langganan",
+    "boleh cuba percuma dulu"
+   ]
+  },
+  "nl-NL": {
+   "bases": [
+    "je kunt het eerst gratis proberen en bij één aankoop zonder abonnement blijven",
+    "je kunt het eerst gratis proberen"
+   ]
+  },
+  "no": {
+   "bases": [
+    "du kan prøve gratis først og så betale ett kjøp, uten abonnement",
+    "du kan prøve gratis først"
+   ]
+  },
+  "or-IN": {
+   "bases": [
+    "ପ୍ରଥମେ ମାଗଣାରେ ଦେଖନ୍ତୁ, ପସନ୍ଦ ହେଲେ ଗୋଟିଏଥର କିଣିଲେ ହେଲା—ସଦସ୍ୟତା ନାହିଁ",
+    "ପ୍ରଥମେ ମାଗଣାରେ ଦେଖନ୍ତୁ"
+   ]
+  },
+  "pa-IN": {
+   "bases": [
+    "ਪਹਿਲਾਂ ਮੁਫ਼ਤ ਵਿੱਚ ਵੇਖ ਲਵੋ, ਪਸੰਦ ਆਵੇ ਤਾਂ ਇੱਕ ਵਾਰ ਖਰੀਦ ਲਵੋ, ਗਾਹਕੀ ਨਹੀਂ",
+    "ਪਹਿਲਾਂ ਮੁਫ਼ਤ ਵਿੱਚ ਵੇਖ ਲਵੋ"
+   ]
+  },
+  "pl": {
+   "bases": [
+    "możesz najpierw sprawdzić za darmo, a potem zapłacić jednym zakupem, bez subskrypcji",
+    "możesz najpierw sprawdzić za darmo"
+   ]
+  },
+  "pt-BR": {
+   "bases": [
+    "dá para testar de graça primeiro e depois é uma única compra, sem assinatura",
+    "dá para testar de graça primeiro"
+   ]
+  },
+  "pt-PT": {
+   "bases": [
+    "pode experimentar de graça primeiro e depois é um único pagamento, sem subscrição",
+    "pode experimentar de graça primeiro"
+   ]
+  },
+  "ro": {
+   "bases": [
+    "poți încerca gratis întâi, iar apoi plătești o singură dată, fără abonament",
+    "poți încerca gratis întâi"
+   ]
+  },
+  "ru": {
+   "bases": [
+    "можно сначала попробовать бесплатно, а потом одной покупкой, без подписки",
+    "можно сначала попробовать бесплатно"
+   ]
+  },
+  "sk": {
+   "bases": [
+    "najprv to skúsiš zadarmo a potom je to jediným nákupom, bez predplatného",
+    "najprv to skúsiš zadarmo"
+   ]
+  },
+  "sl-SI": {
+   "bases": [
+    "lahko najprej preizkusiš brezplačno, potem pa z enkratnim nakupom, brez naročnine",
+    "lahko najprej preizkusiš brezplačno"
+   ]
+  },
+  "sv": {
+   "bases": [
+    "du kan testa gratis först och sedan betala ett enda köp, utan abonnemang",
+    "du kan testa gratis först"
+   ]
+  },
+  "ta-IN": {
+   "bases": [
+    "முதலில் இலவசமாக பார்த்துவிட்டு, பிடித்தால் ஒருமுறை வாங்கினால் போதும்—சந்தா இல்லை",
+    "முதலில் இலவசமாகப் பார்க்கலாம்"
+   ]
+  },
+  "te-IN": {
+   "bases": [
+    "ముందు ఉచితంగా చూసుకోండి, నచ్చితే ఒక్కసారి కొని వాడుకోవచ్చు—చందా లేదు",
+    "ముందు ఉచితంగా చూసుకోండి"
+   ]
+  },
+  "th": {
+   "bases": [
+    "ลองใช้ฟรีก่อนได้ ถ้าถูกใจค่อยซื้อครั้งเดียวจบ ไม่มีค่าสมัครสมาชิก",
+    "ลองใช้ฟรีก่อนได้"
+   ]
+  },
+  "tr": {
+   "bases": [
+    "önce ücretsiz deneyebilirsin, beğenirsen tek satın almayla bitiyor, abonelik yok",
+    "önce ücretsiz deneyebilirsin"
+   ]
+  },
+  "uk": {
+   "bases": [
+    "спершу можна спробувати безкоштовно, а далі однією покупкою, без підписки",
+    "спершу можна спробувати безкоштовно"
+   ]
+  },
+  "ur-PK": {
+   "bases": [
+    "پہلے مفت میں دیکھ لیں، پسند آئے تو ایک بار کی خریداری—رکنیت نہیں",
+    "پہلے مفت میں دیکھ لیں"
+   ]
+  },
+  "vi": {
+   "bases": [
+    "bạn dùng thử miễn phí trước, thích thì chỉ một lần mua, không thuê bao",
+    "bạn dùng thử miễn phí trước"
+   ]
+  },
+  "zh-Hans": {
+   "bases": [
+    "可以先免费用用看，喜欢再一次买断，不会再被收月费",
+    "可以先免费用用看"
+   ]
+  },
+  "zh-Hant": {
+   "bases": [
+    "可以先用免費版試試，喜歡再一次買斷，不會再被收月費",
+    "可以先用免費版試試"
+   ]
+  }
+ }
+}

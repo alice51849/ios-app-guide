@@ -31,6 +31,7 @@ import social_post_common as common
 import telegram_post
 import threads_post
 import threads_cap
+import trial_offer_gate
 
 
 # pytest does not run unittest's module cleanups, so the module-wide patches below are undone in
@@ -1189,6 +1190,203 @@ class DailyPortfolioCoverageTests(unittest.TestCase):
             after = portfolio_daily.spotlight_block(self.apps, dt.date(2026, 10, 28), tmp)
             self.assertTrue("故事 A" in after or "衝榜 B" in after)
             self.assertEqual(set(), portfolio_daily.spotlight_focus_ids(dt.date(2026, 10, 28), tmp))
+
+    def _write_spotlight_posts(self, tmp, posts):
+        Path(tmp, "app-posts.json").write_text(
+            json.dumps({"posts": posts}, ensure_ascii=False), encoding="utf-8")
+
+    def test_spotlight_skips_trial_phrase_and_hold_posts_with_receipts(self):
+        # Rule 4.4 (yi_review 11-29 題二 2): phrase catalogue + structured hold, skip and go on.
+        app, other = self.apps[0], self.apps[1]
+        with tempfile.TemporaryDirectory() as tmp:
+            self._write_spotlight_posts(tmp, [
+                # 免費版 / 體驗 on their own are not trial phrases.
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "ok_a", "text": "故事 A：免費版就能記帳，體驗很順。"},
+                {"app_id": other.app_id, "app": "x", "lang": "zh-Hant", "ct": "trial_b", "text": "想先免費試，可以從 Lite 開始。"},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "hold_c", "text": "故事 C", "hold": True},
+                {"app_id": other.app_id, "lang": "zh-Hant", "ct": "hold_d", "text": "故事 D", "hold": "等改稿"},
+                {"app_id": other.app_id, "lang": "zh-Hant", "ct": "ok_e", "text": "故事 E", "hold": False},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "base_f", "text": "故事 F。可以先用免費版試試，喜歡再一次買斷。"},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "trial_g", "text": "免費下載，App 內完整試用 24 小時。"},
+            ])
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                posts = portfolio_daily.load_spotlight_posts(self.apps, tmp)
+            self.assertEqual(["故事 A：免費版就能記帳，體驗很順。", "故事 E"], [post["text"] for post in posts])
+            receipts = [line for line in out.getvalue().splitlines() if line.startswith("spotlight-skip: ")]
+            self.assertEqual(5, len(receipts))
+            self.assertIn('posts[1] app=x', receipts[0])
+            self.assertIn('ct=trial_b', receipts[0])
+            self.assertIn('reason=trial_phrase match="免費試"', receipts[0])
+            self.assertIn('reason=hold hold="true"', receipts[1])
+            self.assertIn('reason=hold hold="等改稿"', receipts[2])
+            self.assertIn('ct=base_f', receipts[3])
+            self.assertIn("reason=trial_phrase", receipts[3])
+            self.assertIn('reason=trial_phrase match="試用"', receipts[4])
+            self.assertIn("text_sha256=" + trial_offer_gate.text_sha256("想先免費試，可以從 Lite 開始。"), receipts[0])
+            blocked = ("免費試", "故事 C", "故事 D", "故事 F", "試用")
+            with contextlib.redirect_stdout(io.StringIO()):
+                for offset in range(6):
+                    block = portfolio_daily.spotlight_block(
+                        self.apps, dt.date(2026, 11, 29) + dt.timedelta(days=offset), tmp)
+                    self.assertIn("🔦 今日焦點", block)
+                    self.assertFalse(any(word in block for word in blocked), block)
+
+    def test_spotlight_allow_list_lets_a_reviewed_text_through_but_never_a_hold(self):
+        app = self.apps[0]
+        reviewed = "想先試再買，同名免費版可以先玩。"
+        with tempfile.TemporaryDirectory() as tmp:
+            self._write_spotlight_posts(tmp, [
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "a", "text": reviewed},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "b", "text": reviewed + "（改過）"},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "c", "text": "故事 C", "hold": "暫緩"},
+            ])
+            Path(tmp, portfolio_daily.TRIAL_ALLOW_FILE).write_text(json.dumps({"allow": [
+                {"text_sha256": trial_offer_gate.text_sha256(reviewed), "ct": "a", "match": "先試",
+                 "review": "test", "added": "2026-11-29"},
+                {"text_sha256": trial_offer_gate.text_sha256("故事 C"), "ct": "c",
+                 "review": "test", "added": "2026-11-29"},
+            ]}), encoding="utf-8")
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                posts = portfolio_daily.load_spotlight_posts(self.apps, tmp)
+            self.assertEqual([reviewed], [post["text"] for post in posts])
+            self.assertIn("spotlight-allow: ", out.getvalue())
+            self.assertIn('ct=b', out.getvalue())
+            self.assertIn('reason=hold hold="暫緩"', out.getvalue())
+            # A broken allow-list never stops the digest; the phrase check stays on.
+            Path(tmp, portfolio_daily.TRIAL_ALLOW_FILE).write_text("{not json", encoding="utf-8")
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual([], portfolio_daily.load_spotlight_posts(self.apps, tmp))
+            self.assertIn("::warning::trial-offer allow-list unreadable", out.getvalue())
+
+    def test_spotlight_allow_list_ignores_rows_without_a_hash_review_and_date(self):
+        app = self.apps[0]
+        text = "想先試再買，同名免費版可以先玩。"
+        digest = trial_offer_gate.text_sha256(text)
+        bad_rows = (
+            {"text_sha256": digest},
+            {"text_sha256": digest, "review": "test"},
+            {"text_sha256": digest, "added": "2026-11-29"},
+            {"text_sha256": digest, "review": " ", "added": "2026-11-29"},
+            {"text_sha256": digest.upper(), "review": "test", "added": "2026-11-29"},
+            {"text_sha256": digest[:63], "review": "test", "added": "2026-11-29"},
+            "not a row",
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            self._write_spotlight_posts(tmp, [
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "a", "text": text},
+            ])
+            for row in bad_rows:
+                Path(tmp, portfolio_daily.TRIAL_ALLOW_FILE).write_text(
+                    json.dumps({"allow": [row]}), encoding="utf-8")
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    self.assertEqual([], portfolio_daily.load_spotlight_posts(self.apps, tmp), row)
+                self.assertIn("::warning::trial-offer allow-list row 0 ignored", out.getvalue())
+                self.assertIn("reason=trial_phrase", out.getvalue())
+                self.assertNotIn("spotlight-allow: ", out.getvalue())
+
+    def test_spotlight_checks_the_fifty_languages_source_and_copies_across_sources(self):
+        app, other = self.apps[0], self.apps[1]
+        held = "故事 H：兩個來源同一句。"
+        with tempfile.TemporaryDirectory() as tmp:
+            # fifty-languages-campaign.json is read first: its trial post and its held copy stay out,
+            # and the unheld copy of the same text in app-posts.json does not slip through.
+            Path(tmp, "fifty-languages-campaign.json").write_text(json.dumps({"posts": [
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "fifty_trial", "text": "Try it free，喜歡再買。"},
+                {"app_id": other.app_id, "lang": "zh-Hant", "ct": "fifty_hold", "text": held, "hold": "等改稿"},
+                {"app_id": other.app_id, "lang": "zh-Hant", "ct": "fifty_ok", "text": "故事 F"},
+            ]}, ensure_ascii=False), encoding="utf-8")
+            self._write_spotlight_posts(tmp, [
+                {"app_id": other.app_id, "lang": "zh-Hant", "ct": "copy", "text": held},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "ok_a", "text": "故事 A"},
+            ])
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                posts = portfolio_daily.load_spotlight_posts(self.apps, tmp)
+            self.assertEqual(["故事 F", "故事 A"], [post["text"] for post in posts])
+            receipts = [line for line in out.getvalue().splitlines() if line.startswith("spotlight-skip: ")]
+            self.assertEqual(2, len(receipts))
+            self.assertIn("source=fifty-languages-campaign.json posts[0]", receipts[0])
+            self.assertIn('reason=trial_phrase match="try it free"', receipts[0])
+            self.assertIn("source=fifty-languages-campaign.json posts[1]", receipts[1])
+            self.assertIn('reason=hold hold="等改稿"', receipts[1])
+
+    def test_spotlight_unreadable_catalogue_skips_only_the_spotlight(self):
+        app = self.apps[0]
+        with tempfile.TemporaryDirectory() as tmp:
+            self._write_spotlight_posts(tmp, [
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "a", "text": "故事 A"},
+            ])
+            broken = Path(tmp, "broken_phrases.json")
+            broken.write_text("{not json", encoding="utf-8")
+            for path in (Path(tmp, "missing_phrases.json"), broken):
+                out = io.StringIO()
+                with (
+                    contextlib.redirect_stdout(out),
+                    mock.patch.object(trial_offer_gate, "CATALOGUE_PATH", path),
+                    mock.patch.object(portfolio_daily, "GROWTH_DIR", Path(tmp)),
+                ):
+                    self.assertEqual([], portfolio_daily.load_spotlight_posts(self.apps, tmp))
+                    messages = portfolio_daily.telegram_messages(self.apps, today=dt.date(2026, 11, 29))
+                self.assertIn("::warning::trial-offer catalogue unreadable", out.getvalue())
+                self.assertIn("::warning::spotlight-none", out.getvalue())
+                portfolio_daily.validate_coverage("telegram", self.apps, messages)
+                self.assertTrue(all("今日焦點" not in m.text for m in messages))
+            # The committed copy still loads (the cache never keeps a failure).
+            self.assertIsNone(trial_offer_gate.trial_offer_match("zh-Hant", "故事 A"))
+
+    def test_spotlight_all_blocked_is_reported_and_the_digest_still_covers_every_app(self):
+        app = self.apps[0]
+        with tempfile.TemporaryDirectory() as tmp:
+            self._write_spotlight_posts(tmp, [
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "a", "text": "Free trial 24 小時。"},
+                {"app_id": app.app_id, "lang": "zh-Hant", "ct": "b", "text": "故事 B", "hold": True},
+            ])
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out), mock.patch.object(portfolio_daily, "GROWTH_DIR", Path(tmp)):
+                self.assertEqual("", portfolio_daily.spotlight_block(self.apps, dt.date(2026, 11, 29), tmp))
+                messages = portfolio_daily.telegram_messages(self.apps, today=dt.date(2026, 11, 29))
+            self.assertIn("::warning::spotlight-none: no 今日焦點 post left (2 skipped", out.getvalue())
+            portfolio_daily.validate_coverage("telegram", self.apps, messages)
+            self.assertTrue(all("今日焦點" not in m.text for m in messages))
+
+    def test_trial_offer_catalogue_copy_matches_its_recorded_source(self):
+        document = trial_offer_gate.load_document()
+        source = document["_source"]
+        self.assertEqual("alice51849/threads-autopilot", source["repo"])
+        self.assertRegex(source["commit"], r"^[0-9a-f]{40}$")
+        self.assertRegex(source["sha256"], r"^[0-9a-f]{64}$")
+        # Hand edits or a partial re-sync show here; trial_offer_gate.py --check-source compares with the source.
+        self.assertEqual(source["fields_sha256"], trial_offer_gate.fields_sha256(document))
+        self.assertIn("zh-Hant", document["locales"])
+
+    def test_trial_offer_match_is_phrase_based_like_natural_cta(self):
+        match = trial_offer_gate.trial_offer_match
+        for locale, text in (
+            ("zh-Hant", "免費版最多 3 個項目，累計 5 分鐘。"),
+            ("zh-Hant", "老實說，免費只有累計 5 分鐘體驗。"),
+            ("zh-Hant", "免費下載，解鎖是一次買斷。"),
+            ("en-US", "No country free of paperwork."),
+            ("en-US", "Crop it to size and print…"),
+            ("ja", "Lumi算数プラネット：体験版は最初の星が無料。"),
+            ("en-US", "Try the free version first."),
+        ):
+            self.assertIsNone(match(locale, text), text)
+        for locale, text, expected in (
+            ("zh-Hant", "想先免費試，可以從 Lite 開始。", "免費試"),
+            ("zh-Hant", "比較像試用；喜歡再買斷。", "試用"),
+            ("en-US", "Try free today.", "try free"),
+            ("en-US", "Try it free; Pro is one purchase.", "try it free"),
+            ("ja", "無料で試せて、Proは買い切り。", "無料で試"),
+        ):
+            self.assertEqual(expected, match(locale, text), text)
+        base = trial_offer_gate.load_document()["locales"]["zh-Hant"]["bases"][-1]
+        self.assertIsNotNone(match("zh-Hant", "故事。" + base + "。"))
+        self.assertIsNotNone(match("zh-Hant", "故事。" + base[:-1] + "…"))
+        self.assertIsNone(match("zh-Hant", "故事。" + base[:2] + "…"))
 
     def test_current_live_registry_is_covered_without_a_static_post_pool(self):
         selected_ids = {app.app_id for app in self.apps}

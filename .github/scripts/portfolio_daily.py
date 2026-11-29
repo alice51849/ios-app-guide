@@ -36,6 +36,7 @@ from videogen.registry import APPS, APPSTORE  # noqa: E402
 import channel_rotation as CR  # noqa: E402
 import telegram_post  # noqa: E402
 import threads_post  # noqa: E402
+import trial_offer_gate  # noqa: E402
 
 DEVELOPER_URL = "https://apps.apple.com/developer/id1136144960"
 SITE_URL = "https://open.cait518.cc/ios-app-guide"
@@ -120,6 +121,13 @@ SPOTLIGHT_LANG = "zh-Hant"
 SPOTLIGHT_TEXT_LIMIT = 600
 # Chart-push targets; while spotlight_until has not passed, they own the spotlight.
 FOCUS_FILE = "focus.json"
+# Rule 4.4 (yi_review 11-29 題二 2): a post whose text still says a trial-offer
+# phrase (trial_offer_gate, the threads-autopilot catalogue) or that carries a
+# structured `hold` (true or a reason) is skipped and the rotation takes the
+# next one; each skip prints a "spotlight-skip:" receipt. A reviewed post the
+# phrase check wrongly stops is let through by its exact text in TRIAL_ALLOW_FILE
+# (text_sha256 as the receipt prints it; a `hold` is never allowed through).
+TRIAL_ALLOW_FILE = "trial-offer-allow.json"
 
 # Digest-only display fixes for linkset categories that send readers to the
 # wrong shelf (adult travel/vocabulary Apps listed as kids' learning, a Wi-Fi
@@ -482,18 +490,28 @@ def _pack_apps(
     return batches
 
 
-def load_spotlight_posts(apps, directory=None):
-    """Reviewed zh-Hant posts for live Apps, in file order, without repeats."""
+def _spotlight_candidates(apps, directory=None):
+    """(posts, skipped): reviewed zh-Hant posts for live Apps, and the receipts
+    of the ones the trial-phrase check or a `hold` kept out."""
     names = {app.app_id: app.name for app in apps}
+    growth = Path(directory or GROWTH_DIR)
+    try:
+        trial_offer_gate.catalogue()
+    except (OSError, ValueError, TypeError, KeyError, re.error) as error:
+        # Fail closed for the spotlight only: no 今日焦點 today, the digest still goes out.
+        print(f"::warning::trial-offer catalogue unreadable ({error}); 今日焦點 skipped today")
+        return [], []
+    allowed = trial_offer_gate.load_allowed(growth / TRIAL_ALLOW_FILE)
     posts = []
+    skipped = []
     seen = set()
     for filename in SPOTLIGHT_SOURCES:
-        path = Path(directory or GROWTH_DIR) / filename
+        path = growth / filename
         if not path.is_file():
             continue
         with path.open(encoding="utf-8") as source:
             document = json.load(source)
-        for post in document.get("posts", []):
+        for index, post in enumerate(document.get("posts", [])):
             app_id = str(post.get("app_id") or "")
             text = str(post.get("text") or "").strip()
             if (
@@ -505,9 +523,36 @@ def load_spotlight_posts(apps, directory=None):
                 or text in seen
             ):
                 continue
+            digest = trial_offer_gate.text_sha256(text)
+            where = (
+                f"source={filename} posts[{index}] app={post.get('app') or ''} "
+                f"app_id={app_id} ct={post.get('ct') or ''} text_sha256={digest}"
+            )
+            hold = trial_offer_gate.hold_reason(post)
+            phrase = None if hold else trial_offer_gate.trial_offer_match(SPOTLIGHT_LANG, text)
+            if phrase and digest in allowed:
+                row = allowed[digest]
+                print(f"spotlight-allow: {where} match={json.dumps(phrase, ensure_ascii=False)} "
+                      f"review={json.dumps(str(row.get('review') or ''), ensure_ascii=False)}")
+                phrase = None
+            if hold or phrase:
+                reason = (
+                    f"reason=hold hold={json.dumps(hold, ensure_ascii=False)}"
+                    if hold
+                    else f"reason=trial_phrase match={json.dumps(phrase, ensure_ascii=False)}"
+                )
+                print(f"spotlight-skip: {where} {reason}")
+                skipped.append({"app_id": app_id, "where": where, "reason": reason})
+                seen.add(text)  # a later copy of the same text does not slip through
+                continue
             seen.add(text)
             posts.append({"app_id": app_id, "name": names[app_id], "text": text})
-    return posts
+    return posts, skipped
+
+
+def load_spotlight_posts(apps, directory=None):
+    """Reviewed zh-Hant posts for live Apps, in file order, without repeats."""
+    return _spotlight_candidates(apps, directory)[0]
 
 
 def spotlight_focus_ids(day, directory=None):
@@ -526,8 +571,15 @@ def spotlight_focus_ids(day, directory=None):
 def spotlight_post(apps, today=None, directory=None, skip_apps=frozenset()):
     """The day's 今日焦點 post ({app_id, name, text}), or None."""
     # Apps failing the page-ready gate (< 3 screenshots) never take the spotlight.
-    posts = [post for post in load_spotlight_posts(apps, directory) if post["app_id"] not in skip_apps]
+    candidates, skipped = _spotlight_candidates(apps, directory)
+    posts = [post for post in candidates if post["app_id"] not in skip_apps]
     if not posts:
+        # Never silent: the digest still goes out, only without 今日焦點.
+        print(
+            f"::warning::spotlight-none: no 今日焦點 post left ({len(skipped)} skipped by "
+            f"trial phrase/hold, {len(candidates)} eligible, {len(candidates) - len(posts)} "
+            "on page-unready Apps); the digest goes out without 今日焦點"
+        )
         return None
     day = today or dt.datetime.now(dt.timezone.utc).date()
     focus_ids = spotlight_focus_ids(day, directory)

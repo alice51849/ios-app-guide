@@ -1,0 +1,4 @@
+{
+ "note": "Rule 4.4 stop-loss (yi_review 11-29 題二 2): a reviewed 今日焦點 post that portfolio_daily's trial-phrase check wrongly skips is let through here, the same day, after a 2.7 review. One row per exact post text: text_sha256 is the value the spotlight-skip receipt prints (sha256 of the stripped text), so any edit to the text needs a new row. A `hold` is never allowed through. Fields: text_sha256, ct, match (the phrase the receipt printed), review (where the 2.7 review is recorded), added (YYYY-MM-DD).",
+ "allow": []
+}

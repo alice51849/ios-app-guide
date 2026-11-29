@@ -65,6 +65,10 @@ def table() -> dict:
             raise ValueError(f"honest compare page must be the existing app page: {page}")
         if key in seen_keys:
             raise ValueError(f"honest compare: at most one page per app ({key})")
+        # 段落是沒有 <head> 的片段；sync_standard_site.py 會掃整個指南站的 *.html 並要求合法 head，
+        # 所以片段檔不可用 .html 結尾（2026-11-29 geo-daily 因此紅），一律用 .html.part。
+        if not entry["fragment"].endswith(".html.part"):
+            raise ValueError(f"honest compare fragment must end with .html.part: {entry['fragment']}")
         seen_keys.add(key)
     return pages
 

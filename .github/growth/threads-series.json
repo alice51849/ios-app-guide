@@ -17,7 +17,7 @@
    "locale": "en-US",
    "audience": "US developers who code with Claude every day and hit the 5-hour or weekly limit; they pay to stop being surprised mid-task.",
    "status": "live",
-   "template": "Claude usage limits changed today: {headline}\n\nWhat it means if you code with Claude:\n• {impact_1}\n• {impact_2}\n\nSource: {source_name}, {source_date}.\n\nUsageNow shows the 5-hour and weekly limits with a countdown to each reset and alerts at the percent you pick. 24-hour free trial, then a one-time unlock. Not affiliated with Anthropic. Link in the reply.",
+   "template": "Claude usage limits changed today: {headline}\n\nWhat it means if you code with Claude:\n• {impact_1}\n• {impact_2}\n\nSource: {source_name}, {source_date}.\n\nUsageNow shows the 5-hour and weekly limits with a countdown to each reset. Free for one account; a one-time Pro unlock adds alerts, more accounts and widgets. Not affiliated with Anthropic. Link in the reply.",
    "event_fields": [
     "date",
     "headline",

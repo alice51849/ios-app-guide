@@ -32,6 +32,9 @@ class HonestCompareTableTest(unittest.TestCase):
             self.assertEqual(f"{entry['locale']}/{entry['key']}.html", page)
             self.assertEqual((entry["campaign"], entry["app_id"]), attribution.APP_PAGE_CAMPAIGNS[page])
             self.assertEqual(entry["campaign"], attribution.campaign_token(page))
+            # 片段沒有 <head>：用 .html 結尾會讓 sync_standard_site.py 判 head 不合法、擋住 geo-daily。
+            self.assertTrue(entry["fragment"].endswith(".html.part"), entry["fragment"])
+            self.assertFalse(entry["fragment"].endswith(".html"), entry["fragment"])
 
     def test_fragments_pass_their_own_gate_and_name_no_brand_in_url(self):
         for page, entry in honest_compare.table().items():

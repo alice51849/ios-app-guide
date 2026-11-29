@@ -1,0 +1,25 @@
+{
+  "_note": "誠實比較頁（降量令 2026-11-27_0140 第三、六節；統籌 2026-11-27_0507_extra 第九節）：既有、點擊最多的指南站頁改成誠實比較頁，不開新網址、網址不放對手品牌、每款至多一頁。鍵＝相對 pages/ 的既有頁路徑；fragment＝data/honest_compare/ 下的手寫段落（當地語言、過在地審與反方）；checked＝競品事實讀取日。頁專屬碼登記在 data/app_page_campaigns.json。",
+  "pages": {
+    "fr-FR/duowallpaperstudio.html": {
+      "key": "duowallpaperstudio",
+      "locale": "fr-FR",
+      "app_id": "6824946559",
+      "campaign": "iag_cmp_duo_fr_1129",
+      "fragment": "honest_compare/duowallpaperstudio.fr-FR.html",
+      "checked": "2026-11-29",
+      "title": "Fond d'écran pliable – paires : comparatif honnête pour iPhone Duo | iOS App",
+      "description": "Comparatif honnête de quatre apps de fonds d'écran pour iPhone Duo : choix d'images, version gratuite, abonnement ou achat unique, pub et données. Relevé du 29/11/2026."
+    },
+    "fr-FR/snapportlite.html": {
+      "key": "snapportlite",
+      "locale": "fr-FR",
+      "app_id": "6792856304",
+      "campaign": "iag_cmp_snapl_fr_1129",
+      "fragment": "honest_compare/snapportlite.fr-FR.html",
+      "checked": "2026-11-29",
+      "title": "Snapport Lite : comparatif honnête des apps de photo d'identité | iOS App",
+      "description": "Comparatif honnête de quatre apps de photo d'identité sur iPhone : service avec vérification ou recadrage manuel, version gratuite, pub et données. Relevé du 29/11/2026."
+    }
+  }
+}

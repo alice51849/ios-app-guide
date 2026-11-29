@@ -61,6 +61,7 @@ from official_locales import (  # noqa: E402
 )
 from site_config import PUBLIC_SITE  # noqa: E402
 import rank_opportunity_pages  # noqa: E402
+import honest_compare  # noqa: E402
 
 PAGES = os.environ.get("GEO_PAGES", os.path.join(HERE, "pages"))
 DATA = os.path.join(ROOT, "data")
@@ -1593,7 +1594,8 @@ def build_one(key, locale, all_locales, *, copy_by_locale=None):
         _lead_description_line(desc) if desc else sub, 155
     )
     title_sub = _word_bounded_excerpt(sub, 60)
-    head_override = HEAD_OVERRIDES.get((key, locale), {})
+    head_override = HEAD_OVERRIDES.get((key, locale)) or honest_compare.head_override(key, locale)
+    honest_section = honest_compare.section_html(key, locale)
     page_title = head_override.get("title") or f"{name} — {title_sub} | iOS App"
     short_desc = head_override.get("description") or short_desc
 
@@ -1674,7 +1676,7 @@ def build_one(key, locale, all_locales, *, copy_by_locale=None):
 <main>
   <h1>{e(name)}</h1>
   <p><strong>{e(sub)}</strong></p>
-
+{honest_section}
   <h2>{e(ui["what"].format(name=name))}</h2>
   <p>{e(ui["is"].format(name=name))} {e(sub)}</p>
 {desc_html}

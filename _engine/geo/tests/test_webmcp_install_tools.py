@@ -215,7 +215,12 @@ class WebMcpInstallToolsTests(unittest.TestCase):
         match = re.search(r"const pageCampaigns = (\{.*?\});", tools.ASSET_SOURCE)
         self.assertIsNotNone(match)
         self.assertEqual(
-            {"iag_tripplanet_us_kidsgames": ["en-US", "6787193643"]}, json.loads(match[1])
+            {
+                "iag_tripplanet_us_kidsgames": ["en-US", "6787193643"],
+                "iag_cmp_duo_fr_1129": ["fr-FR", "6824946559"],
+                "iag_cmp_snapl_fr_1129": ["fr-FR", "6792856304"],
+            },
+            json.loads(match[1]),
         )
 
     def test_missing_locale_page_fails_closed(self):

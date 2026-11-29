@@ -159,11 +159,18 @@ class AttributionIntegrityTests(unittest.TestCase):
         "apps/jellyday/visual-planner-apps-compared.html": ("sqb1127_jellyday_cmp", "us"),
     }
 
+    # 誠實比較頁（data/honest_compare_v1.json，2026-11-29）：既有 App 頁改成比較頁，頁專屬碼也進資料表。
+    HONEST_COMPARE_PAGE_CAMPAIGNS = {
+        "fr-FR/duowallpaperstudio.html": ("iag_cmp_duo_fr_1129", "6824946559"),
+        "fr-FR/snapportlite.html": ("iag_cmp_snapl_fr_1129", "6792856304"),
+    }
+
     def test_jellyday_guide_pages_keep_page_specific_campaign_from_data_table(self):
         jelly_id = LIVE_APPS["jellyday"]
         table = attribution.load_app_page_campaigns()
         self.assertEqual(
-            {page: (code, jelly_id) for page, (code, _) in self.JELLYDAY_PAGE_CAMPAIGNS.items()}, table,
+            {**{page: (code, jelly_id) for page, (code, _) in self.JELLYDAY_PAGE_CAMPAIGNS.items()},
+             **self.HONEST_COMPARE_PAGE_CAMPAIGNS}, table,
         )
         for page, (code, _) in self.JELLYDAY_PAGE_CAMPAIGNS.items():
             self.assertEqual((code, jelly_id), attribution.APP_PAGE_CAMPAIGNS[page])

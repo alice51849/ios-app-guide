@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T23:46:25Z",
+ "generated": "2026-11-29T17:58:16Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 102,
-  "ok_backfilled_earlier": 151,
+  "ok_reply": 103,
+  "ok_backfilled_earlier": 153,
   "unknown_app": 47,
-  "ok_store_only": 580,
+  "ok_store_only": 578,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17875177710643209",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgT7X-vjNVu",
+   "date": "2026-11-29",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Not waiting for Monday, or January, to restart anymore. One cute list on my Home Screen: move a little, save a little, sleep earlier, call m",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18214815496369502",
@@ -2873,11 +2885,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctc7ZDjmRy",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee: Οργάνωση Ταξιδιού Πρόγραμμα & λίστα αποσκευών Σχεδίασε έξυπνα, ετοίμασε ελαφριά βαλίτσα, ταξίδεψε πιο χαρούμενα. Μία αγορά, χωρίς σ",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18133842166694141",
+   "at": "2026-11-29T17:55:45Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3351,16 +3368,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctdBJxEXP4",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee Lite: Πλάνο ταξιδιού Ένα ταξίδι, όμορφα οργανωμένο Δώστε όλη σας την προσοχή στο επόμενο ταξίδι. Το TripBee Lite είναι ένας ήρεμος κ",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18149943724576176",
-   "at": "2026-11-28T23:44:04Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3750,11 +3762,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctc1ajiIpY",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport Lite: Φωτό ταυτότητας Φωτογραφίες διαβατηρίου Φτιάξτε φωτογραφίες διαβατηρίου, βίζας και εγγράφων με καθοδηγούμενες διαστάσεις, εργ",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17875340652648100",
+   "at": "2026-11-29T17:55:45Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4034,16 +4051,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctdGbJDsyH",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Trip Planet: Ταξίδια Οικογενειακή περιπέτεια ταξιδι Γυρίστε \"είμαστε ακόμα εκεί;\" στη διασκέδαση. Ταξιδιωτικές αποστολές εκτός σύνδεσης",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18021619775974577",
-   "at": "2026-11-28T23:44:04Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

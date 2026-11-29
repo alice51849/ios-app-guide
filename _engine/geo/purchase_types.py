@@ -18,7 +18,22 @@
 
 其餘一律「unknown」，各產生器對 unknown 與 subscription 的款不寫任何買斷字樣。
 
-    python3 geo/purchase_types.py --build   # 從上述資料重建 json（只在 00_GrowthEngine）
+Play 側（審核員 11-29 18:xx 題一②；2.7 反方 11-29 必改）：本機用 Play API 唯讀
+（``monetization.onetimeproducts.list``、``monetization.subscriptions.list``）讀回寫成
+``reports/play/play_purchase_readback.json``（``ops/play_purchase_readback.py`` 產生），再跑
+``--merge-play``：只在現有 json 各款加 ``play_type``／``play_evidence`` 與
+``sources.play_readback_fetched``，不重算 iOS 類型、其他位元組一律不動。判定見 ``play_classify``：
+有任何訂閱（含停用）＝subscription（即使另有一次性商品也不寫買斷）；沒訂閱且有 ACTIVE 的
+buyOption、代號像解鎖（pro／premium／unlock／full／lifetime）＝one_time_unlock；其餘（0／0、
+只有草稿／停用／租用、只有像小費點數的代號）＝unknown。讀回檔壞掉、鍵名對不上名冊、45 款
+one_time_unlock 少一款沒有 play_type＝直接報錯、不寫檔。
+
+**已知缺陷：不要跑 ``--build``**。現有 json 有手寫逐字證據，不是 build() 產的；用現有倉儲資料跑
+``--build``，61 款中 16 款會變（捷運 paid_upfront→free、gbago paid_upfront→unknown、14 款證據被換），
+會把正本洗壞。Play 欄只用 ``--merge-play``。
+
+    python3 geo/purchase_types.py --merge-play  # 套 Play 讀回（只在 00_GrowthEngine）
+    python3 geo/purchase_types.py --build   # 已知缺陷，見上；不要跑
     python3 geo/purchase_types.py           # 列出各類型款數
 """
 
@@ -34,6 +49,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DATA = HERE / "data" / "verified_purchase_types.json"
+PLAY_READBACK = ROOT / "reports" / "play" / "play_purchase_readback.json"
 
 ONE_TIME_UNLOCK = "one_time_unlock"
 PAID_UPFRONT = "paid_upfront"
@@ -149,6 +165,115 @@ def classify(key: str, cache: dict, prices: dict, fetched: str) -> dict[str, str
     return {"type": UNKNOWN, "evidence": "沒有 ASC 快照，商店描述也沒寫明一次購買"}
 
 
+# Play 一次性商品代號像「解鎖」的字樣；只有這種才算一次解鎖。小費、點數等消耗型沒有欄位可分，
+# 代號不含這些字樣的一律 unknown（寧可不寫買斷）。
+_PLAY_UNLOCK_ID = re.compile(r"(?<![a-z])(?:pro|full)(?![a-z])|premium|unlock|lifetime", re.IGNORECASE)
+
+
+def _require_list(entry: dict, field: str) -> list:
+    value = entry.get(field)
+    if not isinstance(value, list) or not all(isinstance(x, dict) for x in value):
+        raise ValueError(f"讀回欄位 {field} 不是物件陣列")
+    return value
+
+
+def play_classify(entry: dict) -> dict[str, str]:
+    """Play API 唯讀讀回一款 → play_type／play_evidence。
+
+    讀回格式照 API 原樣（精簡欄位）：``oneTimeProducts[]``（``productId``、``purchaseOptions[]``
+    各有 ``state`` 與 ``buyOption`` 或 ``rentOption``）、``subscriptions[]``（``productId``、
+    ``basePlans[]`` 各有 ``state``）。``no_play_package: true``＝名冊沒有 Play 套件。
+    規則：任何訂閱（含停用；封存的 API 預設不回）＝subscription；否則只數 state=ACTIVE 且有 buyOption 的商品，
+    其中有代號像解鎖的＝one_time_unlock；其餘一律 unknown（Play 付費下載款讀回也是 0／0）。
+    結構不對直接 ValueError（不吞）。
+    """
+    if not isinstance(entry, dict):
+        raise ValueError("讀回款不是物件")
+    fetched = entry.get("fetched")
+    if not isinstance(fetched, str) or not fetched:
+        raise ValueError("讀回款缺 fetched")
+    if entry.get("no_play_package") is True:
+        return {"play_type": UNKNOWN, "play_evidence": f"名冊沒有 Play 套件，未讀（{fetched}）"}
+    products = _require_list(entry, "oneTimeProducts")
+    subs = _require_list(entry, "subscriptions")
+    if subs:
+        ids = ",".join(str(s.get("productId", "?")) for s in subs)
+        return {"play_type": SUBSCRIPTION, "play_evidence": f"Play API 有訂閱（{ids}）（{fetched}）"}
+    active_buy = []
+    for product in products:
+        options = _require_list(product, "purchaseOptions")
+        if any(o.get("state") == "ACTIVE" and isinstance(o.get("buyOption"), dict) for o in options):
+            active_buy.append(str(product.get("productId", "")))
+    unlock = [pid for pid in active_buy if pid and _PLAY_UNLOCK_ID.search(pid)]
+    if unlock:
+        return {
+            "play_type": ONE_TIME_UNLOCK,
+            "play_evidence": f"Play API 有效買斷商品（{','.join(unlock)}）、0 個訂閱（{fetched}）",
+        }
+    if active_buy:
+        return {
+            "play_type": UNKNOWN,
+            "play_evidence": f"Play API 有效買斷商品代號不像解鎖（{','.join(active_buy)}）、0 個訂閱（{fetched}）",
+        }
+    return {
+        "play_type": UNKNOWN,
+        "play_evidence": f"Play API 0 個有效買斷商品、0 個訂閱，付費下載與否未讀（{fetched}）",
+    }
+
+
+def _dump(payload: dict) -> str:
+    return json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+
+
+def read_readback(path: Path = PLAY_READBACK) -> dict:
+    """讀 Play 讀回檔；不存在或不是合法 JSON 直接報錯（不回空字典）。"""
+    try:
+        text = path.read_text(encoding="utf-8")
+    except FileNotFoundError as exc:
+        raise ValueError(f"找不到 Play 讀回檔 {path}") from exc
+    try:
+        payload = json.loads(text)
+    except json.JSONDecodeError as exc:
+        raise ValueError(f"Play 讀回檔不是合法 JSON：{exc}") from exc
+    if not isinstance(payload, dict) or not isinstance(payload.get("apps"), dict):
+        raise ValueError("Play 讀回檔缺 apps 物件")
+    if not isinstance(payload.get("fetched"), str) or not payload["fetched"]:
+        raise ValueError("Play 讀回檔缺 fetched")
+    return payload
+
+
+def merge_play(current_text: str, readback: dict) -> str:
+    """把 Play 讀回套進現有 json 文字；只加／換 play_type、play_evidence、sources.play_readback_fetched。"""
+    current = json.loads(current_text)
+    if _dump(current) != current_text:
+        raise ValueError("現有 verified_purchase_types.json 不是標準格式（indent=1、sort_keys），重寫會動到其他位元組，停")
+    apps = current.get("apps")
+    if not isinstance(apps, dict):
+        raise ValueError("現有 json 缺 apps")
+    rb_apps = readback.get("apps") or {}
+    unknown_keys = sorted(set(rb_apps) - set(apps))
+    if unknown_keys:
+        raise ValueError(f"讀回鍵名對不上名冊（套件名或 revenue_os 鍵？）：{','.join(unknown_keys)}")
+    for key in sorted(rb_apps):
+        try:
+            apps[key].update(play_classify(rb_apps[key]))
+        except ValueError as exc:
+            raise ValueError(f"{key}：{exc}") from exc
+    missing = sorted(k for k, v in apps.items() if v.get("type") == ONE_TIME_UNLOCK and "play_type" not in v)
+    if missing:
+        raise ValueError(f"one_time_unlock 款沒有 play_type（共 {len(missing)} 款）：{','.join(missing)}")
+    current.setdefault("sources", {})["play_readback_fetched"] = readback["fetched"]
+    return _dump(current)
+
+
+def _keep_play(apps: dict, previous: dict) -> None:
+    for key, value in apps.items():
+        old = (previous or {}).get(key) or {}
+        for field in ("play_type", "play_evidence"):
+            if field in old:
+                value[field] = old[field]
+
+
 def build() -> dict:
     import sys
 
@@ -160,6 +285,8 @@ def build() -> dict:
     fetched = time.strftime("%Y-%m-%d", time.gmtime(float(monet.get("fetched_at") or 0)))
     cache = monet.get("apps") or {}
     apps = {key: classify(key, cache, prices, fetched) for key in sorted(APPSTORE)}
+    previous = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
+    _keep_play(apps, previous.get("apps") or {})
     return {
         "_doc": "由 geo/purchase_types.py --build 產生；只有 one_time_unlock／paid_upfront 可寫買斷字樣",
         "sources": {
@@ -167,6 +294,7 @@ def build() -> dict:
             "store_prices_fetched": json.loads(
                 (ROOT / "shorts" / "store_prices.json").read_text(encoding="utf-8")
             ).get("fetched", ""),
+            "play_readback_fetched": (previous.get("sources") or {}).get("play_readback_fetched", ""),
         },
         "apps": apps,
     }
@@ -174,16 +302,28 @@ def build() -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--build", action="store_true")
+    parser.add_argument("--build", action="store_true", help="已知缺陷：會洗掉手寫證據，不要跑")
+    parser.add_argument("--merge-play", action="store_true", help="只把 Play 讀回套成 play_type／play_evidence")
+    parser.add_argument("--readback", type=Path, default=PLAY_READBACK)
     args = parser.parse_args()
-    if args.build:
+    if args.merge_play:
+        try:
+            text = merge_play(DATA.read_text(encoding="utf-8"), read_readback(args.readback))
+        except ValueError as exc:
+            raise SystemExit(f"停：{exc}（未寫檔）")
+        DATA.write_text(text, encoding="utf-8")
+        load.cache_clear()
+    elif args.build:
         payload = build()
-        DATA.write_text(json.dumps(payload, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        DATA.write_text(_dump(payload), encoding="utf-8")
         load.cache_clear()
     counts: dict[str, int] = {}
+    play: dict[str, int] = {}
     for value in load().values():
         counts[value.get("type", UNKNOWN)] = counts.get(value.get("type", UNKNOWN), 0) + 1
-    print(json.dumps(counts, ensure_ascii=False, sort_keys=True))
+        if "play_type" in value:
+            play[value["play_type"]] = play.get(value["play_type"], 0) + 1
+    print(json.dumps({"ios": counts, "play": play} if play else counts, ensure_ascii=False, sort_keys=True))
 
 
 if __name__ == "__main__":

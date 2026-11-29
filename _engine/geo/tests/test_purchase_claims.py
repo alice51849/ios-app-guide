@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import sys
@@ -58,6 +59,106 @@ class VerifiedPurchaseTypesTest(unittest.TestCase):
         self.assertEqual(purchase_types.ONE_TIME_UNLOCK, entry["type"])
         self.assertIn("NON_CONSUMABLE", entry["evidence"])
         self.assertIn("com.alice51849.MochiTodo.premium", entry["evidence"])
+
+    @staticmethod
+    def _otp(pid, state="ACTIVE", kind="buyOption"):
+        return {"productId": pid, "purchaseOptions": [{"purchaseOptionId": "buy", "state": state, kind: {}}]}
+
+    def test_play_classify_rules(self):
+        pc, otp = purchase_types.play_classify, self._otp
+        f = "2026-11-30"
+        once = pc({"fetched": f, "oneTimeProducts": [otp("com.x.pro")], "subscriptions": []})
+        self.assertEqual(once["play_type"], purchase_types.ONE_TIME_UNLOCK)
+        self.assertIn("com.x.pro", once["play_evidence"])
+        for pid in ("com.x.premium", "aim990.fullunlock", "com.x.full", "com.x.Pro.Lifetime", "x.unlock"):
+            self.assertEqual(pc({"fetched": f, "oneTimeProducts": [otp(pid)], "subscriptions": []})["play_type"],
+                             purchase_types.ONE_TIME_UNLOCK, pid)
+        # 有訂閱（含停用）＝subscription，即使另有一次性商品
+        sub = {"productId": "com.x.monthly", "basePlans": [{"basePlanId": "m", "state": "INACTIVE"}]}
+        self.assertEqual(pc({"fetched": f, "oneTimeProducts": [otp("com.x.pro")], "subscriptions": [sub]})["play_type"],
+                         purchase_types.SUBSCRIPTION)
+        # 0／0（Play 付費下載款也是這樣）、只有草稿／停用／租用、只有像消耗型的代號＝unknown
+        for products in ([], [otp("com.x.pro", state="DRAFT")], [otp("com.x.pro", state="INACTIVE")],
+                         [otp("com.x.pro", kind="rentOption")], [otp("com.x.tip_small")], [otp("com.x.coins100")],
+                         [otp("com.x.product1")]):
+            got = pc({"fetched": f, "oneTimeProducts": products, "subscriptions": []})
+            self.assertEqual(got["play_type"], purchase_types.UNKNOWN, products)
+        self.assertEqual(pc({"fetched": f, "no_play_package": True})["play_type"], purchase_types.UNKNOWN)
+        # 結構不對直接報錯、不吞
+        for bad in ({}, {"fetched": f}, {"fetched": f, "oneTimeProducts": 1, "subscriptions": []},
+                    {"fetched": f, "oneTimeProducts": [{"productId": "p"}], "subscriptions": []},
+                    {"oneTimeProducts": [], "subscriptions": []}):
+            with self.assertRaises(ValueError):
+                pc(bad)
+
+    def _full_readback(self, apps):
+        f = "2026-11-30"
+        rb = {}
+        for key, value in apps.items():
+            if value.get("type") == purchase_types.ONE_TIME_UNLOCK:
+                rb[key] = {"fetched": f, "oneTimeProducts": [self._otp(f"com.{key}.pro")], "subscriptions": []}
+        return {"fetched": f, "apps": rb}
+
+    def test_merge_play_only_adds_play_fields_on_real_json(self):
+        text = purchase_types.DATA.read_text(encoding="utf-8")
+        original = json.loads(text)
+        readback = self._full_readback(original["apps"])
+        merged_text = purchase_types.merge_play(text, readback)
+        merged = json.loads(merged_text)
+        for key, value in merged["apps"].items():
+            if key in readback["apps"]:
+                self.assertEqual(value["play_type"], purchase_types.ONE_TIME_UNLOCK, key)
+        self.assertEqual(merged["sources"]["play_readback_fetched"], "2026-11-30")
+
+        def strip(payload):
+            payload = json.loads(json.dumps(payload))
+            payload.get("sources", {}).pop("play_readback_fetched", None)
+            for value in payload["apps"].values():
+                value.pop("play_type", None)
+                value.pop("play_evidence", None)
+            return payload
+
+        # 除 play 欄外逐字不變：拿掉 play 欄後重寫，必須與原檔（拿掉原有 play 欄後）位元組相同
+        self.assertEqual(purchase_types._dump(strip(merged)), purchase_types._dump(strip(original)))
+        if not any("play_type" in v for v in original["apps"].values()):
+            self.assertEqual(purchase_types._dump(strip(merged)), text)
+        # 逐行看：原檔每一行都還在、順序不變（只有新增行）
+        it = iter(merged_text.splitlines())
+        for line in text.splitlines():
+            if '"play_' in line:
+                continue
+            self.assertTrue(any(line == got for got in it), line)
+
+    def test_merge_play_stops_on_bad_input(self):
+        text = purchase_types.DATA.read_text(encoding="utf-8")
+        apps = json.loads(text)["apps"]
+        readback = self._full_readback(apps)
+        wrong = json.loads(json.dumps(readback))
+        wrong["apps"]["com.alice51849.MochiTodo"] = wrong["apps"].pop("mochi")
+        with self.assertRaisesRegex(ValueError, "對不上名冊"):
+            purchase_types.merge_play(text, wrong)
+        short = json.loads(json.dumps(readback))
+        short["apps"].pop(sorted(short["apps"])[0])
+        with self.assertRaisesRegex(ValueError, "沒有 play_type"):
+            purchase_types.merge_play(text, short)
+        with self.assertRaisesRegex(ValueError, "標準格式"):
+            purchase_types.merge_play(text.replace('\n "apps"', '\n  "apps"', 1), readback)
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            broken = Path(tmp) / "rb.json"
+            broken.write_text('{"fetched": "2026-11-30", "apps": {', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "不是合法 JSON"):
+                purchase_types.read_readback(broken)
+            with self.assertRaisesRegex(ValueError, "找不到"):
+                purchase_types.read_readback(Path(tmp) / "missing.json")
+
+    def test_build_keeps_previous_play_fields(self):
+        apps = {"b": {"type": "one_time_unlock"}, "c": {"type": "paid_upfront"}}
+        purchase_types._keep_play(apps, {"b": {"play_type": "subscription", "play_evidence": "舊讀回"}})
+        self.assertEqual(apps["b"]["play_type"], "subscription")
+        self.assertEqual(apps["b"]["play_evidence"], "舊讀回")
+        self.assertNotIn("play_type", apps["c"])
 
     def test_classify_rules(self):
         fetched = "2026-09-06"

@@ -25,6 +25,7 @@ from app_store_storefronts import (  # noqa: E402
 from appstore_live import live_app_keys  # noqa: E402
 from build_pages_i18n import RTL, base_lang, get_ui  # noqa: E402
 from gen_store_attribution import STORY_CAMPAIGN, final_store_url  # noqa: E402
+from gen_webstories import play_story_url  # noqa: E402
 from gen_webstories_i18n import validated_localizations  # noqa: E402
 import market_availability as market  # noqa: E402
 from official_locales import OFFICIAL_LOCALES  # noqa: E402
@@ -58,6 +59,13 @@ CTA_LAYER_RE = re.compile(
 )
 CTA_HREF_RE = re.compile(
     r'<a\b[^>]*\bhref=(["\'])(.*?)\1',
+    re.IGNORECASE | re.DOTALL,
+)
+# Any link to Google Play (web or market:// scheme, either quote style) counts, so a malformed or
+# misplaced Play link cannot slip past the exact-match check below.
+PLAY_HOST_RE = re.compile(r"^(?:https?://play\.google\.com/|market://)", re.IGNORECASE)
+CTA_PAGE_RE = re.compile(
+    r'<amp-story-page\s+id="cta">(.*?)</amp-story-page>',
     re.IGNORECASE | re.DOTALL,
 )
 PAGE_ID_RE = re.compile(r'<amp-story-page\s+id="([^"]+)">', re.IGNORECASE)
@@ -150,6 +158,15 @@ def require_mobile_identity(document, key, canonical, label, locale, action_url)
         raise ValueError(f"{label}: invalid mainEntityOfPage")
 
 
+def play_links(document):
+    """Every Google Play href in `document`, HTML-decoded, in document order."""
+    return [
+        html.unescape(match[1])
+        for match in CTA_HREF_RE.findall(document)
+        if PLAY_HOST_RE.match(html.unescape(match[1]).strip())
+    ]
+
+
 def validate_story(
     path,
     key,
@@ -212,6 +229,22 @@ def validate_story(
             f"{label}: direct App Store CTA differs: "
             f"expected={expected_ctas!r} actual={cta_urls!r}"
         )
+    # Google Play direct link (rule 6.2): lives in the CTA page's grid layer, never in the CTA layer above.
+    # The apps that must carry it are gen_webstories.story_play_apps() -- the same set the generators use:
+    # such an app's Story carries exactly its tracked link (utm_source = the Story's iag_story code), once;
+    # any other app's Story carries none.  A missing link is an error, and so is an unreadable Android-live
+    # snapshot (play_story_url raises): Android status unknown means the gate refuses, it never passes quietly.
+    play_urls = play_links(document)
+    expected_play = play_story_url(key)
+    expected_play_urls = [expected_play] if expected_play else []
+    if play_urls != expected_play_urls:
+        raise ValueError(
+            f"{label}: Google Play link differs: "
+            f"expected={expected_play_urls!r} actual={play_urls!r}"
+        )
+    cta_page = CTA_PAGE_RE.findall(document)
+    if play_urls and (len(cta_page) != 1 or play_links(cta_page[0]) != play_urls):
+        raise ValueError(f"{label}: Google Play link must sit on the CTA page")
     require_mobile_identity(
         document,
         key,

@@ -39,9 +39,12 @@ Consumers
   intent, comparison, tool, localized, guide and hub pages; idempotent,
   marker ``data-android-play``; stale markers are removed, so an app that
   leaves the snapshot loses its links on the next pass).  AMP Web Stories
-  (``<amp-story>``) never get one: their CTA layer holds exactly the one
-  direct App Store CTA (``validate_webstories``), so a pass only strips stale
-  Play markers there.  The link carries
+  (``<amp-story>``) are skipped here (a pass only strips stale Play markers
+  there): their Play link is rendered by the Story generators themselves
+  (``gen_webstories.play_story_anchor``, in the CTA page's grid layer, never
+  in the CTA layer, which ``validate_webstories`` pins to the one direct App
+  Store CTA), and ``validate_webstories`` requires it on every Story of the
+  apps in ``gen_webstories.story_play_apps``.  The link carries
   the install referrer ``utm_source=<ct of that App Store CTA>&utm_campaign=
   <app key>`` (``tracked_play_url``, the same shape as 00_GrowthEngine
   ``agent/ct_codes.play_referrer_url``), so Play installs land on the same
@@ -118,7 +121,8 @@ _INJECTED_RE = re.compile(
 )
 _HTML_LANG_RE = re.compile(r'<html\b[^>]*\blang="([^"]+)"', re.IGNORECASE)
 # AMP Web Stories: the story's CTA layer is a single-action App Store surface
-# gated by validate_webstories (exactly one direct App Store CTA per story).
+# gated by validate_webstories (exactly one direct App Store CTA per story), so
+# inject_html skips them; their Play link comes from gen_webstories (grid layer).
 _AMP_STORY_RE = re.compile(r"<amp-story[\s>]", re.IGNORECASE)
 _MANAGED_BLOCK_RE = re.compile(
     r"<!--\s*(?P<name>[\w.-]+):start\s*-->.*?<!--\s*(?P=name):end\s*-->",
@@ -584,7 +588,8 @@ def _paragraph_close(source: str, start: int) -> int:
 
 
 def is_web_story(source: str) -> bool:
-    """AMP Web Story document (``<amp-story>``); never gets a Play link."""
+    """AMP Web Story document (``<amp-story>``); inject_html leaves it alone
+    (its Play link is rendered by gen_webstories.play_story_anchor)."""
     return bool(_AMP_STORY_RE.search(source))
 
 
@@ -600,9 +605,10 @@ def injected_spans(source: str) -> list[tuple[int, int]]:
 def inject_html(source: str, apps: dict[str, dict]) -> str:
     """Add one Google Play link after the first App Store CTA per mapped app.
 
-    AMP Web Stories are left without one (stale Play markers are still
-    stripped): ``validate_webstories`` requires their CTA layer to hold exactly
-    the direct App Store CTA.
+    AMP Web Stories are left alone (stale Play markers are still stripped):
+    ``validate_webstories`` requires their CTA layer to hold exactly the direct
+    App Store CTA, so their Play link is rendered by the Story generators in
+    the CTA page's grid layer (``gen_webstories.play_story_anchor``).
 
     Only visible-text CTAs count, and blocks managed by other generators
     (``<!-- x:start -->`` .. ``:end``) stay byte-identical: a CTA that only

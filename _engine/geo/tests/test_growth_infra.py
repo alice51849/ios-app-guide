@@ -22258,6 +22258,13 @@ class GeneratorTests(unittest.TestCase):
             )
             self.assertIn("App Store سے", urdu_story)
             self.assertNotIn("Get it on the App Store", urdu_story)
+            # Google Play direct link: in the CTA page's grid layer with the Story's own code, never in the CTA layer.
+            play_link = (
+                "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo"
+                "&amp;referrer=utm_source%3Diag_story%26utm_campaign%3Dmochi"
+            )
+            self.assertEqual(1, urdu_story.count(play_link))
+            self.assertNotIn("play.google.com", validate_webstories.CTA_LAYER_RE.search(urdu_story).group(1))
             sitemap = ET.parse(pages / "sitemap_stories.xml")
             namespace = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
             self.assertEqual(102, len(sitemap.findall("s:url", namespace)))

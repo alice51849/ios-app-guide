@@ -24,7 +24,7 @@ from build_pages_i18n import (  # noqa: E402
     get_ui,
     load_app_locales,
 )
-from gen_webstories import AMP_BOILER, PUBLISHER, palette_for  # noqa: E402
+from gen_webstories import AMP_BOILER, PUBLISHER, palette_for, play_story_anchor  # noqa: E402
 from gen_mobile_app_identity import mobile_app_schema  # noqa: E402
 from official_locales import (  # noqa: E402
     OFFICIAL_LOCALES,
@@ -164,7 +164,7 @@ def story_html(key, locale, localization):
   <amp-story-page id="cta">
     <amp-story-grid-layer template="fill"><div class="page" style="{gradient(color2, color1)}"></div></amp-story-grid-layer>
     <amp-story-grid-layer template="vertical" class="pad center">
-      <h2>{escape(name)}</h2><p class="lead">{escape(ui["dl"])}</p>
+      <h2>{escape(name)}</h2><p class="lead">{escape(ui["dl"])}</p>{play_story_anchor(key)}
     </amp-story-grid-layer>
     <amp-story-cta-layer>
       <a href="{escape(app_url, quote=True)}" class="cta">{escape(ui["get"].format(name=name))} →</a>
@@ -179,6 +179,7 @@ def story_html(key, locale, localization):
         '.bullet:before{content:"\\2713";position:absolute;inset-inline-start:0;font-weight:800}'
         '.page{width:100%;height:100%}.pad{padding:52px 40px}.center{justify-content:center;align-items:flex-start}'
         '.cta{background:#fff;color:#111;font:800 17px/1.2 -apple-system,BlinkMacSystemFont,"Noto Sans",sans-serif;padding:14px 22px;border-radius:999px;text-decoration:none}'
+        '.play{color:#fff;font:700 17px/1.2 -apple-system,BlinkMacSystemFont,"Noto Sans",sans-serif;margin-top:22px;text-decoration:underline}'
     )
     return f"""<!DOCTYPE html>
 <html amp lang="{locale}" dir="{direction}">

@@ -322,6 +322,84 @@ def palette_for(key):
     return PALETTES[palette_index]
 
 
+# Google Play direct link on Web Stories (CLAUDE 6.2: every promotion carries the direct download links).
+# ONE set decides which apps' Stories carry it, shared by both generators (gen_webstories, gen_webstories_i18n) and
+# the publish gate (validate_webstories), so generator and gate can never disagree:
+#   STORY_PLAY_ALL_SNAPSHOT_APPS (None)  every app in the Android-live snapshot (the default);
+#   STORY_PLAY_SQUAD_C_KEYS              only squad C's ten apps -- every other app's Story must carry NO Play link.
+# Which one applies is the coordinator's ruling (support_push guide_links_squadc_1130 README); switch STORY_PLAY_SCOPE.
+STORY_PLAY_ALL_SNAPSHOT_APPS = None
+STORY_PLAY_SQUAD_C_KEYS = frozenset({
+    "lockhour", "lumibopomofo", "lumibopomofopro", "lumiletters", "lumiletterspro",
+    "lumimath", "lumimathpro", "lumimission", "lumimissionpro", "lumiweather",
+})
+STORY_PLAY_SCOPE = STORY_PLAY_ALL_SNAPSHOT_APPS
+STORY_PLAY_CT = "iag_story"  # the Story's own App Store ct: one page, one code (agent/one_page_one_code)
+_UNSET = object()
+_SNAPSHOT_CACHE = {}
+
+
+def android_snapshot_apps():
+    """Mapped apps of the committed Android-live snapshot (android_play.load_snapshot), cached per file state.
+
+    Fails closed (rule 6.2: Android status unknown -> refuse, never silently drop the Play link): a missing,
+    unreadable or corrupt snapshot, or one that lists no app at all, raises; nothing is swallowed (unlike
+    android_play._cached_apps, which turns a read error into "no app").  An app the snapshot drops for roster
+    drift (android_play.validate_snapshot strict=False) has no Play link until the rosters agree again.
+    """
+    import android_play
+
+    snapshot_path = Path(android_play.SNAPSHOT_PATH)
+    manifest_path = Path(android_play.MANIFEST_PATH)
+    token = tuple(
+        (str(path), stat.st_mtime_ns, stat.st_size)
+        for path, stat in ((p, p.stat()) for p in (snapshot_path, manifest_path))
+    )
+    if _SNAPSHOT_CACHE.get("token") != token:
+        apps = android_play.load_snapshot(snapshot_path, manifest_path)
+        if not apps:
+            raise android_play.SnapshotError(f"Android-live snapshot lists no app: {snapshot_path}")
+        _SNAPSHOT_CACHE.clear()
+        _SNAPSHOT_CACHE.update(token=token, apps=apps)
+    return _SNAPSHOT_CACHE["apps"]
+
+
+def story_play_apps(scope=_UNSET, snapshot=None):
+    """{key: snapshot entry} of the apps whose Stories must carry the Google Play link.
+
+    scope: None = every snapshot app, an iterable of keys = only those (default: STORY_PLAY_SCOPE, read at call
+    time).  snapshot: the mapped apps to use (default: android_snapshot_apps(), errors propagate).
+    """
+    scope = STORY_PLAY_SCOPE if scope is _UNSET else scope
+    apps = android_snapshot_apps() if snapshot is None else snapshot
+    if scope is None:
+        return dict(apps)
+    keys = frozenset(scope)
+    return {key: entry for key, entry in apps.items() if key in keys}
+
+
+def play_story_url(key, scope=_UNSET, snapshot=None):
+    """Google Play direct link for the Story (install referrer utm_source=iag_story&utm_campaign=<key>), or None
+    when the app is outside story_play_apps().  Snapshot read errors propagate.
+
+    The link sits in the CTA page's grid layer, never in the CTA layer, because validate_webstories pins that
+    layer to the one direct App Store CTA.  The utm_source is the Story's App Store ct (iag_story): one page, one code.
+    """
+    import android_play
+
+    entry = story_play_apps(scope, snapshot).get(key)
+    if not entry:
+        return None
+    return android_play.tracked_play_url(android_play.play_url(entry["package"]), STORY_PLAY_CT, key)
+
+
+def play_story_anchor(key):
+    url = play_story_url(key)
+    if not url:
+        return ""
+    return f'\n      <a href="{html.escape(url, quote=True)}" class="play">Google Play →</a>'
+
+
 def story_html(key):
     a = APPS[key]
     e = html.escape
@@ -372,7 +450,7 @@ def story_html(key):
   <amp-story-page id="cta">
     <amp-story-grid-layer template="fill"><div class="pg" style="{grad(c2, c1)}"></div></amp-story-grid-layer>
     <amp-story-grid-layer template="vertical" class="pad center">
-      <h2>{e(name)}</h2><p class="lead">Download on the App Store</p>
+      <h2>{e(name)}</h2><p class="lead">Download on the App Store</p>{play_story_anchor(key)}
     </amp-story-grid-layer>
     <amp-story-cta-layer>
       <a href="{e(url)}" class="cta">Get it on the App Store →</a>
@@ -386,7 +464,8 @@ def story_html(key):
            '.b{font:600 22px/1.35 Arial,sans-serif;color:#fff;margin:8px 0;padding-left:20px;position:relative}'
            '.b:before{content:"\\2713";position:absolute;left:0;font-weight:800}'
            '.pg{width:100%;height:100%}.pad{padding:52px 40px}.center{justify-content:center;align-items:flex-start}'
-           '.cta{background:#fff;color:#111;font:800 18px Arial;padding:14px 22px;border-radius:999px;text-decoration:none}')
+           '.cta{background:#fff;color:#111;font:800 18px Arial;padding:14px 22px;border-radius:999px;text-decoration:none}'
+           '.play{color:#fff;font:700 17px Arial,sans-serif;margin-top:22px;text-decoration:underline}')
 
     return f'''<!DOCTYPE html>
 <html amp lang="en">

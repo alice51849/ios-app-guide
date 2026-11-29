@@ -26,6 +26,7 @@ LAUNCH_CANDIDATES = {
     "foldparty": ("6829184924", "Meow Party"),
     "kumo": ("6830824515", "Kumo"),
     "jellyday": ("6835673714", "JellyDay"),
+    "keymochi": ("6840740260", "Keymochi"),
 }
 FIELDS = {"query", "guide_title", "triggers", "persona", "lead", "paras",
           "look", "steps", "fits", "faq"}
@@ -71,6 +72,12 @@ FORBIDDEN = {
                  "lifetime", "forever", "pay once", "buy once", "$", "best",
                  "#1", "guarantee", "adhd", "cure", "treat", "diagnos",
                  "therapy", "dark mode", "theme"),
+    # Keymochi 1.0: no hinge reading, no prediction, Latin-alphabet typing only,
+    # no custom sounds, no iPad; "Duo" is never the brand and no pay-once promises.
+    "keymochi": ("lifetime", "forever", "pay once", "buy once", "no subscription",
+                 "trial", "$", "ipad", "android", "optimized for",
+                 "automatically detects", "#1", "guarantee", "emoji keyboard",
+                 "predicts", "ai-powered", "sound effects"),
 }
 REQUIRED = {
     "dbhalo": ("not a certified",),
@@ -94,6 +101,9 @@ REQUIRED = {
     "jellyday": ("timeline", "one-time in-app purchase", "is there a subscription",
                  "not a medical device", "does not give medical advice",
                  "no account", "5 minutes to 2 hours"),
+    "keymochi": ("one-time in-app purchase", "cannot read the hinge",
+                 "full access", "no networking code", "latin-alphabet",
+                 "92 themes", "system key click", "8 themes"),
 }
 
 

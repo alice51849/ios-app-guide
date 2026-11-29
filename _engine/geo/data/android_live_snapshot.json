@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-11-28T12:53:47+0800",
+ "source_generated": "2026-11-29T11:20:49+0800",
  "count": 61,
- "content_sha256": "46872bfc16882f6cadce7fdda939f7533e8c933dab0c0fbd510e89f75d0acc9a",
+ "content_sha256": "a9e5ec30159f4d703dca8611c2d03b94d626914bdd4dc2010df17b61e7ca7363",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -577,7 +577,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Math Planet: Kids Math",
-     "short_description": "Math games for kids: counting, adding, times tables, patterns and logic puzzles"
+     "short_description": "Math games for kids: read-aloud counting, adding, times tables & logic puzzles"
     },
     "zh-TW": {
      "title": "Lumi數學星球：探索版・九九乘法",

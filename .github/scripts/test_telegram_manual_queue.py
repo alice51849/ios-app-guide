@@ -11,10 +11,13 @@ The mechanism itself is tested in test_social_posting.py (TelegramManualQueueTes
 telegram_post.py --self-test, which the posting workflows do run.
 """
 import collections
+import contextlib
 import datetime as dt
+import io
 import json
 import os
 import sys
+import tempfile
 import unittest
 from unittest import mock
 
@@ -26,7 +29,7 @@ import social_post_common as common
 import telegram_post
 
 JELLYDAY = "6835673714"   # iOS still in review: no social post before its public page answers 200
-METRO = "6819061896"   # iOS went free 2026-11-24 while rotation copy still says paid: held until re-sealed
+METRO = "6819061896"   # iOS and the Play paid edition are paid again (read back 2026-11-29): hold lifted
 SNAPPORT_APPS = {"6780575828", "6792856304"}
 CLAIM_NEEDS_PAGE = "is not on the product page"   # read from the live page at send time, not offline
 
@@ -78,13 +81,31 @@ class ShippedManualQueueTests(unittest.TestCase):
         self.assertFalse([row for row in self.data["posts"] if str(row.get("app")) == JELLYDAY])
         self.assertFalse([item for item in self.items if "jellyday" in item["text"].lower()])
 
-    def test_metro_is_held_even_when_the_hold_file_is_unreadable(self):
-        # Metro Time Helper copy still says paid / buy once while iOS is free: held from the rotation and the
-        # manual queue, and an unreadable hold file still holds it (fail closed); other Apps are not held by it.
-        self.assertIn(METRO, self.data["hold_apps"])
-        self.assertIn(METRO, telegram_post.held_apps())
-        self.assertIn(METRO, telegram_post.UNREADABLE_HOLD_FALLBACK)
-        self.assertEqual({JELLYDAY, METRO}, set(telegram_post.UNREADABLE_HOLD_FALLBACK))
+    def test_metro_is_not_held_and_only_jellyday_fails_closed(self):
+        # Metro Time Helper was held 2026-11-24 because iOS had gone free while rotation rows 274-276 said buy
+        # once. Read back 2026-11-29: iOS (tw/us/jp/kr) and the Play paid edition are paid again, and rows
+        # 274-276 say published / 公表 / 공개 headways (support_push metro_travel_tg_1129); the coordinator
+        # lifted the hold (00_GrowthEngine ops/handoff/rulings/2026-11-29_1907_extra.md row 1836). Metro is in
+        # the roster and in neither the hold file nor the fail-closed fallback; an unreadable hold file still
+        # holds JellyDay and nothing else; no Metro row in the pool carries the old "official" wording.
+        self.assertIn(METRO, telegram_post.CURRENT_ROSTER_APP_IDS)
+        self.assertNotIn(METRO, self.data["hold_apps"])
+        self.assertNotIn(METRO, telegram_post.held_apps())
+        self.assertIn(JELLYDAY, self.data["hold_apps"])
+        self.assertNotIn(METRO, telegram_post.UNREADABLE_HOLD_FALLBACK)
+        self.assertEqual({JELLYDAY}, set(telegram_post.UNREADABLE_HOLD_FALLBACK))
+        with tempfile.TemporaryDirectory() as tmp:
+            bad = os.path.join(tmp, "bad.json")
+            with open(bad, "w", encoding="utf-8") as handle:
+                handle.write("{")
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                self.assertEqual({JELLYDAY}, set(telegram_post.held_apps(bad)))
+            self.assertIn("::error::", out.getvalue())
+        metro_rows = [item for item in self.pool if str(item.get("app")) == METRO]
+        self.assertTrue(metro_rows)
+        for item in metro_rows:
+            with self.subTest(lang=item.get("lang"), source=item.get("source")):
+                self.assertNotRegex(item.get("text") or "", r"official headways|公式の運転間隔|공식 배차")
 
     def test_snapport_rows_name_no_removed_feature(self):
         for item in self.items:

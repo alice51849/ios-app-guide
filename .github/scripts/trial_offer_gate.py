@@ -64,6 +64,86 @@ def text_sha256(text):
     return hashlib.sha256(str(text or "").strip().encode("utf-8")).hexdigest()
 
 
+# Whole words that merely contain a try / free word (coordinator 11-29 1507 1771, redone 11-30
+# after the re-review; same list and guard as threads-autopilot natural_cta.TRIAL_GAP_INNOCENT_WORDS,
+# _trial_gap_lift_near and _trial_gap_second_guard; the compiled patterns are equal): "Free keeps your latest 5", "Free by-country guide", "Free entry
+# with ..." are not "free ... test / try". Only these listed words are let through: the second word
+# may still sit inside any other word, so separable and glued forms keep counting ("kostenlos
+# auszuprobieren", "kostenlos anzutesten", "Gratis untuk dicoba", "Percuma untuk dicuba").
+GAP_INNOCENT_WORDS = ("latest", "country", "countries", "entry", "entries")
+# 11-30 2.7 review, must-fix 1 (same as natural_cta.TRIAL_GAP_INNOCENT_LIFTS): a listed word is
+# not let through when one of these whole words stands within word_gap characters of it, before
+# or after, in the same sentence ("Free entry trial.", "Kostenlos: Entry-Trial 7 Tage.").
+GAP_INNOCENT_LIFTS = (
+    "trial", "trials",
+    # 11-30 2.7 review of 1130c (no regression, rule 4.4; same lists as natural_cta.TRIAL_GAP_INNOCENT_*): a spelled-out period lifts the
+    # exception too ("Free entry for seven days.", "Free entry for a week.", "Free entry for
+    # the first month.", "Free entry, first week only."). Whole words.
+    "day", "days", "week", "weeks", "month", "months", "year", "years", "hour", "hours",
+    "tag", "tage", "tagen", "woche", "wochen", "monat", "monate", "monaten", "jahr", "jahre",
+    "stunde", "stunden", "jour", "jours", "semaine", "semaines", "mois", "année", "années",
+    "heure", "heures", "día", "días", "dia", "dias", "semana", "semanas", "mes", "meses", "mês",
+    "año", "años", "ano", "anos", "hora", "horas", "giorno", "giorni", "settimana", "settimane",
+    "mese", "mesi", "anno", "anni", "ora", "ore", "dag", "dagen", "weken", "maand", "maanden",
+    "jaar", "uur", "dagar", "dage", "dager", "vecka", "veckor", "uge", "uger", "uke", "uker",
+    "månad", "månader", "måned", "måneder", "år", "timme", "timmar", "dzień", "dni", "tydzień",
+    "tygodni", "miesiąc", "miesięcy", "rok", "lat", "godzin", "день", "дня", "дней", "неделя",
+    "недели", "недель", "неделю", "месяц", "месяца", "месяцев", "год", "года", "лет", "час",
+    "часа", "часов", "дні", "днів", "тиждень", "місяць", "gün", "hafta", "ay", "yıl", "saat",
+    "hari", "minggu", "bulan", "tahun", "jam", "ngày", "tuần", "tháng", "năm", "giờ",
+)
+# 11-30 coordinator (no regression, rule 4.4): nor when any digit (\d: ASCII, full-width
+# and other Unicode digits) stands there, in any language ("Free entry for 7 days.",
+# "Gratis entry 30 hari.", "Kostenlos: Latest 14 Tage gratis."), nor a period character of a
+# script without word spaces (CJK, Thai), wherever it stands.
+GAP_INNOCENT_LIFT_PATTERNS = (r"\d",)
+GAP_INNOCENT_LIFT_GLUED = (
+    "日", "天", "週", "周", "月", "年", "일", "주", "달", "년", "時間", "小時", "小时", "시간",
+    "วัน", "เดือน", "สัปดาห์", "ชั่วโมง",
+)
+
+
+def _gap_lift_near(stops, word_gap):
+    """Zero-width check: a lift word, a digit or a glued period character within word_gap
+    characters, same sentence (natural_cta._trial_gap_lift_near)."""
+    stop = f"[^{re.escape(stops)}]"
+    by_width = {}
+    for word in sorted({word.casefold() for word in GAP_INNOCENT_LIFTS}):
+        by_width.setdefault(len(word), []).append(re.escape(word))
+    glued = {}
+    for word in sorted({word.casefold() for word in GAP_INNOCENT_LIFT_GLUED}):
+        glued.setdefault(len(word), []).append(re.escape(word))
+    # One alternative per width: Python lookbehinds are fixed width.
+    words = [
+        rf"(?<![^\W_])(?:{'|'.join(group)})(?![^\W_])" for _, group in sorted(by_width.items())
+    ]
+    words += [f"(?:{'|'.join(group)})" for _, group in sorted(glued.items())]
+    words += list(GAP_INNOCENT_LIFT_PATTERNS)
+    ahead = rf"(?={stop}{{0,{word_gap}}}?(?:{'|'.join(words)}))"
+    behind = [
+        rf"(?<={word}{stop}{{{distance}}})"
+        for word in words
+        for distance in range(word_gap + 1)
+    ]
+    return "|".join([ahead, *behind])
+
+
+def _gap_second_guard(words, stops, word_gap):
+    """Zero-width check: the second word does not start inside an innocent whole word,
+    unless a lift word ("trial") or a digit stands near it in the same sentence."""
+    near = _gap_lift_near(stops, word_gap)
+    guards = []
+    for innocent in GAP_INNOCENT_WORDS:
+        for cut in range(1, len(innocent)):
+            if any(innocent[cut:].startswith(word) for word in words):
+                guards.append(
+                    rf"(?:(?<!(?<![^\W_]){re.escape(innocent[:cut])})"
+                    rf"|(?!{re.escape(innocent[cut:])}(?![^\W_]))"
+                    rf"|{near})"
+                )
+    return "".join(guards)
+
+
 class TrialOfferCatalogue:
     def __init__(self, document):
         self.document = document
@@ -90,8 +170,12 @@ class TrialOfferCatalogue:
         frees = alternatives(document["free_words"])
         gap = f"[^{re.escape(document['gap_stops'])}]{{0,{int(document['word_gap'])}}}?"
         lead = r"(?<![^\W_])"
+        stops, word_gap = document["gap_stops"], int(document["word_gap"])
+        try_guard = _gap_second_guard(document["try_words"], stops, word_gap)
+        free_guard = _gap_second_guard(document["free_words"], stops, word_gap)
         self.gap = re.compile(
-            rf"{lead}(?:{tries}){gap}(?:{frees})|{lead}(?:{frees}){gap}(?:{tries})"
+            rf"{lead}(?:{tries}){gap}(?=(?:{frees})){free_guard}(?:{frees})"
+            rf"|{lead}(?:{frees}){gap}(?=(?:{tries})){try_guard}(?:{tries})"
         )
         self.ellipses = list(document["ellipses"])
         self.min_prefix = int(document["min_truncated_prefix"])

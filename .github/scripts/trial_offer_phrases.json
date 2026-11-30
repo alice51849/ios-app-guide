@@ -2,11 +2,11 @@
  "_source": {
   "repo": "alice51849/threads-autopilot",
   "path": "trial_offer_phrases.json",
-  "commit": "3b16f1166aad4f21c56ed2ba95c49e88c0f1fe18",
+  "commit": "606cffb9eecb332717c1f809635a38565f0d9fd3",
   "generated_by": "natural_cta.trial_offer_catalogue",
-  "sha256": "3486cc72c87de1b47cf01955e4345c95a050e0ea0c496b8e09c7292334d9849f",
-  "read_at": "2026-11-29",
-  "fields_sha256": "9032bead57d8470fe94a6891d0ce1b3466c220219f6bfdb9c336d30a29c3d421"
+  "sha256": "57bbe5d968c5fa03714b754db41c18bc28aaec1b1756b269af4563aed13f28bf",
+  "read_at": "2026-11-30",
+  "fields_sha256": "4c919fea4a5bea9d4d762dea646cc03ed7393aa5c6fbc8c9bfc49c971d56c37d"
  },
  "note": "Copy of the fields trial_offer_gate.py reads from threads-autopilot trial_offer_phrases.json (locales keep only bases). Do not edit by hand: rewrite with trial_offer_gate.py --sync-from and check with --check-source.",
  "handwritten_phrases": [
@@ -109,7 +109,9 @@
   "ลอง",
   "आज़माएं",
   "आजमाएं",
-  "आज़माइए"
+  "आज़माइए",
+  "δοκιμ",
+  "δοκίμ"
  ],
  "free_words": [
   "free",
@@ -140,7 +142,9 @@
   "חינם",
   "בחינם",
   "मुफ़्त",
-  "मुफ्त"
+  "मुफ्त",
+  "δωρεαν",
+  "δωρεάν"
  ],
  "word_gap": 40,
  "gap_stops": "\n.!?。！？",

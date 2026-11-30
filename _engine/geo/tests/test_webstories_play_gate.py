@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -34,6 +35,17 @@ def play_link(key, package=None, source="iag_story"):
 
 class WebStoryPlayGateTests(unittest.TestCase):
     def setUp(self):
+        # The fixture is the raw generator output validated with provider=None, i.e. the
+        # no-attribution world.  appstore_url() reads APP_STORE_PROVIDER_TOKEN from the
+        # environment, so on a runner that exports it (Daily GEO does) the Smart App Banner
+        # and CTA pick up ?pt=&ct=&mt=8 while the MobileApplication JSON-LD stays canonical
+        # until gen_store_attribution.rewrite() stamps it -- a half-stamped Story that the
+        # identity check rightly refuses.  Pin the token absent so the fixture is a whole,
+        # final Story and these tests exercise only the Google Play gate.
+        environment = mock.patch.dict(os.environ)
+        environment.start()
+        self.addCleanup(environment.stop)
+        os.environ.pop("APP_STORE_PROVIDER_TOKEN", None)
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
         self.root = Path(self.directory.name)

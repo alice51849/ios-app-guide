@@ -144,6 +144,218 @@ def _gap_second_guard(words, stops, word_gap):
     return "".join(guards)
 
 
+# 11-30 ruling 1215 (rule 4.4), reworked after the 2.7 review: a free word next to a trial
+# noun, or next to a limited period, says a free trial too. Shared verbatim with ios-app-guide
+# .github/scripts/trial_offer_gate.py (rule 7.6): change both in one go; the compiled patterns
+# must stay equal. Every list is casefolded before it is compiled (Greek final ς -> σ).
+#
+# 1. Trial noun: a free word and a trial noun in one sentence, TRIAL_WORD_GAP characters
+#    apart, either order ("Free 7-day trial.", "Kostenlos Probeabo", "Gratis proefperiode.",
+#    "무료 평가판"). Neither may follow a Latin, Greek or Cyrillic letter or a digit
+#    ("industrial" is not "trial"); "clinical trial" is not an offer. Words that also mean
+#    something else count only right after the free word: Arabic تجربة (also "experience"),
+#    French essai (also "essay"), Hindi परीक्षण (also "test").
+# 2. Limited period: a quantity ("7", "seven", "a", "first", "the first", 初, 首, 첫, 七)
+#    with a unit (day, week, month, year, hour in 30 languages; 日, 天, 週, 달, 時間 ...),
+#    a. right after the free word, or after only a connector ("for", "pendant", "durante",
+#       "für", "przez", "на", "لمدة", ":", "(", "–"), and then nothing but the sentence end,
+#       punctuation or a following clause word ("then", "with", "only"): "Free for 7 days
+#       then $2.99.", "Free for the first month.", "Gratuit pendant 7 jours.", "免費七天";
+#       a noun after the period means it describes the free thing ("Free 7 day forecast",
+#       "Free 24 hour clock widget", "無料で7日間の天気予報") and does not count;
+#    b. before the free word, with only a copula or "lang" / "for" between, at the start
+#       of the clause or after "enjoy", "get", "unlock", "is" ...: "Seven days free.",
+#       "Erster Monat gratis.", "Get your first month free!", "Premier mois offert.";
+#       "Pronóstico de 7 días gratis", "توقعات 7 أيام مجانًا" do not count;
+#    c. quantity, free word, unit: "Start with 30 free days", "A free week of Pro".
+#    CJK has no word spaces: the period sits next to its free word (前 7 天免費, 7日間無料,
+#    24시간 동안 무료, 免費使用一週); an ordinal (第 3 天) or a per-day quota (1日3件) is not a
+#    period, but 第一週 (the first week) is.
+TRIAL_TERM_WORDS = (
+    "trial", "trials", "probeabo", "probeabonnement", "probemonat", "probezeit", "probephase",
+    "probeversion", "probewoche", "probezugang", "période d'essai", "periode d'essai",
+    "version d'essai", "offre d'essai", "proef", "provperiod", "provmånad", "provversion",
+    "prøveperiode", "prøveversion", "kokeilu", "próbn", "zkušební", "skúšobn", "próbaidő",
+    "próbaverzió", "probă", "пробн", "триал", "תקופת ניסיון", "גרסת ניסיון", "تجريبي",
+    "ทดลอง", "ट्रायल", "percobaan", "percubaan", "평가판", "آزمایشی",
+)
+# Free words the trial and period checks add to the catalogue's free words.
+TRIAL_TERM_FREE_WORDS = (
+    "darmow", "bezplatn", "bezpłatn", "निःशुल्क", "offert", "رایگان",
+    "無料", "免費", "免费", "무료",
+)
+TRIAL_TERM_TIGHT = (
+    r"تجرب[ةه]\s+(?:ال)?مجان",
+    r"essai\s+gratuit",
+    r"(?:मुफ़्त|मुफ्त|निःशुल्क)\s+परीक्षण",
+    r"avalia[çc][ãa]o\s+gratuita",
+)
+# Words right before a trial noun that make it something else ("clinical trial").
+TRIAL_TERM_NOT = ("clinical",)
+TRIAL_PERIOD_UNITS = (
+    "day", "days", "week", "weeks", "month", "months", "year", "years", "hour", "hours",
+    "tag", "tage", "tagen", "woche", "wochen", "monat", "monate", "monaten", "jahr", "jahre",
+    "stunde", "stunden", "jour", "jours", "semaine", "semaines", "mois", "an", "ans", "année",
+    "années", "heure", "heures", "día", "días", "dia", "dias", "semana", "semanas", "mes",
+    "meses", "mês", "año", "años", "ano", "anos", "hora", "horas", "giorno", "giorni",
+    "settimana", "settimane", "mese", "mesi", "anno", "anni", "ora", "ore", "dag", "dagen",
+    "week", "weken", "maand", "maanden", "jaar", "uur", "dagar", "dage", "dager", "vecka",
+    "veckor", "uge", "uger", "uke", "uker", "månad", "månader", "måned", "måneder", "år",
+    "timme", "timmar", "päivä", "päivää", "päivän", "viikko", "viikkoa", "kuukausi",
+    "kuukautta", "tunti", "tuntia", "dzień", "dni", "tydzień", "tygodnie", "tygodni",
+    "miesiąc", "miesiące", "miesięcy", "rok", "lata", "lat", "godzina", "godziny", "godzin",
+    "den", "dny", "dní", "dnů", "týden", "týdny", "týdnů", "měsíc", "měsíce", "měsíců",
+    "hodina", "hodiny", "hodin", "deň", "týždeň", "týždne", "týždňov", "mesiac", "mesiace",
+    "mesiacov", "hodín", "nap", "napig", "napos", "hét", "hétig", "hetes", "hónap", "hónapig",
+    "hónapos", "óra", "órás", "óráig", "zi", "zile", "săptămână", "săptămâni", "lună", "luni",
+    "oră", "gün", "günlük", "hafta", "haftalık", "ay", "aylık", "yıl", "saat", "saatlik",
+    "день", "дня", "дней", "неделя", "недели", "недель", "неделю", "месяц", "месяца",
+    "месяцев", "год", "года", "лет", "час", "часа", "часов", "дні", "днів", "тиждень",
+    "тижні", "тижнів", "місяць", "місяці", "місяців", "рік", "роки", "років", "година",
+    "години", "годин", "ημέρα", "ημέρες", "ημερών", "μέρα", "μέρες", "μερών", "εβδομάδα",
+    "εβδομάδες", "εβδομάδων", "μήνα", "μήνες", "μηνών", "ώρα", "ώρες", "ωρών", "יום", "ימים",
+    "שבוע", "שבועות", "חודש", "חודשים", "שעה", "שעות", "يوم", "أيام", "ايام", "يوما",
+    "يومًا", "أسبوع", "أسابيع", "شهر", "أشهر", "ساعة", "ساعات", "روز", "هفته", "ماه",
+    "दिन", "दिनों", "सप्ताह", "हफ्ते", "हफ़्ते", "महीने", "महीना", "घंटे", "घंटा", "ngày",
+    "tuần", "tháng", "năm", "giờ", "hari", "minggu", "bulan", "tahun", "jam",
+)
+TRIAL_PERIOD_UNITS_THAI = ("วัน", "สัปดาห์", "เดือน", "ชั่วโมง")
+TRIAL_PERIOD_NUMBERS = (
+    "a", "an", "one", "two", "three", "four", "five", "six", "seven", "ten", "fourteen",
+    "thirty", "ein", "eine", "einen", "zwei", "drei", "sieben", "vierzehn", "dreißig", "un",
+    "une", "deux", "trois", "sept", "quatorze", "trente", "una", "dos", "tres", "siete",
+    "catorce", "treinta", "um", "uma", "dois", "duas", "três", "sete", "due", "tre", "sette",
+    "trenta", "een", "één", "twee", "drie", "zeven", "veertien", "dertig", "en", "ett", "två",
+    "sju", "syv", "jeden", "jedna", "dwa", "trzy", "siedem", "один", "одна", "одну", "два",
+    "три", "семь", "сім", "bir", "iki", "üç", "yedi", "satu", "dua", "tiga", "tujuh", "một",
+    "bảy", "μία", "ένα", "δύο", "τρεις", "επτά",
+)
+TRIAL_PERIOD_FIRST = (
+    "first", "1st", "erste", "ersten", "erster", "erstes", "premier", "première", "premiers",
+    "premières", "primer", "primera", "primeros", "primeras", "primeiro", "primeira",
+    "primeiros", "primeiras", "primo", "prima", "primi", "eerste", "första", "første",
+    "pierwszy", "pierwsza", "pierwszy", "pierwszych", "první", "prvý", "ilk", "первый",
+    "первую", "первые", "первых", "перший", "першу", "перші", "πρώτο", "πρώτη", "πρώτες",
+    "pertama",
+)
+TRIAL_PERIOD_DETERMINERS = (
+    "the", "your", "its", "die", "den", "der", "das", "dein", "deine", "deinen", "ihren",
+    "les", "le", "la", "tes", "vos", "votre", "ton", "los", "las", "el", "tu", "tus", "su",
+    "sus", "os", "as", "seu", "sua", "seus", "suas", "il", "gli", "i", "de", "het", "je",
+    "jouw", "din", "dina", "dine", "ditt",
+)
+# Between the free word and a period after it.
+TRIAL_PERIOD_CONNECTORS = (
+    "for", "during", "für", "pendant", "durant", "durante", "por", "per", "de", "voor", "gedurende",
+    "i", "under", "przez", "na", "počas", "po dobu", "timp de", "на", "в течение", "протягом",
+    "για", "למשך", "במשך", "لمدة", "trong", "selama", "use", "using",
+)
+# Between a period and the free word after it.
+TRIAL_PERIOD_LINKS = (
+    "for", "lang", "is", "are", "ist", "sind", "est", "sont", "es", "son", "está", "é", "são",
+    "è", "sono", "är", "er", "on", "jest", "są", "je", "jsou", "sú", "este", "sunt", "είναι",
+    "के लिए", "के लिये",
+)
+# Before a period that the free word follows.
+TRIAL_PERIOD_LEADS = (
+    "enjoy", "get", "try", "use", "unlock", "claim", "start", "plus", "with", "genieße",
+    "genießen", "profitez", "profite", "disfruta", "aproveite", "is", "are", "ist", "sind",
+    "est", "sont", "es", "son", "é", "são", "è", "sono", "är", "er", "on", "jest", "są", "je",
+    "jsou", "sú", "este", "sunt",
+)
+# After a period that follows the free word: the sentence goes on with a new clause.
+TRIAL_PERIOD_FOLLOWS = (
+    "then", "and then", "after", "afterwards", "with", "only", "free", "danach", "dann",
+    "mit", "nur", "puis", "ensuite", "avec", "seulement", "luego", "después", "con", "solo",
+    "sólo", "depois", "com", "só", "poi", "dopo", "daarna", "met", "alleen", "sedan", "med",
+    "bara", "deretter", "derefter", "potem", "tylko", "pak", "jen", "potom", "apoi", "doar",
+    "sonra", "ile", "sadece", "затем", "потом", "только", "потім", "лише", "μετά", "με",
+    "μόνο", "ואז", "עם", "רק", "ثم", "مع", "فقط", "फिर", "sau đó", "với", "chỉ", "kemudian",
+    "lalu", "dengan", "hanya", "แรก", "แล้ว", "จากนั้น",
+)
+TRIAL_PERIOD_GAP = 20
+TRIAL_CJK_FREE_WORDS = ("無料", "免費", "免费", "무료")
+TRIAL_CJK_PERIOD_UNITS = (
+    "日間", "日", "天", "일간", "일", "週間", "週", "周", "주간", "주일", "주", "か月", "ヶ月",
+    "カ月", "个月", "個月", "개월", "時間", "小时", "小時", "시간",
+)
+TRIAL_CJK_FIRST_MONTH = ("初月", "首月", "첫 달", "첫달", "한 달", "한달", "頭一個月", "头一个月")
+TRIAL_CJK_CONNECTORS = ("使用", "利用", "用", "で", "로", "으로", "이용", "體驗", "体验")
+TRIAL_CJK_LINKS = ("동안", "の間", "間", "期間", "は", "도", "은", "는", "都", "全部", "内", "內")
+TRIAL_CJK_FOLLOWS = ("後", "后", "之後", "之后", "후", "이후", "뒤", "まで", "까지", "만", "だけ", "限定")
+
+
+def _trial_term_sources(free_words, stops, word_gap):
+    """The 1215 trial-noun / limited-period pattern sources (both repos compile each on its
+    own: one alternation of all of them is several times slower in Python's re)."""
+
+    def fold(words):
+        return sorted({str(word).casefold() for word in words}, key=len, reverse=True)
+
+    def alternatives(words):
+        return "|".join(re.escape(word).replace(r"\ ", r"\s+") for word in fold(words))
+
+    stop = f"[^{re.escape(stops)}]"
+    lead = r"(?<![0-9a-zÀ-ɏḀ-ỿͰ-ϿЀ-ӿ])"
+    end = r"(?![^\W_])"
+    # Rest of the free word (at most 30 characters): letters, or combining marks that are not
+    # letters (Thai, Hindi, Arabic). The two never overlap and the length is capped, so a long
+    # run without spaces ("ฟรีแลนซ์…") cannot backtrack badly.
+    marks = r"[\u0300-\u036f\u0900-\u097f\u0e00-\u0e7f\u064b-\u065f\u0670]"
+    tail = rf"(?:[^\W\d_]|(?![^\W\d_]){marks}){{0,30}}"
+    frees = alternatives(tuple(free_words) + TRIAL_TERM_FREE_WORDS)
+    free = rf"{lead}(?:{frees}){tail}"
+    term = rf"{lead}(?:{alternatives(TRIAL_TERM_WORDS)})"
+    for head in TRIAL_TERM_NOT:
+        term = rf"(?<!{head} )(?<!{head}-)" + term
+    gap = f"{stop}{{0,{word_gap}}}?"
+    number = rf"(?:\d+(?:[.,]\d+)?|{lead}(?:{alternatives(TRIAL_PERIOD_NUMBERS)}){end})"
+    first = rf"{lead}(?:{alternatives(TRIAL_PERIOD_FIRST)}){end}"
+    determiner = rf"{lead}(?:{alternatives(TRIAL_PERIOD_DETERMINERS)}){end}"
+    unit = (
+        rf"(?:(?:{alternatives(TRIAL_PERIOD_UNITS)}){end}"
+        rf"|(?:{alternatives(TRIAL_PERIOD_UNITS_THAI)}))"
+    )
+    quantity = rf"(?:(?:{determiner}\s+)?{first}\s+(?:{number}\s?[-‑–]?\s?)?|{number}\s?[-‑–]?\s?)"
+    period = rf"(?<![0-9]){quantity}{unit}"
+    connector = rf"(?:\s*[:(–—,-]\s*|\s+)(?:(?:{alternatives(TRIAL_PERIOD_CONNECTORS)}){end}\s+)?"
+    follows = alternatives(TRIAL_PERIOD_FOLLOWS)
+    after = rf"(?=\s*(?:$|[^\w\s]|(?:{follows}){end}))"
+    leads = alternatives(TRIAL_PERIOD_LEADS)
+    before = rf"(?:^|(?<=\n)|(?<=[^\w\s])|(?<=[^\w\s]\s)|(?<![^\W_])(?:{leads})\s+)"
+    link = rf"\s*(?:[:,–—-]\s*)?(?:(?:{alternatives(TRIAL_PERIOD_LINKS)}){end}\s*)?"
+    cjk_free = alternatives(TRIAL_CJK_FREE_WORDS)
+    cjk_number = r"(?:\d+|[一二兩两三四五六七八九十]+)"
+    cjk_unit = alternatives(TRIAL_CJK_PERIOD_UNITS)
+    cjk_period = (
+        rf"(?:(?:{alternatives(TRIAL_CJK_FIRST_MONTH)})"
+        rf"|(?:前\s?)?(?:第一|(?<![0-9第])(?<!第\s){cjk_number})\s?(?:{cjk_unit})(?![0-9回次번개件]))"
+    )
+    cjk_connector = rf"(?:\s?(?:{alternatives(TRIAL_CJK_CONNECTORS)})?\s?)"
+    cjk_after = rf"(?=\s*(?:$|[^\w\s]|(?:{alternatives(TRIAL_CJK_FOLLOWS)})))"
+    cjk_link = rf"(?:\s?(?:{alternatives(TRIAL_CJK_LINKS)})?\s?)"
+    return (
+        rf"{free}{gap}{term}",
+        rf"{term}{gap}{free}",
+        *TRIAL_TERM_TIGHT,
+        rf"{free}{connector}{period}{after}",
+        rf"{before}{period}{link}{free}",
+        rf"{lead}{number}\s+{free}\s+{unit}",
+        rf"(?:{cjk_free}){cjk_connector}{cjk_period}{cjk_after}",
+        rf"{cjk_period}{cjk_link}(?:{cjk_free})",
+    )
+
+
+def _trial_term_hint_source(free_words):
+    """Every pattern of _trial_term_sources needs a free word: texts without one skip them."""
+    words = sorted(
+        {str(word).casefold() for word in tuple(free_words) + TRIAL_TERM_FREE_WORDS},
+        key=len,
+        reverse=True,
+    )
+    return "|".join(re.escape(word) for word in words)
+
+
 class TrialOfferCatalogue:
     def __init__(self, document):
         self.document = document
@@ -177,6 +389,11 @@ class TrialOfferCatalogue:
             rf"{lead}(?:{tries}){gap}(?=(?:{frees})){free_guard}(?:{frees})"
             rf"|{lead}(?:{frees}){gap}(?=(?:{tries})){try_guard}(?:{tries})"
         )
+        self.term = tuple(
+            re.compile(source)
+            for source in _trial_term_sources(document["free_words"], stops, word_gap)
+        )
+        self.term_hint = re.compile(_trial_term_hint_source(document["free_words"]))
         self.ellipses = list(document["ellipses"])
         self.min_prefix = int(document["min_truncated_prefix"])
         self.locales = document.get("locales") or {}
@@ -210,6 +427,10 @@ class TrialOfferCatalogue:
         found = self.gap.search(folded)
         if found:
             return found.group(0)
+        for pattern in self.term if self.term_hint.search(folded) else ():
+            found = pattern.search(folded)
+            if found:
+                return found.group(0)
         bases = self.bases(locale)
         for base in bases:
             if base in folded:

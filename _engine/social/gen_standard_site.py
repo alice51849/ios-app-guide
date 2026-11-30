@@ -240,6 +240,45 @@ def _canonical_is_deployed(pages: Path, canonical_url: str, site: str) -> bool:
     )
 
 
+# App Store identities a deployed page routes readers to: product links and
+# the smart-app-banner ``app-id``. The Guide's free-first generator
+# (geo/gen_free_first_links.py) rewires a whole page to the free sibling and
+# leaves exactly one App Store identity on it.
+_PAGE_STORE_ID_RE = re.compile(
+    r"(?:apps\.apple\.com/[^\"'\s<>]*?/id|app-id=)([0-9]+)"
+)
+
+
+def page_app_store_ids(pages: Path, canonical_url: str, site: str) -> set[str]:
+    """App Store ids linked from the deployed page behind ``canonical_url``."""
+    try:
+        relative = canonical_path(canonical_url, site).lstrip("/")
+    except ManifestError:
+        return set()
+    target = Path(pages) / relative
+    if target.suffix == "":
+        target /= "index.html"
+    try:
+        page = target.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        return set()
+    return set(_PAGE_STORE_ID_RE.findall(page))
+
+
+def page_routes_to_other_app(
+    pages: Path, canonical_url: str, site: str, app_store_id: str
+) -> bool:
+    """True when the deployed page links App Store ids but never this app's.
+
+    A Standard.site document's primary link is the owning app's id; publishing
+    it for a page the Guide has re-pointed at another app (free-first swap)
+    makes the document and its canonical page disagree. Pages with no App
+    Store link at all, or that still link this app, are kept as before.
+    """
+    ids = page_app_store_ids(pages, canonical_url, site)
+    return bool(ids) and str(app_store_id) not in ids
+
+
 _ONE_TIME_MARKERS = ("pay once", "one-time", "one time", "one purchase",
                      "single purchase", "buy once", "unlock once",
                      "one payment")
@@ -739,6 +778,10 @@ def build_manifest(
             if canonical in seen_urls or not _canonical_is_deployed(
                 pages, canonical, site
             ):
+                continue
+            if page_routes_to_other_app(pages, canonical, site, app_store_id):
+                # The Guide re-pointed this page at another app; skip it so
+                # the next deployed candidate keeps this app covered.
                 continue
             documents.append(
                 _deep_document(

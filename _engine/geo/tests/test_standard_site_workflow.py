@@ -49,7 +49,7 @@ import gen_standard_site as generator  # noqa: E402
 
 MIRROR_SHA256 = {
     "_engine/social/gen_standard_site.py": (
-        "6f5bc16db73d0d895b660ecb0d68d56db488cae4bed79b3ed444f879a2abba58"
+        "32906489f7d1f1001d2379cd146bb78041b17afe0d8058eff4777e2531610af5"
     ),
     "_engine/social/standard_site_publish.py": (
         "a586accd957511e752b4c0552f766d545b83d8233a24e9550e33ab9bfde92b2e"
@@ -295,25 +295,52 @@ class StandardSiteWorkflowTests(unittest.TestCase):
             # hero result tools are extra Standard.site documents, not deep answers
             and document.get("editorial_kind") != "tool"
         ]
-        self.assertEqual(3, len(documents))
-        self.assertEqual(
-            {
-                "/answers/"
-                "how-to-troubleshoot-wi-fi-connected-but-no-internet-on-"
-                "iphone.html",
-                "/answers/"
-                "how-to-tell-if-one-website-is-down-or-my-whole-internet-"
-                "connection-on-iphone.html",
-                "/answers/"
-                "how-to-document-intermittent-internet-problems-on-iphone-"
-                "for-isp-support.html",
-            },
-            {document["path"] for document in documents},
-        )
+        expected_paths = {
+            "/answers/"
+            "how-to-troubleshoot-wi-fi-connected-but-no-internet-on-"
+            "iphone.html",
+            "/answers/"
+            "how-to-tell-if-one-website-is-down-or-my-whole-internet-"
+            "connection-on-iphone.html",
+            "/answers/"
+            "how-to-document-intermittent-internet-problems-on-iphone-"
+            "for-isp-support.html",
+        }
+        site = generator.DEFAULT_SITE.rstrip("/")
+        # A document is published only for a page that still routes to the
+        # paid app (its primary link); pages free-first re-pointed at Lite
+        # are skipped so the document and its canonical page never disagree.
+        routed = {
+            path
+            for path in expected_paths
+            if not generator.page_routes_to_other_app(
+                ROOT, site + path, site, "6790467886"
+            )
+        }
+        self.assertEqual(routed, {document["path"] for document in documents})
+        self.assertLessEqual(len(documents), 3)
         by_path = {
             document["path"]: document["text_content"].casefold()
             for document in documents
         }
+        # The paid edition's editorial copy is still checked for skipped
+        # pages, built exactly as the generator would build their document.
+        items = {
+            f"/answers/{generator.slugify(str(item['query']))}.html": item
+            for item in generator._deep_candidates(
+                generator.DEEP_ITEMS, "wifiaid"
+            )
+        }
+        for path in expected_paths - routed:
+            by_path[path] = generator._deep_document(
+                key="wifiaid",
+                app=generator.APPS["wifiaid"],
+                app_store_id="6790467886",
+                app_store_url=generator._store_url("6790467886"),
+                item=items[path],
+                canonical_url=site + path,
+                site=site,
+            )["text_content"].casefold()
         connected = by_path[
             "/answers/"
             "how-to-troubleshoot-wi-fi-connected-but-no-internet-on-"
@@ -357,8 +384,7 @@ class StandardSiteWorkflowTests(unittest.TestCase):
             'title="iOS App Guide — latest answers &amp; guides (Atom)"',
             index,
         )
-        for document in documents:
-            path = document["path"]
+        for path in sorted(expected_paths):
             html = (ROOT / path.removeprefix("/")).read_text(encoding="utf-8")
             self.assertIn(path, index)
             self.assertEqual(
@@ -367,10 +393,7 @@ class StandardSiteWorkflowTests(unittest.TestCase):
                     f"https://open.cait518.cc/ios-app-guide{path}"
                 ),
             )
-            self.assertIn(
-                "publisher disclosure:",
-                document["text_content"].casefold(),
-            )
+            self.assertIn("publisher disclosure:", by_path[path])
             self.assertIn(
                 f'<link rel="canonical" href="'
                 f'https://open.cait518.cc/ios-app-guide{path}">',
@@ -379,12 +402,14 @@ class StandardSiteWorkflowTests(unittest.TestCase):
             # The Standard.site document carries the paid edition's editorial
             # copy, so its own link stays on the paid App. The *page* may have
             # been re-rendered on the free door by free-first ownership (its
-            # copy then describes Lite), in which case its Smart App Banner
-            # must open the same door the page's direct links open — never a
-            # banner for one edition above copy and links for the other.
+            # copy then describes Lite); such a page gets no document (above),
+            # and its Smart App Banner must open the same door the page's
+            # direct links open — never a banner for one edition above copy
+            # and links for the other.
             page_ids = re.findall(r"apps\.apple\.com/(?:[a-z]{2}/)?app/id(\d{9,12})", html)
             door = max(set(page_ids), key=page_ids.count)
             self.assertIn(door, {"6790467886", "6793414462"})
+            self.assertEqual(door == "6790467886", path in routed)
             self.assertIn(f'content="app-id={door},', html)
             # Direct Apple links only; they carry this site's own campaign
             # attribution once a provider token is configured, so match the

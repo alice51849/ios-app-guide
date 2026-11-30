@@ -201,6 +201,10 @@ WEB_TOOL_PILOT_CAMPAIGNS = {
     for tool, app_id, suffixes in (
         ("tool_duo_pair", "6824946559", ("", "_top")),
         ("tool_passport_crop", "6780575828", ("",)),
+        # TripBee Cute group trip cost splitter (F-1128-TBC-01, 2026-11-28):
+        # hand-written page tools/group-trip-cost-splitter.html, English only;
+        # result CTA tool_trip_split_en, page-top button tool_trip_split_en_top.
+        ("tool_trip_split", "6826987407", ("", "_top")),
     )
     for locale in ("en", "zh_hant", "ja")
     for suffix in suffixes

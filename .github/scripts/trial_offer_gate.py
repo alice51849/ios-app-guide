@@ -64,6 +64,28 @@ def text_sha256(text):
     return hashlib.sha256(str(text or "").strip().encode("utf-8")).hexdigest()
 
 
+# Whole words that merely contain a try / free word (coordinator 11-29 1507 1771, redone 11-30
+# after the re-review; same list and guard as threads-autopilot natural_cta.TRIAL_GAP_INNOCENT_WORDS
+# and _trial_gap_second_guard): "Free keeps your latest 5", "Free by-country guide", "Free entry
+# with ..." are not "free ... test / try". Only these listed words are let through: the second word
+# may still sit inside any other word, so separable and glued forms keep counting ("kostenlos
+# auszuprobieren", "kostenlos anzutesten", "Gratis untuk dicoba", "Percuma untuk dicuba").
+GAP_INNOCENT_WORDS = ("latest", "country", "countries", "entry", "entries")
+
+
+def _gap_second_guard(words):
+    """Zero-width check: the second word does not start inside an innocent whole word."""
+    guards = []
+    for innocent in GAP_INNOCENT_WORDS:
+        for cut in range(1, len(innocent)):
+            if any(innocent[cut:].startswith(word) for word in words):
+                guards.append(
+                    rf"(?:(?<!(?<![^\W_]){re.escape(innocent[:cut])})"
+                    rf"|(?!{re.escape(innocent[cut:])}(?![^\W_])))"
+                )
+    return "".join(guards)
+
+
 class TrialOfferCatalogue:
     def __init__(self, document):
         self.document = document
@@ -90,8 +112,11 @@ class TrialOfferCatalogue:
         frees = alternatives(document["free_words"])
         gap = f"[^{re.escape(document['gap_stops'])}]{{0,{int(document['word_gap'])}}}?"
         lead = r"(?<![^\W_])"
+        try_guard = _gap_second_guard(document["try_words"])
+        free_guard = _gap_second_guard(document["free_words"])
         self.gap = re.compile(
-            rf"{lead}(?:{tries}){gap}(?:{frees})|{lead}(?:{frees}){gap}(?:{tries})"
+            rf"{lead}(?:{tries}){gap}{free_guard}(?:{frees})"
+            rf"|{lead}(?:{frees}){gap}{try_guard}(?:{tries})"
         )
         self.ellipses = list(document["ellipses"])
         self.min_prefix = int(document["min_truncated_prefix"])

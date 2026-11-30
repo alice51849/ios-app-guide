@@ -546,8 +546,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.4.11",
+     "live_updated": "2026-11-28",
+     "live_version": "1.4.12",
      "same": true
     },
     "pt-BR": {
@@ -663,49 +663,49 @@
    "brands": [
     "DailyMate"
    ],
-   "live_updated": "2026-11-09",
-   "live_version": "1.0.11",
+   "live_updated": "2026-11-29",
+   "live_version": "1.0.12",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "ko": {
@@ -718,15 +718,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.11",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.12",
      "same": true
     },
     "zh-Hant": {
@@ -924,40 +924,18 @@
      "same": true
     },
     "en-GB": {
-     "added": [
-      "One wallpaper rarely fits both screens of a foldable, so Foldable Wallpaper Studio makes pairs: a close-up for the tall cover screen and the full panorama for the wide inner screen, cut from the same scene. Every pair is designed for iPhone Duo and saved at exact pixel sizes, so each image fits its screen exactly.",
-      "A close-up outside and the whole view inside, from one scene",
-      "Exact pixel export in HD: 1398 x 2034 for the cover screen and 2853 x 2007 for the inner screen, saved as two images to Photos with add-only access. On other models, iOS scales the images.",
-      "A short guide in the Settings tab for setting the cover and inner screens. iOS does not let apps change your wallpaper automatically, so the last step takes a few taps in Settings."
-     ],
-     "dropped": [
-      "One wallpaper rarely fits both screens of a foldable, so Foldable Wallpaper Studio makes pairs: a close-up for the tall cover screen and the full panorama for the wide inner screen, cut from the same scene. Every pair is designed for iPhone Duo.",
-      "A close-up for the cover screen and the whole view for the inner screen, from one scene",
-      "HD export: 1398 x 2034 for the cover screen plus a matching inner-screen image, saved as two images to Photos with add-only access. On other models, iOS scales the images.",
-      "iOS does not let apps change your wallpaper automatically, so you set the saved images as your wallpaper yourself with a few taps in Settings."
-     ],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
+     "same": true
     },
     "en-US": {
-     "added": [
-      "Wallpapers made in pairs for the two screens of iPhone Duo. Close it: a close-up on the cover screen. Open it: the whole scene on the inner screen, both cut from the same original artwork.",
-      "Most wallpapers fit one screen, but a foldable has two, so Foldable Wallpaper Studio makes them in pairs: a close-up for the cover screen and the full scene for the inner screen, cut from the same original artwork at the exact pixel sizes of iPhone Duo.",
-      "A quiet night sky for work, a cute 3D scene for the weekend, or a pure black glow that looks great on OLED. Or a travel photo: the close-up on the cover screen, the full landscape inside. Add a matching clock, calendar or text card, and your Home Screen and Lock Screen look like one design.",
-      "Pixel-exact export: 1398 x 2034 for the cover screen and 2853 x 2007 for the inner screen, saved as two images to Photos with add-only access. On other models, iOS scales the image",
-      "Setup guide: iOS does not let apps change your wallpaper automatically, so after you save, the Settings tab shows how to set each screen in a few steps"
-     ],
-     "dropped": [
-      "Wallpapers made in pairs for iPhone Duo: one image in the cover screen's proportions and one in the inner screen's, both cut from the same original artwork and saved to Photos for you to apply in iOS wallpaper settings.",
-      "Most wallpapers fit one screen, but a foldable has two, so Foldable Wallpaper Studio makes them in pairs: a close-up for the cover screen and the full scene for the inner screen, cut from the same original artwork.",
-      "A quiet night sky for work, a cute 3D scene for the weekend, or a pure black glow that looks great on OLED. Or a travel photo: a close-up for the cover screen and the full landscape for the inner screen. Add a matching clock, calendar or text card, and your Home Screen and Lock Screen look like one design.",
-      "HD export: 1398 x 2034 for the cover screen plus a matching inner-screen image, saved as two images to Photos with add-only access. On other models, iOS scales the image",
-      "iOS does not let apps change your wallpaper automatically, so after you save, you apply the saved images yourself in iOS wallpaper settings"
-     ],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -967,23 +945,11 @@
      "same": true
     },
     "fr-FR": {
-     "added": [
-      "Des fonds d'écran en paires pour les deux écrans de l'iPhone Duo : fermé, un gros plan sur l'écran externe ; ouvert, toute la scène sur l'écran interne, tirés de la même œuvre originale.",
-      "Un seul fond d'écran s'adapte mal aux deux écrans d'un pliable : trop rogné sur l'un, trop étiré sur l'autre. Foldable Wallpaper Studio crée de vraies paires pour les deux écrans de l'iPhone Duo : un gros plan pour l'écran externe, toute la scène pour l'écran interne, tirés de la même image et exportés au pixel près.",
-      "Fermé, l'écran externe montre un détail. Ouvert, l'écran interne révèle la scène entière. Changez d'ambiance au fil des saisons, accordez vos widgets à votre fond d'écran, de l'écran d'accueil à l'écran de verrouillage, ou faites d'une photo de voyage une paire qui se dévoile à chaque ouverture.",
-      "Export au pixel près : écran externe 1398 x 2034, écran interne 2853 x 2007, enregistrés en deux images dans Photos avec une autorisation d'ajout uniquement. Sur les autres modèles, iOS adapte l'image.",
-      "iOS ne permet pas à une app de changer le fond d'écran automatiquement : un court guide dans l'app montre comment régler l'écran externe et l'écran interne."
-     ],
-     "dropped": [
-      "Des fonds d'écran en paires pour l'iPhone Duo : une image au format de l'écran externe et une au format de l'écran interne, tirées de la même œuvre originale et enregistrées dans Photos, à appliquer vous-même dans les réglages de fond d'écran d'iOS.",
-      "Un seul fond d'écran s'adapte mal aux deux écrans d'un pliable : trop rogné sur l'un, trop étiré sur l'autre. Foldable Wallpaper Studio crée de vraies paires pour les deux écrans de l'iPhone Duo : un gros plan pour l'écran externe, toute la scène pour l'écran interne, tirés de la même image.",
-      "Chaque paire réunit une image au format de l'écran externe et une au format de l'écran interne, à appliquer vous-même dans les réglages d'iOS. Changez d'ambiance au fil des saisons, accordez vos widgets à votre fond d'écran, de l'écran d'accueil à l'écran de verrouillage, ou faites d'une photo de voyage une paire d'images aux formats des deux écrans.",
-      "Export HD : une image de 1398 x 2034 pour l'écran externe et une image pour l'écran interne, enregistrées dans Photos avec une autorisation d'ajout uniquement. Sur les autres modèles, iOS adapte l'image.",
-      "iOS ne permet pas à une app de changer le fond d'écran automatiquement : vous définissez vous-même les images enregistrées comme fond d'écran dans les réglages d'iOS."
-     ],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.7",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.8",
+     "same": true
     },
     "ja": {
      "added": [],
@@ -1021,7 +987,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "easyam": {
    "blocked_terms": [],
@@ -3156,11 +3122,15 @@
      "same": false
     },
     "ko": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.1.7",
-     "same": true
+     "added": [
+      "무료 버전에서는 프로젝트 1개, 기록 5건까지 쓸 수 있어요. Lifetime Pro를 한 번 구매하면 프로젝트·기록·태그가 무제한이 되고, CSV·PDF·이미지 내보내기와 백업 및 복원도 쓸 수 있어요."
+     ],
+     "dropped": [
+      "무료 · 프로젝트 1개 · 5건 남음. 무제한 프로젝트·태그·리포트를 한 번 구매로 평생. CSV 내보내기 · PDF 내보내기 · 이미지 내보내기 · 백업 및 복원."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.1.8",
+     "same": false
     },
     "pt-BR": {
      "added": [
@@ -3417,8 +3387,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.0.18",
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
      "same": true
     },
     "pt-BR": {
@@ -3772,11 +3742,15 @@
      "same": false
     },
     "ko": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.2.12",
-     "same": true
+     "added": [
+      "무료로 다운로드하세요. 스캔, 사진 가져오기, 기기 내 텍스트 검색은 누구나 무제한으로 사용할 수 있습니다. PDF 내보내기는 처음 3회까지 무료입니다(무료 내보내기에는 워터마크가 들어갑니다). 한 번의 구매로 무제한 PDF 내보내기와 워터마크 영구 제거는 물론 OCR 텍스트 내보내기, 암호화 PDF, 신분증 레이아웃 등 모든 고급 내보내기를 사용할 수 있습니다. 구독 없음, 광고 없음."
+     ],
+     "dropped": [
+      "무료로 다운로드하세요. 스캔, 사진 가져오기, 기기 내 텍스트 검색은 누구나 무제한으로 사용할 수 있습니다. PDF 내보내기는 처음 3회까지 무료입니다(무료 내보내기에는 워터마크가 들어갑니다). 한 번의 구매로 무제한 PDF 내보내기와 워터마크 영구 제거는 물론 OCR 텍스트 내보내기, 암호화 PDF, 신분증 레이아웃 등 모든 고급 내보내기를 사용할 수 있습니다. 구독 없음, 광고 없음, 슬그머니 결제되는 무료 체험 없음."
+     ],
+     "live_updated": "2026-11-28",
+     "live_version": "1.2.13",
+     "same": false
     },
     "pt-BR": {
      "added": [
@@ -4984,49 +4958,49 @@
    "brands": [
     "Wordmate"
    ],
-   "live_updated": "2026-11-10",
-   "live_version": "1.0.12",
+   "live_updated": "2026-11-29",
+   "live_version": "1.0.13",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "ko": {
@@ -5039,15 +5013,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-10",
-     "live_version": "1.0.12",
+     "live_updated": "2026-11-29",
+     "live_version": "1.0.13",
      "same": true
     },
     "zh-Hant": {
@@ -5241,11 +5215,11 @@
   "gb"
  ],
  "counts": {
-  "green": 57,
-  "red": 4,
+  "green": 58,
+  "red": 3,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-11-29T17:22:50Z",
+ "generated_at": "2026-11-30T04:45:39Z",
  "schema": "growth.store-copy-drift/v1"
 }

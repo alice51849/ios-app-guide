@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-11-30",
- "generated_at": "2026-11-30T02:04:23Z",
+ "generated_at": "2026-11-30T10:40:39Z",
  "items": {
   "bluesky": [
    {
@@ -138,43 +138,42 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "lumiweather/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "lumiweather",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
+    "hook": "It tells you what to wear",
+    "name": "Lumi Weather: What to Wear",
+    "title": "It tells you what to wear | What to Wear | Lumi Weather",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#WhatToWear",
+     "#OutingScore",
+     "#Umbrella",
+     "#LumiWeather"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #CVDeskATSResume",
+    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #LumiWeather",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "b",
+    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
+    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "jacket",
+     "sunscreen",
+     "dress",
+     "humidity",
+     "feels",
+     "like"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "What to Wear",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f7a5003af9c1539f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -182,90 +181,67 @@
    },
    {
     "kind": "clip",
-    "key": "tripbee/en",
+    "key": "lumiletterspro/en",
     "locale": "en",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Open in Maps in one tap",
-    "name": "TripBee Pro: Trip Planner",
-    "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
+    "app": "lumiletterspro",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
+    "hook": "Knows the ABC song but can't read?",
+    "name": "Lumi Letters Pro: ABC Phonics",
+    "title": "Knows the ABC song but can't read? | Kids Phonics | Lumi Letters Pro",
     "tags": [
-     "#TripPlanner",
-     "#GroupTravel",
-     "#PackingList",
-     "#BoardingPass",
-     "#TripBeePro"
+     "#KidsPhonics",
+     "#EndSounds",
+     "#PhonemicAwareness",
+     "#LumiLettersPro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #TripBeePro",
+    "caption": "Knows the ABC song but can't read?\nTrace on screen, then print a worksheet\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #LumiLettersPro",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
-    "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "variant": "a",
+    "alt": "Lumi Letters Pro: ABC Phonics — Knows the ABC song but can't read? — Trace on screen, then print a worksheet — Kids Phonics",
+    "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6778491147?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
-     "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "short",
+     "vowel",
+     "phonemic",
+     "awareness",
+     "homeschool",
+     "kindergarten"
     ],
-    "keyline": "Trip Planner",
+    "keyline": "Kids Phonics",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
+     "board": "7457ec6403e84c02",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "lumimission/en",
-    "locale": "en",
-    "app": "lumimission",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/xhivdx.mp4",
-    "hook": "Kids tap, the buddy cheers",
-    "name": "Lumi Mission Planet: Routines",
-    "title": "Kids tap, the buddy cheers | Kids Chores & Sticker Board | Lumi Mission Planet",
+    "kind": "card",
+    "key": "utility/zhuyin/lumibopomofo/zy06/zh-Hant",
+    "locale": "zh-Hant",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261130.jpg",
+    "caption": "今日注音：ㄊ\n兔子  ㄊㄨˋ ˙ㄗ\n聲母：放在最前面的音\n用手指在空中寫一寫\n\nLumi注音星球: 37 個注音小夥伴陪孩子玩著學\nApp Store／Google Play 搜尋「Lumi注音星球」\n\n#學注音符號 #注音符號 #學注音",
+    "title": "今日注音：ㄊ",
+    "alt": "Lumi注音星球 — 今日注音：ㄊ — 兔子  ㄊㄨˋ ˙ㄗ — 聲母：放在最前面的音 — 注音遊戲：聽音、描寫、拼音",
+    "name": "Lumi注音星球",
+    "hook": "今日注音：ㄊ",
     "tags": [
-     "#RewardChart",
-     "#KidsChores",
-     "#StickerBoard",
-     "#LumiMissionPlanet"
+     "#學注音符號",
+     "#注音符號",
+     "#學注音",
+     "#注音練習",
+     "#Lumi注音星球"
     ],
-    "caption": "Kids tap, the buddy cheers\nFinish a mission, get a victory card\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #LumiMissionPlanet",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Lumi Mission Planet: Routines — Kids tap, the buddy cheers — Finish a mission, get a victory card — Kids Chores & Sticker Board",
-    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779750237?action=write-review"
-    },
-    "keywords": [
-     "star",
-     "behavior",
-     "toddler",
-     "motivation",
-     "brushing",
-     "teeth"
-    ],
-    "keyline": "Kids Chores & Sticker Board",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "a66a03aee2bcc805",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
+    "button": "在 App Store 下載",
+    "store": "https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo"
    },
    {
     "kind": "card",
@@ -526,43 +502,42 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "lumiweather/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "lumiweather",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
+    "hook": "It tells you what to wear",
+    "name": "Lumi Weather: What to Wear",
+    "title": "It tells you what to wear | What to Wear | Lumi Weather",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#WhatToWear",
+     "#OutingScore",
+     "#Umbrella",
+     "#LumiWeather"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
+    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "b",
+    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
+    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "jacket",
+     "sunscreen",
+     "dress",
+     "humidity",
+     "feels",
+     "like"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "What to Wear",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f7a5003af9c1539f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -570,90 +545,67 @@
    },
    {
     "kind": "clip",
-    "key": "tripbee/en",
+    "key": "lumiletterspro/en",
     "locale": "en",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Open in Maps in one tap",
-    "name": "TripBee Pro: Trip Planner",
-    "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
+    "app": "lumiletterspro",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
+    "hook": "Knows the ABC song but can't read?",
+    "name": "Lumi Letters Pro: ABC Phonics",
+    "title": "Knows the ABC song but can't read? | Kids Phonics | Lumi Letters Pro",
     "tags": [
-     "#TripPlanner",
-     "#GroupTravel",
-     "#PackingList",
-     "#BoardingPass",
-     "#TripBeePro"
+     "#KidsPhonics",
+     "#EndSounds",
+     "#PhonemicAwareness",
+     "#LumiLettersPro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Knows the ABC song but can't read?\nTrace on screen, then print a worksheet\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
-    "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "variant": "a",
+    "alt": "Lumi Letters Pro: ABC Phonics — Knows the ABC song but can't read? — Trace on screen, then print a worksheet — Kids Phonics",
+    "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6778491147?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
-     "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "short",
+     "vowel",
+     "phonemic",
+     "awareness",
+     "homeschool",
+     "kindergarten"
     ],
-    "keyline": "Trip Planner",
+    "keyline": "Kids Phonics",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
+     "board": "7457ec6403e84c02",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "lumimission/en",
-    "locale": "en",
-    "app": "lumimission",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/xhivdx.mp4",
-    "hook": "Kids tap, the buddy cheers",
-    "name": "Lumi Mission Planet: Routines",
-    "title": "Kids tap, the buddy cheers | Kids Chores & Sticker Board | Lumi Mission Planet",
+    "kind": "card",
+    "key": "utility/zhuyin/lumibopomofo/zy06/zh-Hant",
+    "locale": "zh-Hant",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261130.jpg",
+    "caption": "今日注音：ㄊ\n兔子  ㄊㄨˋ ˙ㄗ\n聲母：放在最前面的音\n用手指在空中寫一寫\n\nLumi注音星球: 37 個注音小夥伴陪孩子玩著學\nApp Store／Google Play 搜尋「Lumi注音星球」\n\n#學注音符號 #注音符號 #學注音 #注音練習 #Lumi注音星球",
+    "title": "今日注音：ㄊ",
+    "alt": "Lumi注音星球 — 今日注音：ㄊ — 兔子  ㄊㄨˋ ˙ㄗ — 聲母：放在最前面的音 — 注音遊戲：聽音、描寫、拼音",
+    "name": "Lumi注音星球",
+    "hook": "今日注音：ㄊ",
     "tags": [
-     "#RewardChart",
-     "#KidsChores",
-     "#StickerBoard",
-     "#LumiMissionPlanet"
+     "#學注音符號",
+     "#注音符號",
+     "#學注音",
+     "#注音練習",
+     "#Lumi注音星球"
     ],
-    "caption": "Kids tap, the buddy cheers\nFinish a mission, get a victory card\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Lumi Mission Planet: Routines — Kids tap, the buddy cheers — Finish a mission, get a victory card — Kids Chores & Sticker Board",
-    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779750237?action=write-review"
-    },
-    "keywords": [
-     "star",
-     "behavior",
-     "toddler",
-     "motivation",
-     "brushing",
-     "teeth"
-    ],
-    "keyline": "Kids Chores & Sticker Board",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "a66a03aee2bcc805",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
+    "button": "在 App Store 下載",
+    "store": "https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo"
    }
   ],
   "youtube": [
@@ -835,184 +787,120 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "lumiweather/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "lumiweather",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
+    "hook": "It tells you what to wear",
+    "name": "Lumi Weather: What to Wear",
+    "title": "It tells you what to wear | What to Wear | Lumi Weather",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#WhatToWear",
+     "#OutingScore",
+     "#Umbrella",
+     "#LumiWeather"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
+    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
+    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "jacket",
+     "sunscreen",
+     "dress",
+     "humidity",
+     "feels",
+     "like"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "What to Wear",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f7a5003af9c1539f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Tap a fix, lift your score | CV Desk ATS Resume #Shorts",
-     "description": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\n\nCV Desk: ATS Resume Builder\nApp Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6781337213?action=write-review\n\nmaker · score · docx · keywords · parse · watermark\n\n#Shorts #ATSResumeBuilder #CVDeskATSResume",
+     "title": "It tells you what to wear | Lumi Weather #Shorts",
+     "description": "It tells you what to wear\nGood day out? See exactly why\nWhat to Wear\n\nLumi Weather: What to Wear\nApp Store: https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6779552704?action=write-review\n\njacket · sunscreen · dress · humidity · feels · like\n\n#Shorts #WhatToWear #LumiWeather",
      "tags": [
-      "maker",
-      "score",
-      "docx",
-      "keywords",
-      "parse",
-      "watermark",
-      "ATSResumeBuilder",
-      "ResumeChecker",
-      "ApplicantTracking",
-      "TrackingSystem",
-      "CVDeskATSResume",
-      "CV Desk ATS Resume"
+      "jacket",
+      "sunscreen",
+      "dress",
+      "humidity",
+      "feels",
+      "like",
+      "WhatToWear",
+      "OutingScore",
+      "Umbrella",
+      "LumiWeather",
+      "Lumi Weather"
      ]
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "tripbee/en",
+    "key": "lumiletterspro/en",
     "locale": "en",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Open in Maps in one tap",
-    "name": "TripBee Pro: Trip Planner",
-    "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
+    "app": "lumiletterspro",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
+    "hook": "Trace on screen, then print a worksheet",
+    "name": "Lumi Letters Pro: ABC Phonics",
+    "title": "Trace on screen, then print a worksheet | Kids Phonics | Lumi Letters Pro",
     "tags": [
-     "#TripPlanner",
-     "#GroupTravel",
-     "#PackingList",
-     "#BoardingPass",
-     "#TripBeePro"
+     "#KidsPhonics",
+     "#EndSounds",
+     "#PhonemicAwareness",
+     "#LumiLettersPro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
-    "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Kids Phonics",
+    "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6778491147?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
-     "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "short",
+     "vowel",
+     "phonemic",
+     "awareness",
+     "homeschool",
+     "kindergarten"
     ],
-    "keyline": "Trip Planner",
+    "keyline": "Kids Phonics",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
+     "board": "7457ec6403e84c02",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Open in Maps in one tap | TripBee Pro #Shorts",
-     "description": "Open in Maps in one tap\nPlan every trip, even offline\nTrip Planner\n\nTripBee Pro: Trip Planner\nApp Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6787754435?action=write-review\n\nfamily · friends · shared · notes · rainy · boarding\n\n#Shorts #TripPlanner #TripBeePro",
+     "title": "Trace on screen, then print a worksheet | Lumi Letters Pro #Shorts",
+     "description": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\n\nLumi Letters Pro: ABC Phonics\nApp Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6778491147?action=write-review\n\nshort · vowel · phonemic · awareness · homeschool · kindergarten\n\n#Shorts #KidsPhonics #LumiLettersPro",
      "tags": [
-      "family",
-      "friends",
-      "shared",
-      "notes",
-      "rainy",
-      "boarding",
-      "TripPlanner",
-      "GroupTravel",
-      "PackingList",
-      "BoardingPass",
-      "TripBeePro",
-      "TripBee Pro"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lumimission/en",
-    "locale": "en",
-    "app": "lumimission",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/xhivdx.mp4",
-    "hook": "Kids tap, the buddy cheers",
-    "name": "Lumi Mission Planet: Routines",
-    "title": "Kids tap, the buddy cheers | Kids Chores & Sticker Board | Lumi Mission Planet",
-    "tags": [
-     "#RewardChart",
-     "#KidsChores",
-     "#StickerBoard",
-     "#LumiMissionPlanet"
-    ],
-    "caption": "Kids tap, the buddy cheers\nFinish a mission, get a victory card\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Lumi Mission Planet: Routines — Kids tap, the buddy cheers — Finish a mission, get a victory card — Kids Chores & Sticker Board",
-    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779750237?action=write-review"
-    },
-    "keywords": [
-     "star",
-     "behavior",
-     "toddler",
-     "motivation",
-     "brushing",
-     "teeth"
-    ],
-    "keyline": "Kids Chores & Sticker Board",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "a66a03aee2bcc805",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Kids tap, the buddy cheers | Lumi Mission Planet #Shorts",
-     "description": "Kids tap, the buddy cheers\nFinish a mission, get a victory card\nKids Chores & Sticker Board\n\nLumi Mission Planet: Routines\nApp Store: https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6779750237?action=write-review\n\nstar · behavior · toddler · motivation · brushing · teeth\n\n#Shorts #RewardChart #LumiMissionPlanet",
-     "tags": [
-      "star",
-      "behavior",
-      "toddler",
-      "motivation",
-      "brushing",
-      "teeth",
-      "RewardChart",
-      "KidsChores",
-      "StickerBoard",
-      "LumiMissionPlanet",
-      "Lumi Mission Planet"
+      "short",
+      "vowel",
+      "phonemic",
+      "awareness",
+      "homeschool",
+      "kindergarten",
+      "KidsPhonics",
+      "EndSounds",
+      "PhonemicAwareness",
+      "LumiLettersPro",
+      "Lumi Letters Pro"
      ]
     },
     "slot": 15
@@ -1165,146 +1053,122 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "lumiweather/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Resume getting auto-rejected?",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Resume getting auto-rejected? | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "lumiweather",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
+    "hook": "Right on your Home Screen",
+    "name": "Lumi Weather: What to Wear",
+    "title": "Right on your Home Screen | What to Wear | Lumi Weather",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#WhatToWear",
+     "#OutingScore",
+     "#Umbrella",
+     "#LumiWeather"
     ],
-    "caption": "Resume getting auto-rejected?\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
-    "variant": "a",
-    "alt": "CV Desk: ATS Resume Builder — Resume getting auto-rejected? — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
-    },
-    "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
-    ],
-    "keyline": "Resume Checker & Templates",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "586d998433c4f736",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Resume getting auto-rejected?\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
-     "link": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/en",
-    "locale": "en",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Trip plans buried in screenshots?",
-    "name": "TripBee Pro: Trip Planner",
-    "title": "Trip plans buried in screenshots? | Trip Planner | TripBee Pro",
-    "tags": [
-     "#TripPlanner",
-     "#GroupTravel",
-     "#PackingList",
-     "#BoardingPass",
-     "#TripBeePro"
-    ],
-    "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
-    "button": "Get it on the App Store",
-    "variant": "a",
-    "alt": "TripBee Pro: Trip Planner — Trip plans buried in screenshots? — Open in Maps in one tap",
-    "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
-    },
-    "keywords": [
-     "family",
-     "friends",
-     "shared",
-     "notes",
-     "rainy",
-     "boarding"
-    ],
-    "keyline": "Trip Planner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-     "link": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lumimission/en",
-    "locale": "en",
-    "app": "lumimission",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/xhivdx.mp4",
-    "hook": "Collect reward stickers",
-    "name": "Lumi Mission Planet: Routines",
-    "title": "Collect reward stickers | Kids Chores & Sticker Board | Lumi Mission Planet",
-    "tags": [
-     "#RewardChart",
-     "#KidsChores",
-     "#StickerBoard",
-     "#LumiMissionPlanet"
-    ],
-    "caption": "Collect reward stickers\nKids tap, the buddy cheers\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet",
+    "caption": "Right on your Home Screen\nIt tells you what to wear\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
     "button": "Get it on the App Store",
     "variant": "c",
-    "alt": "Lumi Mission Planet: Routines — Collect reward stickers — Kids tap, the buddy cheers — Kids Chores & Sticker Board",
-    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
+    "alt": "Lumi Weather: What to Wear — Right on your Home Screen — It tells you what to wear",
+    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779750237?action=write-review"
+     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
     },
     "keywords": [
-     "star",
-     "behavior",
-     "toddler",
-     "motivation",
-     "brushing",
-     "teeth"
+     "jacket",
+     "sunscreen",
+     "dress",
+     "humidity",
+     "feels",
+     "like"
     ],
-    "keyline": "Kids Chores & Sticker Board",
+    "keyline": "What to Wear",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "a66a03aee2bcc805",
+     "board": "f7a5003af9c1539f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Collect reward stickers\nKids tap, the buddy cheers\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
-     "link": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8"
+     "description": "Right on your Home Screen\nIt tells you what to wear\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+     "link": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "lumiletterspro/en",
+    "locale": "en",
+    "app": "lumiletterspro",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
+    "hook": "Trace on screen, then print a worksheet",
+    "name": "Lumi Letters Pro: ABC Phonics",
+    "title": "Trace on screen, then print a worksheet | Kids Phonics | Lumi Letters Pro",
+    "tags": [
+     "#KidsPhonics",
+     "#EndSounds",
+     "#PhonemicAwareness",
+     "#LumiLettersPro"
+    ],
+    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Kids Phonics",
+    "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6778491147?action=write-review"
+    },
+    "keywords": [
+     "short",
+     "vowel",
+     "phonemic",
+     "awareness",
+     "homeschool",
+     "kindergarten"
+    ],
+    "keyline": "Kids Phonics",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "7457ec6403e84c02",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
+     "link": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/zhuyin/lumibopomofo/zy06/zh-Hant",
+    "locale": "zh-Hant",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261130.jpg",
+    "caption": "今日注音：ㄊ\n兔子  ㄊㄨˋ ˙ㄗ\n聲母：放在最前面的音\n用手指在空中寫一寫\n\nLumi注音星球: 37 個注音小夥伴陪孩子玩著學\nApp Store／Google Play 搜尋「Lumi注音星球」\n\n#學注音符號 #注音符號 #學注音 #注音練習 #Lumi注音星球",
+    "title": "今日注音：ㄊ",
+    "alt": "Lumi注音星球 — 今日注音：ㄊ — 兔子  ㄊㄨˋ ˙ㄗ — 聲母：放在最前面的音 — 注音遊戲：聽音、描寫、拼音",
+    "name": "Lumi注音星球",
+    "hook": "今日注音：ㄊ",
+    "tags": [
+     "#學注音符號",
+     "#注音符號",
+     "#學注音",
+     "#注音練習",
+     "#Lumi注音星球"
+    ],
+    "button": "在 App Store 下載",
+    "store": "https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo",
+    "pinterest": {
+     "description": "今日注音：ㄊ\n兔子  ㄊㄨˋ ˙ㄗ\n聲母：放在最前面的音\n用手指在空中寫一寫\n\nLumi注音星球: 37 個注音小夥伴陪孩子玩著學\nApp Store／Google Play 搜尋「Lumi注音星球」\n\n#學注音符號 #注音符號 #學注音 #注音練習 #Lumi注音星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo",
+     "link": "https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -1451,141 +1315,93 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "lumiweather/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "lumiweather",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
+    "hook": "It tells you what to wear",
+    "name": "Lumi Weather: What to Wear",
+    "title": "It tells you what to wear | What to Wear | Lumi Weather",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#WhatToWear",
+     "#OutingScore",
+     "#Umbrella",
+     "#LumiWeather"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
-    },
-    "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
-    ],
-    "keyline": "Resume Checker & Templates",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "586d998433c4f736",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/en",
-    "locale": "en",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Trip plans buried in screenshots?",
-    "name": "TripBee Pro: Trip Planner",
-    "title": "Trip plans buried in screenshots? | Trip Planner | TripBee Pro",
-    "tags": [
-     "#TripPlanner",
-     "#GroupTravel",
-     "#PackingList",
-     "#BoardingPass",
-     "#TripBeePro"
-    ],
-    "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
-    "button": "Get it on the App Store",
-    "variant": "a",
-    "alt": "TripBee Pro: Trip Planner — Trip plans buried in screenshots? — Open in Maps in one tap",
-    "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
-    },
-    "keywords": [
-     "family",
-     "friends",
-     "shared",
-     "notes",
-     "rainy",
-     "boarding"
-    ],
-    "keyline": "Trip Planner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lumimission/en",
-    "locale": "en",
-    "app": "lumimission",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/xhivdx.mp4",
-    "hook": "Kids tap, the buddy cheers",
-    "name": "Lumi Mission Planet: Routines",
-    "title": "Kids tap, the buddy cheers | Kids Chores & Sticker Board | Lumi Mission Planet",
-    "tags": [
-     "#RewardChart",
-     "#KidsChores",
-     "#StickerBoard",
-     "#LumiMissionPlanet"
-    ],
-    "caption": "Kids tap, the buddy cheers\nFinish a mission, get a victory card\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet",
+    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Lumi Mission Planet: Routines — Kids tap, the buddy cheers — Finish a mission, get a victory card — Kids Chores & Sticker Board",
-    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
+    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
+    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779750237?action=write-review"
+     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
     },
     "keywords": [
-     "star",
-     "behavior",
-     "toddler",
-     "motivation",
-     "brushing",
-     "teeth"
+     "jacket",
+     "sunscreen",
+     "dress",
+     "humidity",
+     "feels",
+     "like"
     ],
-    "keyline": "Kids Chores & Sticker Board",
+    "keyline": "What to Wear",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "a66a03aee2bcc805",
+     "board": "f7a5003af9c1539f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Kids tap, the buddy cheers\nFinish a mission, get a victory card\nKids Chores & Sticker Board\nLumi Mission Planet: Routines\nSearch “Lumi Mission Planet” on the App Store\nAlso on Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission"
+     "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "lumiletterspro/en",
+    "locale": "en",
+    "app": "lumiletterspro",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
+    "hook": "Knows the ABC song but can't read?",
+    "name": "Lumi Letters Pro: ABC Phonics",
+    "title": "Knows the ABC song but can't read? | Kids Phonics | Lumi Letters Pro",
+    "tags": [
+     "#KidsPhonics",
+     "#EndSounds",
+     "#PhonemicAwareness",
+     "#LumiLettersPro"
+    ],
+    "caption": "Knows the ABC song but can't read?\nTrace on screen, then print a worksheet\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
+    "button": "Get it on the App Store",
+    "variant": "a",
+    "alt": "Lumi Letters Pro: ABC Phonics — Knows the ABC song but can't read? — Trace on screen, then print a worksheet — Kids Phonics",
+    "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6778491147?action=write-review"
+    },
+    "keywords": [
+     "short",
+     "vowel",
+     "phonemic",
+     "awareness",
+     "homeschool",
+     "kindergarten"
+    ],
+    "keyline": "Kids Phonics",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "7457ec6403e84c02",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "tiktok": {
+     "caption": "Knows the ABC song but can't read?\nTrace on screen, then print a worksheet\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro"
     },
     "slot": 15
    }
@@ -2350,7 +2166,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -2863,7 +2679,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "按住看原圖\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #Unblurry照片變清晰",
+    "caption": "按住看原圖\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Unblurry Pro：照片變清晰 — 按住看原圖 — 挑一張模糊照片 — 老照片修復・翻新舊相片",
@@ -5810,7 +5626,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣 穿搭」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #Lumi天氣星球",
+    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「體感溫度」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 今天要不要，擦防曬？ — 穿什麼、帶什麼，直接告訴你 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -6409,7 +6225,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #MochiDoneStamp마지막기록",
+    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Mochi DoneStamp: 마지막 기록 — 끝냈다면 한 번 탭 — 다음은 언제? 한눈에 — 언제 했더라? 집안일 주기 알림",
@@ -7005,7 +6821,7 @@
      "#摘要",
      "#OnePagePPT一頁簡報"
     ],
-    "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「OnePage PPT 一頁簡報」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #OnePagePPT一頁簡報",
+    "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「一頁 摘要」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #OnePagePPT一頁簡報",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "OnePage PPT: AI 一頁簡報 — 貼上筆記、PDF 或截圖 — 一鍵換風格 — 簡報製作・筆記截圖秒變投影片",
@@ -9054,7 +8870,7 @@
      "#國旅",
      "#TripPlanet親子旅行遊戲"
     ],
-    "caption": "小小任務，換來大大笑容\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\n在 App Store 搜尋「Trip Planet 親子旅行遊戲」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #TripPlanet親子旅行遊戲",
+    "caption": "小小任務，換來大大笑容\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #TripPlanet親子旅行遊戲",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Trip Planet 親子旅行遊戲 — 小小任務，換來大大笑容 — 搭機任務包，一鍵加入 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -9609,7 +9425,7 @@
      "#일괄",
      "#Zipbox압축풀기"
     ],
-    "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 '7z 압축 풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #Zipbox압축풀기",
+    "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 'Zipbox 압축풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #Zipbox압축풀기",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Zipbox 압축풀기: ZIP RAR 7z — 풀기 전에 미리 보고 그것만 꺼내기 — 암호화 압축도 가능 — 압축 해제·RAR 파일 열기·암호 ZIP",
@@ -10037,7 +9853,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -10419,7 +10235,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Make it yours with themes\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
+    "caption": "Make it yours with themes\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Make it yours with themes — Work, errands, groceries in one place",
@@ -11316,7 +11132,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "手一抖，照片就糊了？\n銳化，拯救相機手震\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #Unblurry照片變清晰",
+    "caption": "手一抖，照片就糊了？\n銳化，拯救相機手震\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Unblurry Pro：照片變清晰 — 手一抖，照片就糊了？ — 銳化，拯救相機手震 — 老照片修復・翻新舊相片",
@@ -14523,7 +14339,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
+    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 寫到一半 AI 額度又爆了？ — Claude、Codex、Copilot、Gemini 一起看 — Claude、Codex、Copilot 重置倒數",
@@ -14777,7 +14593,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「理性消費」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
@@ -16225,7 +16041,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -16395,7 +16211,7 @@
      "#Útil",
      "#EasyAMDespertador"
     ],
-    "caption": "67 países e regiões\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador escala” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #EasyAMdespertador",
+    "caption": "67 países e regiões\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador feriados” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #EasyAMdespertador",
     "button": "Baixar na App Store",
     "variant": "c",
     "alt": "EasyAM: Despertador e Feriados — 67 países e regiões — Feriados pulados automaticamente — Alarme que só toca em dia útil",
@@ -16821,7 +16637,7 @@
      "#메인화면",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "펼치면 같은 장면의 전경\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '커버화면 바탕화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #FoldableWallpaperStudio",
+    "caption": "펼치면 같은 장면의 전경\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '아몰레드 배경화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #FoldableWallpaperStudio",
     "button": "App Store에서 받기",
     "variant": "a",
     "alt": "Foldable Wallpaper Studio — 접으면 클로즈업 — 펼치면 같은 장면의 전경 — 폴더블폰을 접으면 클로즈업, 펼치면 전경",
@@ -16906,7 +16722,7 @@
      "#Interna",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Troque a cor, escreva uma frase curta\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “fundo tela dupla” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #FoldableWallpaperStudio",
+    "caption": "Troque a cor, escreva uma frase curta\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “papel de parede combinando” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #FoldableWallpaperStudio",
     "button": "Baixar na App Store",
     "variant": "c",
     "alt": "Foldable Wallpaper Studio — Troque a cor, escreva uma frase curta — Aberto: a cena inteira — foldable · celular · fundo",
@@ -17501,7 +17317,7 @@
      "#圍度",
      "#Kumo體重紀錄"
     ],
-    "caption": "體重上上下下？雲朵照樣長大\n每天記體重，只要 10 秒\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「Kumo 體重紀錄」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #Kumo體重紀錄",
+    "caption": "體重上上下下？雲朵照樣長大\n每天記體重，只要 10 秒\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 體重上上下下？雲朵照樣長大 — 每天記體重，只要 10 秒 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
@@ -18738,7 +18554,7 @@
      "#機上",
      "#TripPlanet"
     ],
-    "caption": "每趟旅程，蓋一個護照章\n任務完成，收集獎勵\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「Trip Planet」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #TripPlanet",
+    "caption": "每趟旅程，蓋一個護照章\n任務完成，收集獎勵\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #TripPlanet",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Trip Planet 親子旅行遊戲 — 每趟旅程，蓋一個護照章 — 任務完成，收集獎勵 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -19915,7 +19731,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -20614,7 +20430,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
+    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 挑一張模糊照片 — AI 修復，全在手機完成 — 老照片修復・翻新舊相片",
@@ -22139,9 +21955,9 @@
     "locale": "ja",
     "app": "lumibopomofo",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/pqpjxf.mp4",
-    "hook": "37の仲間を、集めよう",
+    "hook": "音を聞いて、正しい記号を選ぶ",
     "name": "Lumi ボポモフォ",
-    "title": "37の仲間を、集めよう | 注音符号で中国語の発音あそび | Lumi ボポモフォ",
+    "title": "音を聞いて、正しい記号を選ぶ | 注音符号で中国語の発音あそび | Lumi ボポモフォ",
     "tags": [
      "#台湾華語",
      "#華語",
@@ -22149,10 +21965,10 @@
      "#台湾",
      "#Lumiボポモフォ"
     ],
-    "caption": "37の仲間を、集めよう\n音を聞いて、正しい記号を選ぶ\n注音符号で中国語の発音あそび\nLumi ボポモフォ\nApp Storeで「注音符号」を検索\nAndroidはGoogle Playで\n\n#台湾華語 #華語 #北京語 #台湾 #Lumiボポモフォ",
+    "caption": "音を聞いて、正しい記号を選ぶ\n指でなぞって、筆順を覚える\n注音符号で中国語の発音あそび\nLumi ボポモフォ\nApp Storeで「注音符号」を検索\nAndroidはGoogle Playで\n\n#台湾華語 #華語 #北京語 #台湾 #Lumiボポモフォ",
     "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "Lumi ボポモフォ — 37の仲間を、集めよう — 音を聞いて、正しい記号を選ぶ — 注音符号で中国語の発音あそび",
+    "variant": "b",
+    "alt": "Lumi ボポモフォ — 音を聞いて、正しい記号を選ぶ — 指でなぞって、筆順を覚える — 注音符号で中国語の発音あそび",
     "store": "https://apps.apple.com/jp/app/id6773017109?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo",
     "review": {
@@ -22176,8 +21992,8 @@
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "37の仲間を、集めよう | Lumi ボポモフォ #Shorts",
-     "description": "37の仲間を、集めよう\n音を聞いて、正しい記号を選ぶ\n注音符号で中国語の発音あそび\n\nLumi ボポモフォ\nApp Store: https://apps.apple.com/jp/app/id6773017109?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6773017109?action=write-review\n\n台湾華語 · 華語 · 北京語 · 台湾 · 声調 · 書き順\n\n#Shorts #台湾華語 #Lumiボポモフォ",
+     "title": "音を聞いて、正しい記号を選ぶ | Lumi ボポモフォ #Shorts",
+     "description": "音を聞いて、正しい記号を選ぶ\n指でなぞって、筆順を覚える\n注音符号で中国語の発音あそび\n\nLumi ボポモフォ\nApp Store: https://apps.apple.com/jp/app/id6773017109?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofo\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6773017109?action=write-review\n\n台湾華語 · 華語 · 北京語 · 台湾 · 声調 · 書き順\n\n#Shorts #台湾華語 #Lumiボポモフォ",
      "tags": [
       "台湾華語",
       "華語",
@@ -24650,7 +24466,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣 穿搭」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
+    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「體感溫度」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 穿什麼、帶什麼，直接告訴你 — 適合出門嗎？看懂為什麼 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -25471,7 +25287,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
+    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Mochi DoneStamp: 마지막 기록 — 끝냈다면 한 번 탭 — 다음은 언제? 한눈에 — 언제 했더라? 집안일 주기 알림",
@@ -26284,7 +26100,7 @@
      "#摘要",
      "#OnePagePPT一頁簡報"
     ],
-    "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「OnePage PPT 一頁簡報」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報",
+    "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「一頁 摘要」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "OnePage PPT: AI 一頁簡報 — 貼上筆記、PDF 或截圖 — 一鍵換風格 — 簡報製作・筆記截圖秒變投影片",
@@ -29081,7 +28897,7 @@
      "#國旅",
      "#TripPlanet親子旅行遊戲"
     ],
-    "caption": "搭機任務包，一鍵加入\n爸媽各用手機，一起規劃\n帶小孩出國搭飛機・任務集章獎勵\n在 App Store 搜尋「Trip Planet 親子旅行遊戲」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲",
+    "caption": "搭機任務包，一鍵加入\n爸媽各用手機，一起規劃\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Trip Planet 親子旅行遊戲 — 搭機任務包，一鍵加入 — 爸媽各用手機，一起規劃 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -29833,7 +29649,7 @@
      "#일괄",
      "#Zipbox압축풀기"
     ],
-    "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 '7z 압축 풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기",
+    "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 'Zipbox 압축풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Zipbox 압축풀기: ZIP RAR 7z — 풀기 전에 미리 보고 그것만 꺼내기 — 암호화 압축도 가능 — 압축 해제·RAR 파일 열기·암호 ZIP",
@@ -30411,7 +30227,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -30927,7 +30743,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -32163,7 +31979,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
+    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 銳化，拯救相機手震 — 太暗了？低光源幫你提亮 — 老照片修復・翻新舊相片",
@@ -36533,7 +36349,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -36879,7 +36695,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「理性消費」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
@@ -38863,7 +38679,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -39093,7 +38909,7 @@
      "#Útil",
      "#EasyAMDespertador"
     ],
-    "caption": "Feriados pulados automaticamente\nAdicione folgas e o alarme não toca\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador escala” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador",
+    "caption": "Feriados pulados automaticamente\nAdicione folgas e o alarme não toca\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador feriados” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador",
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "EasyAM: Despertador e Feriados — Feriados pulados automaticamente — Adicione folgas e o alarme não toca — Alarme que só toca em dia útil",
@@ -39675,7 +39491,7 @@
      "#메인화면",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "펼치면 같은 장면의 전경\n고른 배경화면으로 그린 위젯 5종\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '커버화면 바탕화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio",
+    "caption": "펼치면 같은 장면의 전경\n고른 배경화면으로 그린 위젯 5종\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '아몰레드 배경화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Foldable Wallpaper Studio — 펼치면 같은 장면의 전경 — 고른 배경화면으로 그린 위젯 5종 — 폴더블폰을 접으면 클로즈업, 펼치면 전경",
@@ -39790,7 +39606,7 @@
      "#Interna",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Aberto: a cena inteira\n5 widgets com o seu papel de parede\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “fundo tela dupla” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio",
+    "caption": "Aberto: a cena inteira\n5 widgets com o seu papel de parede\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “papel de parede combinando” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio",
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Foldable Wallpaper Studio — Aberto: a cena inteira — 5 widgets com o seu papel de parede — foldable · celular · fundo",
@@ -40606,7 +40422,7 @@
      "#圍度",
      "#Kumo體重紀錄"
     ],
-    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「Kumo 體重紀錄」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
@@ -42282,7 +42098,7 @@
      "#機上",
      "#TripPlanet"
     ],
-    "caption": "任務完成，收集獎勵\n幫每趟旅程，選個背景\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「Trip Planet」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet",
+    "caption": "任務完成，收集獎勵\n幫每趟旅程，選個背景\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Trip Planet 親子旅行遊戲 — 任務完成，收集獎勵 — 幫每趟旅程，選個背景 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -43326,7 +43142,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Right on your Home Screen\nTap to check it off\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "caption": "Right on your Home Screen\nTap to check it off\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Right on your Home Screen — Tap to check it off — Cozy To-Do List Widget, Chores",
@@ -43353,7 +43169,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Right on your Home Screen\nTap to check it off\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "Right on your Home Screen\nTap to check it off\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -43887,7 +43703,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "照片拍糊了？秒變清晰\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
+    "caption": "照片拍糊了？秒變清晰\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Unblurry Pro：照片變清晰 — 照片拍糊了？秒變清晰 — 挑一張模糊照片 — 老照片修復・翻新舊相片",
@@ -43914,7 +43730,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "照片拍糊了？秒變清晰\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "照片拍糊了？秒變清晰\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47110,7 +46926,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣 穿搭」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
+    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「體感溫度」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 穿什麼、帶什麼，直接告訴你 — 適合出門嗎？看懂為什麼 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -47137,7 +46953,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣 穿搭」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+     "description": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「體感溫度」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
      "link": "https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47765,7 +47581,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
+    "caption": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi DoneStamp: 마지막 기록 — 모든 기록을 기억해요 — 끝냈다면 한 번 탭 — 언제 했더라? 집안일 주기 알림",
@@ -47792,7 +47608,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
+     "description": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
      "link": "https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48417,7 +48233,7 @@
      "#摘要",
      "#OnePagePPT一頁簡報"
     ],
-    "caption": "匯出可編輯的 pptx\n貼上筆記、PDF 或截圖\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「OnePage PPT 一頁簡報」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報",
+    "caption": "匯出可編輯的 pptx\n貼上筆記、PDF 或截圖\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「一頁 摘要」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "OnePage PPT: AI 一頁簡報 — 匯出可編輯的 pptx — 貼上筆記、PDF 或截圖 — 簡報製作・筆記截圖秒變投影片",
@@ -48444,7 +48260,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "匯出可編輯的 pptx\n貼上筆記、PDF 或截圖\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「OnePage PPT 一頁簡報」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
+     "description": "匯出可編輯的 pptx\n貼上筆記、PDF 或截圖\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「一頁 摘要」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
      "link": "https://apps.apple.com/tw/app/id6798814385?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50658,7 +50474,7 @@
      "#國旅",
      "#TripPlanet親子旅行遊戲"
     ],
-    "caption": "「到了沒？」讓旅途變冒險\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\n在 App Store 搜尋「Trip Planet 親子旅行遊戲」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲",
+    "caption": "「到了沒？」讓旅途變冒險\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Trip Planet 親子旅行遊戲 — 「到了沒？」讓旅途變冒險 — 搭機任務包，一鍵加入 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -50685,7 +50501,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "「到了沒？」讓旅途變冒險\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\n在 App Store 搜尋「Trip Planet 親子旅行遊戲」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "「到了沒？」讓旅途變冒險\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -51265,7 +51081,7 @@
      "#일괄",
      "#Zipbox압축풀기"
     ],
-    "caption": "ZIP·RAR·7z 등 13가지 형식\n풀기 전에 미리 보고 그것만 꺼내기\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 '7z 압축 풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기",
+    "caption": "ZIP·RAR·7z 등 13가지 형식\n풀기 전에 미리 보고 그것만 꺼내기\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 'Zipbox 압축풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Zipbox 압축풀기: ZIP RAR 7z — ZIP·RAR·7z 등 13가지 형식 — 풀기 전에 미리 보고 그것만 꺼내기 — 압축 해제·RAR 파일 열기·암호 ZIP",
@@ -51292,7 +51108,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "ZIP·RAR·7z 등 13가지 형식\n풀기 전에 미리 보고 그것만 꺼내기\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 '7z 압축 풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox",
+     "description": "ZIP·RAR·7z 등 13가지 형식\n풀기 전에 미리 보고 그것만 꺼내기\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 'Zipbox 압축풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox",
      "link": "https://apps.apple.com/kr/app/id6806776579?pt=118326163&ct=social&mt=8"
     }
    },
@@ -51733,7 +51549,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -51760,7 +51576,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52151,7 +51967,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "So much to do, so easy to forget?\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "So much to do, so easy to forget?\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "a",
     "alt": "Mochi: Cute Checklist — So much to do, so easy to forget? — Work, errands, groceries in one place",
@@ -52178,7 +51994,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "So much to do, so easy to forget?\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "So much to do, so easy to forget?\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -53132,7 +52948,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
+    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 銳化，拯救相機手震 — 太暗了？低光源幫你提亮 — 老照片修復・翻新舊相片",
@@ -53159,7 +52975,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56639,7 +56455,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -56666,7 +56482,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56917,7 +56733,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「理性消費」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
+    "caption": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "HoursTag Lite：買前先算工時 — 這個要工作，幾小時？ — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
@@ -56944,7 +56760,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「理性消費」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+     "description": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
      "link": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8"
     }
    },
@@ -58501,7 +58317,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 內建 67 個，國家與地區 — 國定假日，自動跳過 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -58528,7 +58344,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
+     "description": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
      "link": "https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8"
     }
    },
@@ -58687,7 +58503,7 @@
      "#Útil",
      "#EasyAMDespertador"
     ],
-    "caption": "Feriado? Seu alarme fica quieto\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador escala” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador",
+    "caption": "Feriado? Seu alarme fica quieto\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador feriados” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador",
     "button": "Baixar na App Store",
     "variant": "a",
     "alt": "EasyAM: Despertador e Feriados — Feriado? Seu alarme fica quieto — Feriados pulados automaticamente — Alarme que só toca em dia útil",
@@ -58714,7 +58530,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Feriado? Seu alarme fica quieto\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador escala” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador\n\nBaixar na App Store: https://apps.apple.com/br/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
+     "description": "Feriado? Seu alarme fica quieto\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador feriados” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador\n\nBaixar na App Store: https://apps.apple.com/br/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
      "link": "https://apps.apple.com/br/app/id6821790092?pt=118326163&ct=social&mt=8"
     }
    },
@@ -59153,7 +58969,7 @@
      "#메인화면",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "펼치면 같은 장면의 전경\n고른 배경화면으로 그린 위젯 5종\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '커버화면 바탕화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio",
+    "caption": "펼치면 같은 장면의 전경\n고른 배경화면으로 그린 위젯 5종\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '아몰레드 배경화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Foldable Wallpaper Studio — 펼치면 같은 장면의 전경 — 고른 배경화면으로 그린 위젯 5종 — 폴더블폰을 접으면 클로즈업, 펼치면 전경",
@@ -59180,7 +58996,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "펼치면 같은 장면의 전경\n고른 배경화면으로 그린 위젯 5종\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '커버화면 바탕화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "펼치면 같은 장면의 전경\n고른 배경화면으로 그린 위젯 5종\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '아몰레드 배경화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/kr/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -59246,7 +59062,7 @@
      "#Interna",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Fechado: um close\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “fundo tela dupla” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio",
+    "caption": "Fechado: um close\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “papel de parede combinando” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio",
     "button": "Baixar na App Store",
     "variant": "a",
     "alt": "Foldable Wallpaper Studio — Fechado: um close — Aberto: a cena inteira — foldable · celular · fundo",
@@ -59273,7 +59089,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Fechado: um close\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “fundo tela dupla” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio\n\nBaixar na App Store: https://apps.apple.com/br/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "Fechado: um close\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “papel de parede combinando” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio\n\nBaixar na App Store: https://apps.apple.com/br/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/br/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -59897,7 +59713,7 @@
      "#圍度",
      "#Kumo體重紀錄"
     ],
-    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「Kumo 體重紀錄」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
@@ -59924,7 +59740,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「Kumo 體重紀錄」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
+     "description": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
      "link": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8"
     }
    },
@@ -61250,7 +61066,7 @@
      "#機上",
      "#TripPlanet"
     ],
-    "caption": "任務完成，收集獎勵\n幫每趟旅程，選個背景\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「Trip Planet」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet",
+    "caption": "任務完成，收集獎勵\n幫每趟旅程，選個背景\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Trip Planet 親子旅行遊戲 — 任務完成，收集獎勵 — 幫每趟旅程，選個背景 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -61277,7 +61093,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "任務完成，收集獎勵\n幫每趟旅程，選個背景\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「Trip Planet」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "任務完成，收集獎勵\n幫每趟旅程，選個背景\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -62231,7 +62047,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -62258,7 +62074,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -62780,7 +62596,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "按住看原圖\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
+    "caption": "按住看原圖\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Unblurry Pro：照片變清晰 — 按住看原圖 — 挑一張模糊照片 — 老照片修復・翻新舊相片",
@@ -62807,7 +62623,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "按住看原圖\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "按住看原圖\n挑一張模糊照片\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -65934,7 +65750,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣 穿搭」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
+    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「體感溫度」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 今天要不要，擦防曬？ — 穿什麼、帶什麼，直接告訴你 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -65961,7 +65777,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣 穿搭」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
+     "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「體感溫度」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
     }
    },
    {
@@ -66575,7 +66391,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
+    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Mochi DoneStamp: 마지막 기록 — 끝냈다면 한 번 탭 — 다음은 언제? 한눈에 — 언제 했더라? 집안일 주기 알림",
@@ -66602,7 +66418,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
+     "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
     }
    },
    {
@@ -67213,7 +67029,7 @@
      "#摘要",
      "#OnePagePPT一頁簡報"
     ],
-    "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「OnePage PPT 一頁簡報」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報",
+    "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「一頁 摘要」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "OnePage PPT: AI 一頁簡報 — 貼上筆記、PDF 或截圖 — 一鍵換風格 — 簡報製作・筆記截圖秒變投影片",
@@ -67240,7 +67056,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「OnePage PPT 一頁簡報」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
+     "caption": "貼上筆記、PDF 或截圖\n一鍵換風格\n簡報製作・筆記截圖秒變投影片\nOnePage PPT: AI 一頁簡報\n在 App Store 搜尋「一頁 摘要」\nAndroid 版在 Google Play\n\n#AI一頁簡報 #懶人包 #重點整理 #摘要 #OnePagePPT一頁簡報\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
     }
    },
    {
@@ -69406,7 +69222,7 @@
      "#國旅",
      "#TripPlanet親子旅行遊戲"
     ],
-    "caption": "小小任務，換來大大笑容\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\n在 App Store 搜尋「Trip Planet 親子旅行遊戲」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲",
+    "caption": "小小任務，換來大大笑容\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Trip Planet 親子旅行遊戲 — 小小任務，換來大大笑容 — 搭機任務包，一鍵加入 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -69433,7 +69249,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "小小任務，換來大大笑容\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\n在 App Store 搜尋「Trip Planet 親子旅行遊戲」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "小小任務，換來大大笑容\n搭機任務包，一鍵加入\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#帶孩子 #出遊 #旅遊 #國旅 #TripPlanet親子旅行遊戲\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -70000,7 +69816,7 @@
      "#일괄",
      "#Zipbox압축풀기"
     ],
-    "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 '7z 압축 풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기",
+    "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 'Zipbox 압축풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Zipbox 압축풀기: ZIP RAR 7z — 풀기 전에 미리 보고 그것만 꺼내기 — 암호화 압축도 가능 — 압축 해제·RAR 파일 열기·암호 ZIP",
@@ -70027,7 +69843,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 '7z 압축 풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox"
+     "caption": "풀기 전에 미리 보고 그것만 꺼내기\n암호화 압축도 가능\n압축 해제·RAR 파일 열기·암호 ZIP\nZipbox 압축풀기: ZIP RAR 7z\nApp Store에서 'Zipbox 압축풀기' 검색\nAndroid는 Google Play에서\n\n#비밀번호 #암호 #분할 #일괄 #Zipbox압축풀기\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox"
     }
    },
    {
@@ -70458,7 +70274,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -70485,7 +70301,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -70867,7 +70683,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Make it yours with themes\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Make it yours with themes\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Make it yours with themes — Work, errands, groceries in one place",
@@ -70894,7 +70710,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Make it yours with themes\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "Make it yours with themes\nWork, errands, groceries in one place\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -71827,7 +71643,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "手一抖，照片就糊了？\n銳化，拯救相機手震\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
+    "caption": "手一抖，照片就糊了？\n銳化，拯救相機手震\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Unblurry Pro：照片變清晰 — 手一抖，照片就糊了？ — 銳化，拯救相機手震 — 老照片修復・翻新舊相片",
@@ -71854,7 +71670,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "手一抖，照片就糊了？\n銳化，拯救相機手震\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "手一抖，照片就糊了？\n銳化，拯救相機手震\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -75259,7 +75075,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 寫到一半 AI 額度又爆了？ — Claude、Codex、Copilot、Gemini 一起看 — Claude、Codex、Copilot 重置倒數",
@@ -75286,7 +75102,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「ai 用量追蹤」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -75531,7 +75347,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「理性消費」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
@@ -75558,7 +75374,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「理性消費」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
+     "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
     }
    },
    {
@@ -77081,7 +76897,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -77108,7 +76924,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
+     "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
     }
    },
    {
@@ -77263,7 +77079,7 @@
      "#Útil",
      "#EasyAMDespertador"
     ],
-    "caption": "67 países e regiões\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador escala” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador",
+    "caption": "67 países e regiões\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador feriados” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador",
     "button": "Baixar na App Store",
     "variant": "c",
     "alt": "EasyAM: Despertador e Feriados — 67 países e regiões — Feriados pulados automaticamente — Alarme que só toca em dia útil",
@@ -77290,7 +77106,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "67 países e regiões\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador escala” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador\n\nBaixar na App Store: https://apps.apple.com/br/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
+     "caption": "67 países e regiões\nFeriados pulados automaticamente\nAlarme que só toca em dia útil\nEasyAM: Despertador e Feriados\nPesquise “despertador feriados” na App Store\nTambém no Google Play\n\n#DespertadorEFeriados #Alarme #Útil #EasyAMDespertador\n\nBaixar na App Store: https://apps.apple.com/br/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
     }
    },
    {
@@ -77719,7 +77535,7 @@
      "#메인화면",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "펼치면 같은 장면의 전경\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '커버화면 바탕화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio",
+    "caption": "펼치면 같은 장면의 전경\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '아몰레드 배경화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio",
     "button": "App Store에서 받기",
     "variant": "a",
     "alt": "Foldable Wallpaper Studio — 접으면 클로즈업 — 펼치면 같은 장면의 전경 — 폴더블폰을 접으면 클로즈업, 펼치면 전경",
@@ -77746,7 +77562,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "펼치면 같은 장면의 전경\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '커버화면 바탕화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "펼치면 같은 장면의 전경\n폴더블폰을 접으면 클로즈업, 펼치면 전경\nFoldable Wallpaper Studio\nApp Store에서 '아몰레드 배경화면' 검색\nAndroid는 Google Play에서\n\n#커버메인세트 #폴더블폰 #커버화면 #메인화면 #FoldableWallpaperStudio\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -77810,7 +77626,7 @@
      "#Interna",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Troque a cor, escreva uma frase curta\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “fundo tela dupla” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio",
+    "caption": "Troque a cor, escreva uma frase curta\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “papel de parede combinando” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio",
     "button": "Baixar na App Store",
     "variant": "c",
     "alt": "Foldable Wallpaper Studio — Troque a cor, escreva uma frase curta — Aberto: a cena inteira — foldable · celular · fundo",
@@ -77837,7 +77653,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Troque a cor, escreva uma frase curta\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “fundo tela dupla” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio\n\nBaixar na App Store: https://apps.apple.com/br/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "Troque a cor, escreva uma frase curta\nAberto: a cena inteira\nfoldable · celular · fundo\nFoldable Wallpaper Studio\nPesquise “papel de parede combinando” na App Store\nTambém no Google Play\n\n#ParaTelasExterna #TelaDupla #Interna #FoldableWallpaperStudio\n\nBaixar na App Store: https://apps.apple.com/br/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -78447,7 +78263,7 @@
      "#圍度",
      "#Kumo體重紀錄"
     ],
-    "caption": "體重上上下下？雲朵照樣長大\n每天記體重，只要 10 秒\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「Kumo 體重紀錄」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
+    "caption": "體重上上下下？雲朵照樣長大\n每天記體重，只要 10 秒\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 體重上上下下？雲朵照樣長大 — 每天記體重，只要 10 秒 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
@@ -78474,7 +78290,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "體重上上下下？雲朵照樣長大\n每天記體重，只要 10 秒\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「Kumo 體重紀錄」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo"
+     "caption": "體重上上下下？雲朵照樣長大\n每天記體重，只要 10 秒\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo"
     }
    },
    {
@@ -79771,7 +79587,7 @@
      "#機上",
      "#TripPlanet"
     ],
-    "caption": "每趟旅程，蓋一個護照章\n任務完成，收集獎勵\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「Trip Planet」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet",
+    "caption": "每趟旅程，蓋一個護照章\n任務完成，收集獎勵\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Trip Planet 親子旅行遊戲 — 每趟旅程，蓋一個護照章 — 任務完成，收集獎勵 — 帶小孩出國搭飛機・任務集章獎勵",
@@ -79798,7 +79614,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "每趟旅程，蓋一個護照章\n任務完成，收集獎勵\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「Trip Planet」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "每趟旅程，蓋一個護照章\n任務完成，收集獎勵\n帶小孩出國搭飛機・任務集章獎勵\nTrip Planet 親子旅行遊戲\n在 App Store 搜尋「小孩 旅行」\nAndroid 版在 Google Play\n\n#國旅 #家庭旅遊 #長途飛行 #機上 #TripPlanet\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -79970,6 +79786,7 @@
     "gmoney/ja": "b",
     "ledmovingtext/de": "b",
     "lumibopomofo/en": "c",
+    "lumibopomofo/ja": "b",
     "lumibopomofo/zh-Hant": "c",
     "lumibopomofo_b/zh-Hant": "c",
     "mochi/pt-BR": "b",
@@ -79998,14 +79815,14 @@
       "7": 0.0,
       "9": 14.0,
       "13": 1.5,
-      "15": 13.0,
+      "15": 13.2,
       "18": 23.5
      }
     },
     "en": {
      "hour": 9,
      "avg_views": 55.5,
-     "posts": 72,
+     "posts": 73,
      "hours": {
       "0": 24.2,
       "5": 0.0,
@@ -80020,18 +79837,18 @@
     },
     "ja": {
      "hour": 18,
-     "avg_views": 76.0,
-     "posts": 42,
+     "avg_views": 65.1,
+     "posts": 43,
      "hours": {
-      "1": 44.0,
+      "1": 44.2,
       "4": 26.0,
       "5": 5.0,
       "7": 0.0,
       "9": 28.0,
       "14": 21.5,
-      "18": 76.0,
+      "18": 65.1,
       "20": 23.5,
-      "22": 10.5
+      "22": 14.5
      }
     },
     "ko": {
@@ -80039,7 +79856,7 @@
      "avg_views": 93.7,
      "posts": 28,
      "hours": {
-      "1": 80.2,
+      "1": 89.4,
       "5": 0.0,
       "12": 54.3,
       "18": 53.3,
@@ -80057,15 +79874,15 @@
     },
     "zh-Hant": {
      "hour": 12,
-     "avg_views": 24.4,
-     "posts": 71,
+     "avg_views": 24.5,
+     "posts": 72,
      "hours": {
-      "1": 8.4,
+      "1": 8.5,
       "4": 14.0,
       "5": 0.5,
       "7": 0.1,
       "9": 0.3,
-      "12": 24.4,
+      "12": 24.5,
       "14": 0.0,
       "15": 0.7
      }
@@ -80099,6 +79916,6 @@
     }
    }
   },
-  "updated_at": "2026-11-29T07:07:33Z"
+  "updated_at": "2026-11-30T07:55:52Z"
  }
 }

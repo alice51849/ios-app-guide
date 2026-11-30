@@ -139,8 +139,18 @@ class VerifiedPurchaseTypesTest(unittest.TestCase):
             purchase_types.merge_play(text, wrong)
         short = json.loads(json.dumps(readback))
         short["apps"].pop(sorted(short["apps"])[0])
+        # The live json already carries play_type for every one_time_unlock app (merged 11-30),
+        # so a short readback against it changes nothing.  Build the pre-merge input ourselves
+        # (same roster, play fields stripped) so the missing-play_type stop is really exercised.
+        before = json.loads(text)
+        before.get("sources", {}).pop("play_readback_fetched", None)
+        for value in before["apps"].values():
+            value.pop("play_type", None)
+            value.pop("play_evidence", None)
+        before_text = purchase_types._dump(before)
+        self.assertNotIn('"play_type"', before_text)
         with self.assertRaisesRegex(ValueError, "沒有 play_type"):
-            purchase_types.merge_play(text, short)
+            purchase_types.merge_play(before_text, short)
         with self.assertRaisesRegex(ValueError, "標準格式"):
             purchase_types.merge_play(text.replace('\n "apps"', '\n  "apps"', 1), readback)
         import tempfile

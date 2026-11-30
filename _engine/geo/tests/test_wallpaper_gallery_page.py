@@ -162,7 +162,13 @@ class WallpaperGalleryPageTest(unittest.TestCase):
         for locale, store_locale in STORE_LOCALE.items():
             description = STORE[store_locale]["description"]
             copy = GALLERY["copy"][locale]
-            for fact in ("300", "1398 x 2034", "2853 x 2007"):
+            for fact in ("300", "1398 x 2034"):
+                self.assertIn(fact, description, (locale, fact))
+            # Every pixel size the page states must be in the current store description
+            # (1.0.8 dropped the inner-screen size, so the page may not state one either).
+            stated = set(re.findall(r"\d{3,4} x \d{3,4}", json.dumps(copy, ensure_ascii=False)))
+            self.assertIn("1398 x 2034", stated, locale)
+            for fact in sorted(stated):
                 self.assertIn(fact, description, (locale, fact))
             self.assertIn("1398 x 2034", " ".join(copy["answer"]))
             self.assertIn("300", copy["hero_text"])

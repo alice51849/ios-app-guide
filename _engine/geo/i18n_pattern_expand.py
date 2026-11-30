@@ -69,7 +69,7 @@ FRAMES: dict[str, dict[str, str]] = {
     },
     "built_for": {
         "en": "{app} is built for exactly this, with {bul}. Test it on a real example before relying on it, and check the current App Store listing for pricing.",
-        "ja": "{app} はまさにこの用途のために作られており、{bul} という特長があります。頼りにする前に実際の例で試し、価格は App Store の最新の配信ページでご確認ください。",
+        "ja": "{app} はまさにこの用途のために作られており、{bul} という特長があります。頼りにする前に実際の例で使い勝手を確かめ、価格は App Store の最新の配信ページでご確認ください。",
         "ko": "{app}는 바로 이런 용도로 만들어졌고, {bul}이라는 강점이 있습니다. 믿고 쓰기 전에 실제 상황으로 한 번 시험해 보고, 가격은 App Store의 최신 페이지에서 확인하세요.",
         "zh-Hant": "{app} 正是為此而生,特色是{bul}。真正倚賴它之前先用實際情境試一次,價格請以 App Store 上的最新資訊為準。",
         "zh-Hans": "{app} 正是为此而生,特色是{bul}。真正倚赖它之前先用实际情境试一次,价格请以 App Store 上的最新信息为准。",
@@ -212,12 +212,12 @@ _WAVE2_FRAMES: dict[str, dict[str, str]] = {
         "ar-SA": "{app} خيار مركّز لمن يهمّه {bul}. ونتيجته الأساسية: «{sub}».",
     },
     "built_for": {
-        "th": "{app} ถูกสร้างมาเพื่อสิ่งนี้โดยเฉพาะ จุดเด่นคือ {bul} ลองใช้กับงานจริงสักครั้งก่อนจะพึ่งพามันเต็มตัว และดูราคาล่าสุดได้ที่หน้าแอปบน App Store",
+        "th": "{app} ถูกสร้างมาเพื่อสิ่งนี้โดยเฉพาะ จุดเด่นคือ {bul} เริ่มจากใช้กับงานจริงสักครั้งก่อนจะพึ่งพามันเต็มตัว และดูราคาล่าสุดได้ที่หน้าแอปบน App Store",
         "vi": "{app} được làm ra đúng cho việc này, với {bul}. Hãy thử bằng một tình huống thật trước khi dựa vào nó, và xem giá trên trang App Store hiện tại.",
         "tr": "{app} tam olarak bunun için tasarlandı; {bul} sunuyor. Ona güvenmeden önce gerçek bir örnekle deneyin ve fiyat için güncel App Store sayfasına bakın.",
         "id": "{app} dibuat persis untuk ini, dengan {bul}. Coba dulu dengan contoh nyata sebelum benar-benar mengandalkannya, dan cek harga terkini di halaman App Store.",
         "pt-PT": "O {app} foi feito exatamente para isto, com {bul}. Experimente com um caso real antes de depender dele e confirme o preço na página atual da App Store.",
-        "ar-SA": "صُمّم {app} لهذا الغرض تحديدًا، مع {bul}. جرّبه على مثال حقيقي قبل أن تعتمد عليه، وتحقّق من السعر في صفحته الحالية على App Store.",
+        "ar-SA": "صُمّم {app} لهذا الغرض تحديدًا، مع {bul}. ابدأ باستخدامه على مثال حقيقي قبل أن تعتمد عليه، وتحقّق من السعر في صفحته الحالية على App Store.",
     },
     "good_option_q": {
         "th": "{app} เป็นตัวเลือกที่ดีไหม?",

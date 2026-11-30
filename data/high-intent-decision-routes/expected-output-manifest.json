@@ -5,7 +5,7 @@
   "creative_count": 61,
   "current_inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "6d9799e5c67ff9f469c71b06d6160e44749236b31854253fdc4d8d56c9db4f98",
+    "copy_sha256": "72637c481e7f65248c67a4182e6f320efe0e8b30b25471244606849ce13817e7",
     "missing_route_app_keys": [],
     "missing_route_app_keys_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "public_apps": 61
@@ -24,12 +24,12 @@
       "relative_path": "data/high-intent-decision-routes/conversion-contracts.schema.json"
     },
     {
-      "generated_sha256": "e7c77a199ea35ef07028639b723e72e86e29e6973a5c9f433c1414bd54946411",
+      "generated_sha256": "4cda9c6229b853aaac8c618e08beddd0120ea73a688eafd58cb22e4f22bd7d3f",
       "kind": "coverage_report",
       "relative_path": "data/high-intent-decision-routes/coverage.json"
     },
     {
-      "generated_sha256": "300222b0b184834a7efd39abec19438166cdd38ce2c504cf5c743447181c35f3",
+      "generated_sha256": "3e613de478feae3e770db12814fcc48be83db2baf5d708f8917a713d21efaf3e",
       "kind": "json_feed",
       "relative_path": "data/high-intent-decision-routes/feed.json"
     },
@@ -94,7 +94,7 @@
       "relative_path": "en-US/decide/dbhalo/measure-room-noise-without-sending-audio-off-device.html"
     },
     {
-      "generated_sha256": "dae58b8d7fe6c9ad1cdcdbe0286917e1de7a8c0a4edcc15c963275445ff85704",
+      "generated_sha256": "b557f15c362099c10c69544f61b4bf95149a4a69919136302fee2ec39a4e139b",
       "kind": "route_html",
       "relative_path": "en-US/decide/duowallpaperstudio/wallpapers-that-fit-both-screens-of-a-foldable-iphone.html"
     },
@@ -384,7 +384,7 @@
       "relative_path": "zh-Hant/decide/cyca/private-cycle-patterns-without-account.html"
     },
     {
-      "generated_sha256": "831da62a8ae5fdab2f899afc74ab219d64ac1670c2809f2211c75a7008272991",
+      "generated_sha256": "c551e6d9d5c7773c992e1e4feff95371436740a4ad0182b4514f9d5effb893a3",
       "kind": "route_html",
       "relative_path": "zh-Hant/decide/duowallpaperstudio/wallpapers-that-fit-both-screens-of-a-foldable-iphone.html"
     },
@@ -457,14 +457,14 @@
   "fallback_records": 0,
   "inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "6d9799e5c67ff9f469c71b06d6160e44749236b31854253fdc4d8d56c9db4f98",
+    "copy_sha256": "72637c481e7f65248c67a4182e6f320efe0e8b30b25471244606849ce13817e7",
     "official_locales_sha256": "e26dabf9370286ad8fd12034270cfcade92b2db4f4a0eecc19324203ce84d5bd",
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
   },
-  "manifest_digest": "ead2f1d31efba374824f7f4a61c67d9a9c16883237c54d09e72ffc46d8d02e51",
+  "manifest_digest": "54f94b4f0a56a374a68b77f34aef754df816f6857e7fa8781665b2f9ee4ca11f",
   "owner": "high_intent_decision_routes",
-  "release_contract_digest": "ea40cb0c658c714a05a50f8cad14bb34bdca253da63503e6d391df9c3e6a8d39",
+  "release_contract_digest": "a77902d772c74379797d51ec00d5efd75ea10eb74b0904a793048ff56ea1d754",
   "release_state": "exact",
   "route_count": 83,
   "routes": [
@@ -682,8 +682,8 @@
       "creative_id": "duowallpaperstudio:wallpapers-that-fit-both-screens-of-a-foldable-iphone:problem_aware",
       "intent_type": "problem_aware",
       "locale": "en-US",
-      "output_sha256": "dae58b8d7fe6c9ad1cdcdbe0286917e1de7a8c0a4edcc15c963275445ff85704",
-      "record_digest": "518804b7ca64cc524bd71e5b188256c01d994f73d6fed2cce41224b1243cbbdc",
+      "output_sha256": "b557f15c362099c10c69544f61b4bf95149a4a69919136302fee2ec39a4e139b",
+      "record_digest": "c00c0b32ac5cd87b85f01f5c1896577a62520cdda634352b77d2d40be8da82f6",
       "relative_path": "en-US/decide/duowallpaperstudio/wallpapers-that-fit-both-screens-of-a-foldable-iphone.html",
       "route_id": "en-US:duowallpaperstudio:wallpapers-that-fit-both-screens-of-a-foldable-iphone",
       "route_slug": "wallpapers-that-fit-both-screens-of-a-foldable-iphone",
@@ -1651,8 +1651,8 @@
       "creative_id": "duowallpaperstudio:wallpapers-that-fit-both-screens-of-a-foldable-iphone:problem_aware",
       "intent_type": "problem_aware",
       "locale": "zh-Hant",
-      "output_sha256": "831da62a8ae5fdab2f899afc74ab219d64ac1670c2809f2211c75a7008272991",
-      "record_digest": "a75036a93fa93eacbf110320f187a6396f8940d0746b0f370984b7c230dbc376",
+      "output_sha256": "c551e6d9d5c7773c992e1e4feff95371436740a4ad0182b4514f9d5effb893a3",
+      "record_digest": "b4c81cc2cd7492baa88d09696e022473490746b7289df75b3867242c21da5e59",
       "relative_path": "zh-Hant/decide/duowallpaperstudio/wallpapers-that-fit-both-screens-of-a-foldable-iphone.html",
       "route_id": "zh-Hant:duowallpaperstudio:wallpapers-that-fit-both-screens-of-a-foldable-iphone",
       "route_slug": "wallpapers-that-fit-both-screens-of-a-foldable-iphone",
@@ -1882,5 +1882,5 @@
   ],
   "schema_version": 2,
   "site": "https://open.cait518.cc/ios-app-guide",
-  "source_contract_digest": "318476c5ce5866c3f46068c20281ea34042e006f0d5d150c982d70f17e3826e2"
+  "source_contract_digest": "700b5e4bdcf36c0d6923fd85a5ee5ac3ac64e07e0a3b43feb29c1c6deb398406"
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:07:33Z",
+  "updated_at": "2026-11-30T07:55:52Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 44 posts",
@@ -34,6 +34,7 @@
       "gmoney/ja": "b",
       "ledmovingtext/de": "b",
       "lumibopomofo/en": "c",
+      "lumibopomofo/ja": "b",
       "lumibopomofo/zh-Hant": "c",
       "lumibopomofo_b/zh-Hant": "c",
       "mochi/pt-BR": "b",
@@ -57,7 +58,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 5.0,
+        "median_views": 6.0,
         "keep_slot": 1,
         "daily": 2
       },
@@ -83,14 +84,14 @@
           "7": 0.0,
           "9": 14.0,
           "13": 1.5,
-          "15": 13.0,
+          "15": 13.2,
           "18": 23.5
         }
       },
       "en": {
         "hour": 9,
         "avg_views": 55.5,
-        "posts": 72,
+        "posts": 73,
         "hours": {
           "0": 24.2,
           "5": 0.0,
@@ -105,18 +106,18 @@
       },
       "ja": {
         "hour": 18,
-        "avg_views": 76.0,
-        "posts": 42,
+        "avg_views": 65.1,
+        "posts": 43,
         "hours": {
-          "1": 44.0,
+          "1": 44.2,
           "4": 26.0,
           "5": 5.0,
           "7": 0.0,
           "9": 28.0,
           "14": 21.5,
-          "18": 76.0,
+          "18": 65.1,
           "20": 23.5,
-          "22": 10.5
+          "22": 14.5
         }
       },
       "ko": {
@@ -124,7 +125,7 @@
         "avg_views": 93.7,
         "posts": 28,
         "hours": {
-          "1": 80.2,
+          "1": 89.4,
           "5": 0.0,
           "12": 54.3,
           "18": 53.3,
@@ -142,15 +143,15 @@
       },
       "zh-Hant": {
         "hour": 12,
-        "avg_views": 24.4,
-        "posts": 71,
+        "avg_views": 24.5,
+        "posts": 72,
         "hours": {
-          "1": 8.4,
+          "1": 8.5,
           "4": 14.0,
           "5": 0.5,
           "7": 0.1,
           "9": 0.3,
-          "12": 24.4,
+          "12": 24.5,
           "14": 0.0,
           "15": 0.7
         }
@@ -226,6 +227,14 @@
         "engagement": 1,
         "score": 225,
         "avg_score": 75.0
+      },
+      {
+        "key": "lumibopomofo_c",
+        "posts": 3,
+        "views": 174,
+        "engagement": 0,
+        "score": 174,
+        "avg_score": 58.0
       },
       {
         "key": "gmoney",
@@ -372,19 +381,19 @@
         "avg_score": 30.0
       },
       {
+        "key": "dailymate",
+        "posts": 4,
+        "views": 111,
+        "engagement": 1,
+        "score": 119,
+        "avg_score": 29.8
+      },
+      {
         "key": "claudeusagemini",
         "posts": 9,
         "views": 257,
         "engagement": 2,
         "score": 267,
-        "avg_score": 29.7
-      },
-      {
-        "key": "lumibopomofo_c",
-        "posts": 3,
-        "views": 89,
-        "engagement": 0,
-        "score": 89,
         "avg_score": 29.7
       },
       {
@@ -394,14 +403,6 @@
         "engagement": 0,
         "score": 87,
         "avg_score": 29.0
-      },
-      {
-        "key": "dailymate",
-        "posts": 4,
-        "views": 102,
-        "engagement": 1,
-        "score": 110,
-        "avg_score": 27.5
       },
       {
         "key": "lumiweather",
@@ -430,10 +431,10 @@
       {
         "key": "claudeusagemini_b",
         "posts": 5,
-        "views": 116,
+        "views": 117,
         "engagement": 0,
-        "score": 116,
-        "avg_score": 23.2
+        "score": 117,
+        "avg_score": 23.4
       },
       {
         "key": "mochi_b",
@@ -508,20 +509,20 @@
         "avg_score": 12.6
       },
       {
-        "key": "lumibopomofo",
-        "posts": 12,
-        "views": 120,
-        "engagement": 3,
-        "score": 133,
-        "avg_score": 11.1
-      },
-      {
         "key": "easyam",
         "posts": 6,
         "views": 66,
         "engagement": 0,
         "score": 66,
         "avg_score": 11.0
+      },
+      {
+        "key": "picclear",
+        "posts": 3,
+        "views": 25,
+        "engagement": 1,
+        "score": 30,
+        "avg_score": 10.0
       },
       {
         "key": "countdaysnow",
@@ -540,12 +541,12 @@
         "avg_score": 10.0
       },
       {
-        "key": "picclear",
-        "posts": 3,
-        "views": 24,
-        "engagement": 1,
-        "score": 29,
-        "avg_score": 9.7
+        "key": "lumibopomofo",
+        "posts": 14,
+        "views": 120,
+        "engagement": 3,
+        "score": 133,
+        "avg_score": 9.5
       },
       {
         "key": "lumimission",
@@ -644,6 +645,14 @@
         "avg_score": 5.5
       },
       {
+        "key": "lumiletterspro",
+        "posts": 2,
+        "views": 11,
+        "engagement": 0,
+        "score": 11,
+        "avg_score": 5.5
+      },
+      {
         "key": "scanto",
         "posts": 1,
         "views": 5,
@@ -658,14 +667,6 @@
         "engagement": 0,
         "score": 5,
         "avg_score": 5.0
-      },
-      {
-        "key": "lumiletterspro",
-        "posts": 2,
-        "views": 8,
-        "engagement": 0,
-        "score": 8,
-        "avg_score": 4.0
       },
       {
         "key": "qrcodehalo",
@@ -685,11 +686,11 @@
       },
       {
         "key": "ledmovingtext",
-        "posts": 4,
+        "posts": 5,
         "views": 2,
         "engagement": 2,
         "score": 10,
-        "avg_score": 2.5
+        "avg_score": 2.0
       },
       {
         "key": "snapportlite",
@@ -808,10 +809,10 @@
       {
         "key": "ko",
         "posts": 29,
-        "views": 1605,
+        "views": 1688,
         "engagement": 1,
-        "score": 1610,
-        "avg_score": 55.5
+        "score": 1693,
+        "avg_score": 58.4
       },
       {
         "key": "sk",
@@ -830,20 +831,20 @@
         "avg_score": 45.4
       },
       {
-        "key": "ja",
-        "posts": 43,
-        "views": 1272,
-        "engagement": 3,
-        "score": 1283,
-        "avg_score": 29.8
-      },
-      {
         "key": "el",
         "posts": 2,
         "views": 59,
         "engagement": 0,
         "score": 59,
         "avg_score": 29.5
+      },
+      {
+        "key": "ja",
+        "posts": 44,
+        "views": 1282,
+        "engagement": 3,
+        "score": 1293,
+        "avg_score": 29.4
       },
       {
         "key": "fr",
@@ -863,11 +864,11 @@
       },
       {
         "key": "zh-Hant",
-        "posts": 86,
-        "views": 1700,
+        "posts": 87,
+        "views": 1705,
         "engagement": 18,
-        "score": 1780,
-        "avg_score": 20.7
+        "score": 1785,
+        "avg_score": 20.5
       },
       {
         "key": "es",
@@ -879,11 +880,11 @@
       },
       {
         "key": "en",
-        "posts": 92,
+        "posts": 93,
         "views": 1554,
         "engagement": 14,
         "score": 1625,
-        "avg_score": 17.7
+        "avg_score": 17.5
       },
       {
         "key": "pt-BR",
@@ -896,10 +897,10 @@
       {
         "key": "de",
         "posts": 18,
-        "views": 204,
+        "views": 205,
         "engagement": 1,
-        "score": 207,
-        "avg_score": 11.5
+        "score": 208,
+        "avg_score": 11.6
       },
       {
         "key": "cs",
@@ -1035,6 +1036,16 @@
         "app": "battai",
         "locale": "zh-Hant",
         "hook": "才剛過中午，iPhone 電量就低到讓人不敢離開充電器旁。",
+        "posts": 1,
+        "views": 110,
+        "engagement": 0,
+        "score": 110,
+        "avg_score": 110.0
+      },
+      {
+        "app": "lumibopomofo_c",
+        "locale": "ko",
+        "hook": "성조가 헷갈려요?",
         "posts": 1,
         "views": 110,
         "engagement": 0,
@@ -1306,10 +1317,10 @@
         "locale": "ja",
         "hook": "タップして、声調の違いを聞く",
         "posts": 1,
-        "views": 62,
+        "views": 64,
         "engagement": 0,
-        "score": 62,
-        "avg_score": 62.0
+        "score": 64,
+        "avg_score": 64.0
       },
       {
         "app": "duowallpaperstudio",
@@ -1640,16 +1651,6 @@
         "engagement": 0,
         "score": 28,
         "avg_score": 28.0
-      },
-      {
-        "app": "lumibopomofo_c",
-        "locale": "ko",
-        "hook": "성조가 헷갈려요?",
-        "posts": 1,
-        "views": 27,
-        "engagement": 0,
-        "score": 27,
-        "avg_score": 27.0
       },
       {
         "app": "duowallpaperstudio",
@@ -2222,6 +2223,16 @@
         "avg_score": 11.0
       },
       {
+        "app": "dailymate",
+        "locale": "ja",
+        "hook": "ホーム画面が、フレーズ帳に",
+        "posts": 1,
+        "views": 11,
+        "engagement": 0,
+        "score": 11,
+        "avg_score": 11.0
+      },
+      {
         "app": "claudeusagemini",
         "locale": "en",
         "hook": "Translated into 50 languages",
@@ -2278,6 +2289,16 @@
         "posts": 1,
         "views": 9,
         "engagement": 0,
+        "score": 9,
+        "avg_score": 9.0
+      },
+      {
+        "app": "picclear",
+        "locale": "zh-Hant",
+        "hook": "清出占空间的照片,腾出好几 GB 的存储空间:重复照片、相似连拍、屏幕截图、模糊照片,还有最占空间的大视频。",
+        "posts": 1,
+        "views": 4,
+        "engagement": 1,
         "score": 9,
         "avg_score": 9.0
       },
@@ -2355,16 +2376,6 @@
         "app": "qrcodehalo",
         "locale": "en",
         "hook": "Scanning never auto-opens a destination.",
-        "posts": 1,
-        "views": 3,
-        "engagement": 1,
-        "score": 8,
-        "avg_score": 8.0
-      },
-      {
-        "app": "picclear",
-        "locale": "zh-Hant",
-        "hook": "清出占空间的照片,腾出好几 GB 的存储空间:重复照片、相似连拍、屏幕截图、模糊照片,还有最占空间的大视频。",
         "posts": 1,
         "views": 3,
         "engagement": 1,
@@ -2522,6 +2533,26 @@
         "avg_score": 6.0
       },
       {
+        "app": "dailymate",
+        "locale": "zh-Hant",
+        "hook": "每個主題都分，初中高三級",
+        "posts": 1,
+        "views": 6,
+        "engagement": 0,
+        "score": 6,
+        "avg_score": 6.0
+      },
+      {
+        "app": "lumiletterspro",
+        "locale": "zh-Hant",
+        "hook": "會唱 ABC 卻還不會拼讀？",
+        "posts": 1,
+        "views": 6,
+        "engagement": 0,
+        "score": 6,
+        "avg_score": 6.0
+      },
+      {
         "app": "scanto",
         "locale": "en",
         "hook": "A document scanner that keeps everything on your device — ev",
@@ -2565,16 +2596,6 @@
         "app": "lumiletterspro",
         "locale": "en",
         "hook": "Trace on screen, then print a worksheet",
-        "posts": 1,
-        "views": 5,
-        "engagement": 0,
-        "score": 5,
-        "avg_score": 5.0
-      },
-      {
-        "app": "dailymate",
-        "locale": "zh-Hant",
-        "hook": "每個主題都分，初中高三級",
         "posts": 1,
         "views": 5,
         "engagement": 0,
@@ -2772,26 +2793,6 @@
         "avg_score": 3.0
       },
       {
-        "app": "lumiletterspro",
-        "locale": "zh-Hant",
-        "hook": "會唱 ABC 卻還不會拼讀？",
-        "posts": 1,
-        "views": 3,
-        "engagement": 0,
-        "score": 3,
-        "avg_score": 3.0
-      },
-      {
-        "app": "dailymate",
-        "locale": "ja",
-        "hook": "ホーム画面が、フレーズ帳に",
-        "posts": 1,
-        "views": 3,
-        "engagement": 0,
-        "score": 3,
-        "avg_score": 3.0
-      },
-      {
         "app": "ledmovingtext",
         "locale": "de",
         "hook": "Auch ganz hinten gut lesbar",
@@ -2882,14 +2883,14 @@
         "avg_score": 2.0
       },
       {
-        "app": "lumibopomofo",
-        "locale": "zh-Hant",
-        "hook": "",
-        "posts": 4,
-        "views": 1,
-        "engagement": 1,
-        "score": 6,
-        "avg_score": 1.5
+        "app": "claudeusagemini_b",
+        "locale": "de",
+        "hook": "UsageNow zeigt alle Konten",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
       },
       {
         "app": "lumibopomofo",
@@ -2900,6 +2901,16 @@
         "engagement": 1,
         "score": 3,
         "avg_score": 1.5
+      },
+      {
+        "app": "lumibopomofo",
+        "locale": "zh-Hant",
+        "hook": "",
+        "posts": 5,
+        "views": 1,
+        "engagement": 1,
+        "score": 6,
+        "avg_score": 1.2
       },
       {
         "app": "wordmate",
@@ -2915,16 +2926,6 @@
         "app": "mochi",
         "locale": "zh-Hant",
         "hook": "待辦清單 也可以這麼可愛",
-        "posts": 1,
-        "views": 1,
-        "engagement": 0,
-        "score": 1,
-        "avg_score": 1.0
-      },
-      {
-        "app": "claudeusagemini_b",
-        "locale": "de",
-        "hook": "UsageNow zeigt alle Konten",
         "posts": 1,
         "views": 1,
         "engagement": 0,
@@ -3640,32 +3641,52 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
+      },
+      {
+        "app": "lumibopomofo",
+        "locale": "ja",
+        "hook": "37の仲間を、集めよう",
+        "posts": 1,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
+      },
+      {
+        "app": "ledmovingtext",
+        "locale": "en",
+        "hook": "Picking someone up? Let them spot you first",
+        "posts": 1,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
       }
     ],
     "variants": [
       {
         "key": "b",
         "posts": 92,
-        "views": 3096,
+        "views": 3100,
         "engagement": 9,
-        "score": 3129,
-        "avg_score": 34.0
+        "score": 3133,
+        "avg_score": 34.1
       },
       {
         "key": "c",
-        "posts": 56,
+        "posts": 57,
         "views": 1715,
         "engagement": 6,
         "score": 1746,
-        "avg_score": 31.2
+        "avg_score": 30.6
       },
       {
         "key": "a",
         "posts": 71,
-        "views": 977,
+        "views": 1071,
         "engagement": 3,
-        "score": 986,
-        "avg_score": 13.9
+        "score": 1080,
+        "avg_score": 15.2
       }
     ]
   },
@@ -9385,14 +9406,14 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 62,
-        "reach": 62,
+        "views": 64,
+        "reach": 63,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 62
+      "score": 64
     },
     {
       "channel": "instagram",
@@ -9553,14 +9574,14 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 5,
-        "reach": 4,
+        "views": 6,
+        "reach": 5,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 5
+      "score": 6
     },
     {
       "channel": "instagram",
@@ -9616,14 +9637,14 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 3,
-        "reach": 3,
+        "views": 6,
+        "reach": 6,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 3
+      "score": 6
     },
     {
       "channel": "instagram",
@@ -9637,14 +9658,14 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 1,
-        "reach": 1,
+        "views": 2,
+        "reach": 2,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 1
+      "score": 2
     },
     {
       "channel": "threads",
@@ -9658,12 +9679,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 8
+      "score": 9
     },
     {
       "channel": "instagram",
@@ -9698,14 +9719,14 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 3,
-        "reach": 3,
+        "views": 11,
+        "reach": 11,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 3
+      "score": 11
     },
     {
       "channel": "instagram",
@@ -9719,14 +9740,14 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 27,
-        "reach": 27,
+        "views": 110,
+        "reach": 100,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 27
+      "score": 110
     },
     {
       "channel": "instagram",
@@ -9737,6 +9758,69 @@
       "locale": "ja",
       "hook": "",
       "clip": "utility/word/wordmatelite/inventory/ja",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18097428542673486",
+      "link": "https://www.instagram.com/p/DgVbzttmJaz/",
+      "posted_at": "2026-11-29T18:06:29",
+      "app": "lumibopomofo",
+      "locale": "ja",
+      "hook": "37の仲間を、集めよう",
+      "clip": "lumibopomofo/ja",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18141676114650432",
+      "link": "https://www.instagram.com/p/DgVlwYwowsZ/",
+      "posted_at": "2026-11-29T19:33:26",
+      "app": "ledmovingtext",
+      "locale": "en",
+      "hook": "Picking someone up? Let them spot you first",
+      "clip": null,
+      "kind": "image",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18135243913800329",
+      "link": "https://www.instagram.com/p/DgWpT8zAENS/",
+      "posted_at": "2026-11-30T05:23:48",
+      "app": "lumibopomofo",
+      "locale": "zh-Hant",
+      "hook": "",
+      "clip": "utility/zhuyin/lumibopomofo/zy06/zh-Hant",
       "kind": "utility",
       "variant": null,
       "metrics": {

@@ -1,5 +1,5 @@
 {
- "what": "1.11.5 退件護欄：重送包 aso/write_packs/2026-11-22_snapport_1_1_6_resubmit 前，App 頁用濾過的描述／關鍵字／副標；data 描述雜湊不符即失效（store_copy_guard.py）；雙螢幕桌布（duowallpaperstudio）推廣文字 40 語系：第 53 項暫停「iPhone Duo 最佳化／真正滿版」期間頁面用去掉首句的版本（while_duo_claim_paused；claim_lines 解除暫停或商店推廣文字更新並同步 data 即失效）；Lumi 字母星球 Lite（lumiletters）zh-Hant：描述三句試用／暗示價格字樣（CLAUDE 4.4、4.2，統籌 2026-11-28_1107_extra 1225②）在 data/letters_lite_full.json 舊描述雜湊相符期間改用濾過版；推廣文字改用 11-28 線上讀回值（去掉試用句）；data 照 5.4 回寫線上新值後雜湊／舊值不符即失效",
+ "what": "1.11.5 退件護欄：重送包 aso/write_packs/2026-11-22_snapport_1_1_6_resubmit 前，App 頁用濾過的描述／關鍵字／副標；data 描述雜湊不符即失效（store_copy_guard.py）；雙螢幕桌布（duowallpaperstudio）推廣文字 40 語系：第 53 項暫停「iPhone Duo 最佳化／真正滿版」期間頁面用去掉首句的版本（while_duo_claim_paused；claim_lines 解除暫停或商店推廣文字更新並同步 data 即失效）；Lumi 字母星球 Lite（lumiletters）zh-Hant：描述三句試用／暗示價格字樣（CLAUDE 4.4、4.2，統籌 2026-11-28_1107_extra 1225②）在 data/letters_lite_full.json 舊描述雜湊相符期間改用濾過版；推廣文字改用 11-28 線上讀回值（去掉試用句）；data 照 5.4 回寫線上新值後雜湊／舊值不符即失效；雙螢幕桌布（duowallpaperstudio）ja 副標「閉じればアップ、開けば全景のペア壁紙」命中 duo_claim_rules 第八節 C4（擋）：指南站頁面改用小組 B 過 2.7＋在地審的中性句 S（reports/squads/B/duo_ja_neutral_c4_2026-12-01.md；統籌 2026-12-01_0107_extra 二之4②），always_fields 不受暫停狀態影響；商店副標換新並同步 data 後舊值不符即失效（data 副標欄照 5.4 不動）",
  "apps": {
   "snapport": {
    "ar-SA": {
@@ -679,7 +679,12 @@
    "ja": {
     "while_duo_claim_paused": true,
     "old_promotionalText": "iPhone Duoに最適化。真の全画面表示。年末年始は壁紙も衣替え。閉じれば外画面にクローズアップ、開けば内画面に全景のペア壁紙。14スタイル・300組以上、選んだ壁紙で描く5種のウィジェット。広告なし、データ収集なし。",
-    "promotionalText": "年末年始は壁紙も衣替え。閉じれば外画面にクローズアップ、開けば内画面に全景のペア壁紙。14スタイル・300組以上、選んだ壁紙で描く5種のウィジェット。広告なし、データ収集なし。"
+    "promotionalText": "年末年始は壁紙も衣替え。閉じれば外画面にクローズアップ、開けば内画面に全景のペア壁紙。14スタイル・300組以上、選んだ壁紙で描く5種のウィジェット。広告なし、データ収集なし。",
+    "old_subtitle": "閉じればアップ、開けば全景のペア壁紙",
+    "subtitle": "同じ作品から作る、外画面用と内画面用のペア壁紙",
+    "always_fields": [
+     "subtitle"
+    ]
    },
    "ru": {
     "while_duo_claim_paused": true,

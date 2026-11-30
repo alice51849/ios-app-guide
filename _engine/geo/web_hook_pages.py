@@ -334,7 +334,7 @@ WALLPAPER_GALLERY = {
         },
         "ja": {
             "title": "折りたたみスマホ 壁紙ギャラリー｜外画面と内画面のペア壁紙",
-            "description": "折りたたみ壁紙アプリ「折りたたみ壁紙 - 外画面と内画面」のペア壁紙。閉じれば外画面にクローズアップ、開けば内画面に全景。2枚は同じオリジナル作品から切り出しています。",
+            "description": "折りたたみ壁紙アプリ「折りたたみ壁紙 - 外画面と内画面」のペア壁紙。外画面の比率と内画面の比率に合わせた2枚組です。2枚は同じオリジナル作品から切り出しています。",
             "tools": "ツール",
             "heading": "折りたたみスマホ 壁紙ギャラリー：外画面と内画面のペア",
             "answer": [
@@ -362,7 +362,7 @@ WALLPAPER_GALLERY = {
         },
         "ko": {
             "title": "폴더블 배경화면 갤러리 | 커버 화면·메인 화면 세트",
-            "description": "폴더블 배경화면 - 커버·메인 세트 앱의 세트 배경화면. 접으면 커버 화면에 클로즈업, 펼치면 메인 화면에 같은 장면의 전경이 펼쳐집니다.",
+            "description": "폴더블 배경화면 - 커버·메인 세트 앱의 세트 배경화면. 하나의 원본 작품에서 커버 화면용 클로즈업과 메인 화면용 전경을 잘라 냈습니다.",
             "tools": "도구",
             "heading": "폴더블 배경화면 갤러리: 커버 화면과 메인 화면 세트",
             "answer": [
@@ -390,7 +390,7 @@ WALLPAPER_GALLERY = {
         },
         "zh-Hant": {
             "title": "摺疊手機桌布圖庫｜外螢幕＋內螢幕成對桌布",
-            "description": "「摺疊手機桌布 - 雙螢幕成對桌布」的成對桌布：合上，外螢幕是特寫；展開，內螢幕是整片全景，兩張出自同一幅原創畫面。",
+            "description": "「摺疊手機桌布 - 雙螢幕成對桌布」的成對桌布：一組兩張出自同一幅原創畫面，為外螢幕做特寫構圖、為內螢幕做全景構圖。",
             "tools": "工具",
             "heading": "摺疊手機桌布圖庫：外螢幕與內螢幕成對桌布",
             "answer": [
@@ -410,7 +410,7 @@ WALLPAPER_GALLERY = {
             "how_title": "成對桌布怎麼用",
             "how": [
                 "在 iPhone 版 App 裡儲存，外螢幕與內螢幕各一張會存到「照片」。",
-                "iOS 不允許 App 自動換桌布，儲存後在「設定」分頁有外螢幕與內螢幕的簡短教學。",
+                "iOS 不允許 App 自動換桌布，請在 iOS 桌布設定自己套用這兩張。",
             ],
             "note": "iPhone 是 Apple Inc. 在美國及其他國家註冊的商標。本頁並非 Apple 製作或背書。",
             "index_title": "摺疊手機桌布圖庫",
@@ -438,7 +438,7 @@ WALLPAPER_GALLERY = {
             "how_title": "So nutzt du ein Paar",
             "how": [
                 "Die iPhone-App speichert jedes Paar als zwei Bilder, eines für jedes Display.",
-                "Eine kurze Anleitung in den Einstellungen der iPhone-App zeigt, wie du Außen- und Innendisplay einrichtest.",
+                "iOS lässt Apps das Hintergrundbild nicht ändern, deshalb legst du die beiden Bilder selbst in den iOS-Einstellungen für Hintergrundbilder fest.",
             ],
             "note": "iPhone ist eine Marke der Apple Inc., die in den USA und weiteren Ländern eingetragen ist. Diese Seite stammt nicht von Apple und wird nicht von Apple unterstützt.",
             "index_title": "Galerie: Foldable Hintergrundbilder",

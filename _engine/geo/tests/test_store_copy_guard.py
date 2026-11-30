@@ -161,7 +161,80 @@ class DuoClaimPausedPromoTests(unittest.TestCase):
         self.assertEqual(self.run_guard("暫停引用")["es-MX"]["promotionalText"], "Nuevo texto.")
 
 
+class AlwaysFieldsTests(unittest.TestCase):
+    """A paused-claim row's always_fields apply whether or not the claim is paused (12-01 ruling 二之4②)."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        self.guard = root / "guard.json"
+        self.claims = root / "claim_lines.json"
+        self.guard.write_text(json.dumps({"apps": {"duo": {"ja": {
+            "while_duo_claim_paused": True,
+            "old_promotionalText": "Duo claim. Promo.",
+            "promotionalText": "Promo.",
+            "old_subtitle": "Blocked line",
+            "subtitle": "Neutral line",
+            "always_fields": ["subtitle"]}}}}), encoding="utf-8")
+        self.values = {"ja": {"promotionalText": "Duo claim. Promo.", "subtitle": "Blocked line"}}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def run_guard(self, status):
+        if status is None:
+            self.claims.unlink(missing_ok=True)
+        else:
+            self.claims.write_text(json.dumps({"status": status}, ensure_ascii=False), encoding="utf-8")
+        return store_copy_guard.guarded_locales("duo", self.values, self.guard, self.claims)
+
+    def test_paused_applies_every_field(self):
+        out = self.run_guard("暫停引用（測試）")["ja"]
+        self.assertEqual(("Promo.", "Neutral line"), (out["promotionalText"], out["subtitle"]))
+
+    def test_not_paused_or_unreadable_applies_only_always_fields(self):
+        for status in ("草稿待複審", None):
+            out = self.run_guard(status)["ja"]
+            self.assertEqual(("Duo claim. Promo.", "Neutral line"), (out["promotionalText"], out["subtitle"]), status)
+
+    def test_always_field_retires_once_store_text_changes(self):
+        self.values = {"ja": {"promotionalText": "Duo claim. Promo.", "subtitle": "New store line"}}
+        for status in ("草稿待複審", "暫停引用"):
+            self.assertEqual("New store line", self.run_guard(status)["ja"]["subtitle"], status)
+
+    def test_bad_always_fields_value_applies_nothing_when_not_paused(self):
+        document = json.loads(self.guard.read_text(encoding="utf-8"))
+        document["apps"]["duo"]["ja"]["always_fields"] = "subtitle"
+        self.guard.write_text(json.dumps(document), encoding="utf-8")
+        self.assertEqual(self.values, self.run_guard("草稿待複審"))
+
+
 class RealDuoWallpaperGuardTests(unittest.TestCase):
+    def test_real_ja_subtitle_uses_the_reviewed_neutral_line_while_store_line_is_old(self):
+        # duo_claim_rules.md section 8 C4 blocks the ja store subtitle on the guide site; the page
+        # line is Squad B's reviewed sentence S (reports/squads/B/duo_ja_neutral_c4_2026-12-01.md).
+        row = store_copy_guard.load_guard()["duowallpaperstudio"]["ja"]
+        self.assertEqual(["subtitle"], row["always_fields"])
+        self.assertEqual("同じ作品から作る、外画面用と内画面用のペア壁紙", row["subtitle"])
+        closed_open = re.compile(r"閉じ|開け|畳|広げ|クローズアップ|アップ|全景|Duo")
+        self.assertIsNone(closed_open.search(row["subtitle"]))
+        for status in ("草稿待複審", "暫停引用"):
+            with tempfile.TemporaryDirectory() as tmp:
+                claims = Path(tmp) / "claim_lines.json"
+                claims.write_text(json.dumps({"status": status}, ensure_ascii=False), encoding="utf-8")
+                out = store_copy_guard.guarded_locales(
+                    "duowallpaperstudio", {"ja": {"subtitle": row["old_subtitle"]}}, claim_lines_path=claims)
+            self.assertEqual(row["subtitle"], out["ja"]["subtitle"], status)
+        data_path = Path(store_copy_guard.HERE).parent / "data" / "duowallpaperstudio_full.json"
+        if data_path.exists():
+            data = json.loads(data_path.read_text(encoding="utf-8"))
+            out = store_copy_guard.guarded_locales("duowallpaperstudio", data)
+            if data["ja"]["subtitle"] == row["old_subtitle"]:
+                self.assertEqual(row["subtitle"], out["ja"]["subtitle"])
+            else:
+                self.assertEqual(data["ja"]["subtitle"], out["ja"]["subtitle"])
+
+
     def test_real_rows_remove_the_paused_claim_from_every_locale(self):
         rows = store_copy_guard.load_guard().get("duowallpaperstudio", {})
         self.assertGreater(len(rows), 0)

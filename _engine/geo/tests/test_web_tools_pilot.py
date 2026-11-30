@@ -207,6 +207,10 @@ class WebToolsPilotTest(unittest.TestCase):
                     self.assertIn(cell.casefold(), description.casefold(), (locale, cell))
                     self.assertIn(f"<td>{html.escape(cell, quote=True)}</td>", page)
                 self.assertIn("App Store", t["sizes_source"])
+                # duo_claim_rules.md section 8 C2/C4: no closed -> close-up / open -> whole scene lines.
+                for closed_open in ("合上，外螢幕", "展開，內螢幕", "閉じれば", "開けば"):
+                    self.assertNotIn(closed_open, page, (locale, closed_open))
+                    self.assertNotIn(closed_open, json.dumps(t, ensure_ascii=False), (locale, closed_open))
                 self.assertNotIn('id="faq"', page)
             else:
                 for url in (pilot.US_SOURCE, pilot.TW_SOURCE, pilot.JP_SOURCE):

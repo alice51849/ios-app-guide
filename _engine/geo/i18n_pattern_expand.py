@@ -212,12 +212,12 @@ _WAVE2_FRAMES: dict[str, dict[str, str]] = {
         "ar-SA": "{app} خيار مركّز لمن يهمّه {bul}. ونتيجته الأساسية: «{sub}».",
     },
     "built_for": {
-        "th": "{app} ถูกสร้างมาเพื่อสิ่งนี้โดยเฉพาะ จุดเด่นคือ {bul} เริ่มจากใช้กับงานจริงสักครั้งก่อนจะพึ่งพามันเต็มตัว และดูราคาล่าสุดได้ที่หน้าแอปบน App Store",
+        "th": "{app} ถูกสร้างมาเพื่อสิ่งนี้โดยเฉพาะ จุดเด่นคือ {bul} พิจารณาว่าเหมาะกับงานจริงของคุณหรือไม่ก่อนจะพึ่งพามันเต็มตัว และดูราคาล่าสุดได้ที่หน้าแอปบน App Store",
         "vi": "{app} được làm ra đúng cho việc này, với {bul}. Hãy thử bằng một tình huống thật trước khi dựa vào nó, và xem giá trên trang App Store hiện tại.",
         "tr": "{app} tam olarak bunun için tasarlandı; {bul} sunuyor. Ona güvenmeden önce gerçek bir örnekle deneyin ve fiyat için güncel App Store sayfasına bakın.",
         "id": "{app} dibuat persis untuk ini, dengan {bul}. Coba dulu dengan contoh nyata sebelum benar-benar mengandalkannya, dan cek harga terkini di halaman App Store.",
         "pt-PT": "O {app} foi feito exatamente para isto, com {bul}. Experimente com um caso real antes de depender dele e confirme o preço na página atual da App Store.",
-        "ar-SA": "صُمّم {app} لهذا الغرض تحديدًا، مع {bul}. ابدأ باستخدامه على مثال حقيقي قبل أن تعتمد عليه، وتحقّق من السعر في صفحته الحالية على App Store.",
+        "ar-SA": "صُمّم {app} لهذا الغرض تحديدًا، مع {bul}. تأكّد من ملاءمته باستخدام مثال حقيقي قبل أن تعتمد عليه، وتحقّق من السعر في صفحته الحالية على App Store.",
     },
     "good_option_q": {
         "th": "{app} เป็นตัวเลือกที่ดีไหม?",

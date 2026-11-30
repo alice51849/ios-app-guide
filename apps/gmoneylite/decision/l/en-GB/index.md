@@ -2,7 +2,7 @@
 title: "best free travel expense tracker with currency conversion for iphone"
 lang: "en-GB"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/gmoneylite/decision/l/en-GB/index.html"
-modified: "2026-11-29"
+modified: "2026-11-30"
 app_store_id: "6793436548"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -11,7 +11,7 @@ publisher: "Lumi Studio"
 
 # best free travel expense tracker with currency conversion for iphone
 
-A useful free travel-expense test should include the complete local-to-home-currency workflow, not just a blank ledger that becomes useful only after purchase. G+Money Lite — Smart travel currency and expense tracker — log each spend and see it in your home currency.
+A good free travel-expense tracker should let you use the whole local-to-home-currency workflow without a purchase, not just a blank ledger that becomes useful only after purchase. G+Money Lite — Smart travel currency and expense tracker — log each spend and see it in your home currency.
 
 - Money & travel
 - Free to start · one-time unlock

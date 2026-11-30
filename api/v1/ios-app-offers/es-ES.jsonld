@@ -6,7 +6,7 @@
   "name": "Catálogo de intenciones de búsqueda del editor Lumi Studio",
   "description": "Un catálogo publicado directamente por el desarrollador que indica para quién está diseñada cada app, la tarea que quiere completar y el acceso directo a App Store.",
   "inLanguage": "es-ES",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "numberOfItems": 61,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -349,7 +349,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/es-ES.jsonld#offer-countdaysnow",
         "url": "https://apps.apple.com/es/app/id6807079789?pt=118326163&ct=geo_pick&mt=8",
         "name": "CountDaysNow: Event Counter",
-        "description": "• Enfoque del día Desde · Hoy · Próximo — Guardar",
+        "description": "Cuenta los días que faltan para lo que está por llegar, señala lo que ocurre hoy y descubre cuánto tiempo ha pasado desde los momentos que importan",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -379,7 +379,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6807079789",
           "inLanguage": "es-ES",
-          "description": "• Enfoque del día Desde · Hoy · Próximo — Guardar",
+          "description": "Cuenta los días que faltan para lo que está por llegar, señala lo que ocurre hoy y descubre cuánto tiempo ha pasado desde los momentos que importan",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/es-ES.jsonld#offer-countdaysnow"
           },
@@ -811,7 +811,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/es-ES.jsonld#offer-duowallpaperstudio",
         "url": "https://apps.apple.com/es/app/id6824946559?pt=118326163&ct=geo_pick&mt=8",
         "name": "Foldable Wallpaper Studio",
-        "description": "Fondos de pantalla en pares para las dos pantallas del iPhone Duo: cerrado, un primer plano en la pantalla exterior; abierto, toda la escena en la interior",
+        "description": "Fondos de pantalla en pares para el iPhone Duo: una imagen con la proporción de la pantalla exterior y otra con la de la interior, de la misma",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -841,7 +841,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6824946559",
           "inLanguage": "es-ES",
-          "description": "Fondos de pantalla en pares para las dos pantallas del iPhone Duo: cerrado, un primer plano en la pantalla exterior; abierto, toda la escena en la interior",
+          "description": "Fondos de pantalla en pares para el iPhone Duo: una imagen con la proporción de la pantalla exterior y otra con la de la interior, de la misma",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/es-ES.jsonld#offer-duowallpaperstudio"
           },

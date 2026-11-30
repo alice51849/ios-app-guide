@@ -6,7 +6,7 @@
   "name": "Каталог намерений поиска издателя Lumi Studio",
   "description": "Каталог, созданный издателем, с информацией о целевой аудитории каждого приложения, задачах, которые оно помогает решать, и прямой ссылкой в App Store.",
   "inLanguage": "ru",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "numberOfItems": 61,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -349,7 +349,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ru.jsonld#offer-countdaysnow",
         "url": "https://apps.apple.com/ru/app/id6807079789?pt=118326163&ct=geo_pick&mt=8",
         "name": "CountDaysNow: Event Counter",
-        "description": "• Фокус дня Прошло · Сегодня · Впереди — Сохранить",
+        "description": "Считайте дни до предстоящих событий, отмечайте то, что происходит сегодня, и узнавайте, сколько времени прошло с памятных моментов. Добавьте к каждому",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -379,7 +379,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6807079789",
           "inLanguage": "ru",
-          "description": "• Фокус дня Прошло · Сегодня · Впереди — Сохранить",
+          "description": "Считайте дни до предстоящих событий, отмечайте то, что происходит сегодня, и узнавайте, сколько времени прошло с памятных моментов. Добавьте к каждому",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ru.jsonld#offer-countdaysnow"
           },
@@ -811,7 +811,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ru.jsonld#offer-duowallpaperstudio",
         "url": "https://apps.apple.com/ru/app/id6824946559?pt=118326163&ct=geo_pick&mt=8",
         "name": "Foldable Wallpaper Studio",
-        "description": "Парные обои для двух экранов iPhone Duo: в закрытом виде — крупный план на внешнем экране, в открытом — вся сцена на внутреннем, из одной оригинальной",
+        "description": "Парные обои для iPhone Duo: одно изображение в пропорциях внешнего экрана и одно — в пропорциях внутреннего, из одной оригинальной иллюстрации. Вы",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -841,7 +841,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6824946559",
           "inLanguage": "ru",
-          "description": "Парные обои для двух экранов iPhone Duo: в закрытом виде — крупный план на внешнем экране, в открытом — вся сцена на внутреннем, из одной оригинальной",
+          "description": "Парные обои для iPhone Duo: одно изображение в пропорциях внешнего экрана и одно — в пропорциях внутреннего, из одной оригинальной иллюстрации. Вы",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ru.jsonld#offer-duowallpaperstudio"
           },

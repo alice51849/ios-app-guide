@@ -2,7 +2,7 @@
 title: "best free travel expense tracker with currency conversion for iphone"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/gmoneylite/decision/l/ja/index.html"
-modified: "2026-11-29"
+modified: "2026-11-30"
 app_store_id: "6793436548"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -11,7 +11,7 @@ publisher: "Lumi Studio"
 
 # best free travel expense tracker with currency conversion for iphone
 
-無料で旅費の記録を試すなら、購入後にしか役に立たない空の帳簿ではなく、現地通貨から自国通貨までの一連の流れを試せるべきです。G+Money Lite — 旅行の通貨換算と支出記録 — 支出ごとに記録し、自国通貨で確認。
+無料の旅の家計簿は、購入後にしか役に立たない空の帳簿ではなく、購入なしでも現地通貨での入力から自国通貨での確認まで一通り使えるものがおすすめです。G+Money Lite — 旅行の通貨換算と支出記録 — 支出ごとに記録し、自国通貨で確認。
 
 - お金・旅行
 - 無料で開始・一度の購入でアンロック

@@ -21,7 +21,7 @@
     const store = new URL(data.app_store_url);
     const facts = data.storefront_facts;
     const storefronts = {"ar-SA": "sa", "bn-BD": "bd", "ca": "es", "cs": "cz", "da": "dk", "de-DE": "de", "el": "gr", "en-AU": "au", "en-CA": "ca", "en-GB": "gb", "en-US": "us", "es-ES": "es", "es-MX": "mx", "fi": "fi", "fr-CA": "ca", "fr-FR": "fr", "gu-IN": "in", "he": "il", "hi": "in", "hr": "hr", "hu": "hu", "id": "id", "it": "it", "ja": "jp", "kn-IN": "in", "ko": "kr", "ml-IN": "in", "mr-IN": "in", "ms": "my", "nl-NL": "nl", "no": "no", "or-IN": "in", "pa-IN": "in", "pl": "pl", "pt-BR": "br", "pt-PT": "pt", "ro": "ro", "ru": "ru", "sk": "sk", "sl-SI": "si", "sv": "se", "ta-IN": "in", "te-IN": "in", "th": "th", "tr": "tr", "uk": "ua", "ur-PK": "pk", "vi": "vn", "zh-Hans": "cn", "zh-Hant": "tw"};
-    const pageCampaigns = {"iag_tripplanet_us_kidsgames": ["en-US", "6787193643"]};
+    const pageCampaigns = {"iag_cmp_duo_fr_1129": ["fr-FR", "6824946559"], "iag_cmp_snapl_fr_1129": ["fr-FR", "6792856304"], "iag_tripplanet_us_kidsgames": ["en-US", "6787193643"]};
     const country = storefronts[data.page_language];
     const campaign = [...store.searchParams];
     if (

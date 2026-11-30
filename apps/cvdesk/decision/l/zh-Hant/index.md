@@ -2,7 +2,7 @@
 title: "2026 年最佳職涯轉換者履歷建立應用程式"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/cvdesk/decision/l/zh-Hant/index.html"
-modified: "2026-11-29"
+modified: "2026-11-30"
 app_store_id: "6781337213"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -18,7 +18,7 @@ publisher: "Lumi Studio"
 - 免帳號
 - 無廣告
 - App Store · 免費
-- ★ 5.0/5 · 2
+- ★ 5.0/5 · 3
 
 [在 App Store 取得 CV Desk →](https://apps.apple.com/tw/app/id6781337213?pt=118326163&ct=geo_pick&mt=8)
 

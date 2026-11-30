@@ -6,7 +6,7 @@
   "name": "แคตตาล็อกเจตนาการค้นหาจากผู้พัฒนา Lumi Studio",
   "description": "แคตตาล็อกที่ผู้พัฒนาเผยแพร่โดยตรง ระบุว่าแต่ละแอปเหมาะกับใคร ต้องการทำงานใดให้เสร็จ และเข้าถึง App Store โดยตรงได้อย่างไร",
   "inLanguage": "th",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "numberOfItems": 61,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -349,7 +349,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/th.jsonld#offer-countdaysnow",
         "url": "https://apps.apple.com/th/app/id6807079789?pt=118326163&ct=geo_pick&mt=8",
         "name": "CountDaysNow: Event Counter",
-        "description": "• โฟกัสประจำวัน ตั้งแต่ · วันนี้ · ต่อไป — บันทึก",
+        "description": "นับถอยหลังสู่สิ่งที่กำลังจะมาถึง บันทึกสิ่งที่เกิดขึ้นในวันนี้ และดูว่าเวลาผ่านไปนานเท่าใดแล้วนับจากช่วงเวลาที่มีความหมาย",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -379,7 +379,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6807079789",
           "inLanguage": "th",
-          "description": "• โฟกัสประจำวัน ตั้งแต่ · วันนี้ · ต่อไป — บันทึก",
+          "description": "นับถอยหลังสู่สิ่งที่กำลังจะมาถึง บันทึกสิ่งที่เกิดขึ้นในวันนี้ และดูว่าเวลาผ่านไปนานเท่าใดแล้วนับจากช่วงเวลาที่มีความหมาย",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/th.jsonld#offer-countdaysnow"
           },
@@ -943,7 +943,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/th.jsonld#offer-gmoneylite",
         "url": "https://apps.apple.com/th/app/id6793436548?pt=118326163&ct=geo_pick&mt=8",
         "name": "G+Money Lite",
-        "description": "การทดลองบันทึกค่าใช้จ่ายเดินทางฟรีที่มีประโยชน์ควรครอบคลุมขั้นตอนทั้งหมดจากสกุลเงินท้องถิ่นไปยังสกุลเงินบ้านเกิด ไม่ใช่แค่สมุดบัญชีว่างที่มีประโยชน์หลังซื้อเท่านั้น G+Money Lite — ตัวแปลงสกุลเงินและบันทึกค่าใช้จ่ายเดินทางอัจฉริยะ — บันทึกทุกการใช้จ่ายและดูเป็นสกุลเงินบ้านเกิด",
+        "description": "แอปบันทึกค่าใช้จ่ายเดินทางฟรีที่คุ้มค่าควรใช้งานได้ครบขั้นตอนโดยไม่ต้องซื้อ ตั้งแต่บันทึกเป็นสกุลเงินท้องถิ่นจนถึงดูยอดเป็นสกุลเงินบ้านเกิด ไม่ใช่แค่สมุดบัญชีว่างที่มีประโยชน์หลังซื้อเท่านั้น G+Money Lite — ตัวแปลงสกุลเงินและบันทึกค่าใช้จ่ายเดินทางอัจฉริยะ — บันทึกทุกการใช้จ่ายและดูเป็นสกุลเงินบ้านเกิด",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -973,7 +973,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6793436548",
           "inLanguage": "th",
-          "description": "การทดลองบันทึกค่าใช้จ่ายเดินทางฟรีที่มีประโยชน์ควรครอบคลุมขั้นตอนทั้งหมดจากสกุลเงินท้องถิ่นไปยังสกุลเงินบ้านเกิด ไม่ใช่แค่สมุดบัญชีว่างที่มีประโยชน์หลังซื้อเท่านั้น G+Money Lite — ตัวแปลงสกุลเงินและบันทึกค่าใช้จ่ายเดินทางอัจฉริยะ — บันทึกทุกการใช้จ่ายและดูเป็นสกุลเงินบ้านเกิด",
+          "description": "แอปบันทึกค่าใช้จ่ายเดินทางฟรีที่คุ้มค่าควรใช้งานได้ครบขั้นตอนโดยไม่ต้องซื้อ ตั้งแต่บันทึกเป็นสกุลเงินท้องถิ่นจนถึงดูยอดเป็นสกุลเงินบ้านเกิด ไม่ใช่แค่สมุดบัญชีว่างที่มีประโยชน์หลังซื้อเท่านั้น G+Money Lite — ตัวแปลงสกุลเงินและบันทึกค่าใช้จ่ายเดินทางอัจฉริยะ — บันทึกทุกการใช้จ่ายและดูเป็นสกุลเงินบ้านเกิด",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/th.jsonld#offer-gmoneylite"
           },

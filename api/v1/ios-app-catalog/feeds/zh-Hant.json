@@ -13,7 +13,7 @@
   "_lumi_catalog": {
     "apiVersion": "1.2.0",
     "dateModified": "2026-11-30",
-    "contentDigest": "8669ea55a909c752226fe4bf0bcd1ae7431949f87d7ee8bfc563d68f069e653d",
+    "contentDigest": "95e589fa321fe8b4ba3f0491e63606ddfe85437de07aed8bcd7b4ff31fb74e4f",
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "ordering": "alphabetical_by_app_name_not_a_ranking",
     "recordCount": 61
@@ -170,10 +170,10 @@
         "掉電",
         "電池檢測",
         "電池",
-        "電池容量"
+        "電池健康度"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6794178671",
@@ -315,11 +315,10 @@
         "經期紀錄",
         "經血量",
         "心情",
-        "經期 追蹤",
-        "月經週期"
+        "經期 追蹤"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6790418321",
@@ -520,11 +519,10 @@
         "照片",
         "自製",
         "客製化",
-        "配色",
-        "折疊 桌布"
+        "配色"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-29T17:31:54Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6755782939",
@@ -787,10 +785,11 @@
         "助手",
         "健康",
         "減重 日誌",
-        "腰圍 體脂"
+        "腰圍 體脂",
+        "蛋白質 紀錄"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6806639602",
@@ -826,10 +825,11 @@
         "招牌",
         "燈光",
         "接送",
-        "手幅"
+        "手幅",
+        "跑馬燈"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T04:58:43Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6780107485",
@@ -862,11 +862,10 @@
         "鎖手機",
         "防沉迷",
         "鎖機",
-        "定時",
-        "app 封鎖"
+        "定時"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6773017109",
@@ -1015,10 +1014,11 @@
         "親子",
         "練習",
         "描寫",
-        "小朋友"
+        "小朋友",
+        "兒童 自然發音"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T04:58:43Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6778269699",
@@ -1140,12 +1140,11 @@
         "教養",
         "幼兒園",
         "早睡早起",
-        "睡前 習慣",
         "兒童 習慣",
-        "獎勵 貼紙"
+        "睡前 習慣"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6779745474",
@@ -1221,11 +1220,12 @@
         "即時",
         "逐時",
         "一週",
-        "今天穿什麼",
+        "天氣 穿搭",
+        "天氣預報與穿搭建議",
         "穿搭 天氣"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6792850916",
@@ -1493,10 +1493,11 @@
         "ppt製作",
         "專案",
         "提報",
-        "pdf"
+        "pdf",
+        "一頁 摘要"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T04:58:43Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6781808054",
@@ -1645,11 +1646,10 @@
         "網頁書籤",
         "管理",
         "整理",
-        "收藏 連結",
-        "連結 整理"
+        "收藏 連結"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6779977651",
@@ -2004,12 +2004,11 @@
         "週末",
         "蜜月",
         "自由行",
-        "和朋友 排行程",
         "出國 倒數",
         "旅遊 手帳"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T13:53:44Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6791299610",
@@ -2191,10 +2190,12 @@
         "上不了網",
         "連不上",
         "延遲",
-        "ping"
+        "ping",
+        "網路 檢查",
+        "wifi 診斷"
       ],
       "language": "zh-Hant",
-      "date_modified": "2026-11-27T04:58:43Z"
+      "date_modified": "2026-11-30T22:15:39Z"
     },
     {
       "id": "https://apps.apple.com/app/id6793414462",

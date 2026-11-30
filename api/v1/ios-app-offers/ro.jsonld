@@ -6,7 +6,7 @@
   "name": "Catalogul de intenții de căutare Lumi Studio al editorului",
   "description": "O listă de primă parte a destinatarilor fiecărei aplicații, a sarcinii pe care încearcă să o îndeplinească și a traseului direct către App Store.",
   "inLanguage": "ro",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "numberOfItems": 61,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -349,7 +349,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ro.jsonld#offer-countdaysnow",
         "url": "https://apps.apple.com/ro/app/id6807079789?pt=118326163&ct=geo_pick&mt=8",
         "name": "CountDaysNow: Event Counter",
-        "description": "• Focusul zilei De atunci · Astăzi · Înainte — Salvează",
+        "description": "Numără zilele până la ce urmează, marchează ce se întâmplă astăzi și vezi cât timp a trecut de la momentele care contează. Adaugă fiecărui eveniment pași",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -379,7 +379,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6807079789",
           "inLanguage": "ro",
-          "description": "• Focusul zilei De atunci · Astăzi · Înainte — Salvează",
+          "description": "Numără zilele până la ce urmează, marchează ce se întâmplă astăzi și vezi cât timp a trecut de la momentele care contează. Adaugă fiecărui eveniment pași",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ro.jsonld#offer-countdaysnow"
           },

@@ -6,7 +6,7 @@
   "name": "Catálogo de intenções de pesquisa do editor Lumi Studio",
   "description": "Um catálogo publicado diretamente pelo programador que explica a quem se destina cada app, a tarefa que pretende realizar e o acesso direto à App Store.",
   "inLanguage": "pt-PT",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-11-30",
   "numberOfItems": 61,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -349,7 +349,7 @@
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/pt-PT.jsonld#offer-countdaysnow",
         "url": "https://apps.apple.com/pt/app/id6807079789?pt=118326163&ct=geo_pick&mt=8",
         "name": "CountDaysNow: Event Counter",
-        "description": "• Foco do dia Desde · Hoje · Adiante — Guardar",
+        "description": "Faça a contagem decrescente do que se aproxima, assinale o que acontece hoje e veja quanto tempo passou desde os momentos importantes. Adicione a cada",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -379,7 +379,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6807079789",
           "inLanguage": "pt-PT",
-          "description": "• Foco do dia Desde · Hoje · Adiante — Guardar",
+          "description": "Faça a contagem decrescente do que se aproxima, assinale o que acontece hoje e veja quanto tempo passou desde os momentos importantes. Adicione a cada",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/pt-PT.jsonld#offer-countdaysnow"
           },

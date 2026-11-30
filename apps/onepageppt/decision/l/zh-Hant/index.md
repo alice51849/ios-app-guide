@@ -2,7 +2,7 @@
 title: "把會議紀錄變成一頁簡報投影片的 App"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/onepageppt/decision/l/zh-Hant/index.html"
-modified: "2026-11-29"
+modified: "2026-11-30"
 app_store_id: "6798814385"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -20,6 +20,7 @@ OnePage PPT — 把落落長的文字，變成別人真的會看完的一頁投�
 - 無追蹤
 - 隱私優先／裝置端
 - App Store · 免費
+- ★ 5.0/5 · 1
 
 [前往 App Store 取得 OnePage PPT →](https://apps.apple.com/tw/app/id6798814385?pt=118326163&ct=geo_pick&mt=8)
 

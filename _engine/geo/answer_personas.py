@@ -5726,31 +5726,123 @@ PENDING_PERSONAS: dict[str, list[dict[str, Any]]] = {
     ],
     # Keymochi (62_Keymochi, App Store name "Keymochi: Foldable Keyboard",
     # bundle com.alice51849.Keymochi) is pre-publication. Claims are held to
-    # what version 1.0 does: a third-party keyboard that picks a layout from
-    # the width it is given and remembers the choice for each width range --
-    # a thumb split on the wide inner screen with the theme showing in the
-    # gap, shorter keys on the narrow cover screen, one-handed left or right
-    # with large delete and return keys on the free side, and Desktop mode
-    # with a number row that is switched on by hand from the Layout key. A
-    # third-party keyboard cannot read the hinge, so half-fold changes are
-    # manual. 100 original themes in 10 collections, each with its own
-    # colours and a matching wallpaper pair for the cover and inner screens
-    # that is saved to Photos. QWERTY, QWERTZ or AZERTY by region, long-press
-    # accents, swipe typing (always on), spelling suggestions and
-    # auto-correct, and a phrase bar edited in the app. Typing is English and
-    # other Latin-alphabet languages only (no Vietnamese tones); emoji come from the system keyboard
-    # via the globe key. Full Access is not required; the optional iOS system
-    # key click and a light haptic need Full Access and are off by default.
-    # The keyboard has no networking code, no ads and no account. Typing,
-    # every layout and 8 themes (including 3 accessibility themes) are
-    # included; a one-time in-app purchase unlocks the other 92 themes and
-    # watermark-free wallpaper pairs. Do NOT claim next-word prediction, AI,
-    # GIFs, fonts, stickers, translation, sound packs or any choice of key
-    # sounds, automatic hinge or half-fold detection, an iPad version,
-    # non-Latin scripts, or that it is "optimized for" or "full-screen on"
-    # iPhone Duo; "Duo" is never part of the brand. No price figures and no
-    # trial.
+    # the 1.0 build being submitted (facts: AgentOffice deep_qa
+    # reports/newapp_keymochi_1130/submit_prep/FEATURE_FACTS.md, 2026-12-01).
+    # Typing: 45 languages on 53 layouts -- write "more than 40 languages",
+    # never a layout count. Chinese: Zhuyin, Cangjie and Quick
+    # (Traditional), Pinyin (Traditional or Simplified); Japanese: kana
+    # flick, romaji, gojuon;
+    # Korean with Hangul composition; right-to-left Hebrew, Arabic, Persian
+    # and Urdu; ten Indian languages (Tamil on Tamil 99); Thai, Greek,
+    # Cyrillic, Vietnamese with Telex, most European languages. A language
+    # key switches between enabled languages. 200 original themes in 10
+    # collections with 3D keycap materials (jelly, frosted glass, matte
+    # ceramic, mochi), each with a matching wallpaper pair for the cover and
+    # inner screens; wallpapers saved without the purchase carry a small
+    # Keymochi mark. Layouts from the Layout key: Auto, Compact, One-handed
+    # left or right, Split thumbs and Desktop mode (number row); Auto splits
+    # on a wide, squarish foldable inner screen and makes the keys shorter
+    # on a narrow cover screen; one-handed applies to compact and standard
+    # widths. Keymochi cannot read the hinge; Desktop mode (number row,
+    # larger keys, for lying flat) is picked by hand. iPhone only. Full Access is optional: typing and
+    # themes work without it; haptics need it, and it lets the keyboard read
+    # app settings such as quick phrases. Key sounds and haptics are off by
+    # default. The keyboard has no networking code; Chinese and Japanese
+    # learned words stay on the iPhone. Typing, every language, every layout
+    # and 8 themes (2 high-contrast, 1 large-key) are included; a one-time
+    # in-app purchase unlocks the other 192 themes and watermark-free
+    # wallpapers. Do NOT claim an iPad version, automatic hinge or half-fold
+    # detection, an emoji panel, AI, GIFs, fonts, sound packs, translation,
+    # holiday themes that appear by season, "Hong Kong" character sets, that
+    # key sounds need or do not need Full Access, or that it is "optimized
+    # for" iPhone Duo; "Duo" is never part of the brand. No price figures and
+    # no trial.
     "keymochi": [
+        {
+            "query": "cute keyboard app that types in my own language",
+            "guide_title": "A cute keyboard for typing in your own language: what to check",
+            "triggers": [
+                "korean keyboard iphone cute",
+                "arabic keyboard aesthetic",
+                "hindi keyboard theme iphone",
+                "traditional chinese keyboard cute",
+                "japanese flick keyboard cute",
+                "aesthetic keyboard for other languages",
+            ],
+            "persona": "people who type in Korean, Arabic, Hindi, Chinese, Japanese or another language beyond English and want a keyboard that looks cute without giving up their own script",
+            "lead": (
+                "Some theme keyboards cover only the English alphabet, which "
+                "leaves anyone who writes in another script choosing between "
+                "a keyboard that looks nice and one that can type their "
+                "language."
+            ),
+            "paras": [
+                (
+                    "Start by checking that your language has its own layout. "
+                    "Keymochi types in more than 40 languages: Korean with "
+                    "Hangul composition; Chinese with Zhuyin, Cangjie and "
+                    "Quick for Traditional characters and Pinyin for "
+                    "Traditional or Simplified; "
+                    "Japanese with kana flick, romaji or a gojuon grid; "
+                    "Hebrew, Arabic, Persian and Urdu typed right to left; "
+                    "Hindi, Marathi, Bengali, Punjabi, Gujarati, Odia, Tamil, "
+                    "Telugu, Kannada and Malayalam; Thai, Greek, Russian, "
+                    "Ukrainian, Bulgarian, Vietnamese with Telex tones, and "
+                    "English and most European languages."
+                ),
+                (
+                    "Then check that the look and the privacy hold up in "
+                    "every language. The same 200 themes in 10 collections "
+                    "dress whichever language you type in, with keycaps in "
+                    "soft 3D materials such as jelly, frosted glass and matte "
+                    "ceramic. You can type and change themes without Full "
+                    "Access, the keyboard has no networking code, and the "
+                    "words it learns for Chinese and Japanese input stay on "
+                    "your iPhone."
+                ),
+            ],
+            "look": [
+                "Layouts made for scripts such as Hangul, Arabic, Devanagari, Thai and Zhuyin, rather than extra letters on an English keyboard.",
+                "A language key that switches between the languages you turn on, with a long press to pick from the list.",
+                "Numbers, currency and punctuation that follow each language, with their own punctuation for right-to-left scripts.",
+                "8 themes included for everyone, among them two high-contrast themes and a large-key theme.",
+                "Typing without Full Access, no networking code in the keyboard, and learned Chinese and Japanese words kept on the iPhone.",
+            ],
+            "steps": [
+                "Install the app and add Keymochi in Settings under General, Keyboard, Keyboards.",
+                "Choose your languages under Typing languages in the keyboard's own menu, or in the app if you allow Full Access.",
+                "Tap the language key to switch languages, or hold it to choose from the list.",
+                "Pick a theme in the app; 8 themes are included and a one-time in-app purchase unlocks the other 192.",
+                "Use the system globe key to switch to the system keyboard for emoji.",
+            ],
+            "fits": (
+                "fits iPhone users who type in Korean, Arabic, Hindi, "
+                "Chinese, Japanese, Thai or another of more than 40 languages "
+                "and want the keyboard to look cute too. Typing, every "
+                "language, every layout and 8 themes are included for "
+                "everyone; a one-time in-app purchase unlocks the other 192 "
+                "themes and wallpaper pairs without the watermark. It runs on "
+                "iPhone only and has no emoji panel of its own."
+            ),
+            "faq": [
+                {
+                    "q": "Can I type in Korean, Chinese or Japanese?",
+                    "a": "Yes. Korean uses Hangul composition, Chinese offers Zhuyin, Cangjie and Quick for Traditional characters and Pinyin for Traditional or Simplified, and Japanese offers kana flick, romaji and a gojuon grid.",
+                },
+                {
+                    "q": "Does it handle right-to-left languages?",
+                    "a": "Yes. Hebrew, Arabic, Persian and Urdu type right to left, with their own punctuation.",
+                },
+                {
+                    "q": "Does it need Full Access?",
+                    "a": "No. Typing in every language and changing themes work without it. Full Access is optional: it lets the keyboard read settings you make in the app, such as quick phrases, and it is needed for haptics.",
+                },
+                {
+                    "q": "Does it send what I type anywhere?",
+                    "a": "No. The keyboard contains no networking code, and the words it learns for Chinese and Japanese stay on your iPhone, where you can clear them or turn learning off.",
+                },
+            ],
+        },
         {
             "query": "split keyboard app for a foldable iphone",
             "guide_title": "A keyboard for a foldable phone: what to check",
@@ -5771,28 +5863,29 @@ PENDING_PERSONAS: dict[str, list[dict[str, Any]]] = {
             "paras": [
                 (
                     "Look for a keyboard that changes its layout with the "
-                    "screen it is on. Keymochi picks a layout from the width "
-                    "it is given: on the wide inner screen it splits into two "
-                    "halves, one under each thumb, and on the narrow cover "
-                    "screen the keys are shorter so more of the conversation "
-                    "stays visible. It remembers the layout you choose for "
-                    "each width range."
+                    "screen it is on. On Auto, Keymochi picks a layout from "
+                    "the screen it is given: on a wide foldable inner screen "
+                    "it splits into two halves, one under each thumb, and on "
+                    "a narrow cover screen the keys are shorter so more of "
+                    "the conversation stays visible. It remembers the layout "
+                    "you choose for each width range."
                 ),
                 (
                     "Check what the keyboard can honestly do with the hinge. "
-                    "iOS does not tell third-party keyboards when a phone is "
-                    "half-folded, so Keymochi switches to Desktop mode, a "
-                    "taller layout with a number row, only when you pick it "
-                    "from the Layout key. On the cover screen it also has "
-                    "one-handed layouts on the left or right, with large "
-                    "delete and return keys on the free side."
+                    "Keymochi cannot read the hinge, so it changes layout by "
+                    "screen size. Desktop mode, with a number row and larger "
+                    "keys for typing with the phone lying flat, comes on only "
+                    "when you pick it from the Layout key. On the cover "
+                    "screen, as on a "
+                    "regular iPhone, it also has one-handed layouts on the "
+                    "left or right."
                 ),
             ],
             "look": [
                 "A split layout for the wide inner screen, with each half under one thumb.",
                 "Shorter keys on the narrow cover screen, so more of the chat stays in view.",
-                "One-handed layouts on either side of the cover screen, and a Desktop mode you switch on yourself.",
-                "Swipe typing, long-press accents and a phrase bar for lines you type often.",
+                "A Layout key with Auto, Compact, One-handed left or right, Split thumbs and Desktop mode.",
+                "Typing in more than 40 languages, with 200 themes and a matching wallpaper pair for the cover and inner screens.",
                 "No networking code in the keyboard and no need for Full Access to use the layouts.",
             ],
             "steps": [
@@ -5800,30 +5893,29 @@ PENDING_PERSONAS: dict[str, list[dict[str, Any]]] = {
                 "Open the phone and type on the inner screen to see the split layout.",
                 "Close it and type on the cover screen to see the shorter keyboard.",
                 "Use the Layout key to try one-handed or Desktop mode, and Keymochi will remember your pick for that width.",
-                "Use the globe key to switch to the system keyboard for emoji or for typing in a non-Latin script.",
+                "Use the system globe key to switch to the system keyboard for emoji.",
             ],
             "fits": (
-                "fits foldable phone owners, for example on iPhone Duo, who "
-                "type in English or another Latin-alphabet language and want "
-                "the layout to follow the screen. Typing, every layout and 8 "
-                "themes are included for everyone; a one-time in-app purchase "
-                "unlocks the other 92 themes and wallpaper pairs without a "
-                "watermark. Keymochi cannot read the hinge, so half-fold "
-                "changes are made by hand, and it does not offer next-word "
-                "prediction."
+                "fits foldable iPhone owners, for example on iPhone Duo, who "
+                "want the layout to follow the screen, in English or another "
+                "of more than 40 languages. Typing, every language, every "
+                "layout and 8 themes are included for everyone; a one-time "
+                "in-app purchase unlocks the other 192 themes and wallpaper "
+                "pairs without a watermark. Keymochi cannot read the hinge, "
+                "so half-fold changes are made by hand."
             ),
             "faq": [
                 {
                     "q": "Does it split automatically when I half-fold the phone?",
-                    "a": "No. iOS does not give third-party keyboards hinge information, so Keymochi changes layout by screen width; Desktop mode for half-folded typing is switched on from the Layout key.",
+                    "a": "No. Keymochi cannot read the hinge, so it changes layout by screen size; Desktop mode, with a number row and larger keys for typing with the phone lying flat, is switched on from the Layout key.",
                 },
                 {
                     "q": "Does it need Full Access?",
-                    "a": "No. Every theme and layout works without it. Only the optional iOS system key click and light haptic need Full Access, and both are off by default.",
+                    "a": "No. Every layout, language and theme works without it. Full Access is optional: haptics need it, and it lets the keyboard read settings you make in the app, such as quick phrases. Key sounds and haptics are off by default.",
                 },
                 {
                     "q": "Can I type in Chinese, Japanese or Korean?",
-                    "a": "No. Keymochi types English and other Latin-alphabet languages; use the globe key to switch to the system keyboard for other scripts and for emoji.",
+                    "a": "Yes. Keymochi types in more than 40 languages, including Zhuyin, Cangjie and Quick for Traditional Chinese, Pinyin for Traditional or Simplified Chinese, three Japanese layouts and Korean with Hangul composition.",
                 },
                 {
                     "q": "Does it collect what I type?",
@@ -5844,32 +5936,34 @@ PENDING_PERSONAS: dict[str, list[dict[str, Any]]] = {
             ],
             "persona": "people who want their keyboard and wallpaper to look like one design, without giving a keyboard access to the internet",
             "lead": (
-                "Many theme keyboards ask for Full Access before they show a "
-                "single colour, and the theme rarely matches anything else on "
-                "the phone."
+                "Some theme keyboards ask for Full Access before they show a "
+                "single colour, and a keyboard theme seldom carries over to "
+                "the wallpaper."
             ),
             "paras": [
                 (
                     "Look for themes that work without Full Access. In "
-                    "Keymochi every theme and layout works without it; Full "
-                    "Access is only needed for the optional iOS system key "
-                    "click and a light haptic, which are off by default. The "
-                    "keyboard has no networking code and collects nothing."
+                    "Keymochi every theme and layout works without it. Full "
+                    "Access is optional: haptics need it, and it lets the "
+                    "keyboard read settings you make in the app. Key sounds "
+                    "and haptics are off by default. The keyboard has no "
+                    "networking code and collects nothing."
                 ),
                 (
                     "Then check whether the look carries past the keyboard. "
-                    "Keymochi has 100 original themes in 10 collections, from "
+                    "Keymochi has 200 original themes in 10 collections, from "
                     "soft mochi pastels and glowing outlines on pure black to "
-                    "rainy windows, flowers, satin and typewriter or "
-                    "mechanical keycap looks, and each theme comes with a "
-                    "matching wallpaper pair for the cover and inner screens "
-                    "that you can save to Photos."
+                    "rainy night streets, flowers, satin and typewriter or "
+                    "mechanical keycap looks, with keycaps in 3D materials "
+                    "such as jelly, frosted glass and matte ceramic. Each "
+                    "theme comes with a matching wallpaper pair for the cover "
+                    "and inner screens that you can save to Photos."
                 ),
             ],
             "look": [
                 "Themes that work without Full Access.",
                 "A wallpaper pair that matches each theme, for the cover screen and the inner screen.",
-                "Original artwork, with no characters from other brands.",
+                "Keycaps in 3D materials such as jelly, frosted glass and matte ceramic.",
                 "High-contrast and large-key themes that are always included.",
                 "No ads, no account and no networking code in the keyboard.",
             ],
@@ -5877,29 +5971,31 @@ PENDING_PERSONAS: dict[str, list[dict[str, Any]]] = {
                 "Browse the 10 collections in the app and preview a theme on the typing preview.",
                 "Apply the theme and add Keymochi under Settings, General, Keyboard, Keyboards.",
                 "Save the matching wallpaper pair to Photos and set one image on each screen.",
-                "Turn on the system key click or haptic in the app only if you want them, after allowing Full Access.",
+                "Turn on key sounds or haptics only if you want them, from the keyboard's gear menu or, with Full Access, in the app; haptics need Full Access.",
             ],
             "fits": (
-                "fits people who type in English or another Latin-alphabet "
-                "language and want a cute keyboard that matches their Lock "
-                "Screen. 8 themes, including the high-contrast and large-key "
-                "themes, are included for everyone; a one-time in-app "
-                "purchase unlocks the other 92 themes and saves wallpaper "
-                "pairs without the watermark. It has no sound packs, fonts "
-                "or GIFs."
+                "fits iPhone users who want a cute keyboard with matching "
+                "wallpaper pairs sized for a foldable's cover and inner "
+                "screens, in English or another of more than 40 languages. "
+                "8 themes, including two high-contrast themes and "
+                "a large-key theme, are included for everyone; a one-time "
+                "in-app purchase unlocks the other 192 themes and saves "
+                "wallpaper pairs without the small Keymochi mark that "
+                "wallpapers saved without it carry. It has no sound packs, "
+                "fonts or GIFs."
             ),
             "faq": [
                 {
                     "q": "Do the themes need Full Access?",
-                    "a": "No. Every theme works without Full Access; it is only needed for the optional system key click and haptic.",
+                    "a": "No. Every theme works without Full Access. Haptics need it, and it lets the keyboard read settings you make in the app.",
                 },
                 {
                     "q": "Are there custom key sounds?",
-                    "a": "No. The only sound is the standard iOS system key click, which is optional and off by default.",
+                    "a": "No. Key sounds are optional and off by default, and there are no sound packs to choose from.",
                 },
                 {
                     "q": "What do I get without buying anything?",
-                    "a": "Typing, every layout and 8 themes, including the high-contrast and large-key themes. A one-time in-app purchase unlocks the other 92 themes and watermark-free wallpaper pairs.",
+                    "a": "Typing in every language, every layout and 8 themes, including two high-contrast themes and a large-key theme. A one-time in-app purchase unlocks the other 192 themes and watermark-free wallpaper pairs.",
                 },
             ],
         },

@@ -72,12 +72,16 @@ FORBIDDEN = {
                  "lifetime", "forever", "pay once", "buy once", "$", "best",
                  "#1", "guarantee", "adhd", "cure", "treat", "diagnos",
                  "therapy", "dark mode", "theme"),
-    # Keymochi 1.0: no hinge reading, no prediction, Latin-alphabet typing only,
-    # no custom sounds, no iPad; "Duo" is never the brand and no pay-once promises.
+    # Keymochi 1.0 (12-01 facts): no hinge reading, no iPad, no emoji panel,
+    # no custom sounds; stale 11-30 numbers (100 themes, Latin-only typing,
+    # 45 layouts) must not come back; "Duo" is never the brand; no pay-once
+    # promises and no seasonal or Hong Kong claims.
     "keymochi": ("lifetime", "forever", "pay once", "buy once", "no subscription",
                  "trial", "$", "ipad", "android", "optimized for",
                  "automatically detects", "#1", "guarantee", "emoji keyboard",
-                 "predicts", "ai-powered", "sound effects"),
+                 "predicts", "ai-powered", "sound effects", "100 themes",
+                 "100 original", "other 92", "latin-alphabet",
+                 "45 layouts", "hong kong", "limited time", "in season"),
 }
 REQUIRED = {
     "dbhalo": ("not a certified",),
@@ -102,8 +106,9 @@ REQUIRED = {
                  "not a medical device", "does not give medical advice",
                  "no account", "5 minutes to 2 hours"),
     "keymochi": ("one-time in-app purchase", "cannot read the hinge",
-                 "full access", "no networking code", "latin-alphabet",
-                 "92 themes", "system key click", "8 themes"),
+                 "full access", "no networking code", "more than 40 languages",
+                 "192 themes", "8 themes", "200", "zhuyin", "cangjie",
+                 "hangul", "right to left", "haptics", "iphone only"),
 }
 
 

@@ -1,3 +1,5 @@
+> **〔作廢 2026-12-01〕本稿不發、不改稿、不刪：CLAUDE 6.7 Hacker News 不經營（統籌 rulings/2026-11-30_2307_extra.md 二之 6b、2026-12-01_0107_extra.md 三 1274；push-kit 同則 en-hn-show 已標 status: void）。**
+
 # UsageNow：Show HN 主文＋作者首則留言＋安全性問答（claudeusagemini-03）
 
 | 項目 | 內容 |

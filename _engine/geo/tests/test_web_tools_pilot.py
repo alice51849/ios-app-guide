@@ -26,6 +26,10 @@ NETWORK_RE = re.compile(r"\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|EventSou
 URL_RE = re.compile(r"https?://[^\s\"'<>)]+")
 CSP_RE = re.compile(r'<meta http-equiv="Content-Security-Policy" content="([^"]*)">')
 PRICE_WORDS_RE = re.compile(r"\bfree\b|免費|無料|\bpro\b|\$\s?\d|NT\$|¥|\d\s?円", re.IGNORECASE)
+# Live-verified store copy (iTunes lookup id6824946559 matches it word for word).
+DUO_STORE = json.loads((GEO.parent / "data" / "duowallpaperstudio_full.json").read_text(encoding="utf-8"))
+DUO_STORE_LOCALE = {"en": "en-US", "zh-Hant": "zh-Hant", "ja": "ja"}
+PIXEL_SIZE_RE = re.compile(r"\d{3,4}\s*[x×]\s*\d{3,4}")
 
 
 def without_counter(page: str) -> str:
@@ -190,8 +194,19 @@ class WebToolsPilotTest(unittest.TestCase):
             self.assertNotIn("三星", page)
             if tool is pilot.DUO:
                 self.assertTrue(t["title"].startswith(("Cover Screen Wallpaper", "外螢幕桌布", "外画面")))
-                for w, h in pilot.DUO_SCREENS.values():
-                    self.assertIn(f"{w} x {h}", page)
+                # Every pixel size on the page must be in that locale's current store
+                # description (1.0.8 lists only the cover screen's 1398 x 2034).
+                description = DUO_STORE[DUO_STORE_LOCALE[locale]]["description"]
+                stated = PIXEL_SIZE_RE.findall(page)
+                self.assertIn("1398 x 2034", stated, locale)
+                for size in stated:
+                    self.assertIn(size, description, (locale, size))
+                # The sizes table restates the description's HD export line, cell by cell.
+                self.assertEqual(2, len(t["sizes_rows"]))
+                for cell in t["sizes_rows"]:
+                    self.assertIn(cell.casefold(), description.casefold(), (locale, cell))
+                    self.assertIn(f"<td>{html.escape(cell, quote=True)}</td>", page)
+                self.assertIn("App Store", t["sizes_source"])
                 self.assertNotIn('id="faq"', page)
             else:
                 for url in (pilot.US_SOURCE, pilot.TW_SOURCE, pilot.JP_SOURCE):

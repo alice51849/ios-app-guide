@@ -1388,6 +1388,85 @@ class DailyPortfolioCoverageTests(unittest.TestCase):
         self.assertIsNotNone(match("zh-Hant", "故事。" + base[:-1] + "…"))
         self.assertIsNone(match("zh-Hant", "故事。" + base[:2] + "…"))
 
+    def test_trial_gap_listed_innocent_words_are_not_trial_claims(self):
+        """coordinator 11-29 1507 1771, redone 11-30: only the listed innocent whole words
+        (latest, country, entry), with no "trial" and no digit near them in the sentence, stop
+        counting in "try … free" (threads-autopilot mirror)."""
+        match = trial_offer_gate.trial_offer_match
+        for text in (
+            "💡 Résumé rules flip by country: the US & UK expect NO photo and no birth date,"
+            " while Germany, France & Japan usually expect a photo. Free by-country guide:",
+            "Free entry with one optional, non-recurring Pro purchase.",
+            "Free entry with a lifetime unlock.",
+            "Reference: free passport-size table by country → https://open.cait518.cc/ios-app-guide/data/",
+            "Free entries for every country you add.",
+            "Free in all countries.",
+            "Free entry. Trial ends.",
+            "Free entry. 7 days.",
+        ):
+            with self.subTest(text=text):
+                self.assertIsNone(match("en-US", text))
+
+    def test_trial_gap_separable_glued_and_plain_trial_clauses_still_count(self):
+        """11-30 re-review: separable / glued trial forms must stay held (rule 4.4)."""
+        match = trial_offer_gate.trial_offer_match
+        for locale, text in (
+            # Every sentence the 11-30 re-reviews named.
+            ("de-DE", "Jetzt kostenlos austesten!"),
+            ("de-DE", "Kostenlos antesten."),
+            ("de-DE", "Gratis durchtesten."),
+            ("de-DE", "Kostenlos weitertesten."),
+            ("de-DE", "Gratis anprobieren."),
+            ("de-DE", "Jetzt kostenlos auszuprobieren."),
+            ("de-DE", "Die App kostenlos anzutesten lohnt sich."),
+            ("nl-NL", "Nu gratis uittesten."),
+            ("id", "Gratis untuk dicoba."),
+            ("ms", "Percuma untuk dicuba."),
+            # 11-30 2.7 review must-fix 1: "trial" near a listed word, same sentence.
+            ("en-US", "Free entry trial."),
+            ("en-US", "Free latest trial."),
+            ("en-US", "Free country trial."),
+            ("en-US", "Free entry-level trial."),
+            ("en-US", "Free entry trial for 7 days."),
+            ("en-US", "Free entry — trial ends in 7 days."),
+            ("en-US", "Free entry; trial period 7 days."),
+            ("en-US", "Gratis entry trial."),
+            ("de-DE", "Kostenlos: Entry-Trial 7 Tage."),
+            ("en-US", "Trial: free entry for everyone."),
+            # 11-30 coordinator: any digit (ASCII or full-width) near a listed word, same sentence.
+            ("en-US", "Free entry for 7 days."),
+            ("en-US", "Free entry for 7 days, then one purchase."),
+            ("en-US", "Free entry for ７ days."),
+            ("de-DE", "Kostenlos: Latest 14 Tage gratis."),
+            ("id", "Gratis entry 30 hari."),
+            # telegram [227] is held again by its "5"; the reviewed allow-list row (0003) still
+            # lets that exact post through.
+            ("en-US", "Rediscover resurfaces a few unread ones daily. Free keeps your latest 5. Pro"
+             " unlocks unlimited, one-time."),
+            # Plain clauses, every language of the package.
+            ("en-US", "Try your first scan free; one purchase unlocks unlimited scanning."),
+            ("en-US", "Free entry: try it today."),
+            ("en-US", "Our latest app: try it free."),
+            ("de-DE", "Jetzt kostenlos testen."),
+            ("fr-FR", "Essayez gratuitement."),
+            ("ru", "Попробуй бесплатно."),
+            ("el", "Δοκίμασε δωρεάν."),
+            ("he", "נסו בחינם."),
+            ("ar-SA", "جرب مجانا."),
+            ("th", "ลองใช้ฟรี"),
+            ("th", "ลองฟรี"),
+            ("th", "ลองเล่นฟรี"),
+            ("ar-SA", "جرب التطبيق بالمجان"),
+            ("he", "נסו ובחינם."),
+            ("vi", "Dùng thử miễn phí."),
+            ("hi", "मुफ़्त में आज़माएं।"),
+            ("id", "Coba gratis sekarang."),
+            ("ms", "Cuba secara percuma."),
+            ("nl-NL", "Probeer het gratis."),
+        ):
+            with self.subTest(locale=locale, text=text):
+                self.assertIsNotNone(match(locale, text))
+
     def test_current_live_registry_is_covered_without_a_static_post_pool(self):
         selected_ids = {app.app_id for app in self.apps}
         self.assertEqual(

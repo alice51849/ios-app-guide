@@ -64,6 +64,54 @@ def text_sha256(text):
     return hashlib.sha256(str(text or "").strip().encode("utf-8")).hexdigest()
 
 
+# Whole words that merely contain a try / free word (coordinator 11-29 1507 1771, redone 11-30
+# after the re-review; same list and guard as threads-autopilot natural_cta.TRIAL_GAP_INNOCENT_WORDS,
+# _trial_gap_lift_near and _trial_gap_second_guard; the compiled patterns are equal): "Free keeps your latest 5", "Free by-country guide", "Free entry
+# with ..." are not "free ... test / try". Only these listed words are let through: the second word
+# may still sit inside any other word, so separable and glued forms keep counting ("kostenlos
+# auszuprobieren", "kostenlos anzutesten", "Gratis untuk dicoba", "Percuma untuk dicuba").
+GAP_INNOCENT_WORDS = ("latest", "country", "countries", "entry", "entries")
+# 11-30 2.7 review, must-fix 1 (same as natural_cta.TRIAL_GAP_INNOCENT_LIFTS): a listed word is
+# not let through when one of these whole words stands within word_gap characters of it, before
+# or after, in the same sentence ("Free entry trial.", "Kostenlos: Entry-Trial 7 Tage.").
+GAP_INNOCENT_LIFTS = ("trial", "trials")
+# 11-30 coordinator (no regression, rule 4.4; same as natural_cta.TRIAL_GAP_INNOCENT_LIFT_PATTERNS):
+# nor when any digit (\d: ASCII, full-width and other Unicode digits) stands there, in any
+# language ("Free entry for 7 days.", "Gratis entry 30 hari.", "Kostenlos: Latest 14 Tage gratis.").
+GAP_INNOCENT_LIFT_PATTERNS = (r"\d",)
+
+
+def _gap_lift_near(stops, word_gap):
+    """Zero-width check: a lift word or a digit within word_gap characters, same sentence."""
+    stop = f"[^{re.escape(stops)}]"
+    words = [rf"(?<![^\W_]){re.escape(word)}(?![^\W_])" for word in GAP_INNOCENT_LIFTS]
+    words += list(GAP_INNOCENT_LIFT_PATTERNS)
+    ahead = rf"(?={stop}{{0,{word_gap}}}?(?:{'|'.join(words)}))"
+    # Python lookbehinds are fixed width: one per word and distance.
+    behind = [
+        rf"(?<={word}{stop}{{{distance}}})"
+        for word in words
+        for distance in range(word_gap + 1)
+    ]
+    return "|".join([ahead, *behind])
+
+
+def _gap_second_guard(words, stops, word_gap):
+    """Zero-width check: the second word does not start inside an innocent whole word,
+    unless a lift word ("trial") or a digit stands near it in the same sentence."""
+    near = _gap_lift_near(stops, word_gap)
+    guards = []
+    for innocent in GAP_INNOCENT_WORDS:
+        for cut in range(1, len(innocent)):
+            if any(innocent[cut:].startswith(word) for word in words):
+                guards.append(
+                    rf"(?:(?<!(?<![^\W_]){re.escape(innocent[:cut])})"
+                    rf"|(?!{re.escape(innocent[cut:])}(?![^\W_]))"
+                    rf"|{near})"
+                )
+    return "".join(guards)
+
+
 class TrialOfferCatalogue:
     def __init__(self, document):
         self.document = document
@@ -90,8 +138,12 @@ class TrialOfferCatalogue:
         frees = alternatives(document["free_words"])
         gap = f"[^{re.escape(document['gap_stops'])}]{{0,{int(document['word_gap'])}}}?"
         lead = r"(?<![^\W_])"
+        stops, word_gap = document["gap_stops"], int(document["word_gap"])
+        try_guard = _gap_second_guard(document["try_words"], stops, word_gap)
+        free_guard = _gap_second_guard(document["free_words"], stops, word_gap)
         self.gap = re.compile(
-            rf"{lead}(?:{tries}){gap}(?:{frees})|{lead}(?:{frees}){gap}(?:{tries})"
+            rf"{lead}(?:{tries}){gap}{free_guard}(?:{frees})"
+            rf"|{lead}(?:{frees}){gap}{try_guard}(?:{tries})"
         )
         self.ellipses = list(document["ellipses"])
         self.min_prefix = int(document["min_truncated_prefix"])

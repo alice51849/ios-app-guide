@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-30T00:25:05Z",
+ "generated": "2026-11-30T13:52:15Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 103,
-  "ok_backfilled_earlier": 155,
+  "ok_reply": 105,
+  "ok_backfilled_earlier": 157,
   "unknown_app": 47,
-  "ok_store_only": 576,
+  "ok_store_only": 574,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18167296789496256",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgXdvr_kcAf",
+   "date": "2026-11-30",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/1 週二）穿什麼？ 台北 13–27°C 台中 15–25°C 高雄 21–28°C 以台北來說，早晚涼：長袖＋薄外套，洋蔥式穿法方便調整。 日夜溫差 14 度，早上出門多帶一件。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "17971978020077694",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgWaZ04Dfbi",
+   "date": "2026-11-30",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Midterms now, finals next, and \"study everything\" was my whole plan. Now each class gets its own cute checklist: chapter notes, practice pro",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "17875177710643209",
@@ -2477,16 +2501,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctct0zgoHI",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Sereno: Ήχοι Ύπνου White noise για ύπνο & εστίαση Αγοράστε μία φορά, κοιμηθείτε για πάντα. Συνδυάστε δεκάδες ζωντανούς ήχους σε πάνω από 100",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17961387984296869",
-   "at": "2026-11-30T00:22:34Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -2926,11 +2945,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctchfWCfMz",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "100 Notes Studio: Pen & Paper Χειρόγραφες σημειώσεις & PDF Ιδιωτικό και offline στούντιο για tablet και γραφίδα: χειρόγραφο, σχολιασμός PDF,",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17956653585338251",
+   "at": "2026-11-30T13:49:36Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3476,16 +3500,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctcmz8D1Ad",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "OnePage PPT: Παρουσίαση AI Σημειώσεις σε μία διαφάνεια Επικολλήστε σημειώσεις, στιγμιότυπα ή ένα PDF και πάρτε μία άρτια διαφάνεια 16:9 με γ",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18185017846434012",
-   "at": "2026-11-30T00:22:34Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3825,11 +3844,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctcby_Ecrd",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "MoneyTag: Έσοδα και έξοδα Έργα · Ετικέτες · Αναφορά Ελεύθερος επαγγελματίας, πάγκος στη λαϊκή, ενοικιαζόμενο, ταμείο τάξης: το καθένα κρατά ",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17949764232368796",
+   "at": "2026-11-30T13:49:36Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

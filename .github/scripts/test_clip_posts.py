@@ -125,7 +125,10 @@ class ClipPostsTest(unittest.TestCase):
         self.assertIn("ct=" + D.app_campaign("youtube", "1"), C.with_campaign("https://apps.apple.com/us/app/id1?ct=h7_mochi_b", "yt"))
 
     def test_instagram_caption_points_to_search_and_bio_with_few_tags(self):
-        text = C.caption(clip("mochi", "ja"), "instagram")
+        # search-terms.json is rewritten every day from the rank history; this test is about the caption shape, so
+        # the live data stays out of it (2026-11-29: a real mochi/JP term stopped Reels, Telegram and backup clips).
+        with mock.patch.object(C.SC, "_terms", return_value={}):
+            text = C.caption(clip("mochi", "ja"), "instagram")
         self.assertIn("App Storeで「mochi」を検索", text)
         self.assertIn("プロフィール", text)
         self.assertLessEqual(text.count("#"), 3)

@@ -1467,6 +1467,99 @@ class DailyPortfolioCoverageTests(unittest.TestCase):
             with self.subTest(locale=locale, text=text):
                 self.assertIsNotNone(match(locale, text))
 
+    def test_trial_term_and_period_held_everyday_free_wording_not(self):
+        """11-30 ruling 1215 (threads-autopilot natural_cta._trial_term_re mirror): a free word next
+        to a trial noun or a limited period says a free trial; everyday free wording does not."""
+        match = trial_offer_gate.trial_offer_match
+        term = trial_offer_gate.catalogue().term
+        fold = trial_offer_gate.catalogue().fold
+        for locale, text in (
+            ('en-US', 'Free 7-day trial.'),
+            ('en-US', 'Free trials in 40 countries.'),
+            ('en-US', 'Start your free trial today.'),
+            ('de-DE', 'Kostenlos Probeabo'),
+            ('de-DE', 'Jetzt gratis Probemonat sichern.'),
+            ('fr-FR', 'Essai gratuit, puis un seul achat.'),
+            ('fr-FR', "Profitez d'une période d'essai gratuite."),
+            ('nl-NL', 'Gratis proefperiode.'),
+            ('sv', 'Gratis provperiod.'),
+            ('da', 'Gratis prøveperiode.'),
+            ('fi', 'Ilmainen kokeilujakso.'),
+            ('pl', 'Darmowy okres próbny.'),
+            ('cs', 'Zkušební verze zdarma.'),
+            ('sk', 'Skúšobná verzia zadarmo.'),
+            ('hu', 'Ingyenes próbaidőszak.'),
+            ('ro', 'Perioadă de probă gratuită.'),
+            ('ru', 'Бесплатный пробный период.'),
+            ('uk', 'Безкоштовний пробний період.'),
+            ('he', 'תקופת ניסיון בחינם.'),
+            ('ar-SA', 'تجربة مجانية.'),
+            ('ar-SA', 'ابدأ التجربة المجانية.'),
+            ('th', 'ทดลองฟรี'),
+            ('hi', 'मुफ़्त ट्रायल।'),
+            ('id', 'Masa percobaan gratis.'),
+            ('en-US', 'Free for 7 days then $2.99.'),
+            ('en-US', 'Every feature is free for 24 hours.'),
+            ('en-US', 'Free entry for 7 days.'),
+            ('de-DE', '7 Tage kostenlos.'),
+            ('de-DE', 'Alle Funktionen sind 24 Stunden lang kostenlos.'),
+            ('fr-FR', 'Tout est gratuit pendant 24 heures.'),
+            ('es-ES', 'Gratis durante 7 días.'),
+            ('it', 'Tutto è gratuito per 24 ore.'),
+            ('pt-BR', 'Todos os recursos são grátis por 24 horas.'),
+            ('nl-NL', 'Alles is 24 uur gratis.'),
+            ('sv', 'Alla funktioner är gratis i 24 timmar.'),
+            ('fi', 'Kaikki ominaisuudet ovat ilmaisia 24 tuntia.'),
+            ('pl', 'Wszystkie funkcje są bezpłatne przez 24 godziny.'),
+            ('cs', 'Všechny funkce jsou 24 hodin zdarma.'),
+            ('hu', '24 óráig minden funkció ingyenes.'),
+            ('tr', 'Tüm özellikler 24 saat ücretsizdir.'),
+            ('ru', 'Все функции бесплатны 24 часа.'),
+            ('uk', 'Усі функції безкоштовні 24 години.'),
+            ('ar-SA', 'كل الميزات مجانية لمدة 24 ساعة.'),
+            ('hi', '24 घंटे तक हर सुविधा मुफ़्त है।'),
+            ('th', 'ทุกฟีเจอร์ใช้ฟรี 24 ชั่วโมง'),
+            ('vi', 'Mọi tính năng miễn phí trong 24 giờ.'),
+            ('id', 'Semua fitur gratis 24 jam.'),
+            ('ms', 'Semua ciri percuma 24 jam.'),
+            ('ja', 'すべての機能を24時間無料でお使いいただけます。'),
+            ('ko', '모든 기능을 24시간 동안 무료로 쓸 수 있어요.'),
+            ('zh-Hant', '所有功能前 24 小時免費使用'),
+            ('zh-Hans', '所有功能前 24 小时免费使用'),
+            ('zh-Hant', '前 7 天免費'),
+        ):
+            with self.subTest(locale=locale, text=text):
+                self.assertIsNotNone(term.search(fold(text)))
+                self.assertIsNotNone(match(locale, text))
+        for locale, text in (
+            ('en-US', 'Free to crop.'),
+            ('en-US', '💡 Free by-country guide:'),
+            ('en-US', 'Full Pro edition, offline, ad-free and private.'),
+            ('en-US', 'Free to start, One-time unlock, No subscription.'),
+            ('en-US', 'The latest 50 screenshots include the complete core workflow for free.'),
+            ('en-US', 'Each tool includes one free complete use.'),
+            ('en-US', 'Free version: 2 lists; Premium is an in-app purchase.'),
+            ('en-US', 'Clean photos, free up space'),
+            ('en-US', 'A free, print-ready 5-day Zhuyin lesson plan for heritage Chinese schools'),
+            ('en-US', '🌻 Free bilingual 14-day Grade 1 Zhuyin summer warm-up'),
+            ('en-US', 'Basic forecast is free; a one-time unlock adds hourly and 7-day forecasts.'),
+            ('en-US', 'Free industrial design tips.'),
+            ('es-ES', 'Las 50 capturas más recientes incluyen gratis todo el flujo principal.'),
+            ('fr-FR', 'Modèles et retouches gratuits, premier export inclus.'),
+            ('el', 'Η δωρεάν έκδοση δουλεύει αμέσως και η πλήρης ξεκλειδώνεται με μία μόνο αγορά.'),
+            ('ko', '모든 템플릿과 편집은 무료, 첫 내보내기도 무료예요.'),
+            ('ar-SA', 'القوالب والتعديل مجانًا، وأول تصدير مشمول.'),
+            ('ar-SA', 'أحدث 50 لقطة شاشة تشمل كامل التجربة الأساسية مجانًا.'),
+            ('ur', 'حالیہ 50 اسکرین شاٹس کے لیے مکمل بنیادی تجربہ مفت ہے۔'),
+            ('ja', '無料は1日3件・各3分、Proは買い切り。'),
+            ('zh-Hant', '免費開始、一次解鎖、不訂閱。'),
+            ('zh-Hant', '🌻 免費小一入學前 14 天注音暖身日曆'),
+            ('zh-Hant', '習慣型 App 第 3 天就撞牆，免費層也留不住人。'),
+        ):
+            with self.subTest(locale=locale, text=text):
+                self.assertIsNone(term.search(fold(text)))
+                self.assertIsNone(match(locale, text))
+
     def test_current_live_registry_is_covered_without_a_static_post_pool(self):
         selected_ids = {app.app_id for app in self.apps}
         self.assertEqual(

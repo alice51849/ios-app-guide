@@ -112,6 +112,101 @@ def _gap_second_guard(words, stops, word_gap):
     return "".join(guards)
 
 
+# 11-30 ruling 1215 (rule 4.4; same lists and pattern as threads-autopilot natural_cta._trial_term_re,
+# the compiled patterns are equal): a free word next to a trial noun or a limited period, in
+# any order, says a free trial too ("Free 7-day trial.", "Free trials in 40 countries.",
+# "Kostenlos Probeabo", "essai gratuit", "ทดลองฟรี", "تجربة مجانية", "Free for 7 days then
+# $2.99.", "24時間無料"). Both words start a word for Latin, Greek and Cyrillic letters and
+# digits (so "industrial" is not "trial"); Thai, Arabic and Hebrew prefixes still count.
+# Arabic "تجربة" also means "experience" ("التجربة الأساسية مجانًا" = the core experience is
+# free), so it counts only right before its free word. A period is a number right before a
+# unit (no hyphen: "a free 14-day calendar", "hourly and 7-day forecast" are not offers), at
+# most PERIOD_GAP characters from the free word; CJK free words sit at most
+# CJK_PERIOD_GAP characters from it, and an ordinal (第 3 天) or a per-day quota
+# (1日3件) is not a period. Already caught elsewhere: prueba / prova / teste / deneme /
+# δοκιμή (try words), 無料体験 / お試し / 무료 체험 / 試用 (hand-written phrases).
+TERM_WORDS = (
+    "trial", "probe", "essai", "proef", "provperiod", "provmånad", "provversion", "prøveperiode",
+    "kokeilu", "próbn", "zkušební", "skúšobn", "próba", "probă", "пробн", "триал",
+    "ניסיון", "התנסות", "ทดลอง", "ट्रायल", "परीक्षण", "percobaan",
+)
+PERIOD_UNITS = (
+    "day", "days", "week", "weeks", "month", "months", "hour", "hours", "tag", "tage",
+    "tagen", "woche", "wochen", "monat", "monate", "monaten", "stunde", "stunden", "jour", "jours",
+    "semaine", "semaines", "mois", "heure", "heures", "día", "días", "dia", "dias", "semana",
+    "semanas", "mes", "meses", "hora", "horas", "giorno", "giorni", "settimana", "settimane", "mese",
+    "mesi", "ora", "ore", "mês", "dag", "dagen", "weken", "maand", "maanden", "uur",
+    "dagar", "vecka", "veckor", "månad", "månader", "timme", "timmar", "dage", "uge", "uger",
+    "måned", "måneder", "dager", "uke", "uker", "päivä", "päivää", "päivän", "viikko", "viikkoa",
+    "kuukausi", "kuukautta", "tunti", "tuntia", "dzień", "dni", "tydzień", "tygodnie", "tygodni", "miesiąc",
+    "miesiące", "miesięcy", "godzina", "godziny", "godzin", "den", "dny", "dní", "dnů", "týden",
+    "týdny", "týdnů", "měsíc", "měsíce", "měsíců", "hodina", "hodiny", "hodin", "deň", "týždeň",
+    "týždne", "týždňov", "mesiac", "mesiace", "mesiacov", "hodín", "nap", "napig", "napos", "hét",
+    "hétig", "hetes", "hónap", "hónapig", "hónapos", "óra", "órás", "óráig", "zi", "zile",
+    "săptămână", "săptămâni", "lună", "luni", "oră", "gün", "günlük", "hafta", "haftalık", "ay",
+    "aylık", "saat", "saatlik", "день", "дня", "дней", "неделя", "недели", "недель", "неделю",
+    "месяц", "месяца", "месяцев", "час", "часа", "часов", "дні", "днів", "тиждень", "тижні",
+    "тижнів", "місяць", "місяці", "місяців", "година", "години", "годин", "ημέρα", "ημέρες", "ημερών",
+    "μέρα", "μέρες", "μερών", "εβδομάδα", "εβδομάδες", "εβδομάδων", "μήνα", "μήνες", "μηνών", "ώρα",
+    "ώρες", "ωρών", "יום", "ימים", "שבוע", "שבועות", "חודש", "חודשים", "שעה", "שעות",
+    "يوم", "أيام", "ايام", "يوما", "يومًا", "أسبوع", "أسابيع", "شهر", "أشهر", "ساعة",
+    "ساعات", "दिन", "दिनों", "सप्ताह", "हफ्ते", "हफ़्ते", "महीने", "महीना", "घंटे", "घंटा",
+    "ngày", "tuần", "tháng", "giờ", "hari", "minggu", "bulan", "jam",
+)
+PERIOD_UNITS_THAI = (
+    "วัน", "สัปดาห์", "เดือน", "ชั่วโมง",
+)
+PERIOD_UNITS_CJK = (
+    "日間", "日", "天", "일간", "일", "週間", "週", "周", "주간", "주", "か月", "ヶ月",
+    "カ月", "个月", "個月", "개월", "時間", "小时", "小時", "시간",
+)
+CJK_FREE_WORDS = (
+    "無料", "免費", "免费", "무료",
+)
+# Free words the term and period checks add to free_words (pl "darmowy okres próbny").
+TERM_FREE_WORDS = ("darmow",)
+PERIOD_GAP = 20
+CJK_PERIOD_GAP = 4
+
+
+
+def _term_pattern(free_words, stops, word_gap):
+    """The 1215 term / period pattern (natural_cta._trial_term_re)."""
+
+    def alternatives(words):
+        return "|".join(re.escape(word) for word in sorted(set(words), key=len, reverse=True))
+
+    stop = f"[^{re.escape(stops)}]"
+    lead = r"(?<![0-9a-zÀ-ɏḀ-ỿͰ-ϿЀ-ӿ])"
+    frees = alternatives(tuple(free_words) + TERM_FREE_WORDS)
+    terms = alternatives(TERM_WORDS)
+    cjk = alternatives(CJK_FREE_WORDS)
+    gap = f"{stop}{{0,{word_gap}}}?"
+    period_gap = f"{stop}{{0,{PERIOD_GAP}}}?"
+    cjk_gap = f"{stop}{{0,{CJK_PERIOD_GAP}}}?"
+    period = (
+        rf"(?<![0-9])\d+\s?(?:(?:{alternatives(PERIOD_UNITS)})(?![^\W_])"
+        rf"|(?:{alternatives(PERIOD_UNITS_THAI)}))"
+    )
+    cjk_period = (
+        rf"(?<![0-9第])(?<!第\s)\d+\s?(?:{alternatives(PERIOD_UNITS_CJK)})"
+        r"(?![0-9回次번개件])"
+    )
+    return re.compile(
+        "|".join(
+            (
+                rf"{lead}(?:{frees}){gap}{lead}(?:{terms})",
+                rf"{lead}(?:{terms}){gap}{lead}(?:{frees})",
+                r"تجرب[ةه]\s+(?:ال)?مجان",
+                rf"{lead}(?:{frees}){period_gap}{period}",
+                rf"{period}{period_gap}{lead}(?:{frees})",
+                rf"(?:{cjk}){cjk_gap}{cjk_period}",
+                rf"{cjk_period}{cjk_gap}(?:{cjk})",
+            )
+        )
+    )
+
+
 class TrialOfferCatalogue:
     def __init__(self, document):
         self.document = document
@@ -145,6 +240,7 @@ class TrialOfferCatalogue:
             rf"{lead}(?:{tries}){gap}{free_guard}(?:{frees})"
             rf"|{lead}(?:{frees}){gap}{try_guard}(?:{tries})"
         )
+        self.term = _term_pattern(document["free_words"], stops, word_gap)
         self.ellipses = list(document["ellipses"])
         self.min_prefix = int(document["min_truncated_prefix"])
         self.locales = document.get("locales") or {}
@@ -176,6 +272,9 @@ class TrialOfferCatalogue:
             if pattern.search(folded):
                 return phrase
         found = self.gap.search(folded)
+        if found:
+            return found.group(0)
+        found = self.term.search(folded)
         if found:
             return found.group(0)
         bases = self.bases(locale)

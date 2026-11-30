@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-29T17:58:16Z",
+ "generated": "2026-11-30T00:25:05Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 103,
-  "ok_backfilled_earlier": 153,
+  "ok_backfilled_earlier": 155,
   "unknown_app": 47,
-  "ok_store_only": 578,
+  "ok_store_only": 576,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -2477,11 +2477,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctct0zgoHI",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sereno: Ήχοι Ύπνου White noise για ύπνο & εστίαση Αγοράστε μία φορά, κοιμηθείτε για πάντα. Συνδυάστε δεκάδες ζωντανούς ήχους σε πάνω από 100",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17961387984296869",
+   "at": "2026-11-30T00:22:34Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -2885,16 +2890,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctc7ZDjmRy",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee: Οργάνωση Ταξιδιού Πρόγραμμα & λίστα αποσκευών Σχεδίασε έξυπνα, ετοίμασε ελαφριά βαλίτσα, ταξίδεψε πιο χαρούμενα. Μία αγορά, χωρίς σ",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18133842166694141",
-   "at": "2026-11-29T17:55:45Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3476,11 +3476,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctcmz8D1Ad",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "OnePage PPT: Παρουσίαση AI Σημειώσεις σε μία διαφάνεια Επικολλήστε σημειώσεις, στιγμιότυπα ή ένα PDF και πάρτε μία άρτια διαφάνεια 16:9 με γ",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18185017846434012",
+   "at": "2026-11-30T00:22:34Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3762,16 +3767,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctc1ajiIpY",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport Lite: Φωτό ταυτότητας Φωτογραφίες διαβατηρίου Φτιάξτε φωτογραφίες διαβατηρίου, βίζας και εγγράφων με καθοδηγούμενες διαστάσεις, εργ",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17875340652648100",
-   "at": "2026-11-29T17:55:45Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

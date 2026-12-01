@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — Achtergrond, vouwbare telefoon | iOS App"
 lang: "nl-NL"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/nl-NL/index.html"
-modified: "2026-11-30"
+modified: "2026-12-01"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

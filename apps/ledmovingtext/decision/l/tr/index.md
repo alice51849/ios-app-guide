@@ -2,7 +2,7 @@
 title: "LED Moving Text — Kayan yazı ve ışıklı tabelalar | iOS App"
 lang: "tr"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/ledmovingtext/decision/l/tr/index.html"
-modified: "2026-11-30"
+modified: "2026-12-01"
 app_store_id: "6806639602"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

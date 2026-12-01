@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-30T13:52:15Z",
+ "generated": "2026-12-01T05:52:51Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 105,
-  "ok_backfilled_earlier": 157,
+  "ok_reply": 107,
+  "ok_backfilled_earlier": 159,
   "unknown_app": 47,
-  "ok_store_only": 574,
+  "ok_store_only": 572,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18100746038393974",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgZE4Bblu1v",
+   "date": "2026-12-01",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Friendsgiving at my place this year, so naturally I made lists. A menu list and a grocery list, both cute enough that I don't dread opening ",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18167296789496256",
@@ -24,6 +36,18 @@
    "why": "brand",
    "ios_id": "6779552704",
    "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18117597593039327",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgXzlfJgeMp",
+   "date": "2026-11-30",
+   "app": "wordmate",
+   "status": "ok_reply",
+   "text": "单词卡・复习・单词小组件。 44 种语言的单词按机场、酒店、问路等 14 个实用主题、84 个单元分开背,分初中高 3 个级别,还能听发音,学英语时每个单词都配例句。 Wordmate：44 种语言背单词",
+   "why": "brand",
+   "ios_id": "6789917808",
+   "locale": "ja"
   },
   {
    "channel": "threads",
@@ -2205,11 +2229,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcWPSkplH",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi DoneStamp: Τελευταία Θυμήσου πότε το έκανες Κάν’ το, πάτησε — εμείς θυμόμαστε πότε. Κατάγραψε κάθε περιστασιακό ή επαναλαμβανόμενο γεγ",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17928033285444057",
+   "at": "2026-12-01T05:50:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -2419,11 +2448,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcRLqFK2q",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi: Χαριτωμένες λίστες Οργάνωσε τη μέρα γλυκά Η λίστα εργασιών που όντως απολαμβάνεις. Ζεστή, χαριτωμένη και τόσο ικανοποιητική στο τσεκά",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18100733312557509",
+   "at": "2026-12-01T05:50:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -2945,16 +2979,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctchfWCfMz",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper Χειρόγραφες σημειώσεις & PDF Ιδιωτικό και offline στούντιο για tablet και γραφίδα: χειρόγραφο, σχολιασμός PDF,",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17956653585338251",
-   "at": "2026-11-30T13:49:36Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3844,16 +3873,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctcby_Ecrd",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag: Έσοδα και έξοδα Έργα · Ετικέτες · Αναφορά Ελεύθερος επαγγελματίας, πάγκος στη λαϊκή, ενοικιαζόμενο, ταμείο τάξης: το καθένα κρατά ",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17949764232368796",
-   "at": "2026-11-30T13:49:36Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

@@ -21,6 +21,7 @@ V kategórii, kde je citlivosť údajov kľúčová, správna aplikácia na sled
 - Bez sledovania
 - Súkromné / v zariadení
 - App Store · Zadarmo
+- ★ 4.0/5 · 1
 
 [Získajte Cyca v App Store →](https://apps.apple.com/sk/app/id6782251621?pt=118326163&ct=geo_pick&mt=8)
 

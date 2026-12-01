@@ -290,7 +290,7 @@
       "record_count": 61
     },
     "bn-BD": {
-      "date_modified": "2026-12-01T13:09:30Z",
+      "date_modified": "2026-12-01T15:48:55Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -300,7 +300,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "643b88318fa8e6beb51f2c40609e3e7f23bde1c1c643c671ce10cb68a3f0e609",
+          "sha256": "badc31498e7e370ae3b78881cb931e5d376f13d63c17f81b15b8769d0e3cdd91",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -310,7 +310,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "6c8819da0dbff05bfa5bdabab9e720534447c8bcc752aaec208a82e5f95efa30",
+          "sha256": "603550a9c9e383912c775a25723fbee5fe4d12c341735b272ab5d6524f2102d5",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -321,7 +321,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "ca1f76ab0ff1f2d236922d0f94ed0c19ff4d3579dea101808f2bbbdd370f1bb7",
+          "sha256": "b0f3e0744b85f3689b66aea68d5d97c277d426109c5c5dd9e3d9129ea1ce0293",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2250,7 +2250,7 @@
       "record_count": 61
     }
   },
-  "generation_digest": "2c4cde96fd08146ed5303d5c330932b7d22987a32757940cd8e6d0d1ceacf7a2",
+  "generation_digest": "c762b7fe6fb9ba40c868d42d55fe11073f145d5be77ed97162dd91b96b4eb0e7",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2263,7 +2263,7 @@
   "site": "https://open.cait518.cc/ios-app-guide",
   "sitemap_sha256": "8e8bd33b7fd3af60f30756d3f54ff142dd55a8408c975ae314b00cbe5ec2a62c",
   "source": {
-    "catalog_content_digest": "0be32666a2da64f29be46e1b9434e4e1a79b85957b897c7677defc09f580de73",
+    "catalog_content_digest": "63d1d75db6cdfcba8d06c43d1628522edebea43c5fff45bf7755ffb776a54586",
     "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",

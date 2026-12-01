@@ -21,7 +21,7 @@ publisher: "Lumi Studio"
 - 無追蹤
 - 隱私優先／裝置端
 - App Store · 免費
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [在 App Store 取得 ScanTo Pro →](https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=geo_pick&mt=8)
 

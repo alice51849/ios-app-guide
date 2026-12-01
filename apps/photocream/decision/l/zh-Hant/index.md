@@ -19,7 +19,7 @@ publisher: "Lumi Studio"
 - 無廣告
 - 隱私優先／裝置端
 - App Store · 免費
-- ★ 3.0/5 · 2
+- ★ 3.7/5 · 3
 
 [在 App Store 取得 PhotoCream →](https://apps.apple.com/tw/app/id6781808054?pt=118326163&ct=geo_pick&mt=8)
 

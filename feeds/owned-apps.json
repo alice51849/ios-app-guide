@@ -290,7 +290,7 @@
       "record_count": 61
     },
     "bn-BD": {
-      "date_modified": "2026-12-01T09:58:51Z",
+      "date_modified": "2026-12-01T11:29:45Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -300,7 +300,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "b757f0c85542556eb1fe47a77d57c055f3b5bd0d0eb2af125853bc15136e1e9e",
+          "sha256": "74da49dff5ea5fe9147a397f3464f19708eb2e94a3d211a9b81f0058ce147880",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -310,7 +310,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "c24fc0931041e8f032b888b9b6fe061587b85f0a53efd4a2b4d0e0c55c45ea5e",
+          "sha256": "f0c9a49a296cfc7b3d36a4fe792c5048d4b0da495619f663184782ccc5f63146",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -321,7 +321,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "0fc15176fe40acd8b2ec508b62865c9c519e4149c2c9dbf134809733dbb04469",
+          "sha256": "67fafc2a2361f1b853a9e4da4dfef2abda6201e1c5fe2329af242b8b85c0929a",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2250,7 +2250,7 @@
       "record_count": 61
     }
   },
-  "generation_digest": "f70c05cf646e9d5d7458fe70daac8101b96cc4b6be61d70448ce7a60395ad76e",
+  "generation_digest": "0108e8832808240c11a85c6358241a12435ac6650cf28bcc239a0ef12d2ecaaf",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2263,7 +2263,7 @@
   "site": "https://open.cait518.cc/ios-app-guide",
   "sitemap_sha256": "8e8bd33b7fd3af60f30756d3f54ff142dd55a8408c975ae314b00cbe5ec2a62c",
   "source": {
-    "catalog_content_digest": "e8ca9b6f86ee15c68247ef69b1ea980b712af184be827bbf6f3c600f7a06ebcc",
+    "catalog_content_digest": "0be32666a2da64f29be46e1b9434e4e1a79b85957b897c7677defc09f580de73",
     "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",

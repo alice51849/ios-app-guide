@@ -20,6 +20,7 @@ publisher: "Lumi Studio"
 - 無追蹤
 - 隱私優先／裝置端
 - App Store · 免費
+- ★ 5.0/5 · 1
 
 [在 App Store 取得 Wordmate Lite 每天五個單字](https://apps.apple.com/tw/app/id6797601720?pt=118326163&ct=geo_pick&mt=8)
 

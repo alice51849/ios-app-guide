@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T05:52:51Z",
+ "generated": "2026-12-02T02:46:31Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 107,
-  "ok_backfilled_earlier": 159,
+  "ok_reply": 109,
+  "ok_backfilled_earlier": 161,
   "unknown_app": 47,
-  "ok_store_only": 572,
+  "ok_store_only": 570,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18145028038611857",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgaSDP3jypK",
+   "date": "2026-12-01",
+   "app": "dailymate",
+   "status": "ok_reply",
+   "text": "英语口语・日常会话每日一句。 每句都是能看懂使用时机的完整表达,不把语言拆成孤立单词。 DailyMate：用句子学语言",
+   "why": "brand",
+   "ios_id": "6790418321",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18100746038393974",
@@ -24,6 +36,18 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "17961282591266575",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgaDrrGFjM2",
+   "date": "2026-12-01",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/2 週三）穿什麼？ 台北 16–28°C 台中 17–28°C 高雄 22–29°C 以台北來說，舒服：短袖或薄長袖，進冷氣房帶一件薄外套。 日夜溫差 12 度，早上出門多帶一件。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
   },
   {
    "channel": "threads",
@@ -2229,16 +2253,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcWPSkplH",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: Τελευταία Θυμήσου πότε το έκανες Κάν’ το, πάτησε — εμείς θυμόμαστε πότε. Κατάγραψε κάθε περιστασιακό ή επαναλαμβανόμενο γεγ",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17928033285444057",
-   "at": "2026-12-01T05:50:23Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -2292,11 +2311,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcE6TDkmC",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "G+Money Lite: Έξοδα ταξιδιού Έξοδα, προϋπολογισμός & FX Ταξιδιωτικά χρήματα, απλά · Δωρεάν: ισοτιμίες, προϋπολογισμός, σύνοψη · 1 ταξίδι · 3",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18024798140949498",
+   "at": "2026-12-02T02:43:58Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -2448,16 +2472,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcRLqFK2q",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: Χαριτωμένες λίστες Οργάνωσε τη μέρα γλυκά Η λίστα εργασιών που όντως απολαμβάνεις. Ζεστή, χαριτωμένη και τόσο ικανοποιητική στο τσεκά",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18100733312557509",
-   "at": "2026-12-01T05:50:23Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4481,11 +4500,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcMm9FHm0",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: Σβήστε δεδομένα Απόκρυψη πριν την κοινοποίηση Κρύψτε ιδιωτικά στοιχεία στη συσκευή πριν την κοινοποίηση. Κάθε αντίγραφο ανοίγε",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18095656244226188",
+   "at": "2026-12-02T02:43:58Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

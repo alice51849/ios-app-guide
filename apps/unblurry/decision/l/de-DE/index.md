@@ -20,6 +20,7 @@ Kinder halten nie still, daher sind leicht unscharfe und verwackelte Fotos unver
 - Kein Tracking
 - Privat / auf dem Gerät
 - App Store · Kostenlos
+- ★ 5.0/5 · 1
 
 [Unblurry im App Store herunterladen →](https://apps.apple.com/de/app/id6782275018?pt=118326163&ct=geo_pick&mt=8)
 

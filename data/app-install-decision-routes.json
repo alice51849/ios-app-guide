@@ -5,8 +5,8 @@
   "description": "First-party install decision routes for every verified live iOS app and Apple locale, with a direct App Store path, purchase model, privacy facts, device surfaces and provenance.",
   "identifier": "https://open.cait518.cc/ios-app-guide/data/app-install-decision-routes.json",
   "dateModified": "2026-12-02",
-  "content_digest": "043fff1cf90d37c22a589ebb4ff406eed758f3aec17fe0b83f544e3431c5f907",
-  "generation_digest": "abad598edab83f6272882e0bc8c4bee45c3948d6949f5fcfee4c980b6abc2af4",
+  "content_digest": "c4f070216bfddd138db2376fb8a3868fb34fc2fc9b273151855d86e12ca7549e",
+  "generation_digest": "50e4710613ef1d9c11adb04504ab041bbde9c6a9efbddd32eb46f253650d5f4b",
   "publisher_disclosure": "First-party decision-support material published by Lumi Studio, the developer of every listed app; not an independent ranking or measured search-volume product.",
   "ordering": "official_locale_order_then_priority_then_alphabetical_app_name",
   "priority_app_keys": [
@@ -21917,7 +21917,8 @@
         "Keine Werbung",
         "Kein Tracking",
         "Privat / auf dem Gerät",
-        "App Store · Kostenlos"
+        "App Store · Kostenlos",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/de-DE/answers/best-app-to-fix-blurry-photos-of-kids-on-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/unblurry/decision/l/de-DE/index.html",
@@ -21930,7 +21931,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "EUR",
-        "formatted_price": "Kostenlos"
+        "formatted_price": "Kostenlos",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "Lesen Sie den vollständigen Leitfaden",
       "publisher_disclosure": "Ein vom App-Entwickler Lumi Studio selbst verfasster Ratgeber. App-Namen sind Marken ihrer jeweiligen Eigentümer und werden nur zur Identifikation verwendet. Bei Entscheidungen zu Dokumenten, Gesundheit, Schule und Produktivität prüfen Sie bitte gegebenenfalls die offiziellen Vorgaben.",
@@ -134295,7 +134298,8 @@
         "Ещё",
         "Бесплатно начать · разовая разблокировка",
         "Без учётной записи",
-        "App Store · Бесплатно"
+        "App Store · Бесплатно",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ru/wifiaidlite.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/wifiaidlite/decision/l/ru/index.html",
@@ -134308,7 +134312,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "RUB",
-        "formatted_price": "Бесплатно"
+        "formatted_price": "Бесплатно",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "Прочитать полное руководство",
       "publisher_disclosure": "Это материал, созданный Lumi Studio, разработчиком всех перечисленных приложений.",

@@ -17,6 +17,7 @@ publisher: "Lumi Studio"
 - Бесплатно начать · разовая разблокировка
 - Без учётной записи
 - App Store · Бесплатно
+- ★ 5.0/5 · 1
 
 [Установить WiFi Aid Lite в App Store](https://apps.apple.com/ru/app/id6793414462?pt=118326163&ct=geo_pick&mt=8)
 

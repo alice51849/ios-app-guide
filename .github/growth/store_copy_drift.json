@@ -468,11 +468,18 @@
      "same": true
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-28",
-     "live_version": "1.0.7",
-     "same": true
+     "added": [
+      "Foco do dia",
+      "Desde · Hoje · Adiante — Salvar",
+      "Faça a contagem regressiva do que vem pela frente, destaque o que acontece hoje e veja quanto tempo passou desde os momentos que importam.",
+      "O CountDaysNow foi criado para manter sua linha do tempo pessoal nos seus aparelhos, sem conta, publicidade ou rastreamento."
+     ],
+     "dropped": [
+      "Faça a contagem regressiva do que vem pela frente, destaque o que acontece hoje e veja quanto tempo passou desde os momentos que importam. Adicione a cada evento etapas de preparo, cada uma com prazo um número definido de dias antes."
+     ],
+     "live_updated": "2026-11-15",
+     "live_version": "1.0.6",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
@@ -489,7 +496,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "cvdesk": {
    "blocked_terms": [],
@@ -966,11 +973,23 @@
      "same": true
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.8",
-     "same": true
+     "added": [
+      "Papéis de parede em pares para as duas telas do iPhone Duo: fechado, um close na tela externa; aberto, a cena inteira na tela interna, da mesma arte original.",
+      "Papel de parede comum fica cortado ou esticado nas duas telas de um celular dobrável, e o Foldable Wallpaper Studio resolve isso com pares feitos da mesma cena, no tamanho exato em pixels da tela externa e da interna do iPhone Duo.",
+      "Pixels exatos: 1398 x 2034 para a tela externa e 2853 x 2007 para a interna",
+      "Combine o celular com a estação, a roupa ou o humor do dia. Transforme uma foto de viagem em um par em que a tela externa mostra o detalhe e a interna, a paisagem inteira. À noite, escolha o preto puro com brilho ou escreva uma frase curta que aparece nas duas telas.",
+      "O iOS não permite que apps troquem o papel de parede sozinhos. Depois de salvar as duas imagens no app Fotos, a aba de ajustes do app mostra um passo a passo curto para a tela externa e a interna. Em outros modelos, o iOS ajusta a escala."
+     ],
+     "dropped": [
+      "Papéis de parede em pares para o iPhone Duo: uma imagem na proporção da tela externa e outra na da tela interna, da mesma arte original, salvas no app Fotos para você aplicar nos ajustes de papel de parede do iOS.",
+      "Papel de parede comum fica cortado ou esticado nas duas telas de um celular dobrável, e o Foldable Wallpaper Studio resolve isso com pares feitos da mesma cena, na proporção da tela externa e da interna do iPhone Duo.",
+      "Exportação em HD: 1398 x 2034 para a tela externa e uma imagem correspondente para a interna",
+      "Combine o celular com a estação, a roupa ou o humor do dia. Transforme uma foto de viagem em um par, com uma imagem para a tela externa e outra para a interna. À noite, escolha o preto puro com brilho ou escreva uma frase curta que aparece nas duas imagens.",
+      "O iOS não permite que apps troquem o papel de parede sozinhos. Depois de salvar as duas imagens no app Fotos, você mesmo as aplica nos ajustes de papel de parede do iOS. Em outros modelos, o iOS ajusta a escala."
+     ],
+     "live_updated": "2026-11-22",
+     "live_version": "1.0.7",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
@@ -987,7 +1006,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "easyam": {
    "blocked_terms": [],
@@ -4763,8 +4782,8 @@
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-17",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-30",
+     "live_version": "1.0.21",
      "same": true
     },
     "pt-BR": {
@@ -4784,8 +4803,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-17",
-     "live_version": "1.0.20",
+     "live_updated": "2026-11-30",
+     "live_version": "1.0.21",
      "same": true
     }
    },
@@ -5215,11 +5234,11 @@
   "gb"
  ],
  "counts": {
-  "green": 58,
-  "red": 3,
+  "green": 56,
+  "red": 5,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-01T12:25:44Z",
+ "generated_at": "2026-12-02T18:48:23Z",
  "schema": "growth.store-copy-drift/v1"
 }

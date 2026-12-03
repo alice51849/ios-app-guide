@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-02T02:46:31Z",
+ "generated": "2026-12-03T02:29:57Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 109,
-  "ok_backfilled_earlier": 161,
+  "ok_reply": 112,
+  "ok_backfilled_earlier": 163,
   "unknown_app": 47,
-  "ok_store_only": 570,
+  "ok_store_only": 568,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,42 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18095462951677863",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgeAtfsjtFo",
+   "date": "2026-12-03",
+   "app": "countdaysnow",
+   "status": "ok_reply",
+   "text": "日檢 JLPT 倒數 3 天 把剩下的天數變成讀書計畫 App Store／Google Play 搜尋「CountDaysNow」",
+   "why": "brand",
+   "ios_id": "6807079789",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18460485562125306",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgbwN7ejmpf",
+   "date": "2026-12-02",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Tiny night routine that fixed my mornings: Before bed I write tomorrow's three things in a cute checklist and set a reminder for the first o",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18104859356545433",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dgc5XB5CeAS",
+   "date": "2026-12-02",
+   "app": "moneytag",
+   "status": "ok_reply",
+   "text": "Proyek, Tag, Laporan. Ini pertanyaan yang paling sering diajukan. MoneyTag",
+   "why": "brand",
+   "ios_id": "6801956402",
+   "locale": "en"
+  },
   {
    "channel": "threads",
    "id": "18145028038611857",
@@ -2311,16 +2347,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcE6TDkmC",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money Lite: Έξοδα ταξιδιού Έξοδα, προϋπολογισμός & FX Ταξιδιωτικά χρήματα, απλά · Δωρεάν: ισοτιμίες, προϋπολογισμός, σύνοψη · 1 ταξίδι · 3",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18024798140949498",
-   "at": "2026-12-02T02:43:58Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3010,11 +3041,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctb5ulD7rz",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate: Φράσεις για τη ζωή 47 γλώσσες για κάθε μέρα Άφησε τις μεμονωμένες λέξεις. Μάθε 8.400 πλήρεις φράσεις σε 47 γλώσσες, άκου τη φωνή ",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18069816761625961",
+   "at": "2026-12-03T02:27:33Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4500,16 +4536,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctcMm9FHm0",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mask My File: Σβήστε δεδομένα Απόκρυψη πριν την κοινοποίηση Κρύψτε ιδιωτικά στοιχεία στη συσκευή πριν την κοινοποίηση. Κάθε αντίγραφο ανοίγε",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18095656244226188",
-   "at": "2026-12-02T02:43:58Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5031,11 +5062,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctb_1LgMhY",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate Lite: Μίλα σήμερα Καθημερινή εξάσκηση ομιλίας 50 γλώσσες, 8.400 φυσικά ζεύγη διαλόγων. Ξεκινήστε δωρεάν με το ταξιδιωτικό θέμα και",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18105357563434076",
+   "at": "2026-12-03T02:27:33Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

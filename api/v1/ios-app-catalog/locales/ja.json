@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-02",
-  "content_digest": "27b36bc1c11b3862afb2731a3e8c533a6347810148c6aedf2503ab3af7898aa6",
+  "date_modified": "2026-12-03",
+  "content_digest": "bce6a9c79e113283908963c41cb4f316c1d98a83245d14d4d4ea547877739f83",
   "locale": "ja",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -615,7 +615,10 @@
         "休み",
         "ロック画面",
         "海外",
-        "めざまし"
+        "めざまし",
+        "平日 目覚まし",
+        "祝日 目覚まし",
+        "シフト アラーム"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -968,7 +971,8 @@
         "自己管理",
         "日程",
         "時間割",
-        "寝る前"
+        "寝る前",
+        "寝る前 ルーティン"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1595,7 +1599,10 @@
         "台風",
         "UV",
         "おしゃれ",
-        "コーディネート"
+        "コーディネート",
+        "服装 天気",
+        "今日の服装",
+        "降水確率"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1646,7 +1653,8 @@
         "診断書",
         "領収書",
         "請求書",
-        "電話番号"
+        "電話番号",
+        "個人情報 マスク"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1807,7 +1815,8 @@
         "ToDoリスト",
         "やること",
         "リスト",
-        "繰り返し"
+        "繰り返し",
+        "かわいいtodoリスト"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2492,7 +2501,8 @@
         "大きい文字",
         "カレンダー",
         "フリップ時計",
-        "全画面時計"
+        "全画面時計",
+        "置き時計"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2657,7 +2667,8 @@
         "旅費",
         "精算",
         "遠征",
-        "卒業"
+        "卒業",
+        "友達 旅行計画"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2712,7 +2723,8 @@
         "メモ",
         "計画",
         "行程",
-        "旅行"
+        "旅行",
+        "旅程"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2816,7 +2828,10 @@
         "上げる",
         "粒状感",
         "ローライト",
-        "ホワイトボード"
+        "ホワイトボード",
+        "ぼやけた 写真 修正",
+        "ぼやけ補正",
+        "ぼかし 除去"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2965,7 +2980,8 @@
         "プロバイダ",
         "モデム",
         "対処",
-        "直し方"
+        "直し方",
+        "wifi つながらない"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

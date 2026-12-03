@@ -2,7 +2,7 @@
 title: "LED Moving Text: 電光掲示板 — 推し活の流れる文字うちわ・応援ボード・お迎えボードを全画面で | iOS App"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/ledmovingtext/decision/l/ja/index.html"
-modified: "2026-12-02"
+modified: "2026-12-03"
 app_store_id: "6806639602"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

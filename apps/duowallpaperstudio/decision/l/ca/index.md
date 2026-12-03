@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — Fons a joc per a plegables | iOS App"
 lang: "ca"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/ca/index.html"
-modified: "2026-12-02"
+modified: "2026-12-03"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

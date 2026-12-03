@@ -16,6 +16,7 @@ A plain list says what to do today but not when, or how much of the day each thi
 - Productivity
 - Free to start · one-time unlock
 - App Store · Free
+- ★ 3.0/5 · 1
 
 [Get JellyDay on the App Store →](https://apps.apple.com/us/app/id6835673714?pt=118326163&ct=geo_pick&mt=8)
 

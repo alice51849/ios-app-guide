@@ -18,7 +18,7 @@ Anaokulu hazırlığı yapan aileler, harf sesleri, çizim ve kelime oluşturmay
 - Çevrimdışı
 - Reklam yok
 - Gizli / cihazda
-- App Store · ₺499,99
+- App Store · ₺599,99
 
 [Lumi Letters Pro’yu App Store’dan edinin →](https://apps.apple.com/tr/app/id6778491147?pt=118326163&ct=geo_pick&mt=8)
 

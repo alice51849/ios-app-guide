@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-03",
- "generated_at": "2026-12-03T02:02:53Z",
+ "generated_at": "2026-12-03T16:00:26Z",
  "items": {
   "bluesky": [
    {
@@ -137,129 +137,85 @@
    },
    {
     "kind": "clip",
-    "key": "lumiweather/en",
+    "key": "aim990/en",
     "locale": "en",
-    "app": "lumiweather",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
-    "hook": "It tells you what to wear",
-    "name": "Lumi Weather: What to Wear",
-    "title": "It tells you what to wear | What to Wear | Lumi Weather",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2thvkx.mp4",
+    "hook": "Find your TOEIC weak spots in 8 min",
+    "name": "Aim990: Fix English Weak Spots",
+    "title": "Find your TOEIC weak spots in 8 min | TOEIC L&R diagnosis in 8 min | Aim990",
     "tags": [
-     "#WhatToWear",
-     "#OutingScore",
-     "#Umbrella",
-     "#LumiWeather"
+     "#FixEnglishWeakSpots",
+     "#TOEIC",
+     "#Diagnosis",
+     "#Aim990"
     ],
-    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #LumiWeather",
+    "caption": "Find your TOEIC weak spots in 8 min\nThen a 30-day plan built around them\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Aim990",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
-    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+    "variant": "a",
+    "alt": "Aim990: Fix English Weak Spots — Find your TOEIC weak spots in 8 min — Then a 30-day plan built around them — TOEIC L&R diagnosis in 8 min",
+    "store": "https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
     },
     "keywords": [
-     "jacket",
-     "sunscreen",
-     "dress",
-     "humidity",
-     "feels",
-     "like"
-    ],
-    "keyline": "What to Wear",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f7a5003af9c1539f",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/w93zaw.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
-    "tags": [
-     "#旅遊行程規劃",
-     "#旅伴",
-     "#親友",
-     "#家人",
-     "#TripBee旅遊行程規劃"
-    ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #TripBee旅遊行程規劃",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
-    },
-    "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
-    ],
-    "keyline": "旅遊行程規劃",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "savetag/en",
-    "locale": "en",
-    "app": "savetag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
-    "hook": "Auto-tagged the moment you save",
-    "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
-    "tags": [
-     "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
-     "#SaveTag"
-    ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #SaveTag",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
-    "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
-    },
-    "keywords": [
+     "grammar",
+     "listening",
      "reading",
-     "list",
-     "organizer",
-     "collection",
-     "wishlist",
-     "recipes"
+     "vocabulary",
+     "test",
+     "prep"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "TOEIC L&R diagnosis in 8 min",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "07a95526b41a775f",
+     "board": "b3aec58de05e3646",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "sononote/en",
+    "locale": "en",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
+    "hook": "Transcribed and tidied up",
+    "name": "Sono Note: Voice to Text Notes",
+    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "tags": [
+     "#VoiceToTextNotes",
+     "#TranscribeMeetings",
+     "#Lectures",
+     "#SonoNote"
+    ],
+    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #SonoNote",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+    },
+    "keywords": [
+     "transcription",
+     "speech",
+     "audio",
+     "dictation",
+     "class",
+     "interview"
+    ],
+    "keyline": "Transcribe Meetings & Lectures",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "c33a8a82ab5c030b",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -285,6 +241,26 @@
     "button": "在 App Store 下載",
     "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
+   },
+   {
+    "kind": "card",
+    "key": "utility/count/lumimath/count_6/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261203.jpg",
+    "caption": "Let's count: 6\n6 balls\n5 + 1 = 6\nOne hand of 5, then 1 more\n\nLumi Math Planet: Solve a question and a little planet lights up\nSearch “Lumi Math Planet” on App Store or Google Play\n\n#KidsAddition #TimesTables #Subtraction",
+    "title": "Let's count: 6",
+    "alt": "Lumi Math Planet — Let's count: 6 — 6 balls — 5 + 1 = 6 — Explorer",
+    "name": "Lumi Math Planet",
+    "hook": "Let's count: 6",
+    "tags": [
+     "#KidsAddition",
+     "#TimesTables",
+     "#Subtraction",
+     "#LumiMathPlanetExplorer"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6778269699?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath"
    },
    {
     "kind": "card",
@@ -544,129 +520,85 @@
    },
    {
     "kind": "clip",
-    "key": "lumiweather/en",
+    "key": "aim990/en",
     "locale": "en",
-    "app": "lumiweather",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
-    "hook": "It tells you what to wear",
-    "name": "Lumi Weather: What to Wear",
-    "title": "It tells you what to wear | What to Wear | Lumi Weather",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2thvkx.mp4",
+    "hook": "Find your TOEIC weak spots in 8 min",
+    "name": "Aim990: Fix English Weak Spots",
+    "title": "Find your TOEIC weak spots in 8 min | TOEIC L&R diagnosis in 8 min | Aim990",
     "tags": [
-     "#WhatToWear",
-     "#OutingScore",
-     "#Umbrella",
-     "#LumiWeather"
+     "#FixEnglishWeakSpots",
+     "#TOEIC",
+     "#Diagnosis",
+     "#Aim990"
     ],
-    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
+    "caption": "Find your TOEIC weak spots in 8 min\nThen a 30-day plan built around them\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Diagnosis #Aim990",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
-    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+    "variant": "a",
+    "alt": "Aim990: Fix English Weak Spots — Find your TOEIC weak spots in 8 min — Then a 30-day plan built around them — TOEIC L&R diagnosis in 8 min",
+    "store": "https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
     },
     "keywords": [
-     "jacket",
-     "sunscreen",
-     "dress",
-     "humidity",
-     "feels",
-     "like"
-    ],
-    "keyline": "What to Wear",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f7a5003af9c1539f",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/w93zaw.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
-    "tags": [
-     "#旅遊行程規劃",
-     "#旅伴",
-     "#親友",
-     "#家人",
-     "#TripBee旅遊行程規劃"
-    ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #親友 #家人 #TripBee旅遊行程規劃",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
-    },
-    "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
-    ],
-    "keyline": "旅遊行程規劃",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "savetag/en",
-    "locale": "en",
-    "app": "savetag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
-    "hook": "Auto-tagged the moment you save",
-    "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
-    "tags": [
-     "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
-     "#SaveTag"
-    ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
-    "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
-    },
-    "keywords": [
+     "grammar",
+     "listening",
      "reading",
-     "list",
-     "organizer",
-     "collection",
-     "wishlist",
-     "recipes"
+     "vocabulary",
+     "test",
+     "prep"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "TOEIC L&R diagnosis in 8 min",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "07a95526b41a775f",
+     "board": "b3aec58de05e3646",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "sononote/en",
+    "locale": "en",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
+    "hook": "Transcribed and tidied up",
+    "name": "Sono Note: Voice to Text Notes",
+    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "tags": [
+     "#VoiceToTextNotes",
+     "#TranscribeMeetings",
+     "#Lectures",
+     "#SonoNote"
+    ],
+    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+    },
+    "keywords": [
+     "transcription",
+     "speech",
+     "audio",
+     "dictation",
+     "class",
+     "interview"
+    ],
+    "keyline": "Transcribe Meetings & Lectures",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "c33a8a82ab5c030b",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -692,6 +624,26 @@
     "button": "在 App Store 下載",
     "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
+   },
+   {
+    "kind": "card",
+    "key": "utility/count/lumimath/count_6/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261203.jpg",
+    "caption": "Let's count: 6\n6 balls\n5 + 1 = 6\nOne hand of 5, then 1 more\n\nLumi Math Planet: Solve a question and a little planet lights up\nSearch “Lumi Math Planet” on App Store or Google Play\n\n#KidsAddition #TimesTables #Subtraction #LumiMathPlanetExplorer",
+    "title": "Let's count: 6",
+    "alt": "Lumi Math Planet — Let's count: 6 — 6 balls — 5 + 1 = 6 — Explorer",
+    "name": "Lumi Math Planet",
+    "hook": "Let's count: 6",
+    "tags": [
+     "#KidsAddition",
+     "#TimesTables",
+     "#Subtraction",
+     "#LumiMathPlanetExplorer"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6778269699?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath"
    }
   ],
   "youtube": [
@@ -873,178 +825,119 @@
    },
    {
     "kind": "clip",
-    "key": "lumiweather/en",
+    "key": "aim990/en",
     "locale": "en",
-    "app": "lumiweather",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
-    "hook": "It tells you what to wear",
-    "name": "Lumi Weather: What to Wear",
-    "title": "It tells you what to wear | What to Wear | Lumi Weather",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2thvkx.mp4",
+    "hook": "Then a 30-day plan built around them",
+    "name": "Aim990: Fix English Weak Spots",
+    "title": "Then a 30-day plan built around them | TOEIC L&R diagnosis in 8 min | Aim990",
     "tags": [
-     "#WhatToWear",
-     "#OutingScore",
-     "#Umbrella",
-     "#LumiWeather"
+     "#FixEnglishWeakSpots",
+     "#TOEIC",
+     "#Diagnosis",
+     "#Aim990"
     ],
-    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
+    "caption": "Then a 30-day plan built around them\nUnderstand every mistake\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Diagnosis #Aim990",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
-    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+    "alt": "Aim990: Fix English Weak Spots — Then a 30-day plan built around them — Understand every mistake — TOEIC L&R diagnosis in 8 min",
+    "store": "https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
     },
     "keywords": [
-     "jacket",
-     "sunscreen",
-     "dress",
-     "humidity",
-     "feels",
-     "like"
-    ],
-    "keyline": "What to Wear",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f7a5003af9c1539f",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "It tells you what to wear | Lumi Weather #Shorts",
-     "description": "It tells you what to wear\nGood day out? See exactly why\nWhat to Wear\n\nLumi Weather: What to Wear\nApp Store: https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6779552704?action=write-review\n\njacket · sunscreen · dress · humidity · feels · like\n\n#Shorts #WhatToWear #LumiWeather",
-     "tags": [
-      "jacket",
-      "sunscreen",
-      "dress",
-      "humidity",
-      "feels",
-      "like",
-      "WhatToWear",
-      "OutingScore",
-      "Umbrella",
-      "LumiWeather",
-      "Lumi Weather"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/w93zaw.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
-    "tags": [
-     "#旅遊行程規劃",
-     "#旅伴",
-     "#親友",
-     "#家人",
-     "#TripBee旅遊行程規劃"
-    ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #親友 #家人 #TripBee旅遊行程規劃",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
-    },
-    "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
-    ],
-    "keyline": "旅遊行程規劃",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Apple 地圖，一鍵導航 | TripBee 旅遊行程規劃 #Shorts",
-     "description": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\n旅遊行程規劃\n\nTripBee: 旅遊行程規劃\nApp Store: https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6787754435?action=write-review\n\n旅伴 · 親友 · 家人 · 朋友 · 閨蜜 · 團體\n\n#Shorts #旅遊行程規劃 #TripBee旅遊行程規劃",
-     "tags": [
-      "旅伴",
-      "親友",
-      "家人",
-      "朋友",
-      "閨蜜",
-      "團體",
-      "旅遊行程規劃",
-      "TripBee旅遊行程規劃",
-      "TripBee 旅遊行程規劃"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "savetag/en",
-    "locale": "en",
-    "app": "savetag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
-    "hook": "Auto-tagged the moment you save",
-    "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
-    "tags": [
-     "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
-     "#SaveTag"
-    ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
-    "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
-    },
-    "keywords": [
+     "grammar",
+     "listening",
      "reading",
-     "list",
-     "organizer",
-     "collection",
-     "wishlist",
-     "recipes"
+     "vocabulary",
+     "test",
+     "prep"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "TOEIC L&R diagnosis in 8 min",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "07a95526b41a775f",
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Auto-tagged the moment you save | SaveTag #Shorts",
-     "description": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\n\nSaveTag: AI Social Bookmarks\nApp Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6802505528?action=write-review\n\nreading · list · organizer · collection · wishlist · recipes\n\n#Shorts #AISocialBookmarks #SaveTag",
+     "title": "Then a 30-day plan built around them | Aim990 #Shorts",
+     "description": "Then a 30-day plan built around them\nUnderstand every mistake\nTOEIC L&R diagnosis in 8 min\n\nAim990: Fix English Weak Spots\nApp Store: https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6784974530?action=write-review\n\ngrammar · listening · reading · vocabulary · test · prep\n\n#Shorts #FixEnglishWeakSpots #Aim990",
      "tags": [
+      "grammar",
+      "listening",
       "reading",
-      "list",
-      "organizer",
-      "collection",
-      "wishlist",
-      "recipes",
-      "AISocialBookmarks",
-      "LinkSaver",
-      "ReadLater",
-      "SaveTag"
+      "vocabulary",
+      "test",
+      "prep",
+      "FixEnglishWeakSpots",
+      "TOEIC",
+      "Diagnosis",
+      "Aim990"
+     ]
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "sononote/en",
+    "locale": "en",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
+    "hook": "Transcribed and tidied up",
+    "name": "Sono Note: Voice to Text Notes",
+    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "tags": [
+     "#VoiceToTextNotes",
+     "#TranscribeMeetings",
+     "#Lectures",
+     "#SonoNote"
+    ],
+    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+    },
+    "keywords": [
+     "transcription",
+     "speech",
+     "audio",
+     "dictation",
+     "class",
+     "interview"
+    ],
+    "keyline": "Transcribe Meetings & Lectures",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "c33a8a82ab5c030b",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "youtube": {
+     "title": "Transcribed and tidied up | Sono Note #Shorts",
+     "description": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\n\nSono Note: Voice to Text Notes\nApp Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6782139553?action=write-review\n\ntranscription · speech · audio · dictation · class · interview\n\n#Shorts #VoiceToTextNotes #SonoNote",
+     "tags": [
+      "transcription",
+      "speech",
+      "audio",
+      "dictation",
+      "class",
+      "interview",
+      "VoiceToTextNotes",
+      "TranscribeMeetings",
+      "Lectures",
+      "SonoNote",
+      "Sono Note"
      ]
     },
     "slot": 15
@@ -1196,143 +1089,95 @@
    },
    {
     "kind": "clip",
-    "key": "lumiweather/en",
+    "key": "aim990/en",
     "locale": "en",
-    "app": "lumiweather",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
-    "hook": "Right on your Home Screen",
-    "name": "Lumi Weather: What to Wear",
-    "title": "Right on your Home Screen | What to Wear | Lumi Weather",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2thvkx.mp4",
+    "hook": "Then a 30-day plan built around them",
+    "name": "Aim990: Fix English Weak Spots",
+    "title": "Then a 30-day plan built around them | TOEIC L&R diagnosis in 8 min | Aim990",
     "tags": [
-     "#WhatToWear",
-     "#OutingScore",
-     "#Umbrella",
-     "#LumiWeather"
+     "#FixEnglishWeakSpots",
+     "#TOEIC",
+     "#Diagnosis",
+     "#Aim990"
     ],
-    "caption": "Right on your Home Screen\nIt tells you what to wear\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
+    "caption": "Then a 30-day plan built around them\nUnderstand every mistake\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Diagnosis #Aim990",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "Lumi Weather: What to Wear — Right on your Home Screen — It tells you what to wear",
-    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+    "variant": "b",
+    "alt": "Aim990: Fix English Weak Spots — Then a 30-day plan built around them — Understand every mistake — TOEIC L&R diagnosis in 8 min",
+    "store": "https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
     },
     "keywords": [
-     "jacket",
-     "sunscreen",
-     "dress",
-     "humidity",
-     "feels",
-     "like"
-    ],
-    "keyline": "What to Wear",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f7a5003af9c1539f",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Right on your Home Screen\nIt tells you what to wear\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
-     "link": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/w93zaw.mp4",
-    "hook": "機票、行程，還在翻截圖？",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "機票、行程，還在翻截圖？ | 旅遊行程規劃 | TripBee 旅遊行程規劃",
-    "tags": [
-     "#旅遊行程規劃",
-     "#旅伴",
-     "#親友",
-     "#家人",
-     "#TripBee旅遊行程規劃"
-    ],
-    "caption": "機票、行程，還在翻截圖？\nApple 地圖，一鍵導航\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #親友 #家人 #TripBee旅遊行程規劃",
-    "button": "在 App Store 下載",
-    "variant": "a",
-    "alt": "TripBee: 旅遊行程規劃 — 機票、行程，還在翻截圖？ — Apple 地圖，一鍵導航",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
-    },
-    "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
-    ],
-    "keyline": "旅遊行程規劃",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "機票、行程，還在翻截圖？\nApple 地圖，一鍵導航\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #親友 #家人 #TripBee旅遊行程規劃\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-     "link": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "savetag/en",
-    "locale": "en",
-    "app": "savetag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
-    "hook": "Watch your list shrink",
-    "name": "SaveTag: AI Social Bookmarks",
-    "title": "Watch your list shrink | Link Saver: Watch & Read Later | SaveTag",
-    "tags": [
-     "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
-     "#SaveTag"
-    ],
-    "caption": "Watch your list shrink\nAuto-tagged the moment you save\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
-    "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "SaveTag: AI Social Bookmarks — Watch your list shrink — Auto-tagged the moment you save — Link Saver: Watch & Read Later",
-    "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
-    },
-    "keywords": [
+     "grammar",
+     "listening",
      "reading",
-     "list",
-     "organizer",
-     "collection",
-     "wishlist",
-     "recipes"
+     "vocabulary",
+     "test",
+     "prep"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "TOEIC L&R diagnosis in 8 min",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "07a95526b41a775f",
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Watch your list shrink\nAuto-tagged the moment you save\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
-     "link": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8"
+     "description": "Then a 30-day plan built around them\nUnderstand every mistake\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Diagnosis #Aim990\n\nGet it on the App Store: https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+     "link": "https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "sononote/en",
+    "locale": "en",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
+    "hook": "Action items, ready to check",
+    "name": "Sono Note: Voice to Text Notes",
+    "title": "Action items, ready to check | Transcribe Meetings & Lectures | Sono Note",
+    "tags": [
+     "#VoiceToTextNotes",
+     "#TranscribeMeetings",
+     "#Lectures",
+     "#SonoNote"
+    ],
+    "caption": "Action items, ready to check\nTranscribed and tidied up\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
+    "button": "Get it on the App Store",
+    "variant": "c",
+    "alt": "Sono Note: Voice to Text Notes — Action items, ready to check — Transcribed and tidied up — Transcribe Meetings & Lectures",
+    "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+    },
+    "keywords": [
+     "transcription",
+     "speech",
+     "audio",
+     "dictation",
+     "class",
+     "interview"
+    ],
+    "keyline": "Transcribe Meetings & Lectures",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "c33a8a82ab5c030b",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "Action items, ready to check\nTranscribed and tidied up\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+     "link": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
@@ -1359,6 +1204,30 @@
     "pinterest": {
      "description": "日檢 JLPT 倒數 3 天\n把剩下的天數變成讀書計畫\n\nApp Store／Google Play 搜尋「CountDaysNow」\n\n#倒數計時 #生日 #還有幾天 #農曆 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
      "link": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8"
+    }
+   },
+   {
+    "kind": "card",
+    "key": "utility/count/lumimath/count_6/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261203.jpg",
+    "caption": "Let's count: 6\n6 balls\n5 + 1 = 6\nOne hand of 5, then 1 more\n\nLumi Math Planet: Solve a question and a little planet lights up\nSearch “Lumi Math Planet” on App Store or Google Play\n\n#KidsAddition #TimesTables #Subtraction #LumiMathPlanetExplorer",
+    "title": "Let's count: 6",
+    "alt": "Lumi Math Planet — Let's count: 6 — 6 balls — 5 + 1 = 6 — Explorer",
+    "name": "Lumi Math Planet",
+    "hook": "Let's count: 6",
+    "tags": [
+     "#KidsAddition",
+     "#TimesTables",
+     "#Subtraction",
+     "#LumiMathPlanetExplorer"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6778269699?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath",
+    "pinterest": {
+     "description": "Let's count: 6\n6 balls\n5 + 1 = 6\nOne hand of 5, then 1 more\n\nLumi Math Planet: Solve a question and a little planet lights up\nSearch “Lumi Math Planet” on App Store or Google Play\n\n#KidsAddition #TimesTables #Subtraction #LumiMathPlanetExplorer\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778269699?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath",
+     "link": "https://apps.apple.com/us/app/id6778269699?pt=118326163&ct=social&mt=8"
     }
    }
   ],
@@ -1505,140 +1374,93 @@
    },
    {
     "kind": "clip",
-    "key": "lumiweather/en",
+    "key": "aim990/en",
     "locale": "en",
-    "app": "lumiweather",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kuyoqm.mp4",
-    "hook": "It tells you what to wear",
-    "name": "Lumi Weather: What to Wear",
-    "title": "It tells you what to wear | What to Wear | Lumi Weather",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2thvkx.mp4",
+    "hook": "Find your TOEIC weak spots in 8 min",
+    "name": "Aim990: Fix English Weak Spots",
+    "title": "Find your TOEIC weak spots in 8 min | TOEIC L&R diagnosis in 8 min | Aim990",
     "tags": [
-     "#WhatToWear",
-     "#OutingScore",
-     "#Umbrella",
-     "#LumiWeather"
+     "#FixEnglishWeakSpots",
+     "#TOEIC",
+     "#Diagnosis",
+     "#Aim990"
     ],
-    "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather",
+    "caption": "Find your TOEIC weak spots in 8 min\nThen a 30-day plan built around them\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Diagnosis #Aim990",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Lumi Weather: What to Wear — It tells you what to wear — Good day out? See exactly why",
-    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6779552704?action=write-review"
-    },
-    "keywords": [
-     "jacket",
-     "sunscreen",
-     "dress",
-     "humidity",
-     "feels",
-     "like"
-    ],
-    "keyline": "What to Wear",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f7a5003af9c1539f",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "It tells you what to wear\nGood day out? See exactly why\nLumi Weather: What to Wear\nSearch “Lumi Weather” on the App Store\nAlso on Google Play\n\n#WhatToWear #OutingScore #Umbrella #LumiWeather\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "tripbee/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "tripbee",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/w93zaw.mp4",
-    "hook": "機票、行程，還在翻截圖？",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "機票、行程，還在翻截圖？ | 旅遊行程規劃 | TripBee 旅遊行程規劃",
-    "tags": [
-     "#旅遊行程規劃",
-     "#旅伴",
-     "#親友",
-     "#家人",
-     "#TripBee旅遊行程規劃"
-    ],
-    "caption": "機票、行程，還在翻截圖？\nApple 地圖，一鍵導航\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #親友 #家人 #TripBee旅遊行程規劃",
-    "button": "在 App Store 下載",
     "variant": "a",
-    "alt": "TripBee: 旅遊行程規劃 — 機票、行程，還在翻截圖？ — Apple 地圖，一鍵導航",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "Aim990: Fix English Weak Spots — Find your TOEIC weak spots in 8 min — Then a 30-day plan built around them — TOEIC L&R diagnosis in 8 min",
+    "store": "https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
     "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
     },
     "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
+     "grammar",
+     "listening",
+     "reading",
+     "vocabulary",
+     "test",
+     "prep"
     ],
-    "keyline": "旅遊行程規劃",
+    "keyline": "TOEIC L&R diagnosis in 8 min",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "38bc7066dde7ee61",
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "機票、行程，還在翻截圖？\nApple 地圖，一鍵導航\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#旅遊行程規劃 #旅伴 #親友 #家人 #TripBee旅遊行程規劃\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
+     "caption": "Find your TOEIC weak spots in 8 min\nThen a 30-day plan built around them\nTOEIC L&R diagnosis in 8 min\nAim990: Fix English Weak Spots\nSearch “Aim990” on the App Store\nAlso on Google Play\n\n#FixEnglishWeakSpots #TOEIC #Diagnosis #Aim990\n\nGet it on the App Store: https://apps.apple.com/us/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "savetag/en",
+    "key": "sononote/en",
     "locale": "en",
-    "app": "savetag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
-    "hook": "Auto-tagged the moment you save",
-    "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
+    "hook": "Transcribed and tidied up",
+    "name": "Sono Note: Voice to Text Notes",
+    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
     "tags": [
-     "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
-     "#SaveTag"
+     "#VoiceToTextNotes",
+     "#TranscribeMeetings",
+     "#Lectures",
+     "#SonoNote"
     ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
+    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
-    "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
-     "reading",
-     "list",
-     "organizer",
-     "collection",
-     "wishlist",
-     "recipes"
+     "transcription",
+     "speech",
+     "audio",
+     "dictation",
+     "class",
+     "interview"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "Transcribe Meetings & Lectures",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "07a95526b41a775f",
+     "board": "c33a8a82ab5c030b",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag"
+     "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote"
     },
     "slot": 15
    }
@@ -2873,7 +2695,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Blurry photo? Make it crystal clear\nPick a blurry shot\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
+    "caption": "Blurry photo? Make it crystal clear\nPick a blurry shot\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "a",
     "alt": "Unblurry Pro: Unblur & HD — Blurry photo? Make it crystal clear — Pick a blurry shot — Photo Enhancer: Fix Blurry",
@@ -5480,7 +5302,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -6077,7 +5899,7 @@
      "#抹除",
      "#MaskMyFile"
     ],
-    "caption": "傳檔案之前，先遮個資\n漏掉的？手動框選\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「Mask My File」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #MaskMyFile",
+    "caption": "傳檔案之前，先遮個資\n漏掉的？手動框選\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「pdf 遮蔽」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #MaskMyFile",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Mask My File：分享前移除個資 — 傳檔案之前，先遮個資 — 漏掉的？手動框選 — 分享前遮蔽個資與私密資訊",
@@ -6376,7 +6198,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "每一次，都幫你記得\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #MochiDoneStamp上次何時",
+    "caption": "每一次，都幫你記得\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Mochi DoneStamp：上次何時 — 每一次，都幫你記得 — 做完，點一下",
@@ -6462,7 +6284,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #MochiDoneStamp마지막기록",
+    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Mochi DoneStamp: 마지막 기록 — 끝냈다면 한 번 탭 — 다음은 언제? 한눈에 — 언제 했더라? 집안일 주기 알림",
@@ -9747,7 +9569,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #AIBrief",
+    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #AIBrief",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "AI Brief：檔案轉 AI 提示詞 — AI 答不到重點？缺的是脈絡 — 截圖、PDF、筆記，一次加進來 — 檔案、PDF 轉提示詞與摘要",
@@ -11326,7 +11148,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -14405,7 +14227,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "不用打開 App 也能背單字\n手腕上也能背\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #Wordmate背單字",
+    "caption": "不用打開 App 也能背單字\n手腕上也能背\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Wordmate：44 種語言背單字 — 不用打開 App 也能背單字 — 手腕上也能背 — 英文日文韓文單字卡・小工具複習",
@@ -14830,7 +14652,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
@@ -16278,7 +16100,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -20307,7 +20129,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -23881,7 +23703,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -24696,7 +24518,7 @@
      "#抹除",
      "#MaskMyFile"
     ],
-    "caption": "漏掉的？手動框選\n另存新檔，原始檔不動\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「Mask My File」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile",
+    "caption": "漏掉的？手動框選\n另存新檔，原始檔不動\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「pdf 遮蔽」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mask My File：分享前移除個資 — 漏掉的？手動框選 — 另存新檔，原始檔不動 — 分享前遮蔽個資與私密資訊",
@@ -25109,7 +24931,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
+    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi DoneStamp：上次何時 — 做完，點一下 — 下次該做了沒，一眼就知道",
@@ -25225,7 +25047,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
+    "caption": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi DoneStamp: 마지막 기록 — 모든 기록을 기억해요 — 끝냈다면 한 번 탭 — 언제 했더라? 집안일 주기 알림",
@@ -29703,7 +29525,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -31856,7 +31678,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -36055,7 +35877,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
+    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Wordmate：44 種語言背單字 — 手腕上也能背 — 連續學習不中斷 — 英文日文韓文單字卡・小工具複習",
@@ -36633,7 +36455,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
@@ -38617,7 +38439,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -43187,7 +43009,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -43214,7 +43036,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -46038,7 +45860,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "看看孩子，進步了多少\n照筆順描一描\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
+    "caption": "看看孩子，進步了多少\n照筆順描一描\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 看看孩子，進步了多少 — 照筆順描一描 — 英文啟蒙：英文字母描寫・自然發音",
@@ -46065,7 +45887,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "看看孩子，進步了多少\n照筆順描一描\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters",
+     "description": "看看孩子，進步了多少\n照筆順描一描\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters",
      "link": "https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8"
     }
    },
@@ -46691,7 +46513,7 @@
      "#抹除",
      "#MaskMyFile"
     ],
-    "caption": "漏掉的？手動框選\n另存新檔，原始檔不動\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「Mask My File」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile",
+    "caption": "漏掉的？手動框選\n另存新檔，原始檔不動\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「pdf 遮蔽」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mask My File：分享前移除個資 — 漏掉的？手動框選 — 另存新檔，原始檔不動 — 分享前遮蔽個資與私密資訊",
@@ -46718,7 +46540,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "漏掉的？手動框選\n另存新檔，原始檔不動\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「Mask My File」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+     "description": "漏掉的？手動框選\n另存新檔，原始檔不動\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「pdf 遮蔽」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
      "link": "https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47018,7 +46840,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "上次換床單，是什麼時候？\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
+    "caption": "上次換床單，是什麼時候？\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Mochi DoneStamp：上次何時 — 上次換床單，是什麼時候？ — 做完，點一下",
@@ -47045,7 +46867,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "上次換床單，是什麼時候？\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
+     "description": "上次換床單，是什麼時候？\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
      "link": "https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47112,7 +46934,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
+    "caption": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi DoneStamp: 마지막 기록 — 모든 기록을 기억해요 — 끝냈다면 한 번 탭 — 언제 했더라? 집안일 주기 알림",
@@ -47139,7 +46961,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
+     "description": "모든 기록을 기억해요\n끝냈다면 한 번 탭\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
      "link": "https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50705,7 +50527,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -50732,7 +50554,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack",
+     "description": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack",
      "link": "https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52432,7 +52254,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Natural results, true color\nSharpen rescues camera shake\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Natural results, true color\nSharpen rescues camera shake\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Unblurry Pro: Unblur & HD — Natural results, true color — Sharpen rescues camera shake — Photo Enhancer: Fix Blurry",
@@ -52459,7 +52281,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Natural results, true color\nSharpen rescues camera shake\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Natural results, true color\nSharpen rescues camera shake\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55799,7 +55621,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
+    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Wordmate：44 種語言背單字 — 手腕上也能背 — 連續學習不中斷 — 英文日文韓文單字卡・小工具複習",
@@ -55826,7 +55648,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate",
+     "description": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate",
      "link": "https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56264,7 +56086,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
+    "caption": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "HoursTag Lite：買前先算工時 — 這個要工作，幾小時？ — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
@@ -56291,7 +56113,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+     "description": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
      "link": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8"
     }
    },
@@ -57848,7 +57670,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 內建 67 個，國家與地區 — 國定假日，自動跳過 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -57875,7 +57697,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
+     "description": "內建 67 個，國家與地區\n國定假日，自動跳過\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
      "link": "https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8"
     }
    },
@@ -61754,7 +61576,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Blurry photo? Make it crystal clear\nPick a blurry shot\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Blurry photo? Make it crystal clear\nPick a blurry shot\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "a",
     "alt": "Unblurry Pro: Unblur & HD — Blurry photo? Make it crystal clear — Pick a blurry shot — Photo Enhancer: Fix Blurry",
@@ -61781,7 +61603,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Blurry photo? Make it crystal clear\nPick a blurry shot\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Blurry photo? Make it crystal clear\nPick a blurry shot\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -64544,7 +64366,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -64571,7 +64393,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters"
+     "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters"
     }
    },
    {
@@ -65183,7 +65005,7 @@
      "#抹除",
      "#MaskMyFile"
     ],
-    "caption": "傳檔案之前，先遮個資\n漏掉的？手動框選\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「Mask My File」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile",
+    "caption": "傳檔案之前，先遮個資\n漏掉的？手動框選\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「pdf 遮蔽」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Mask My File：分享前移除個資 — 傳檔案之前，先遮個資 — 漏掉的？手動框選 — 分享前遮蔽個資與私密資訊",
@@ -65210,7 +65032,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "傳檔案之前，先遮個資\n漏掉的？手動框選\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「Mask My File」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile"
+     "caption": "傳檔案之前，先遮個資\n漏掉的？手動框選\n分享前遮蔽個資與私密資訊\nMask My File：分享前移除個資\n在 App Store 搜尋「pdf 遮蔽」\nAndroid 版在 Google Play\n\n#分享前移除個資 #去識別化 #塗黑 #抹除 #MaskMyFile\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile"
     }
    },
    {
@@ -65503,7 +65325,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "每一次，都幫你記得\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
+    "caption": "每一次，都幫你記得\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Mochi DoneStamp：上次何時 — 每一次，都幫你記得 — 做完，點一下",
@@ -65530,7 +65352,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "每一次，都幫你記得\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
+     "caption": "每一次，都幫你記得\n做完，點一下\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
     }
    },
    {
@@ -65595,7 +65417,7 @@
      "#가족공유",
      "#MochiDoneStamp마지막기록"
     ],
-    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
+    "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Mochi DoneStamp: 마지막 기록 — 끝냈다면 한 번 탭 — 다음은 언제? 한눈에 — 언제 했더라? 집안일 주기 알림",
@@ -65622,7 +65444,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 '마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
+     "caption": "끝냈다면 한 번 탭\n다음은 언제? 한눈에\n언제 했더라? 집안일 주기 알림\nMochi DoneStamp: 마지막 기록\nApp Store에서 'Mochi DoneStamp 마지막 기록' 검색\nAndroid는 Google Play에서\n\n#마지막기록 #청소 #청소알림 #가족공유 #MochiDoneStamp마지막기록\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
     }
    },
    {
@@ -69111,7 +68933,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "AI Brief：檔案轉 AI 提示詞 — AI 答不到重點？缺的是脈絡 — 截圖、PDF、筆記，一次加進來 — 檔案、PDF 轉提示詞與摘要",
@@ -69138,7 +68960,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack"
+     "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack"
     }
    },
    {
@@ -70801,7 +70623,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -70828,7 +70650,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -74096,7 +73918,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "不用打開 App 也能背單字\n手腕上也能背\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
+    "caption": "不用打開 App 也能背單字\n手腕上也能背\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Wordmate：44 種語言背單字 — 不用打開 App 也能背單字 — 手腕上也能背 — 英文日文韓文單字卡・小工具複習",
@@ -74123,7 +73945,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "不用打開 App 也能背單字\n手腕上也能背\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate"
+     "caption": "不用打開 App 也能背單字\n手腕上也能背\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate"
     }
    },
    {
@@ -74551,7 +74373,7 @@
      "#開銷",
      "#HoursTagLite"
     ],
-    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
@@ -74578,7 +74400,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「衝動購物」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
+     "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
     }
    },
    {
@@ -76101,7 +75923,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -76128,7 +75950,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
+     "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
     }
    },
    {

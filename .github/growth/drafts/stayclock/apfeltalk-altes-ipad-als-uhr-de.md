@@ -6,7 +6,7 @@
 | 發在哪／給誰 | Apfeltalk（apfeltalk.de）論壇中允許開發者介紹自家 App 的版面（例如 App／Entwickler 相關分區，以論壇規則為準）；讀者是德國的 iPhone／iPad 使用者 |
 | 發文者 | 店主 Guan Feng Lai 本人的 Apfeltalk 帳號；第一段已寫明「Eigenwerbung／ich bin der Entwickler」，不可刪 |
 | 發文規則 | 發文前讀 Apfeltalk 論壇規則（Forenregeln）中關於 Eigenwerbung 的規定；只能在允許的分區發，否則不發。只發一次，不在多個分區重貼。若已有人在討論「altes iPad als Uhr」的舊帖，不要去舊帖貼廣告，只在有人提問時回覆並揭露身分。德國對 Schleichwerbung 很敏感，揭露句放在最前面 |
-| 事實依據 | de 商店文案：iPhone／iPad 變成常亮 Tischuhr、遠處可讀的大字時間、直式與橫式；Wach halten（充電時、電量下限、跟隨系統）；OLED Einbrennschutz（像素偏移、閒置淡化、純黑底暗紅夜間錶面）；每款錶面獨立行事曆（Aus／Einfach／Monat）；Stundenschlag 與簡易 Wecker；任意城市／時區、12／24 小時制；同一錶面出現在 Standby、鎖定畫面、主畫面小工具、Apple Watch；免費 1 款手寫紙感錶面、選購 Vollversion（Lifetime）一次加 100 款、無訂閱；無帳號、無廣告、無追蹤、不連網。iOS 內建：StandBy（iOS 17 起，iPhone 充電且橫放時）、iPad 的「Automatische Sperre」與「Geführter Zugriff」。50 種介面語言、App 內切換（店主確認） |
+| 事實依據 | de 商店文案：iPhone／iPad 變成常亮 Tischuhr、遠處可讀的大字時間、直式與橫式；Wach halten（充電時、電量下限、跟隨系統）；OLED Einbrennschutz（像素偏移、閒置淡化、純黑底暗紅夜間錶面）；每款錶面獨立行事曆（Aus／Einfach／Monat）；Stundenschlag 與簡易 Wecker；任意城市／時區、12／24 小時制；同一錶面出現在 Standby、鎖定畫面、主畫面小工具、Apple Watch；免費下載、選購 Vollversion（Lifetime）一次加 100 款、無訂閱；無帳號、無廣告、無追蹤、不連網。iOS 內建：StandBy（iOS 17 起，iPhone 充電且橫放時）、iPad 的「Automatische Sperre」與「Geführter Zugriff」。50 種介面語言、App 內切換（店主確認） |
 | 不能寫 | Klapp／Klappuhr／Flip（描述沒有翻頁錶面）；「die beste Uhr-App」；任何舊 iPad 型號一定能裝（請讀者看 App Store 最低系統需求）；健康宣稱 |
 | 連結 | https://apps.apple.com/app/id6814035888?pt=118326163&ct=stayclock_apfeltalk_de&mt=8 |
 
@@ -39,7 +39,7 @@ Wer mehr möchte, für den habe ich Stay Clock gebaut:
 - 50 Oberflächensprachen, direkt in der App umschaltbar (die Sprache des iPads bleibt unverändert)
 - Kein Konto, keine Werbung, kein Tracking, keine Netzwerkverbindung
 
-Preis: Kostenloser Download mit einem vollständigen Zifferblatt im handschriftlichen Papier-Look. Ein optionaler Einmalkauf (Lifetime) schaltet 100 weitere Zifferblätter frei, ohne Abo.
+Preis: Kostenloser Download. Ein optionaler Einmalkauf (Lifetime) schaltet 100 weitere Zifferblätter frei, ohne Abo.
 
 Wichtig für sehr alte Geräte: Bitte vorher im App Store die Mindestversion von iPadOS prüfen. Sehr alte iPads können die App eventuell nicht installieren.
 

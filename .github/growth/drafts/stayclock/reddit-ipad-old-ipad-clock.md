@@ -6,7 +6,7 @@
 | 發在哪／給誰 | Reddit r/ipad，讀者是 iPad 使用者、手上有閒置舊 iPad 的人 |
 | 發文者 | 店主 Guan Feng Lai 本人的 Reddit 帳號；不用小帳、不請人按讚 |
 | 發文規則 | 發文前讀 r/ipad 規則：若自我推廣只能在特定串、特定星期或特定 flair，照規定；只發一次。**照片必須是你自己家裡真實擺放、真的在跑 Stay Clock 的 iPad**（白天錶面＋夜間紅色錶面各一張），不用渲染圖。標題與第一段已揭露開發者身分。若規則要求連結放留言，就把最後一行移到第一則留言 |
-| 事實依據 | en-US 商店文案：iPhone 與 iPad、直式與橫式的全螢幕大字時間；Keep Awake（充電時恆亮、電量下限恆亮、跟隨系統）；夜間排程、純黑底暗紅夜間錶面、OLED 像素偏移；每款錶面獨立的行事曆（Off／Simple／Month）；整點報時與簡易鬧鐘；任意城市或時區、12／24 小時制；同一錶面出現在 StandBy、鎖定畫面、主畫面小工具與 Apple Watch；免費 1 款手寫紙感錶面、選購 Lifetime 一次加 100 款、無訂閱；無帳號、無廣告、無追蹤、不連網。50 種介面語言、App 內切換（店主確認） |
+| 事實依據 | en-US 商店文案：iPhone 與 iPad、直式與橫式的全螢幕大字時間；Keep Awake（充電時恆亮、電量下限恆亮、跟隨系統）；夜間排程、純黑底暗紅夜間錶面、OLED 像素偏移；每款錶面獨立的行事曆（Off／Simple／Month）；整點報時與簡易鬧鐘；任意城市或時區、12／24 小時制；同一錶面出現在 StandBy、鎖定畫面、主畫面小工具與 Apple Watch；免費下載、選購 Lifetime 一次加 100 款、無訂閱；無帳號、無廣告、無追蹤、不連網。50 種介面語言、App 內切換（店主確認） |
 | 不能寫 | Flip／flip clock（描述沒有翻頁錶面）；「StandBy 做不到紅色夜間」（iPhone 的 StandBy 本身也有夜間模式，不要拿這點比較）；任何舊 iPad 型號一定能裝（請讀者看 App Store 頁面的最低系統需求）；健康或視力相關宣稱 |
 | 連結 | https://apps.apple.com/app/id6814035888?pt=118326163&ct=stayclock_reddit_ipad&mt=8 |
 
@@ -34,7 +34,7 @@ If you only need this on an iPhone, try StandBy first: it's built in and free wh
 - 50 interface languages you can switch inside the app
 - No account, no ads, no tracking, no network
 
-Pricing: free download with one complete face (a handwritten paper look). An optional one-time Lifetime purchase adds 100 more faces. No subscription.
+Pricing: free download. An optional one-time Lifetime purchase adds 100 more faces. No subscription.
 
 Before you dig out a really old iPad, check the minimum iPadOS version on the App Store page. Very old models may not be able to install it.
 

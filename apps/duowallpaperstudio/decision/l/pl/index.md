@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — Tapety na składany telefon | iOS App"
 lang: "pl"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/pl/index.html"
-modified: "2026-12-02"
+modified: "2026-12-03"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

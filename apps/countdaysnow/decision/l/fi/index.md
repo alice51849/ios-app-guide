@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — Lähtölaskenta ja päivälaskuri | iOS App"
 lang: "fi"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/fi/index.html"
-modified: "2026-12-02"
+modified: "2026-12-03"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

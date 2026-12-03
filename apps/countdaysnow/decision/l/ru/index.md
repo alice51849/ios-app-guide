@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — Обратный отсчет дней и виджет | iOS App"
 lang: "ru"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/ru/index.html"
-modified: "2026-12-02"
+modified: "2026-12-03"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

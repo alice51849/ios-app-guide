@@ -2,7 +2,7 @@
 title: "LED Moving Text — 手机秒变应援灯牌：手持弹幕、滚动字幕、接机牌、跑马灯大字屏 | iOS App"
 lang: "zh-Hans"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/ledmovingtext/decision/l/zh-Hans/index.html"
-modified: "2026-12-02"
+modified: "2026-12-03"
 app_store_id: "6806639602"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

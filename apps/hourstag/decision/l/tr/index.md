@@ -19,7 +19,7 @@ If saving feels abstract, tracking goals in hours-worked instead of dollars make
 - Reklam yok
 - Takip yok
 - Gizli / cihazda
-- App Store · ₺249,99
+- App Store · ₺299,99
 
 [HoursTag uygulamasını App Store'dan edinin →](https://apps.apple.com/tr/app/id6754218117?pt=118326163&ct=geo_pick&mt=8)
 

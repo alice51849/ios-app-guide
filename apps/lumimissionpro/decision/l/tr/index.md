@@ -18,7 +18,7 @@ Diş fırçalama ve uyku rutini çoğu gece aynı anda başarısız olur: çocuk
 - Hesap yok
 - Reklam yok
 - Gizli / cihazda
-- App Store · ₺299,99
+- App Store · ₺399,99
 
 [Lumi Mission Planet Pro’yu App Store’dan edinin →](https://apps.apple.com/tr/app/id6779745474?pt=118326163&ct=geo_pick&mt=8)
 

@@ -15,7 +15,7 @@ Hết cảnh phải có mạng hay cần hai máy mới chơi chung được: Me
 
 - Khác
 - Tải xuống trả phí
-- App Store · 199.000đ
+- App Store · 99.000đ
 
 [Tải Meow Party: Game Mèo 2 Người trên App Store](https://apps.apple.com/vn/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

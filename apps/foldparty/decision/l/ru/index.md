@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - Ещё
 - Платное скачивание
-- App Store · 499,00 ₽
+- App Store · 249,00 ₽
 
 [Установить Мяу-вечеринка: игры на двоих в App Store](https://apps.apple.com/ru/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

@@ -15,7 +15,7 @@ Tek telefonda iki kişinin hemen oynayabileceği, birkaç dakikada biten ve ger�
 
 - Daha fazla
 - Ücretli indirme
-- App Store · ₺399,99
+- App Store · ₺199,99
 
 [Meow Party: 2 Kişilik Oyunlar uygulamasını App Store'dan al](https://apps.apple.com/tr/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

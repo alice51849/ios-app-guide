@@ -15,7 +15,7 @@ La maggior parte dei giochi per smartphone è pensata per una sola persona e uno
 
 - Altro
 - Scaricamento a pagamento
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Scarica Meow Party: Giochi di gatti sull'App Store](https://apps.apple.com/it/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

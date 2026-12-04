@@ -15,7 +15,7 @@ Dacă te-ai săturat de jocuri mobile care seamănă toate între ele, Meow Part
 
 - Mai mult
 - Descărcare plătită
-- App Store · 29,99 lei
+- App Store · 14,99 lei
 
 [Descarcă Meow Party: Jocuri cu pisici din App Store](https://apps.apple.com/ro/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

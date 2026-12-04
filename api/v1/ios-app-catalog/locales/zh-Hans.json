@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-03",
-  "content_digest": "87960cb688d7f0ab96f2d91abd0df21fcca0194bdd578c95ed5671b81386c307",
+  "date_modified": "2026-12-04",
+  "content_digest": "1fe380dbde7d8136948d144125221da3232f8e8328d4fe63ca46af9c15cb8380",
   "locale": "zh-Hans",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -98,9 +98,7 @@
         "复制粘贴",
         "工作效率",
         "报告",
-        "阅读",
-        "提示词管理",
-        "ai 提示词"
+        "阅读"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1679,8 +1677,7 @@
         "四岁",
         "五岁",
         "打卡",
-        "游戏",
-        "儿童 习惯"
+        "游戏"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1967,8 +1964,7 @@
         "地图",
         "乘车",
         "新店",
-        "板南线",
-        "mrt 时刻表"
+        "板南线"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -2361,8 +2357,7 @@
         "快递",
         "电话",
         "短信",
-        "邮件",
-        "二维码 安全检测"
+        "邮件"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2970,8 +2965,7 @@
         "结算",
         "结伴",
         "记账",
-        "毕业",
-        "旅行 手帐"
+        "毕业"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3452,8 +3446,7 @@
         "aes",
         "文档",
         "视频",
-        "零广告",
-        "密码保护 zip"
+        "零广告"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -3470,9 +3463,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/zipbox.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "38",
+        "price": "28",
         "currency": "CNY",
-        "formatted_price": "¥38.00",
+        "formatted_price": "¥28.00",
         "storefront_url": "https://apps.apple.com/cn/app/id6806776579"
       }
     }

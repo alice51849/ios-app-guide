@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - เพิ่มเติม
 - ดาวน์โหลดแบบชำระเงิน
-- App Store · ฿199.00
+- App Store · ฿99.00
 
 [ดาวน์โหลด ปาร์ตี้เหมียว: เกมแมว 2 คน บน App Store](https://apps.apple.com/th/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

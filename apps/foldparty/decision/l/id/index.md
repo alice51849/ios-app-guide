@@ -15,7 +15,7 @@ Main bareng tak perlu internet atau ponsel kedua: Meow Party menghadirkan 200 mi
 
 - Lainnya
 - Unduhan berbayar
-- App Store · Rp 119ribu
+- App Store · Rp 59ribu
 
 [Dapatkan Meow Party: Game Kucing Berdua di App Store](https://apps.apple.com/id/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

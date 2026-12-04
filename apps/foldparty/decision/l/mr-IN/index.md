@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - अधिक
 - पैसे देऊन डाउनलोड करा
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store वरून Meow Party: 200 मांजर गेम मिळवा](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

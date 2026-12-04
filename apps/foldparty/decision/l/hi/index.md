@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - और अधिक
 - भुगतान किया गया डाउनलोड
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store पर Meow Party: 200 बिल्ली गेम पाएँ](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

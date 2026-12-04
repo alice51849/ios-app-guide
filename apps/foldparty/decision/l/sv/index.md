@@ -15,7 +15,7 @@ Här är vikningen en del av spelet: Meow Party ger dig 200 söta minispel med k
 
 - Mer
 - Betald nedladdning
-- App Store · 79,00 kr
+- App Store · 39,00 kr
 
 [Hämta Meow Party: Kattspel för två i App Store](https://apps.apple.com/se/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

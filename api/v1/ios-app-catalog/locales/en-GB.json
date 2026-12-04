@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-03",
-  "content_digest": "87960cb688d7f0ab96f2d91abd0df21fcca0194bdd578c95ed5671b81386c307",
+  "date_modified": "2026-12-04",
+  "content_digest": "1fe380dbde7d8136948d144125221da3232f8e8328d4fe63ca46af9c15cb8380",
   "locale": "en-GB",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -365,8 +365,7 @@
         "replies",
         "dialogue",
         "audio",
-        "levels",
-        "everyday phrases"
+        "levels"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -496,9 +495,7 @@
         "digital",
         "wake",
         "up",
-        "cute",
-        "holiday alarm clock",
-        "alarm skip holidays"
+        "cute"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -965,10 +962,7 @@
         "preschool",
         "writing",
         "stroke",
-        "order",
-        "learn zhuyin",
-        "bopomofo",
-        "zhuyin"
+        "order"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1008,9 +1002,7 @@
         "printable",
         "pronunciation",
         "reception",
-        "quiz",
-        "bopomofo",
-        "zhuyin"
+        "quiz"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1596,8 +1588,7 @@
         "page",
         "pager",
         "pdf",
-        "notes",
-        "one page summary"
+        "notes"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2347,10 +2338,7 @@
         "remaining",
         "requests",
         "meter",
-        "cli",
-        "ai usage tracker",
-        "copilot usage",
-        "claude usage limit"
+        "cli"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

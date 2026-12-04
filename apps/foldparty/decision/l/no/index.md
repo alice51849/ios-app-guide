@@ -15,7 +15,7 @@ Her er brettingen en del av spillet: Meow Party gir deg 200 søte minispill med 
 
 - Mer
 - Betalt nedlasting
-- App Store · 79,00 kr
+- App Store · 39,00 kr
 
 [Last ned Meow Party: Kattespill for 2 fra App Store](https://apps.apple.com/no/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

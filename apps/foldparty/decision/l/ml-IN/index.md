@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - കൂടുതൽ
 - പണം നൽകേണ്ട ഡൗൺലോഡ്
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store-ൽ നിന്ന് Meow Party: 200 പൂച്ച ഗെയിം നേടൂ](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

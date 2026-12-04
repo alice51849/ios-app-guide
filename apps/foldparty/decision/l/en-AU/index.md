@@ -15,7 +15,7 @@ Meow Party — Most games use your foldable like any other screen, but Meow Part
 
 - More
 - Paid download
-- App Store · $9.99
+- App Store · $4.99
 
 [Get Meow Party on the App Store →](https://apps.apple.com/au/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

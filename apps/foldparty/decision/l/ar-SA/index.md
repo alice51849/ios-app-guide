@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - المزيد
 - تحميل مدفوع
-- App Store · SAR 24.99
+- App Store · SAR 12.99
 
 [احصل على Meow Party: العاب شخصين من App Store](https://apps.apple.com/sa/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

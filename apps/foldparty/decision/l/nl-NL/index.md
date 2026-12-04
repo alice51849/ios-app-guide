@@ -15,7 +15,7 @@ Vouwen hoort bij het spel: Meow Party geeft je 200 schattige minigames met katte
 
 - Meer
 - Betaalde aanschaf
-- App Store · € 6,99
+- App Store · € 2,99
 
 [Download Meow Party: Katten Spelletjes in de App Store](https://apps.apple.com/nl/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

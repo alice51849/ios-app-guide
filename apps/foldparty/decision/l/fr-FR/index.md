@@ -15,7 +15,7 @@ La plupart des jeux mobiles se jouent en solo, sur un écran plat, mais Meow Par
 
 - Plus
 - Téléchargement payant
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Obtenir Meow Party: Mini-jeux de chat sur l'App Store](https://apps.apple.com/fr/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

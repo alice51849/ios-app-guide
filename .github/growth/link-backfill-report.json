@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T04:27:27Z",
+ "generated": "2026-12-04T14:59:06Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 115,
-  "ok_backfilled_earlier": 165,
+  "ok_reply": 116,
+  "ok_backfilled_earlier": 167,
   "unknown_app": 47,
-  "ok_store_only": 566,
+  "ok_store_only": 564,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18143808043628734",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DghyFknIJG-",
+   "date": "2026-12-04",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/5 週六）穿什麼？ 台北 19–30°C 台中 19–29°C 高雄 23–32°C 以台北來說，溫暖：短袖就好，室內冷氣強的話帶件薄外套。 日夜溫差 11 度，早上出門多帶一件。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
   {
    "channel": "threads",
    "id": "18115586234623552",
@@ -3233,16 +3245,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctb0qgDhOb",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "CalDaily αριθμομηχανή Widget, εργαλεία, 100 θέματα Κάθε αποτέλεσμα που κρατάτε παίρνει όνομα και τύπο και βρίσκεται ξανά. Οκτώ προηγμένα εργ",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17945808225394375",
-   "at": "2026-12-04T04:24:45Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4012,16 +4019,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctboZLkzzZ",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Aim990 - TOEIC Προετοιμασία Προετοιμαστείτε για 990! Ετοιμαστείτε για το TOEIC με το Aim990! 30 ημέρες μελέτης για να φτάσετε στην κορυφή, χ",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18378482491212688",
-   "at": "2026-12-04T04:24:45Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4207,11 +4209,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctbi81D1C2",
    "date": "2026-08-31",
    "app": "aibriefpack",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "AI Brief: Αρχεία σε AI prompt Αρχεία σε σαφές πλαίσιο Συγκεντρώστε στιγμιότυπα οθόνης, έγγραφα και σημειώσεις. Διατηρήστε τα γεγονότα. Ελέγξ",
    "why": "url+brand",
    "ios_id": "6791658210",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17876022270647083",
+   "at": "2026-12-04T14:56:37Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4375,11 +4382,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctbdBcDuj9",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Wordmate Lite: Vokabeltrainer Fünf Wörter täglich, offline Eine Minute, fünf neue Wörter, ein sichtbarer Schritt. 44 Sprachen, 14 Themen aus",
    "why": "url+brand",
    "ios_id": "6797601720",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17979167658179206",
+   "at": "2026-12-04T14:56:37Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

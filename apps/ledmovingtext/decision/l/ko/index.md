@@ -2,7 +2,7 @@
 title: "LED Moving Text — 아이돌 콘서트 응원 전광판·손팻말·슬로건·흐르는 글씨 | iOS App"
 lang: "ko"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/ledmovingtext/decision/l/ko/index.html"
-modified: "2026-12-03"
+modified: "2026-12-04"
 app_store_id: "6806639602"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

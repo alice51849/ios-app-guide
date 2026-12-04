@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — Cuenta atrás de días y widget | iOS App"
 lang: "es-ES"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/es-ES/index.html"
-modified: "2026-12-03"
+modified: "2026-12-04"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

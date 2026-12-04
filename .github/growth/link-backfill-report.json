@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03T02:29:57Z",
+ "generated": "2026-12-04T04:27:27Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 112,
-  "ok_backfilled_earlier": 163,
+  "ok_reply": 115,
+  "ok_backfilled_earlier": 165,
   "unknown_app": 47,
-  "ok_store_only": 568,
+  "ok_store_only": 566,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18115586234623552",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DggtfQIkdPQ",
+   "date": "2026-12-04",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "First time hosting Thanksgiving and my brain is just a pile of tiny jobs. So it all went into a cute checklist: menu, groceries, who's bring",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18110625527354472",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgfdaYGGegN",
+   "date": "2026-12-03",
+   "app": "sononote",
+   "status": "ok_reply",
+   "text": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。 還能依你選的語氣草擬後續郵件;原始錄音保留在筆記裡,隨時重聽核對。 Sono Note：錄音轉文字",
+   "why": "brand",
+   "ios_id": "6782139553",
+   "locale": "zh-Hant"
+  },
   {
    "channel": "threads",
    "id": "18095462951677863",
@@ -24,6 +48,18 @@
    "why": "brand",
    "ios_id": "6807079789",
    "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "17924007903461588",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgeVbSimyuQ",
+   "date": "2026-12-03",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "시험 전 투두리스트는 작게 쪼개는 게 답이더라 ✏️ '영어 공부' 말고 '단어 30개', '기출 1회'처럼 나눠서 적고, 하나 끝낼 때마다 톡 체크. 귀여운 테마로 바꿔두니까 앱 여는 게 덜 부담스러움. 오늘도 체크 하나씩.",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "ko"
   },
   {
    "channel": "threads",
@@ -3041,16 +3077,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctb5ulD7rz",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate: Φράσεις για τη ζωή 47 γλώσσες για κάθε μέρα Άφησε τις μεμονωμένες λέξεις. Μάθε 8.400 πλήρεις φράσεις σε 47 γλώσσες, άκου τη φωνή ",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18069816761625961",
-   "at": "2026-12-03T02:27:33Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3202,11 +3233,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctb0qgDhOb",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "CalDaily αριθμομηχανή Widget, εργαλεία, 100 θέματα Κάθε αποτέλεσμα που κρατάτε παίρνει όνομα και τύπο και βρίσκεται ξανά. Οκτώ προηγμένα εργ",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17945808225394375",
+   "at": "2026-12-04T04:24:45Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3976,11 +4012,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctboZLkzzZ",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Aim990 - TOEIC Προετοιμασία Προετοιμαστείτε για 990! Ετοιμαστείτε για το TOEIC με το Aim990! 30 ημέρες μελέτης για να φτάσετε στην κορυφή, χ",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18378482491212688",
+   "at": "2026-12-04T04:24:45Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5062,16 +5103,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctb_1LgMhY",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate Lite: Μίλα σήμερα Καθημερινή εξάσκηση ομιλίας 50 γλώσσες, 8.400 φυσικά ζεύγη διαλόγων. Ξεκινήστε δωρεάν με το ταξιδιωτικό θέμα και",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18105357563434076",
-   "at": "2026-12-03T02:27:33Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

@@ -2,7 +2,7 @@
 title: "Hora do Metrô em Taipei — Saiba quando sair de casa | iOS App"
 lang: "pt-BR"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/metrotimehelper/decision/l/pt-BR/index.html"
-modified: "2026-12-03"
+modified: "2026-12-04"
 app_store_id: "6819061896"
 verified_live: true
 purchase_model: "paid_upfront"

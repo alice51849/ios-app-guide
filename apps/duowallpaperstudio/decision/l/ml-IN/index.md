@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — ഫോൾഡബിൾ ഫോൺ വാൾപേപ്പർ ജോടി | iOS App"
 lang: "ml-IN"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/ml-IN/index.html"
-modified: "2026-12-03"
+modified: "2026-12-04"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

@@ -2,7 +2,7 @@
 title: "WiFi Aid: איתור תקלות רשת — אבחון ראוטר, Mesh ו-DNS | iOS App"
 lang: "he"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/wifiaid/decision/l/he/index.html"
-modified: "2026-12-03"
+modified: "2026-12-04"
 app_store_id: "6790467886"
 verified_live: true
 purchase_model: "paid_upfront"

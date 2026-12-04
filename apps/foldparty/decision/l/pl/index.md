@@ -15,7 +15,7 @@ Jeden telefon wystarczy dla dwóch osób: zgięcie ekranu dzieli go na pół i k
 
 - Więcej
 - Płatne do pobrania
-- App Store · 29,99 zł
+- App Store · 14,99 zł
 
 [Pobierz Meow Party: Gry dla dwóch osób z App Store](https://apps.apple.com/pl/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

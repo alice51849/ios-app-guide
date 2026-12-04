@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - ಇನ್ನಷ್ಟು
 - ಪಾವತಿಸಿದ ಡೌನ್‌ಲೋಡ್
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store ನಲ್ಲಿ Meow Party: 200 ಬೆಕ್ಕಿನ ಆಟಗಳು ಪಡೆಯಿರಿ](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

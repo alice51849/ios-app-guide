@@ -15,7 +15,7 @@ Chega de minigames cheios de anúncios e presos à internet: o Meow Party reúne
 
 - Mais
 - Download pago
-- App Store · R$ 39,90
+- App Store · R$ 19,90
 
 [Baixe Meow Party: Jogos de Gato na App Store](https://apps.apple.com/br/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

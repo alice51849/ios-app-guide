@@ -15,7 +15,7 @@ Yksi puhelin riittää kahdelle: näytön taite jakaa sen kahtia, ja kumpikin pe
 
 - Lisää
 - Maksullinen lataus
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Lataa Meow Party: Kaksinpelit App Storesta](https://apps.apple.com/fi/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

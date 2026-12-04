@@ -15,7 +15,7 @@ Main bersama tidak perlu internet atau telefon kedua: Meow Party menghimpunkan 2
 
 - Lagi
 - Muat turun berbayar
-- App Store · RM29.90
+- App Store · RM14.90
 
 [Dapatkan Meow Party: Game Kucing Berdua di App Store](https://apps.apple.com/my/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

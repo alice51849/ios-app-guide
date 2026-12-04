@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - Ще
 - Платне завантаження
-- App Store · 6,99 USD
+- App Store · 3,99 USD
 
 [Завантажте Мяу-вечірка: Міні ігри на двох з App Store](https://apps.apple.com/ua/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

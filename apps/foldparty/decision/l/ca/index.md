@@ -15,7 +15,7 @@ Prou de jocs que ignoren el plec de la pantalla: Meow Party et porta 200 minijoc
 
 - Més
 - Descàrrega de pagament
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Descarrega Meow Party: Jocs per a Dos a l’App Store](https://apps.apple.com/es/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

@@ -15,7 +15,7 @@ Jeden mobil stačí pre dvoch: ohyb displeja ho rozdelí napoly a každý hráč
 
 - Viac
 - Platené stiahnutie
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Stiahnuť Meow Party: Mačacie hry pre 2 v App Store](https://apps.apple.com/sk/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

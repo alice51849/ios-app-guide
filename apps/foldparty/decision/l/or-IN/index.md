@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - ଅଧିକ
 - ପୈସା ଦେଇ ଡାଉନଲୋଡ୍
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store ରୁ Meow Party: 200 ବିରାଡ଼ି ଗେମ୍ ପାଆନ୍ତୁ](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

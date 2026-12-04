@@ -15,7 +15,7 @@ Ako su ti dosadile mobilne igre koje su sve iste, Meow Party donosi 200 original
 
 - Više
 - Plaćeno preuzimanje
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Preuzmite Meow Party: Mini igre za dvoje u App Storeu](https://apps.apple.com/hr/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

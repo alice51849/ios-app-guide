@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - 더 보기
 - 유료 다운로드
-- App Store · ￦9,900
+- App Store · ￦4,400
 
 [App Store에서 냥냥 파티: 고양이 2인용 게임 받기](https://apps.apple.com/kr/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

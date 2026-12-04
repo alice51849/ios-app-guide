@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - مزید
 - ادا شدہ ڈاؤن لوڈ
-- App Store · Rs 1,700.00
+- App Store · Rs 900.00
 
 [App Store سے Meow Party: پیاری بلی گیمز حاصل کریں](https://apps.apple.com/pk/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

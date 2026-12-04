@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - ఇంకా
 - చెల్లింపు డౌన్లోడ్
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store నుంచి Meow Party: పిల్లి గేమ్స్ పొందండి](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

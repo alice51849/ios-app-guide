@@ -15,7 +15,7 @@ Her er foldningen en del af spillet: Meow Party giver dig 200 søde minispil med
 
 - Mere
 - Betalt download
-- App Store · 49,00 kr
+- App Store · 29,00 kr
 
 [Hent Meow Party: Kattespil for 2 i App Store](https://apps.apple.com/dk/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

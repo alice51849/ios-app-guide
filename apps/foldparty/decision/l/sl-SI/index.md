@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - Več
 - Plačljiv prenos
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Prenesite Meow Party: Mini igre za dva iz trgovine App Store](https://apps.apple.com/si/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

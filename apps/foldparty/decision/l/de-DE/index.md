@@ -15,7 +15,7 @@ Die meisten Handyspiele kennen nur einen Spieler und einen flachen Bildschirm, d
 
 - Mehr
 - Kostenpflichtiger Download
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Meow Party: Mini-Katzenspiele im App Store laden](https://apps.apple.com/de/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

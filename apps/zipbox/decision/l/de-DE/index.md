@@ -20,7 +20,7 @@ Optimiert für das iPhone Duo. Die mit dem neuesten SDK entwickelte App füllt d
 - Keine Werbung
 - Kein Tracking
 - Privat / auf dem Gerät
-- App Store · 5,99 €
+- App Store · 3,99 €
 
 [Zipbox: RAR, ZIP & 7z öffnen im App Store laden](https://apps.apple.com/de/app/id6806776579?pt=118326163&ct=geo_pick&mt=8)
 

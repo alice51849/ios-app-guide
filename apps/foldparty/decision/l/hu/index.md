@@ -15,7 +15,7 @@ Ha már unod a mindig ugyanolyan kétszemélyes játékokat, a Meow Party 200 er
 
 - Továbbiak
 - Fizetős letöltés
-- App Store · HUF2,490.00
+- App Store · HUF1,490.00
 
 [Töltse le a(z) Meow Party: 2 személyes játék appot az App Store-ból](https://apps.apple.com/hu/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

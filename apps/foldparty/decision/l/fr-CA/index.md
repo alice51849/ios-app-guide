@@ -15,7 +15,7 @@ La plupart des jeux ignorent le pli de l'écran, mais dans Meow Party, il fait p
 
 - Plus
 - Téléchargement payant
-- App Store · $7.99
+- App Store · $3.99
 
 [Obtenir Meow Party : Mini-jeux de chat sur l'App Store](https://apps.apple.com/ca/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

@@ -18,7 +18,7 @@ Si la plupart des applis de tâches vous semblent trop lourdes, la bonne est une
 - Widget
 - Apple Watch
 - App Store · Gratuit
-- ★ 5.0/5 · 3
+- ★ 5.0/5 · 4
 
 [Télécharger Mochi sur l’App Store →](https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=geo_pick&mt=8)
 

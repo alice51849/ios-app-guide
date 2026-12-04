@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - மேலும்
 - பணம் செலுத்தி பதிவிறக்கவும்
-- App Store · ₹ 599
+- App Store · ₹ 299
 
 [App Store-இல் Meow Party: பூனை விளையாட்டு-ஐப் பெறுங்கள்](https://apps.apple.com/in/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

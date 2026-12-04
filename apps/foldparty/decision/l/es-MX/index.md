@@ -15,7 +15,7 @@ Olvídate de minijuegos llenos de anuncios y que te piden internet: Meow Party r
 
 - Más
 - Descarga de pago
-- App Store · $129.00
+- App Store · $69.00
 
 [Consigue Meow Party: Juegos de Gatos en el App Store](https://apps.apple.com/mx/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

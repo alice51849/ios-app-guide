@@ -15,7 +15,7 @@ Jeden mobil stačí pro dva: ohyb displeje ho rozdělí napůl a každý hráč 
 
 - Více
 - Placené stažení
-- App Store · 149,00 Kč
+- App Store · 79,00 Kč
 
 [Stáhněte si Meow Party: Kočičí hry pro dva v App Storu](https://apps.apple.com/cz/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

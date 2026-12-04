@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-03",
-  "content_digest": "87960cb688d7f0ab96f2d91abd0df21fcca0194bdd578c95ed5671b81386c307",
+  "date_modified": "2026-12-04",
+  "content_digest": "1fe380dbde7d8136948d144125221da3232f8e8328d4fe63ca46af9c15cb8380",
   "locale": "ru",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -557,9 +557,7 @@
         "траты",
         "за",
         "день",
-        "лимит",
-        "расходы в путешествии",
-        "деньги в путешествии"
+        "лимит"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -598,8 +596,7 @@
         "валюта",
         "путешествия",
         "кошелек",
-        "смартчасы",
-        "расходы в путешествии"
+        "смартчасы"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -681,8 +678,7 @@
         "транжира",
         "привычки",
         "сожаление",
-        "минимализм",
-        "импульсивные покупки"
+        "минимализм"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -765,8 +761,7 @@
         "виджет",
         "утренний",
         "план",
-        "милый",
-        "утренняя рутина"
+        "милый"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1054,8 +1049,7 @@
         "прописи",
         "чтение",
         "задания",
-        "слова",
-        "фонетика для детей"
+        "слова"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1360,9 +1354,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/ru/foldparty.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "499",
+        "price": "249",
         "currency": "RUB",
-        "formatted_price": "499,00 ₽",
+        "formatted_price": "249,00 ₽",
         "storefront_url": "https://apps.apple.com/ru/app/id6829184924"
       }
     },
@@ -1505,8 +1499,7 @@
         "выручка",
         "клиенты",
         "аренда",
-        "заказы",
-        "подработка доход"
+        "заказы"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1708,8 +1701,7 @@
         "подборка",
         "теги",
         "рецепты",
-        "желаний",
-        "сохранить статьи"
+        "желаний"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2027,8 +2019,7 @@
         "егэ",
         "часы",
         "секундомер",
-        "прогресс",
-        "учет времени учебы"
+        "прогресс"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2501,9 +2492,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/ru/zipbox.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "449",
+        "price": "349",
         "currency": "RUB",
-        "formatted_price": "449,00 ₽",
+        "formatted_price": "349,00 ₽",
         "storefront_url": "https://apps.apple.com/ru/app/id6806776579"
       }
     }

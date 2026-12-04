@@ -15,7 +15,7 @@ La mayoría de los juegos de móvil están pensados para una sola persona y una 
 
 - Más
 - Descarga de pago
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Consigue Meow Party: Juegos para dos en el App Store](https://apps.apple.com/es/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

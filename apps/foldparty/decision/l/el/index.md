@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - Περισσότερα
 - Λήψη με χρέωση
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Αποκτήστε το Meow Party: Παιχνίδια για 2 από το App Store](https://apps.apple.com/gr/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

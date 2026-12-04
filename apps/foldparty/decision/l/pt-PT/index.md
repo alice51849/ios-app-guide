@@ -15,7 +15,7 @@ Chega de jogos que ignoram a dobra do ecrã: o Meow Party traz 200 minijogos ori
 
 - Mais
 - Descarregamento pago
-- App Store · 6,99 €
+- App Store · 2,99 €
 
 [Baixe Meow Party: Jogos de Gato na App Store](https://apps.apple.com/pt/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

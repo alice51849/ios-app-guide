@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-04",
- "generated_at": "2026-12-04T02:35:01Z",
+ "generated_at": "2026-12-04T16:01:17Z",
  "items": {
   "bluesky": [
    {
@@ -138,43 +138,42 @@
    },
    {
     "kind": "clip",
-    "key": "hourstag/ja",
-    "locale": "ja",
-    "app": "hourstag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/g0j3nl.mp4",
-    "hook": "目標も労働時間で",
-    "name": "HoursTag: 価格を時間に",
-    "title": "目標も労働時間で | 価格を時間に | HoursTag 価格を時間に",
+    "key": "photocream/cs",
+    "locale": "cs",
+    "app": "photocream",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h6wgpf.mp4",
+    "hook": "100+ filmových filtrů",
+    "name": "PhotoCream Pro: Filmové filtry",
+    "title": "100+ filmových filtrů | Filmové filtry | PhotoCream Pro",
     "tags": [
-     "#価格を時間に",
-     "#家計簿",
-     "#節約",
-     "#支出管理",
-     "#HoursTag価格を時間に"
+     "#FilmovéFiltry",
+     "#Analogový",
+     "#Foťák",
+     "#PhotoCreamPro"
     ],
-    "caption": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #HoursTag価格を時間に",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "HoursTag: 価格を時間に — 目標も労働時間で — 必要？欲しい？それとも衝動？",
-    "store": "https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag",
+    "caption": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #PhotoCreamPro",
+    "button": "Stáhnout z App Storu",
+    "variant": "b",
+    "alt": "PhotoCream Pro: Filmové filtry — 100+ filmových filtrů — Pravé zrno i halace",
+    "store": "https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6754218117?action=write-review"
+     "label": "Už tuto aplikaci používáte? Ohodnoťte ji nebo napište recenzi v App Storu",
+     "url": "https://apps.apple.com/app/id6781808054?action=write-review"
     },
     "keywords": [
-     "家計簿",
-     "節約",
-     "支出管理",
-     "お金管理",
-     "浪費",
-     "貯金"
+     "fotoaparát",
+     "úprava",
+     "fotek",
+     "selfie",
+     "krása",
+     "retuš"
     ],
-    "keyline": "価格を時間に",
+    "keyline": "Filmové filtry",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "662531e69466d413",
+     "board": "bd5d2bcfd6c8811d",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -182,90 +181,131 @@
    },
    {
     "kind": "clip",
-    "key": "sononote/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "sononote",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
-    "hook": "自動轉文字，再整理乾淨",
-    "name": "Sono Note：錄音轉文字",
-    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
+    "key": "qrcodehalo/en",
+    "locale": "en",
+    "app": "qrcodehalo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h2qawn.mp4",
+    "hook": "Create 9 kinds of QR",
+    "name": "QR Code Halo: Scan & Create",
+    "title": "Create 9 kinds of QR | Scan & Create, URL Check Later | QR Code Halo",
     "tags": [
-     "#錄音轉文字",
-     "#語音筆記",
-     "#逐字稿",
-     "#語音輸入",
-     "#SonoNote"
+     "#SafeQRScanner",
+     "#URLCheckLater",
+     "#Reader",
+     "#QRCodeHalo"
     ],
-    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #SonoNote",
+    "caption": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #QRCodeHalo",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "QR Code Halo: Scan & Create — Create 9 kinds of QR — Style it, then share — Scan & Create, URL Check Later",
+    "store": "https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6806779853?action=write-review"
+    },
+    "keywords": [
+     "scanner",
+     "reader",
+     "barcode",
+     "generator",
+     "maker",
+     "wifi"
+    ],
+    "keyline": "Scan & Create, URL Check Later",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b34a0eddf4dc67f3",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "kumo/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "kumo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9d9d88b10a.mp4",
+    "hook": "每天記體重，只要 10 秒",
+    "name": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤",
+    "title": "每天記體重，只要 10 秒 | 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵 | Kumo 體重紀錄",
+    "tags": [
+     "#輕斷食",
+     "#打卡",
+     "#部位",
+     "#圍度",
+     "#Kumo體重紀錄"
+    ],
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
-    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
+    "store": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+     "url": "https://apps.apple.com/app/id6830824515?action=write-review"
     },
     "keywords": [
-     "語音筆記",
-     "逐字稿",
-     "語音輸入",
-     "會議記錄",
-     "會議紀錄",
-     "語音備忘錄"
+     "間歇性",
+     "輕斷食",
+     "計時器",
+     "鬧鐘",
+     "打卡",
+     "部位"
     ],
-    "keyline": "語音轉文字・錄音筆記",
+    "keyline": "168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "c33a8a82ab5c030b",
+     "board": "0e325c1c1882013a",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "aim990/id",
-    "locale": "id",
-    "app": "aim990",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
-    "hook": "Rencana 30 hari sesuai titik lemahmu",
-    "name": "Aim990: pelatih Inggris",
-    "title": "Rencana 30 hari sesuai titik lemahmu | Diagnosis TOEIC 8 menit | Aim990",
+    "kind": "card",
+    "key": "card/jlpt202612/2026-12-04",
+    "locale": "zh-Hant",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261204.jpg",
+    "caption": "日檢 JLPT 倒數 2 天\n單字、文法、聽解一天一點\n\nApp Store／Google Play 搜尋「CountDaysNow」\n\n#倒數計時 #生日 #還有幾天",
+    "title": "日檢 JLPT 倒數 2 天",
+    "alt": "CountDaysNow — 日檢 JLPT 倒數 2 天 — 單字、文法、聽解一天一點 — App Store／Google Play 搜尋「CountDaysNow」 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "name": "CountDaysNow",
+    "hook": "日檢 JLPT 倒數 2 天",
     "tags": [
-     "#PelatihInggris",
-     "#DiagnosisTOEIC8Menit",
-     "#Grammar",
-     "#Aim990"
+     "#倒數計時",
+     "#生日",
+     "#還有幾天",
+     "#農曆",
+     "#CountDaysNow"
     ],
-    "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Aim990",
-    "button": "Unduh di App Store",
-    "variant": "b",
-    "alt": "Aim990: pelatih Inggris — Rencana 30 hari sesuai titik lemahmu — Pahami setiap kesalahan — Diagnosis TOEIC 8 menit",
-    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-    "review": {
-     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
-    },
-    "keywords": [
-     "grammar",
-     "listening",
-     "membaca",
-     "kosakata",
-     "dikte",
-     "ujian"
+    "button": "在 App Store 下載",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
+   },
+   {
+    "kind": "card",
+    "key": "utility/bedtime/lumimission/bedtime_story/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261204.jpg",
+    "caption": "Tonight's 5 bedtime steps: Story time\n1. Brush teeth\n2. Use the toilet\n3. A small sip of water\n4. Read one book together\n5. Say good night to a soft toy\nChange the order to suit your child\n\nLumi Mission Planet: Turns daily routines into gentle missions\nSearch “Lumi Mission Planet” on App Store or Google Play\n\n#RewardChart #KidsChores #StickerBoard",
+    "title": "Tonight's 5 bedtime steps: Story time",
+    "alt": "Lumi Mission Planet — Tonight's 5 bedtime steps: Story time — 1. Brush teeth — 2. Use the toilet — Kids Chores & Sticker Board",
+    "name": "Lumi Mission Planet",
+    "hook": "Tonight's 5 bedtime steps: Story time",
+    "tags": [
+     "#RewardChart",
+     "#KidsChores",
+     "#StickerBoard",
+     "#LumiMissionPlanet"
     ],
-    "keyline": "Diagnosis TOEIC 8 menit",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "b3aec58de05e3646",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission"
    },
    {
     "kind": "card",
@@ -526,43 +566,42 @@
    },
    {
     "kind": "clip",
-    "key": "hourstag/ja",
-    "locale": "ja",
-    "app": "hourstag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/g0j3nl.mp4",
-    "hook": "目標も労働時間で",
-    "name": "HoursTag: 価格を時間に",
-    "title": "目標も労働時間で | 価格を時間に | HoursTag 価格を時間に",
+    "key": "photocream/cs",
+    "locale": "cs",
+    "app": "photocream",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h6wgpf.mp4",
+    "hook": "100+ filmových filtrů",
+    "name": "PhotoCream Pro: Filmové filtry",
+    "title": "100+ filmových filtrů | Filmové filtry | PhotoCream Pro",
     "tags": [
-     "#価格を時間に",
-     "#家計簿",
-     "#節約",
-     "#支出管理",
-     "#HoursTag価格を時間に"
+     "#FilmovéFiltry",
+     "#Analogový",
+     "#Foťák",
+     "#PhotoCreamPro"
     ],
-    "caption": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #節約 #支出管理 #HoursTag価格を時間に",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "HoursTag: 価格を時間に — 目標も労働時間で — 必要？欲しい？それとも衝動？",
-    "store": "https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag",
+    "caption": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #Foťák #PhotoCreamPro",
+    "button": "Stáhnout z App Storu",
+    "variant": "b",
+    "alt": "PhotoCream Pro: Filmové filtry — 100+ filmových filtrů — Pravé zrno i halace",
+    "store": "https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6754218117?action=write-review"
+     "label": "Už tuto aplikaci používáte? Ohodnoťte ji nebo napište recenzi v App Storu",
+     "url": "https://apps.apple.com/app/id6781808054?action=write-review"
     },
     "keywords": [
-     "家計簿",
-     "節約",
-     "支出管理",
-     "お金管理",
-     "浪費",
-     "貯金"
+     "fotoaparát",
+     "úprava",
+     "fotek",
+     "selfie",
+     "krása",
+     "retuš"
     ],
-    "keyline": "価格を時間に",
+    "keyline": "Filmové filtry",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "662531e69466d413",
+     "board": "bd5d2bcfd6c8811d",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -570,90 +609,131 @@
    },
    {
     "kind": "clip",
-    "key": "sononote/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "sononote",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
-    "hook": "自動轉文字，再整理乾淨",
-    "name": "Sono Note：錄音轉文字",
-    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
+    "key": "qrcodehalo/en",
+    "locale": "en",
+    "app": "qrcodehalo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h2qawn.mp4",
+    "hook": "Create 9 kinds of QR",
+    "name": "QR Code Halo: Scan & Create",
+    "title": "Create 9 kinds of QR | Scan & Create, URL Check Later | QR Code Halo",
     "tags": [
-     "#錄音轉文字",
-     "#語音筆記",
-     "#逐字稿",
-     "#語音輸入",
-     "#SonoNote"
+     "#SafeQRScanner",
+     "#URLCheckLater",
+     "#Reader",
+     "#QRCodeHalo"
     ],
-    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
+    "caption": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #Reader #QRCodeHalo",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "QR Code Halo: Scan & Create — Create 9 kinds of QR — Style it, then share — Scan & Create, URL Check Later",
+    "store": "https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6806779853?action=write-review"
+    },
+    "keywords": [
+     "scanner",
+     "reader",
+     "barcode",
+     "generator",
+     "maker",
+     "wifi"
+    ],
+    "keyline": "Scan & Create, URL Check Later",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b34a0eddf4dc67f3",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "kumo/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "kumo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9d9d88b10a.mp4",
+    "hook": "每天記體重，只要 10 秒",
+    "name": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤",
+    "title": "每天記體重，只要 10 秒 | 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵 | Kumo 體重紀錄",
+    "tags": [
+     "#輕斷食",
+     "#打卡",
+     "#部位",
+     "#圍度",
+     "#Kumo體重紀錄"
+    ],
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
-    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
+    "store": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+     "url": "https://apps.apple.com/app/id6830824515?action=write-review"
     },
     "keywords": [
-     "語音筆記",
-     "逐字稿",
-     "語音輸入",
-     "會議記錄",
-     "會議紀錄",
-     "語音備忘錄"
+     "間歇性",
+     "輕斷食",
+     "計時器",
+     "鬧鐘",
+     "打卡",
+     "部位"
     ],
-    "keyline": "語音轉文字・錄音筆記",
+    "keyline": "168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "c33a8a82ab5c030b",
+     "board": "0e325c1c1882013a",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "aim990/id",
-    "locale": "id",
-    "app": "aim990",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
-    "hook": "Rencana 30 hari sesuai titik lemahmu",
-    "name": "Aim990: pelatih Inggris",
-    "title": "Rencana 30 hari sesuai titik lemahmu | Diagnosis TOEIC 8 menit | Aim990",
+    "kind": "card",
+    "key": "card/jlpt202612/2026-12-04",
+    "locale": "zh-Hant",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261204.jpg",
+    "caption": "日檢 JLPT 倒數 2 天\n單字、文法、聽解一天一點\n\nApp Store／Google Play 搜尋「CountDaysNow」\n\n#倒數計時 #生日 #還有幾天 #農曆 #CountDaysNow",
+    "title": "日檢 JLPT 倒數 2 天",
+    "alt": "CountDaysNow — 日檢 JLPT 倒數 2 天 — 單字、文法、聽解一天一點 — App Store／Google Play 搜尋「CountDaysNow」 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "name": "CountDaysNow",
+    "hook": "日檢 JLPT 倒數 2 天",
     "tags": [
-     "#PelatihInggris",
-     "#DiagnosisTOEIC8Menit",
-     "#Grammar",
-     "#Aim990"
+     "#倒數計時",
+     "#生日",
+     "#還有幾天",
+     "#農曆",
+     "#CountDaysNow"
     ],
-    "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
-    "button": "Unduh di App Store",
-    "variant": "b",
-    "alt": "Aim990: pelatih Inggris — Rencana 30 hari sesuai titik lemahmu — Pahami setiap kesalahan — Diagnosis TOEIC 8 menit",
-    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-    "review": {
-     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
-    },
-    "keywords": [
-     "grammar",
-     "listening",
-     "membaca",
-     "kosakata",
-     "dikte",
-     "ujian"
+    "button": "在 App Store 下載",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
+   },
+   {
+    "kind": "card",
+    "key": "utility/bedtime/lumimission/bedtime_story/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261204.jpg",
+    "caption": "Tonight's 5 bedtime steps: Story time\n1. Brush teeth\n2. Use the toilet\n3. A small sip of water\n4. Read one book together\n5. Say good night to a soft toy\nChange the order to suit your child\n\nLumi Mission Planet: Turns daily routines into gentle missions\nSearch “Lumi Mission Planet” on App Store or Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet",
+    "title": "Tonight's 5 bedtime steps: Story time",
+    "alt": "Lumi Mission Planet — Tonight's 5 bedtime steps: Story time — 1. Brush teeth — 2. Use the toilet — Kids Chores & Sticker Board",
+    "name": "Lumi Mission Planet",
+    "hook": "Tonight's 5 bedtime steps: Story time",
+    "tags": [
+     "#RewardChart",
+     "#KidsChores",
+     "#StickerBoard",
+     "#LumiMissionPlanet"
     ],
-    "keyline": "Diagnosis TOEIC 8 menit",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "b3aec58de05e3646",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission"
    }
   ],
   "youtube": [
@@ -835,176 +915,178 @@
    },
    {
     "kind": "clip",
-    "key": "hourstag/ja",
-    "locale": "ja",
-    "app": "hourstag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/g0j3nl.mp4",
-    "hook": "目標も労働時間で",
-    "name": "HoursTag: 価格を時間に",
-    "title": "目標も労働時間で | 価格を時間に | HoursTag 価格を時間に",
+    "key": "photocream/cs",
+    "locale": "cs",
+    "app": "photocream",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h6wgpf.mp4",
+    "hook": "100+ filmových filtrů",
+    "name": "PhotoCream Pro: Filmové filtry",
+    "title": "100+ filmových filtrů | Filmové filtry | PhotoCream Pro",
     "tags": [
-     "#価格を時間に",
-     "#家計簿",
-     "#節約",
-     "#支出管理",
-     "#HoursTag価格を時間に"
+     "#FilmovéFiltry",
+     "#Analogový",
+     "#Foťák",
+     "#PhotoCreamPro"
     ],
-    "caption": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #節約 #支出管理 #HoursTag価格を時間に",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "HoursTag: 価格を時間に — 目標も労働時間で — 必要？欲しい？それとも衝動？",
-    "store": "https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag",
+    "caption": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #Foťák #PhotoCreamPro",
+    "button": "Stáhnout z App Storu",
+    "variant": "b",
+    "alt": "PhotoCream Pro: Filmové filtry — 100+ filmových filtrů — Pravé zrno i halace",
+    "store": "https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6754218117?action=write-review"
+     "label": "Už tuto aplikaci používáte? Ohodnoťte ji nebo napište recenzi v App Storu",
+     "url": "https://apps.apple.com/app/id6781808054?action=write-review"
     },
     "keywords": [
-     "家計簿",
-     "節約",
-     "支出管理",
-     "お金管理",
-     "浪費",
-     "貯金"
+     "fotoaparát",
+     "úprava",
+     "fotek",
+     "selfie",
+     "krása",
+     "retuš"
     ],
-    "keyline": "価格を時間に",
+    "keyline": "Filmové filtry",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "662531e69466d413",
+     "board": "bd5d2bcfd6c8811d",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "目標も労働時間で | HoursTag 価格を時間に #Shorts",
-     "description": "目標も労働時間で\n必要？欲しい？それとも衝動？\n価格を時間に\n\nHoursTag: 価格を時間に\nApp Store: https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6754218117?action=write-review\n\n家計簿 · 節約 · 支出管理 · お金管理 · 浪費 · 貯金\n\n#Shorts #価格を時間に #HoursTag価格を時間に",
+     "title": "100+ filmových filtrů | PhotoCream Pro #Shorts",
+     "description": "100+ filmových filtrů\nPravé zrno i halace\nFilmové filtry\n\nPhotoCream Pro: Filmové filtry\nApp Store: https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream\nUž tuto aplikaci používáte? Ohodnoťte ji nebo napište recenzi v App Storu\nhttps://apps.apple.com/app/id6781808054?action=write-review\n\nfotoaparát · úprava · fotek · selfie · krása · retuš\n\n#Shorts #FilmovéFiltry #PhotoCreamPro",
      "tags": [
-      "家計簿",
-      "節約",
-      "支出管理",
-      "お金管理",
-      "浪費",
-      "貯金",
-      "価格を時間に",
-      "HoursTag価格を時間に",
-      "HoursTag 価格を時間に"
+      "fotoaparát",
+      "úprava",
+      "fotek",
+      "selfie",
+      "krása",
+      "retuš",
+      "FilmovéFiltry",
+      "Analogový",
+      "Foťák",
+      "PhotoCreamPro",
+      "PhotoCream Pro"
      ]
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "sononote/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "sononote",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
-    "hook": "自動轉文字，再整理乾淨",
-    "name": "Sono Note：錄音轉文字",
-    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
+    "key": "qrcodehalo/en",
+    "locale": "en",
+    "app": "qrcodehalo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h2qawn.mp4",
+    "hook": "Create 9 kinds of QR",
+    "name": "QR Code Halo: Scan & Create",
+    "title": "Create 9 kinds of QR | Scan & Create, URL Check Later | QR Code Halo",
     "tags": [
-     "#錄音轉文字",
-     "#語音筆記",
-     "#逐字稿",
-     "#語音輸入",
-     "#SonoNote"
+     "#SafeQRScanner",
+     "#URLCheckLater",
+     "#Reader",
+     "#QRCodeHalo"
     ],
-    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
+    "caption": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #Reader #QRCodeHalo",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "QR Code Halo: Scan & Create — Create 9 kinds of QR — Style it, then share — Scan & Create, URL Check Later",
+    "store": "https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6806779853?action=write-review"
+    },
+    "keywords": [
+     "scanner",
+     "reader",
+     "barcode",
+     "generator",
+     "maker",
+     "wifi"
+    ],
+    "keyline": "Scan & Create, URL Check Later",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b34a0eddf4dc67f3",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "youtube": {
+     "title": "Create 9 kinds of QR | QR Code Halo #Shorts",
+     "description": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\n\nQR Code Halo: Scan & Create\nApp Store: https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6806779853?action=write-review\n\nscanner · reader · barcode · generator · maker · wifi\n\n#Shorts #SafeQRScanner #QRCodeHalo",
+     "tags": [
+      "scanner",
+      "reader",
+      "barcode",
+      "generator",
+      "maker",
+      "wifi",
+      "SafeQRScanner",
+      "URLCheckLater",
+      "QRCodeHalo",
+      "QR Code Halo"
+     ]
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "kumo/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "kumo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9d9d88b10a.mp4",
+    "hook": "每天記體重，只要 10 秒",
+    "name": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤",
+    "title": "每天記體重，只要 10 秒 | 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵 | Kumo 體重紀錄",
+    "tags": [
+     "#輕斷食",
+     "#打卡",
+     "#部位",
+     "#圍度",
+     "#Kumo體重紀錄"
+    ],
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
-    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
+    "store": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+     "url": "https://apps.apple.com/app/id6830824515?action=write-review"
     },
     "keywords": [
-     "語音筆記",
-     "逐字稿",
-     "語音輸入",
-     "會議記錄",
-     "會議紀錄",
-     "語音備忘錄"
+     "間歇性",
+     "輕斷食",
+     "計時器",
+     "鬧鐘",
+     "打卡",
+     "部位"
     ],
-    "keyline": "語音轉文字・錄音筆記",
+    "keyline": "168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "c33a8a82ab5c030b",
+     "board": "0e325c1c1882013a",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "自動轉文字，再整理乾淨 | Sono Note #Shorts",
-     "description": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\n\nSono Note：錄音轉文字\nApp Store: https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6782139553?action=write-review\n\n語音筆記 · 逐字稿 · 語音輸入 · 會議記錄 · 會議紀錄 · 語音備忘錄\n\n#Shorts #錄音轉文字 #SonoNote",
+     "title": "每天記體重，只要 10 秒 | Kumo 體重紀錄 #Shorts",
+     "description": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\n\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\nApp Store: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6830824515?action=write-review\n\n間歇性 · 輕斷食 · 計時器 · 鬧鐘 · 打卡 · 部位\n\n#Shorts #輕斷食 #Kumo體重紀錄",
      "tags": [
-      "語音筆記",
-      "逐字稿",
-      "語音輸入",
-      "會議記錄",
-      "會議紀錄",
-      "語音備忘錄",
-      "錄音轉文字",
-      "SonoNote",
-      "Sono Note"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "aim990/id",
-    "locale": "id",
-    "app": "aim990",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
-    "hook": "Rencana 30 hari sesuai titik lemahmu",
-    "name": "Aim990: pelatih Inggris",
-    "title": "Rencana 30 hari sesuai titik lemahmu | Diagnosis TOEIC 8 menit | Aim990",
-    "tags": [
-     "#PelatihInggris",
-     "#DiagnosisTOEIC8Menit",
-     "#Grammar",
-     "#Aim990"
-    ],
-    "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
-    "button": "Unduh di App Store",
-    "variant": "b",
-    "alt": "Aim990: pelatih Inggris — Rencana 30 hari sesuai titik lemahmu — Pahami setiap kesalahan — Diagnosis TOEIC 8 menit",
-    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-    "review": {
-     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
-    },
-    "keywords": [
-     "grammar",
-     "listening",
-     "membaca",
-     "kosakata",
-     "dikte",
-     "ujian"
-    ],
-    "keyline": "Diagnosis TOEIC 8 menit",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "b3aec58de05e3646",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Rencana 30 hari sesuai titik lemahmu | Aim990 #Shorts",
-     "description": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\n\nAim990: pelatih Inggris\nApp Store: https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990\nSudah memakai aplikasi ini? Beri nilai atau ulasan di App Store\nhttps://apps.apple.com/app/id6784974530?action=write-review\n\ngrammar · listening · membaca · kosakata · dikte · ujian\n\n#Shorts #PelatihInggris #Aim990",
-     "tags": [
-      "grammar",
-      "listening",
-      "membaca",
-      "kosakata",
-      "dikte",
-      "ujian",
-      "PelatihInggris",
-      "DiagnosisTOEIC8Menit",
-      "Aim990"
+      "間歇性",
+      "輕斷食",
+      "計時器",
+      "鬧鐘",
+      "打卡",
+      "部位",
+      "圍度",
+      "Kumo體重紀錄",
+      "Kumo 體重紀錄"
      ]
     },
     "slot": 15
@@ -1157,146 +1239,194 @@
    },
    {
     "kind": "clip",
-    "key": "hourstag/ja",
-    "locale": "ja",
-    "app": "hourstag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/g0j3nl.mp4",
-    "hook": "目標も労働時間で",
-    "name": "HoursTag: 価格を時間に",
-    "title": "目標も労働時間で | 価格を時間に | HoursTag 価格を時間に",
+    "key": "photocream/cs",
+    "locale": "cs",
+    "app": "photocream",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h6wgpf.mp4",
+    "hook": "100+ filmových filtrů",
+    "name": "PhotoCream Pro: Filmové filtry",
+    "title": "100+ filmových filtrů | Filmové filtry | PhotoCream Pro",
     "tags": [
-     "#価格を時間に",
-     "#家計簿",
-     "#節約",
-     "#支出管理",
-     "#HoursTag価格を時間に"
+     "#FilmovéFiltry",
+     "#Analogový",
+     "#Foťák",
+     "#PhotoCreamPro"
     ],
-    "caption": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #節約 #支出管理 #HoursTag価格を時間に",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "HoursTag: 価格を時間に — 目標も労働時間で — 必要？欲しい？それとも衝動？",
-    "store": "https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag",
+    "caption": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #Foťák #PhotoCreamPro",
+    "button": "Stáhnout z App Storu",
+    "variant": "b",
+    "alt": "PhotoCream Pro: Filmové filtry — 100+ filmových filtrů — Pravé zrno i halace",
+    "store": "https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6754218117?action=write-review"
+     "label": "Už tuto aplikaci používáte? Ohodnoťte ji nebo napište recenzi v App Storu",
+     "url": "https://apps.apple.com/app/id6781808054?action=write-review"
     },
     "keywords": [
-     "家計簿",
-     "節約",
-     "支出管理",
-     "お金管理",
-     "浪費",
-     "貯金"
+     "fotoaparát",
+     "úprava",
+     "fotek",
+     "selfie",
+     "krása",
+     "retuš"
     ],
-    "keyline": "価格を時間に",
+    "keyline": "Filmové filtry",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "662531e69466d413",
+     "board": "bd5d2bcfd6c8811d",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #節約 #支出管理 #HoursTag価格を時間に\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag",
-     "link": "https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8"
+     "description": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #Foťák #PhotoCreamPro\n\nStáhnout z App Storu: https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream",
+     "link": "https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "sononote/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "sononote",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
-    "hook": "自動轉文字，再整理乾淨",
-    "name": "Sono Note：錄音轉文字",
-    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
+    "key": "qrcodehalo/en",
+    "locale": "en",
+    "app": "qrcodehalo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h2qawn.mp4",
+    "hook": "Create 9 kinds of QR",
+    "name": "QR Code Halo: Scan & Create",
+    "title": "Create 9 kinds of QR | Scan & Create, URL Check Later | QR Code Halo",
     "tags": [
-     "#錄音轉文字",
-     "#語音筆記",
-     "#逐字稿",
-     "#語音輸入",
-     "#SonoNote"
+     "#SafeQRScanner",
+     "#URLCheckLater",
+     "#Reader",
+     "#QRCodeHalo"
     ],
-    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
+    "caption": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #Reader #QRCodeHalo",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "QR Code Halo: Scan & Create — Create 9 kinds of QR — Style it, then share — Scan & Create, URL Check Later",
+    "store": "https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6806779853?action=write-review"
+    },
+    "keywords": [
+     "scanner",
+     "reader",
+     "barcode",
+     "generator",
+     "maker",
+     "wifi"
+    ],
+    "keyline": "Scan & Create, URL Check Later",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b34a0eddf4dc67f3",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #Reader #QRCodeHalo\n\nGet it on the App Store: https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo",
+     "link": "https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "kumo/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "kumo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9d9d88b10a.mp4",
+    "hook": "每天記體重，只要 10 秒",
+    "name": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤",
+    "title": "每天記體重，只要 10 秒 | 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵 | Kumo 體重紀錄",
+    "tags": [
+     "#輕斷食",
+     "#打卡",
+     "#部位",
+     "#圍度",
+     "#Kumo體重紀錄"
+    ],
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
-    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
+    "store": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+     "url": "https://apps.apple.com/app/id6830824515?action=write-review"
     },
     "keywords": [
-     "語音筆記",
-     "逐字稿",
-     "語音輸入",
-     "會議記錄",
-     "會議紀錄",
-     "語音備忘錄"
+     "間歇性",
+     "輕斷食",
+     "計時器",
+     "鬧鐘",
+     "打卡",
+     "部位"
     ],
-    "keyline": "語音轉文字・錄音筆記",
+    "keyline": "168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "c33a8a82ab5c030b",
+     "board": "0e325c1c1882013a",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
-     "link": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8"
+     "description": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
+     "link": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "aim990/id",
-    "locale": "id",
-    "app": "aim990",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
-    "hook": "Rencana 30 hari sesuai titik lemahmu",
-    "name": "Aim990: pelatih Inggris",
-    "title": "Rencana 30 hari sesuai titik lemahmu | Diagnosis TOEIC 8 menit | Aim990",
+    "kind": "card",
+    "key": "card/jlpt202612/2026-12-04",
+    "locale": "zh-Hant",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261204.jpg",
+    "caption": "日檢 JLPT 倒數 2 天\n單字、文法、聽解一天一點\n\nApp Store／Google Play 搜尋「CountDaysNow」\n\n#倒數計時 #生日 #還有幾天 #農曆 #CountDaysNow",
+    "title": "日檢 JLPT 倒數 2 天",
+    "alt": "CountDaysNow — 日檢 JLPT 倒數 2 天 — 單字、文法、聽解一天一點 — App Store／Google Play 搜尋「CountDaysNow」 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "name": "CountDaysNow",
+    "hook": "日檢 JLPT 倒數 2 天",
     "tags": [
-     "#PelatihInggris",
-     "#DiagnosisTOEIC8Menit",
-     "#Grammar",
-     "#Aim990"
+     "#倒數計時",
+     "#生日",
+     "#還有幾天",
+     "#農曆",
+     "#CountDaysNow"
     ],
-    "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
-    "button": "Unduh di App Store",
-    "variant": "b",
-    "alt": "Aim990: pelatih Inggris — Rencana 30 hari sesuai titik lemahmu — Pahami setiap kesalahan — Diagnosis TOEIC 8 menit",
-    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-    "review": {
-     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
-    },
-    "keywords": [
-     "grammar",
-     "listening",
-     "membaca",
-     "kosakata",
-     "dikte",
-     "ujian"
-    ],
-    "keyline": "Diagnosis TOEIC 8 menit",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "b3aec58de05e3646",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
+    "button": "在 App Store 下載",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "pinterest": {
-     "description": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990\n\nUnduh di App Store: https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-     "link": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
+     "description": "日檢 JLPT 倒數 2 天\n單字、文法、聽解一天一點\n\nApp Store／Google Play 搜尋「CountDaysNow」\n\n#倒數計時 #生日 #還有幾天 #農曆 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8"
+    }
+   },
+   {
+    "kind": "card",
+    "key": "utility/bedtime/lumimission/bedtime_story/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261204.jpg",
+    "caption": "Tonight's 5 bedtime steps: Story time\n1. Brush teeth\n2. Use the toilet\n3. A small sip of water\n4. Read one book together\n5. Say good night to a soft toy\nChange the order to suit your child\n\nLumi Mission Planet: Turns daily routines into gentle missions\nSearch “Lumi Mission Planet” on App Store or Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet",
+    "title": "Tonight's 5 bedtime steps: Story time",
+    "alt": "Lumi Mission Planet — Tonight's 5 bedtime steps: Story time — 1. Brush teeth — 2. Use the toilet — Kids Chores & Sticker Board",
+    "name": "Lumi Mission Planet",
+    "hook": "Tonight's 5 bedtime steps: Story time",
+    "tags": [
+     "#RewardChart",
+     "#KidsChores",
+     "#StickerBoard",
+     "#LumiMissionPlanet"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
+    "pinterest": {
+     "description": "Tonight's 5 bedtime steps: Story time\n1. Brush teeth\n2. Use the toilet\n3. A small sip of water\n4. Read one book together\n5. Say good night to a soft toy\nChange the order to suit your child\n\nLumi Mission Planet: Turns daily routines into gentle missions\nSearch “Lumi Mission Planet” on App Store or Google Play\n\n#RewardChart #KidsChores #StickerBoard #LumiMissionPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
+     "link": "https://apps.apple.com/us/app/id6779750237?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -1443,141 +1573,140 @@
    },
    {
     "kind": "clip",
-    "key": "hourstag/ja",
-    "locale": "ja",
-    "app": "hourstag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/g0j3nl.mp4",
-    "hook": "目標も労働時間で",
-    "name": "HoursTag: 価格を時間に",
-    "title": "目標も労働時間で | 価格を時間に | HoursTag 価格を時間に",
+    "key": "photocream/cs",
+    "locale": "cs",
+    "app": "photocream",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h6wgpf.mp4",
+    "hook": "100+ filmových filtrů",
+    "name": "PhotoCream Pro: Filmové filtry",
+    "title": "100+ filmových filtrů | Filmové filtry | PhotoCream Pro",
     "tags": [
-     "#価格を時間に",
-     "#家計簿",
-     "#節約",
-     "#支出管理",
-     "#HoursTag価格を時間に"
+     "#FilmovéFiltry",
+     "#Analogový",
+     "#Foťák",
+     "#PhotoCreamPro"
     ],
-    "caption": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #節約 #支出管理 #HoursTag価格を時間に",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "HoursTag: 価格を時間に — 目標も労働時間で — 必要？欲しい？それとも衝動？",
-    "store": "https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag",
+    "caption": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #Foťák #PhotoCreamPro",
+    "button": "Stáhnout z App Storu",
+    "variant": "b",
+    "alt": "PhotoCream Pro: Filmové filtry — 100+ filmových filtrů — Pravé zrno i halace",
+    "store": "https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6754218117?action=write-review"
+     "label": "Už tuto aplikaci používáte? Ohodnoťte ji nebo napište recenzi v App Storu",
+     "url": "https://apps.apple.com/app/id6781808054?action=write-review"
     },
     "keywords": [
-     "家計簿",
-     "節約",
-     "支出管理",
-     "お金管理",
-     "浪費",
-     "貯金"
+     "fotoaparát",
+     "úprava",
+     "fotek",
+     "selfie",
+     "krása",
+     "retuš"
     ],
-    "keyline": "価格を時間に",
+    "keyline": "Filmové filtry",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "662531e69466d413",
+     "board": "bd5d2bcfd6c8811d",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "目標も労働時間で\n必要？欲しい？それとも衝動？\nHoursTag: 価格を時間に\nApp Storeで「HoursTag 価格を時間に」を検索\nAndroidはGoogle Playで\n\n#価格を時間に #家計簿 #節約 #支出管理 #HoursTag価格を時間に\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6754218117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.hourstag&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstag"
+     "caption": "100+ filmových filtrů\nPravé zrno i halace\nPhotoCream Pro: Filmové filtry\nVyhledejte „PhotoCream Pro“ v App Storu\nTaké na Google Play\n\n#FilmovéFiltry #Analogový #Foťák #PhotoCreamPro\n\nStáhnout z App Storu: https://apps.apple.com/cz/app/id6781808054?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.photocream&referrer=utm_source%3Dsocial%26utm_campaign%3Dphotocream"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "sononote/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "sononote",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
-    "hook": "自動轉文字，再整理乾淨",
-    "name": "Sono Note：錄音轉文字",
-    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
+    "key": "qrcodehalo/en",
+    "locale": "en",
+    "app": "qrcodehalo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/h2qawn.mp4",
+    "hook": "Create 9 kinds of QR",
+    "name": "QR Code Halo: Scan & Create",
+    "title": "Create 9 kinds of QR | Scan & Create, URL Check Later | QR Code Halo",
     "tags": [
-     "#錄音轉文字",
-     "#語音筆記",
-     "#逐字稿",
-     "#語音輸入",
-     "#SonoNote"
+     "#SafeQRScanner",
+     "#URLCheckLater",
+     "#Reader",
+     "#QRCodeHalo"
     ],
-    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
+    "caption": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #Reader #QRCodeHalo",
+    "button": "Get it on the App Store",
+    "variant": "b",
+    "alt": "QR Code Halo: Scan & Create — Create 9 kinds of QR — Style it, then share — Scan & Create, URL Check Later",
+    "store": "https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo",
+    "review": {
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6806779853?action=write-review"
+    },
+    "keywords": [
+     "scanner",
+     "reader",
+     "barcode",
+     "generator",
+     "maker",
+     "wifi"
+    ],
+    "keyline": "Scan & Create, URL Check Later",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b34a0eddf4dc67f3",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "tiktok": {
+     "caption": "Create 9 kinds of QR\nStyle it, then share\nScan & Create, URL Check Later\nQR Code Halo: Scan & Create\nSearch “QR Code Halo” on the App Store\nAlso on Google Play\n\n#SafeQRScanner #URLCheckLater #Reader #QRCodeHalo\n\nGet it on the App Store: https://apps.apple.com/us/app/id6806779853?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.QRCodeHalo&referrer=utm_source%3Dsocial%26utm_campaign%3Dqrcodehalo"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "kumo/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "kumo",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9d9d88b10a.mp4",
+    "hook": "每天記體重，只要 10 秒",
+    "name": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤",
+    "title": "每天記體重，只要 10 秒 | 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵 | Kumo 體重紀錄",
+    "tags": [
+     "#輕斷食",
+     "#打卡",
+     "#部位",
+     "#圍度",
+     "#Kumo體重紀錄"
+    ],
+    "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
-    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+    "alt": "Kumo 體重紀錄・減重日記・GLP-1 注射追蹤 — 每天記體重，只要 10 秒 — 不看單日起伏，看 7 日平均趨勢 — 168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
+    "store": "https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
+     "url": "https://apps.apple.com/app/id6830824515?action=write-review"
     },
     "keywords": [
-     "語音筆記",
-     "逐字稿",
-     "語音輸入",
-     "會議記錄",
-     "會議紀錄",
-     "語音備忘錄"
+     "間歇性",
+     "輕斷食",
+     "計時器",
+     "鬧鐘",
+     "打卡",
+     "部位"
     ],
-    "keyline": "語音轉文字・錄音筆記",
+    "keyline": "168斷食・喝水蛋白質・腰圍體脂・可愛雲朵",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "c33a8a82ab5c030b",
+     "board": "0e325c1c1882013a",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "aim990/id",
-    "locale": "id",
-    "app": "aim990",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
-    "hook": "Rencana 30 hari sesuai titik lemahmu",
-    "name": "Aim990: pelatih Inggris",
-    "title": "Rencana 30 hari sesuai titik lemahmu | Diagnosis TOEIC 8 menit | Aim990",
-    "tags": [
-     "#PelatihInggris",
-     "#DiagnosisTOEIC8Menit",
-     "#Grammar",
-     "#Aim990"
-    ],
-    "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
-    "button": "Unduh di App Store",
-    "variant": "b",
-    "alt": "Aim990: pelatih Inggris — Rencana 30 hari sesuai titik lemahmu — Pahami setiap kesalahan — Diagnosis TOEIC 8 menit",
-    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-    "review": {
-     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
-    },
-    "keywords": [
-     "grammar",
-     "listening",
-     "membaca",
-     "kosakata",
-     "dikte",
-     "ujian"
-    ],
-    "keyline": "Diagnosis TOEIC 8 menit",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "b3aec58de05e3646",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990\n\nUnduh di App Store: https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
+     "caption": "每天記體重，只要 10 秒\n不看單日起伏，看 7 日平均趨勢\n168斷食・喝水蛋白質・腰圍體脂・可愛雲朵\nKumo 體重紀錄・減重日記・GLP-1 注射追蹤\n在 App Store 搜尋「減重 日誌」\nAndroid 版在 Google Play\n\n#輕斷食 #打卡 #部位 #圍度 #Kumo體重紀錄\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6830824515?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Kumo&referrer=utm_source%3Dsocial%26utm_campaign%3Dkumo"
     },
     "slot": 15
    }

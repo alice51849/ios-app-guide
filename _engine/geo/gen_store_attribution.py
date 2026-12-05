@@ -79,6 +79,7 @@ PAGES = Path(os.environ.get("GEO_PAGES", HERE / "pages"))
 # collections, so a generic final pass must not mutate them.
 EXCLUDED_PARTS = {
     ".git",
+    ".github",   # 12-05：.github/growth/ig-hub 等站內工具頁自帶追蹤碼，通用改寫會把根站 IG 總頁連結改成 geo_pick（同步檢查拒收）
     "_engine",
     "node_modules",
 }

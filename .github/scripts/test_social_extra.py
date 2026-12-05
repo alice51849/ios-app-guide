@@ -191,7 +191,9 @@ class PlanTest(unittest.TestCase):
         # each platform's channel-level campaign (download_links.coarse_campaign), the same on both stores; Mochi's
         # Bluesky and YouTube Shorts links carry the feed day's audience-segment token (segment_ct.py)
         day = dt.date(2026, 10, 21)
-        sent = {"bluesky": "ln_mochi_exam_us_bs_1021", "youtube": "ln_mochi_exam_us_yt_1021"}
+        sent = {"bluesky": "ln_mochi_exam_us_bs_1021", "youtube": "ln_mochi_exam_us_yt_1021",
+                # 00_GrowthEngine ct_fix_2026-12-05 item 2: Telegraph / WhiteWind template reposts on their own rows
+                "telegraph": "os_tph_mochi", "whitewind": "os_ww_mochi"}
         for channel in S.CT:
             with self.subTest(channel=channel):
                 ct = sent.get(channel, "social")
@@ -1453,6 +1455,32 @@ class Platform50Test(unittest.TestCase):
         self.assertEqual(rec["collection"], "com.whtwnd.blog.entry")
         self.assertEqual(rec["record"]["visibility"], "public")
         self.assertIn("](https://apps.apple.com", rec["record"]["content"])
+
+    def test_telegraph_and_whitewind_carry_their_own_row_codes(self):
+        # 00_GrowthEngine reports/outreach_scale/ct_fix_2026-12-05.md item 2: os_tph_<app> / os_ww_<app>, not social
+        duo = dict(clip("duowallpaperstudio", "en"),
+                   store_url="https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_en&mt=8")
+        snapshot = {"6824946559": {"key": "duowallpaperstudio",
+                                   "play_url": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio"}}
+        with mock.patch.object(S, "play_store_url", side_effect=lambda app_id, ct: (
+                f"{snapshot[app_id]['play_url']}&referrer=" + urllib.parse.quote(
+                    f"utm_source={ct}&utm_campaign={snapshot[app_id]['key']}", safe="")) if app_id in snapshot else None):
+            for ch, token in (("telegraph", "os_tph_duowallpaperstudio"), ("whitewind", "os_ww_duowallpaperstudio")):
+                with self.subTest(ch=ch):
+                    item = S.clip_item("duowallpaperstudio/en", duo, ch)
+                    final = S.final_text(item, ch)
+                    self.assertIn(f"ct={token}&", final)
+                    self.assertIn(f"utm_source%3D{token}%26utm_campaign%3Dduowallpaperstudio", final)
+                    self.assertNotIn("ct=social", final)
+                    self.assertIn(f"ct={token}&", item["store"])          # the item itself carries what is sent
+                    self.assertEqual([], [p for n, t in S.render(item, ch)["checks"]
+                                          for p in S.link_problems(t, item, n)])
+                    self.assertIs(item, S.own_row_item(item, ch))           # idempotent
+            # other platforms are untouched; an app id the roster lacks keeps its item as built
+            item = S.clip_item("duowallpaperstudio/en", duo, "misskey")
+            self.assertIs(item, S.own_row_item(item, "misskey"))
+            other = S.clip_item("a/en", clip("a", "en"), "telegraph")
+            self.assertIs(other, S.own_row_item(other, "telegraph"))
 
     def test_an_app_without_a_store_link_is_refused_on_every_new_channel(self):
         bad = dict(S.clip_item("a/en", clip("a", "en"), "misskey"), store="https://example.com/x")

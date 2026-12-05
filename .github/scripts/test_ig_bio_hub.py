@@ -235,7 +235,11 @@ class HubPageTest(unittest.TestCase):
                                    min_links=8))
         links = [u.replace("&amp;", "&") for u in re.findall(r'href="(https://apps\.apple\.com/[^"]+)"', page)]
         self.assertEqual(len(links), 4 + 4)                                   # latest block + every app
-        self.assertIn(f"https://apps.apple.com/tw/app/id{USAGE_ID}?pt=118326163&ct=ig_bio_claudeusagemini&mt=8", links)
+        # UsageNow's newest Instagram post is a carousel (instagram_feed): its latest-block button carries the carousel
+        # sub-code igc_<app> (00_GrowthEngine ct_fix_2026-12-05 item 3); the full list keeps ig_bio_<app>
+        self.assertIn(f"https://apps.apple.com/tw/app/id{USAGE_ID}?pt=118326163&ct=igc_claudeusagemini&mt=8", links)
+        self.assertIn(f"https://apps.apple.com/app/id{USAGE_ID}?pt=118326163&ct=ig_bio_claudeusagemini&mt=8", links)
+        self.assertEqual(1, sum("ct=igc_" in u for u in links))
         self.assertIn(f"https://apps.apple.com/app/id{MOCHI_ID}?pt=118326163&ct=ig_bio_mochi&mt=8", links)
         self.assertIn(f"https://apps.apple.com/cz/app/id{MASK_ID}?pt=118326163&ct=ig_bio_maskmyfile&mt=8", links)
         plays = re.findall(r'href="(https://play\.google\.com/[^"]+)"', page)
@@ -243,6 +247,16 @@ class HubPageTest(unittest.TestCase):
         self.assertTrue(all("utm_source%3Dig_bio_" in p for p in plays))
         self.assertIn("Google Play links without the ig_bio referrer",
                       " ".join(H.problems(page.replace("utm_source%3Dig_bio_mochi", "utm_source%3Dsocial"))))
+
+    def test_carousel_sub_code_rides_on_both_stores_and_passes_the_checks(self):
+        posts = {"posts": [{"channel": "instagram_feed", "clip": "feed/mochi/en", "posted_at": "2026-10-18T01:00:00Z"}]}
+        page = self.page(data(posts=posts, clips={"clips": {"mochi/en": CLIPS["clips"]["mochi/en"]}}))
+        self.assertIn("ct=igc_mochi&amp;", page)
+        self.assertIn("utm_source%3Digc_mochi%26", page)
+        self.assertEqual([], H.problems(page, min_links=5))
+        self.assertTrue(H.problems(page.replace("ct=igc_mochi", "ct=igx_mochi"), min_links=5))
+        self.assertEqual("igc_mochi", H.campaign("mochi", carousel=True))
+        self.assertEqual("ig_bio_mochi", H.campaign("mochi"))
 
     def test_the_real_play_link_keeps_the_ig_bio_label(self):
         import social_post_common as common

@@ -259,14 +259,24 @@ def storefront_of(url):
     return parts[0] if len(parts) >= 3 and parts[1] == "app" and re.fullmatch(r"[a-z]{2}", parts[0]) else None
 
 
-def campaign(app):
+# Carousel sub-code (00_GrowthEngine ruling 2026-11-27 outreach downscale, section 6; reports/outreach_scale/
+# ct_fix_2026-12-05.md item 3): in the latest-posts block, the button of an app whose newest Instagram post is an
+# image carousel (channel instagram_feed) carries igc_<app> instead of ig_bio_<app> (00_GrowthEngine
+# agent/ct_codes.IGC_LINE, its own row; 4 + a 23-letter key stays inside 30). Reels and the full list keep ig_bio_<app>.
+# It tells the carousel line apart only as "the app whose latest post was a carousel"; per post, see the README.
+CAROUSEL_PREFIX = "igc_"
+CAROUSEL_CHANNEL = "instagram_feed"
+CAMPAIGN_RE = r"(?:ig_bio|igc)_[a-z0-9]{1,23}"   # every button's ct (problems(); the root-site mirror repeats it)
+
+
+def campaign(app, carousel=False):
     if not APP_KEY_RE.fullmatch(app):
         raise ValueError(f"app key {app!r} does not fit the ig_bio_<app> campaign")
-    return f"{IGB.CT_PREFIX}{app}"
+    return f"{CAROUSEL_PREFIX if carousel else IGB.CT_PREFIX}{app}"
 
 
-def app_store_url(ios_id, app, storefront=None):
-    query = urllib.parse.urlencode({"pt": PROVIDER, "ct": campaign(app), "mt": "8"})
+def app_store_url(ios_id, app, storefront=None, carousel=False):
+    query = urllib.parse.urlencode({"pt": PROVIDER, "ct": campaign(app, carousel), "mt": "8"})
     country = f"{storefront}/" if storefront else ""
     return f"https://apps.apple.com/{country}app/id{ios_id}?{query}"
 
@@ -348,7 +358,8 @@ class Data:
         hook = next((h.get("lead") for h in hooks if h.get("id") == post.get("variant") and h.get("lead")), None)
         hook = hook or (hooks[0].get("lead") if hooks else (clip or {}).get("hook")) or ""
         return {"key": key, "locale": locale, "name": " ".join((name or self.name(key, locale)).split()),
-                "storefront": store, "hook": hook, "posted_at": post.get("posted_at", "")}
+                "storefront": store, "hook": hook, "posted_at": post.get("posted_at", ""),
+                "carousel": post.get("channel") == CAROUSEL_CHANNEL}
 
     def recent(self, n=RECENT):
         """The apps of the newest Instagram posts, newest first, one row per app."""
@@ -391,12 +402,12 @@ def display_name(ios_id, locale):
         return ""
 
 
-def play_link(ios_id, key):
+def play_link(ios_id, key, carousel=False):
     """The Google Play button with utm_source=ig_bio_<app>, the same token as the page's App Store ct (the hub keeps
     its own per-app row, like the App Store buttons, and the root-site mirror ig_hub_sync.py refuses any other
     referrer: the coarse "social" token sent since 10-17 kept the live page stuck on the 10-17 build).
     None when not on Android; SnapshotMissing when unreadable."""
-    return play_store_url(ios_id, campaign(key), channel_level=False)
+    return play_store_url(ios_id, campaign(key, carousel), channel_level=False)
 
 
 def fetch_artwork(ids, opener=urllib.request.urlopen, countries=("us", "tw", "jp")):
@@ -436,11 +447,11 @@ def _icon(data, ios_id, size):
             f'decoding="async" referrerpolicy="no-referrer">')
 
 
-def _row(data, key, name, sub, storefront, size, lang=None, localize=False):
+def _row(data, key, name, sub, storefront, size, lang=None, localize=False, carousel=False):
     a = data.apps[key]
     ios = str(a["app_store_id"])
-    store = app_store_url(ios, key, storefront)
-    play = play_link(ios, key)
+    store = app_store_url(ios, key, storefront, carousel)
+    play = play_link(ios, key, carousel)
     lang_attr = f' lang="{_esc(lang)}"' if lang else ""
     name_attr = f' data-n="{_esc(key)}"' if localize else ""
     sub_html = f'<span class="sb">{_esc(sub)}</span>' if sub else '<span class="sb" hidden></span>'
@@ -514,8 +525,8 @@ def render(data):
         parts += ["</ul>", "</section>"]
     if recent:
         parts += ['<section class="latest">', f'<h2 data-t="latest">{_esc(w["latest"])}</h2>', "<ul>"]
-        parts += [_row(data, it["key"], it["name"], it["hook"], it["storefront"], 64, lang=it["locale"])
-                  for it in recent]
+        parts += [_row(data, it["key"], it["name"], it["hook"], it["storefront"], 64, lang=it["locale"],
+                       carousel=it.get("carousel", False)) for it in recent]
         parts += ["</ul>", "</section>"]
     parts += ['<section class="all">', f'<h2 data-t="all">{_esc(w["all"])}</h2>']
     for cat, keys in data.groups():
@@ -539,14 +550,14 @@ def problems(page, min_links=10):
         out.append("the page marker is missing")
     links = re.findall(r'href="(https://apps\.apple\.com/[^"]+)"', page)
     bad = [u for u in links if not re.fullmatch(r"https://apps\.apple\.com/(?:[a-z]{2}/)?app/id\d+\?pt=118326163"
-                                               r"&amp;ct=ig_bio_[a-z0-9]{1,23}&amp;mt=8", u)]
+                                               r"&amp;ct=" + CAMPAIGN_RE + r"&amp;mt=8", u)]
     if len(links) < min_links:
         out.append(f"only {len(links)} App Store buttons")
     if bad:
         out.append(f"App Store links without pt / ct=ig_bio_<app>: {bad[:3]}")
     plays = re.findall(r'href="(https://play\.google\.com/[^"]+)"', page)
     bad = [u for u in plays if not re.fullmatch(r"https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+"
-                                                r"&amp;referrer=utm_source%3Dig_bio_[a-z0-9]{1,23}%26utm_campaign%3D[a-z0-9_]+", u)]
+                                                r"&amp;referrer=utm_source%3D" + CAMPAIGN_RE + r"%26utm_campaign%3D[a-z0-9_]+", u)]
     if bad:
         out.append(f"Google Play links without the ig_bio referrer: {bad[:3]}")
     if re.search(r"<script[^>]+src=|<iframe|<form|javascript:", page, re.I):
@@ -617,7 +628,7 @@ def live(url=IGB.HUB_URL, opener=urllib.request.urlopen, data=None):
     has_newest = newest is None or f'data-app="{newest}"' in page.split('<section class="all">')[0]
     print(f"ig_bio_hub: {url} HTTP {status}, marker {'ok' if ok else 'MISSING'}, "
           f"newest post app {newest or '-'} {'on top' if has_newest else 'NOT on top yet'}, "
-          f"{len(re.findall(r'ct=ig_bio_', page))} tracked buttons")
+          f"{len(re.findall(r'ct=(?:ig_bio|igc)_', page))} tracked buttons")
     if not ok:
         print(f"::error::ig_bio_hub: {url} is not the hub page")
         return 1

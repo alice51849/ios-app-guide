@@ -295,7 +295,7 @@ def clip_item(key, clip, channel, day=None):
     review = review_links.for_clip(clip, any_app=True)
     if review:
         item["review"] = review
-    return item
+    return own_row_item(item, channel)
 
 
 def todays_clips(data, posts, channel, day, slot):
@@ -367,7 +367,7 @@ def todays_cards(day, channel):
             print(f"social-extra: utility card skipped ({exc.__class__.__name__})")
     cards += carousel_cards(day, channel)
     locales = PLAN[channel].get("locales")
-    return [c for c in cards if not locales or c["locale"] in locales]
+    return [own_row_item(c, channel) for c in cards if not locales or c["locale"] in locales]
 
 
 # ---------------------------------------------------------------- image carousels (00_GrowthEngine social/carousel)
@@ -1586,6 +1586,63 @@ RENDER = {"facebook": render_facebook, "bluesky": render_bluesky, "youtube": ren
           "misskey": render_misskey, "pixelfed": render_pixelfed, "telegraph": render_telegraph,
           "writeas": render_writeas, "hatena": render_hatena, "wordpress": render_wordpress,
           "blogger": render_blogger, "whitewind": render_whitewind}
+
+
+# Own rows for the template reposts on Telegraph and WhiteWind (00_GrowthEngine ruling 2026-11-27 outreach downscale,
+# section 6; reports/outreach_scale/ct_fix_2026-12-05.md item 2): their h7_<app>_tph / _ww tokens left as ct=social,
+# the row Telegram, Bluesky and Threads share on the C-tier apps, so neither line could be read. Every item these two
+# platforms are given (clip_item, todays_cards) now carries os_tph_<app> / os_ww_<app> (00_GrowthEngine agent/ct_codes.OS_PLATFORMS tph / ww, read
+# as telegraph_template / whitewind_template; kept as is by coarse_campaign and app_campaign; 7 + an 18-letter key
+# stays inside the 30-character ct) on the App Store link and as the Play referrer's utm_source. <app> is the roster
+# key of the link's App Store id (_engine/geo/live_app_manifest.json); an id the roster lacks, or a Play link that
+# cannot be rebuilt, keeps the item exactly as it was (shared code, links intact: never a post without its links).
+OWN_ROW_CT = {"telegraph": "os_tph_", "whitewind": "os_ww_"}
+ROSTER = HERE.parents[1] / "_engine" / "geo" / "live_app_manifest.json"
+_ROSTER_KEYS = {}
+
+
+def roster_key(app_id):
+    """The roster key of an App Store id ('' when unknown or the roster cannot be read)."""
+    if not _ROSTER_KEYS:
+        try:
+            apps = json.loads(ROSTER.read_text(encoding="utf-8")).get("apps") or {}
+        except (OSError, ValueError):
+            apps = {}
+        _ROSTER_KEYS.update({str(v.get("app_id")): k for k, v in apps.items() if isinstance(v, dict)})
+        _ROSTER_KEYS.setdefault("", "")
+    return _ROSTER_KEYS.get(str(app_id or ""), "")
+
+
+def own_row_item(item, channel):
+    """`item` with this platform's own-row code on both store links (OWN_ROW_CT), or `item` unchanged."""
+    prefix = OWN_ROW_CT.get(channel)
+    app_id = DL.app_store_id(item.get("store"))
+    key = roster_key(app_id) if prefix else ""
+    token = prefix + key if key else ""
+    if not token or len(token) > 30:
+        return item
+    parts = urllib.parse.urlsplit(item["store"])
+    query = dict(urllib.parse.parse_qsl(parts.query))
+    query["ct"] = token
+    store = urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query)))
+    try:
+        play = play_store_url(app_id, token)
+    except ValueError:   # snapshot unreadable / bad key: leave the item as built (play_of refuses it if it must)
+        return item
+    if store == item["store"] and play == item.get("play"):
+        return item      # already on its own row (idempotent)
+    if bool(play) != bool(item.get("play") or play_of_known(item)):
+        return item      # the snapshot and the item disagree on Android: do not guess, keep what was built
+    return dict(item, store=store, play=play)
+
+
+def play_of_known(item):
+    """The Play link play_of() would give the unchanged item, or None (errors read as None: own_row_item then keeps
+    the item and play_of raises at render time exactly as before)."""
+    try:
+        return play_of(item)
+    except DL.MissingDownloadLink:
+        return None
 
 
 def render(item, channel):

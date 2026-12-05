@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T07:56:48Z",
+ "generated": "2026-12-05T18:07:32Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 118,
-  "ok_backfilled_earlier": 171,
+  "ok_reply": 119,
+  "ok_backfilled_earlier": 173,
   "unknown_app": 47,
-  "ok_store_only": 560,
+  "ok_store_only": 558,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18138556660820932",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgkkpkxE6f6",
+   "date": "2026-12-05",
+   "app": "lumiletterspro",
+   "status": "ok_reply",
+   "text": "إنجليزي للأطفال: فونكس الحروف. استمع إلى الصوت، وابحث عنه في الكلمة، ثم تتبّع الحرف: فونكس حقيقي للصغار. Lumi Letters Pro: ABC Phonics",
+   "why": "brand",
+   "ios_id": "6778491147",
+   "locale": "en"
+  },
   {
    "channel": "threads",
    "id": "17874024051631686",
@@ -2693,11 +2705,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dcta8DOEcYV",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee: Reiseplaner Reiseplan & Packliste Plane klüger, packe leichter, reise glücklicher. Einmaliger Kauf ohne Abo und Werbung — deine Rei",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17873101950662191",
+   "at": "2026-12-05T18:04:54Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3161,16 +3178,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctbGsaGrPT",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Trip Planet: Weltreise Familienreiseabenteuer Schalten Sie um: „Sind wir schon da?“ in Spaß. Offline-Reisemissionen, Packhilfe und Belo",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17915092539303888",
-   "at": "2026-12-05T07:54:25Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3560,16 +3572,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctbMljFCDs",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid: WLAN-Probleme finden Netzdiagnose mit Belegen Erkennt die wahrscheinlichste Störung anhand unabhängiger Pfade, DNS, TCP, TLS, Lauf",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18061629770568195",
-   "at": "2026-12-05T07:54:25Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3817,11 +3824,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctbBfHDDsr",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee Lite: Reiseplaner Eine Reise klar im Blick Konzentriere dich ganz auf die nächste Reise. TripBee Lite ist ein ruhiger, durchdachter ",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18100734758406468",
+   "at": "2026-12-05T18:04:54Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

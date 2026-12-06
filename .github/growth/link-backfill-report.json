@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T00:13:18Z",
+ "generated": "2026-12-06T17:59:02Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 119,
-  "ok_backfilled_earlier": 175,
+  "ok_reply": 122,
+  "ok_backfilled_earlier": 177,
   "unknown_app": 47,
-  "ok_store_only": 556,
+  "ok_store_only": 554,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,42 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18175373455462415",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgnN8wkj2Oe",
+   "date": "2026-12-06",
+   "app": "tripbeelite",
+   "status": "ok_reply",
+   "text": "出境自由行・每日行程表。 自由行的每一天排成一条时间线:早上的航班、交通、景点到晚上的酒店与晚餐按时间排好,行程之间的空档自动算给你看。 TripBee Lite：旅行规划",
+   "why": "brand",
+   "ios_id": "6791299610",
+   "locale": "ja"
+  },
+  {
+   "channel": "threads",
+   "id": "18139020394675973",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dgl3LXXFEAB",
+   "date": "2026-12-06",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "ENEM chegando e meu cronograma de estudos era um caos. Agora cada matéria virou uma lista fofa no iPhone: redação, matemática, revisão de na",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "pt-BR"
+  },
+  {
+   "channel": "threads",
+   "id": "17910012549670654",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dgmxw_EFmKR",
+   "date": "2026-12-06",
+   "app": "countdaysnow",
+   "status": "ok_reply",
+   "text": "日檢加油！ 把剩下的天數變成讀書計畫 App Store／Google Play 搜尋「CountDaysNow」",
+   "why": "brand",
+   "ios_id": "6807079789",
+   "locale": "zh-Hant"
+  },
   {
    "channel": "threads",
    "id": "18138556660820932",
@@ -2563,16 +2599,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctavxUglMo",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Sereno: Schlafklänge White Noise für Ruhe & Fokus Einmal kaufen, für immer schlafen. Mischen Sie Dutzende lebendiger Klänge zu über 1000 ein",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18109998158574683",
-   "at": "2026-12-06T00:10:48Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3716,11 +3747,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctakZjDdAT",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "100 Notes Studio: Pen & Paper Notizbuch, Handschrift & PDF Privates Offline-Notizstudio für Tablet und Stift. Schreiben Sie von Hand, kommen",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18397590898164815",
+   "at": "2026-12-06T17:56:32Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4488,11 +4524,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctapH5D3xZ",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "OnePage PPT: KI Folien Notizen zu einer Folie Notizen, Screenshots oder PDF einfügen. Eine fertige 16:9-Folie mit echten Diagrammen — präsen",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18030676052874415",
+   "at": "2026-12-06T17:56:32Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4548,16 +4589,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dcta2gfgWGy",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport Lite: Passbild machen Passbilder zu Hause erstellen Erstelle Pass-, Visum- und Ausweisfotos mit Größenhilfen, Hintergrund und Druck",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18657712774057164",
-   "at": "2026-12-06T00:10:48Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

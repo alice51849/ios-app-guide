@@ -173,49 +173,53 @@
     "BattAI"
    ],
    "live_updated": "2026-12-05",
-   "live_version": "2.0.3",
+   "live_version": "2.0.4",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
-     "same": true
+     "added": [
+      "80%まで下がる時期を季節や範囲で表示。日付を一日単位で言い切ることはしません。データが足りないときは推測せず、もう一度読み込むよう案内します。"
+     ],
+     "dropped": [
+      "80%まで下がる時期を季節や範囲で表示。正確そうな日付はつくりません。データが足りないときは推測せず、もう一度読み込むよう案内します。"
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
+     "same": false
     },
     "ko": {
      "added": [
@@ -231,22 +235,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-04",
-     "live_version": "2.0.3",
+     "live_updated": "2026-12-05",
+     "live_version": "2.0.4",
      "same": true
     }
    },
@@ -673,48 +677,48 @@
     "DailyMate"
    ],
    "live_updated": "2026-12-05",
-   "live_version": "1.0.13",
+   "live_version": "1.0.14",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "ko": {
@@ -728,21 +732,21 @@
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
+     "live_version": "1.0.14",
      "same": true
     }
    },
@@ -847,9 +851,9 @@
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
-     "same": false
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
+     "same": true
     },
     "en-US": {
      "added": [],
@@ -861,9 +865,9 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
-     "same": false
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
+     "same": true
     },
     "fr-FR": {
      "added": [],
@@ -908,7 +912,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "duowallpaperstudio": {
    "blocked_terms": [],
@@ -923,13 +927,13 @@
     "折叠屏壁纸"
    ],
    "live_updated": "2026-12-06",
-   "live_version": "1.0.8",
+   "live_version": "1.0.9",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.9",
      "same": true
     },
     "en-GB": {
@@ -949,22 +953,22 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.9",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.9",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.9",
      "same": true
     },
     "ko": {
@@ -1328,48 +1332,48 @@
     "G+Money Lite"
    ],
    "live_updated": "2026-12-05",
-   "live_version": "1.0.8",
+   "live_version": "1.0.9",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "ko": {
@@ -1382,22 +1386,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     }
    },
@@ -1818,77 +1822,77 @@
    "brands": [
     "LockHour Pro"
    ],
-   "live_updated": "2026-11-24",
-   "live_version": "1.0.22",
+   "live_updated": "2026-12-06",
+   "live_version": "1.0.23",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-24",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.23",
      "same": true
     }
    },
@@ -1925,11 +1929,15 @@
      "same": false
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.0.24",
-     "same": true
+     "added": [
+      "Today's Review brings back the symbols your child hasn't mastered yet. No ads, no sign-up. The free version includes the first symbol; unlock all 37 symbols and every level with a one-time in-app purchase."
+     ],
+     "dropped": [
+      "Today's Review brings back the symbols your child hasn't mastered yet. No ads, no sign-up. Try the first symbol, then unlock all 37 symbols and every level with a one-time in-app purchase."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.25",
+     "same": false
     },
     "en-US": {
      "added": [
@@ -1943,11 +1951,15 @@
      "same": false
     },
     "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-21",
-     "live_version": "1.0.24",
-     "same": true
+     "added": [
+      "Un repaso diario recupera los símbolos que aún no domina. Sin anuncios y sin registro. La versión gratuita incluye el primer símbolo; desbloquea los 37 símbolos y todos los niveles con una única compra dentro de la app."
+     ],
+     "dropped": [
+      "Un repaso diario recupera los símbolos que aún no domina. Sin anuncios y sin registro. Prueba el primer símbolo y desbloquea después los 37 símbolos y todos los niveles con una única compra dentro de la app."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.25",
+     "same": false
     },
     "fr-FR": {
      "added": [
@@ -2090,7 +2102,9 @@
    "status": "green"
   },
   "lumiletters": {
-   "blocked_terms": [],
+   "blocked_terms": [
+    "不用購買就能完整體驗"
+   ],
    "brands": [
     "Lumi الحروف الانجليزية Lite",
     "Lumi ABC เด็ก Lite",
@@ -2105,53 +2119,69 @@
     "Lumi 레터 Lite"
    ],
    "live_updated": "2026-12-05",
-   "live_version": "1.1.12",
+   "live_version": "1.1.13",
    "locales": {
     "de-DE": {
-     "added": [
-      "Probieren Sie zuerst den Buchstaben A und den ersten Planeten aus und schalten Sie den Rest nur frei, wenn es Ihrer Familie gefällt."
-     ],
-     "dropped": [
-      "Die Gratisversion enthält den Buchstaben A und den ersten Planeten; den Rest können Sie freischalten."
-     ],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": false
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": true
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "The free version includes the letter A and the first planet; everything else can be unlocked."
+     ],
+     "dropped": [
+      "Start with the letter A and the first planet, then unlock the rest only if your family loves it."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "The free version includes the letter A and the first planet; unlock all 26 letters and 14 planets with one purchase."
+     ],
+     "dropped": [
+      "Start with the letter A and the first planet, then unlock all 26 letters and 14 planets in one purchase if your family loves it."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     },
     "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "La versión gratuita incluye la letra A y el primer planeta; el resto se puede desbloquear."
+     ],
+     "dropped": [
+      "Empieza por la letra A y el primer planeta, y desbloquea el resto solo si a tu familia le gusta."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     },
     "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "La version gratuite comprend la lettre A et la première planète ; la suite peut être débloquée."
+     ],
+     "dropped": [
+      "Commencez par la lettre A et la première planète, puis débloquez la suite seulement si votre enfant accroche."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     },
     "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "無料版では「A」と最初の星で遊べます。続きは一回の購入でまとめて解放できます。"
+     ],
+     "dropped": [
+      "まずは「A」と最初の星だけ試して、気に入ったら続きを解放してください。"
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     },
     "ko": {
      "added": [
@@ -2167,18 +2197,30 @@
      "same": false
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "A versão gratuita inclui a letra A e o primeiro planeta; o resto pode ser liberado."
+     ],
+     "dropped": [
+      "Comece pela letra A e pelo primeiro planeta e libere o resto só se a sua família gostar."
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     },
     "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-26",
-     "live_version": "1.1.12",
-     "same": true
+     "added": [
+      "免費版開放字母 A 和第一顆星球,一次購買即可解鎖全部 26 個字母與 14 顆星球。",
+      "免費版開放的內容",
+      "先讓孩子從免費開放的字母 A 玩起。當你聽見孩子主動說還要再玩一關,再一次解鎖整個字母宇宙。"
+     ],
+     "dropped": [
+      "先試玩字母 A 和第一顆星球,喜歡再一次解鎖全部 26 個字母與 14 顆星球。",
+      "不用購買就能完整體驗",
+      "先讓孩子試玩看看。當你聽見孩子主動說還要再玩一關,再一次解鎖整個字母宇宙。"
+     ],
+     "live_updated": "2026-12-05",
+     "live_version": "1.1.13",
+     "same": false
     }
    },
    "status": "red"
@@ -3023,48 +3065,48 @@
     "Mochi DoneStamp"
    ],
    "live_updated": "2026-12-06",
-   "live_version": "1.0.24",
+   "live_version": "1.0.25",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "ko": {
@@ -3077,22 +3119,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-22",
-     "live_version": "1.0.24",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.25",
      "same": true
     }
    },
@@ -3428,48 +3470,48 @@
     "PicClear Pro"
    ],
    "live_updated": "2026-12-06",
-   "live_version": "1.9.13",
+   "live_version": "1.9.14",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "ko": {
@@ -3482,22 +3524,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-03",
-     "live_version": "1.9.13",
+     "live_updated": "2026-12-06",
+     "live_version": "1.9.14",
      "same": true
     }
    },
@@ -3522,8 +3564,8 @@
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-18",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "en-US": {
@@ -3536,8 +3578,8 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-18",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.9",
      "same": true
     },
     "fr-FR": {
@@ -4078,48 +4120,48 @@
     "Sono Note"
    ],
    "live_updated": "2026-12-06",
-   "live_version": "1.4.14",
+   "live_version": "1.4.15",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "ko": {
@@ -4132,22 +4174,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.4.14",
+     "live_updated": "2026-12-06",
+     "live_version": "1.4.15",
      "same": true
     }
    },
@@ -4322,48 +4364,48 @@
     "TripBee"
    ],
    "live_updated": "2026-12-05",
-   "live_version": "1.0.12",
+   "live_version": "1.0.13",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "ko": {
@@ -4377,21 +4419,21 @@
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     }
    },
@@ -4485,48 +4527,48 @@
     "TripBee Lite"
    ],
    "live_updated": "2026-12-05",
-   "live_version": "1.0.12",
+   "live_version": "1.0.13",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "ko": {
@@ -4540,21 +4582,21 @@
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-05",
-     "live_version": "1.0.12",
+     "live_version": "1.0.13",
      "same": true
     }
    },
@@ -4760,48 +4802,48 @@
     "WiFi Aid"
    ],
    "live_updated": "2026-12-06",
-   "live_version": "1.0.16",
+   "live_version": "1.0.17",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "ko": {
@@ -4814,22 +4856,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-09",
-     "live_version": "1.0.16",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.17",
      "same": true
     }
    },
@@ -5178,11 +5220,11 @@
   "gb"
  ],
  "counts": {
-  "green": 57,
-  "red": 4,
+  "green": 58,
+  "red": 3,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-06T04:32:39Z",
+ "generated_at": "2026-12-06T17:21:22Z",
  "schema": "growth.store-copy-drift/v1"
 }

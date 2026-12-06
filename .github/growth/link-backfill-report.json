@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T18:07:32Z",
+ "generated": "2026-12-06T00:13:18Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 119,
-  "ok_backfilled_earlier": 173,
+  "ok_backfilled_earlier": 175,
   "unknown_app": 47,
-  "ok_store_only": 558,
+  "ok_store_only": 556,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -2563,11 +2563,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctavxUglMo",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sereno: Schlafklänge White Noise für Ruhe & Fokus Einmal kaufen, für immer schlafen. Mischen Sie Dutzende lebendiger Klänge zu über 1000 ein",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18109998158574683",
+   "at": "2026-12-06T00:10:48Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -2705,16 +2710,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dcta8DOEcYV",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee: Reiseplaner Reiseplan & Packliste Plane klüger, packe leichter, reise glücklicher. Einmaliger Kauf ohne Abo und Werbung — deine Rei",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17873101950662191",
-   "at": "2026-12-05T18:04:54Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3824,16 +3824,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctbBfHDDsr",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee Lite: Reiseplaner Eine Reise klar im Blick Konzentriere dich ganz auf die nächste Reise. TripBee Lite ist ein ruhiger, durchdachter ",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18100734758406468",
-   "at": "2026-12-05T18:04:54Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4553,11 +4548,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dcta2gfgWGy",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport Lite: Passbild machen Passbilder zu Hause erstellen Erstelle Pass-, Visum- und Ausweisfotos mit Größenhilfen, Hintergrund und Druck",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18657712774057164",
+   "at": "2026-12-06T00:10:48Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

@@ -30,6 +30,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "social"))
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
 import agent_product_feed  # noqa: E402
+import alternatives_i18n  # noqa: E402
 import android_play  # noqa: E402
 import app_decision_matrix  # noqa: E402
 import app_install_decision_routes  # noqa: E402
@@ -9160,6 +9161,7 @@ def build_sitemap_index():
     maps.extend(f"{locale}/sitemap.xml" for locale in OFFICIAL_LOCALES)
     maps.extend([
         agent_product_feed.SITEMAP_RELATIVE.as_posix(),
+        alternatives_i18n.SITEMAP_RELATIVE.as_posix(),
         high_intent_decision_routes.SITEMAP_RELATIVE.as_posix(),
         "sitemap_maskmyfile.xml",
         "sitemap_orphans.xml",

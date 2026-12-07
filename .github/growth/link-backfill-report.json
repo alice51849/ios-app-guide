@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T00:21:29Z",
+ "generated": "2026-12-07T13:38:48Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 122,
-  "ok_backfilled_earlier": 179,
+  "ok_reply": 124,
+  "ok_backfilled_earlier": 181,
   "unknown_app": 47,
-  "ok_store_only": 552,
+  "ok_store_only": 550,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18132450478880027",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dgoh4_EDj9b",
+   "date": "2026-12-07",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Holiday travel packing used to mean remembering the charger at the airport. Now there's a cute packing checklist on my phone: chargers, meds",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18038757809911494",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgpgESmGx1-",
+   "date": "2026-12-07",
+   "app": "countdaysnow",
+   "status": "ok_reply",
+   "text": "New Year 2027 25 days to go Set three goals for 2027 Search “CountDaysNow” on App Store or Google Play",
+   "why": "brand",
+   "ios_id": "6807079789",
+   "locale": "en"
+  },
   {
    "channel": "threads",
    "id": "18175373455462415",
@@ -2909,16 +2933,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctafvaj-Lc",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag: Einnahmen & Ausgaben Projekte · Tags · Bericht Nebenjob, Marktstand, Mietwohnung, Klassenkasse: jedes bekommt ein eigenes Buch – u",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18101059466449774",
-   "at": "2026-12-07T00:19:00Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3584,11 +3603,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaPjfDHVV",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: Daten entfernen Daten vor dem Teilen schützen Schwärze private Daten, bevor du teilst. Jede Kopie wird erneut geöffnet und gep",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18129830905920895",
+   "at": "2026-12-07T13:36:22Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4108,11 +4132,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaU5lDW1W",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi: Süße To-do-Liste Plane deinen Tag entspannt Die To-do-Liste, die du wirklich gern nutzt. Gemütlich, niedlich und so befriedigend zum ",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17879828586693020",
+   "at": "2026-12-07T13:36:22Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4896,16 +4925,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaaUziD5e",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: Zuletzt Merkt sich, wann es war Erledigen, antippen – wir merken uns, wann. Halte jedes gelegentliche oder wiederkehrende L",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18430203742155760",
-   "at": "2026-12-07T00:19:00Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

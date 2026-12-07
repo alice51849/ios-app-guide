@@ -2,7 +2,7 @@
 title: "HoursTag：把花費換成工時，月底看懂自己的支出紀錄"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/hourstag/decision/l/zh-Hant/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6754218117"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -20,7 +20,7 @@ HoursTag 是付費下載的原版 App：設定時薪或月薪，把花費換成�
 - 無追蹤
 - 隱私優先／裝置端
 - App Store · $150.00
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [前往 App Store 取得 HoursTag →](https://apps.apple.com/tw/app/id6754218117?pt=118326163&ct=geo_pick&mt=8)
 

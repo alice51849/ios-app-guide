@@ -2,7 +2,7 @@
 title: "喵喵派對：雙人遊戲 貓咪小遊戲 — 摺疊手機更好玩！200款可愛遊戲，兩人一台就能對戰 | iOS App"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/zh-Hant/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6829184924"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - 更多
 - 付費下載
-- App Store · $190.00
+- App Store · $90.00
 
 [在 App Store 取得 喵喵派對：雙人遊戲 貓咪小遊戲](https://apps.apple.com/tw/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

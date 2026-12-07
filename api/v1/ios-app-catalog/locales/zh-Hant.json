@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-04",
-  "content_digest": "0cc2b4df40fa670bef0d8fd2c860115c5e6fea082b4528805af0fb5a1bb8e2a0",
+  "date_modified": "2026-12-07",
+  "content_digest": "9d65011ff1424cce4d9b88dd44b6c42cbbfa24d6322aa81d17c69b56f886f453",
   "locale": "zh-Hant",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -99,8 +99,8 @@
         "工作效率",
         "掃描",
         "提示詞管理",
-        "ai 提示詞",
-        "pdf 總結"
+        "pdf 總結",
+        "ai 提示詞"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -393,8 +393,7 @@
         "打工",
         "實習",
         "履歷範本",
-        "履歷製作",
-        "履歷"
+        "履歷製作"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -447,7 +446,9 @@
         "經期紀錄",
         "經血量",
         "心情",
-        "經期 追蹤"
+        "經期 追蹤",
+        "月經 app",
+        "月經週期"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -529,7 +530,7 @@
         "currency": "TWD",
         "formatted_price": "$390.00",
         "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_count": 2,
         "storefront_url": "https://apps.apple.com/tw/app/id6790418321"
       }
     },
@@ -751,8 +752,7 @@
         "照片",
         "自製",
         "客製化",
-        "配色",
-        "折疊 桌布"
+        "配色"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -829,7 +829,7 @@
         "currency": "TWD",
         "formatted_price": "$150.00",
         "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_count": 2,
         "storefront_url": "https://apps.apple.com/tw/app/id6755782939"
       }
     },
@@ -1052,7 +1052,7 @@
         "currency": "TWD",
         "formatted_price": "$150.00",
         "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_count": 2,
         "storefront_url": "https://apps.apple.com/tw/app/id6754218117"
       }
     },
@@ -1154,8 +1154,7 @@
         "助手",
         "健康",
         "減重 日誌",
-        "腰圍 體脂",
-        "蛋白質 紀錄"
+        "腰圍 體脂"
       ],
       "purchase_model": "neutral",
       "one_time_option": false,
@@ -1329,7 +1328,7 @@
         "注音符號遊戲",
         "學注音符號",
         "注音 學習",
-        "描寫"
+        "注音遊戲"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1408,8 +1407,8 @@
         "price": "290",
         "currency": "TWD",
         "formatted_price": "$290.00",
-        "rating_value": 4.3,
-        "rating_count": 3,
+        "rating_value": 4.5,
+        "rating_count": 4,
         "storefront_url": "https://apps.apple.com/tw/app/id6775773117"
       }
     },
@@ -1808,8 +1807,8 @@
         "逐時",
         "一週",
         "天氣預報與穿搭建議",
-        "帶傘嗎",
-        "天氣 穿搭"
+        "天氣 穿搭",
+        "穿搭 天氣"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1865,8 +1864,7 @@
         "遮罩",
         "收據",
         "發票",
-        "電話號碼",
-        "pdf 遮蔽"
+        "電話號碼"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1886,6 +1884,8 @@
         "price": "0",
         "currency": "TWD",
         "formatted_price": "免費",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/tw/app/id6792850916"
       }
     },
@@ -1944,9 +1944,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/foldparty.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "190",
+        "price": "90",
         "currency": "TWD",
-        "formatted_price": "$190.00",
+        "formatted_price": "$90.00",
         "storefront_url": "https://apps.apple.com/tw/app/id6829184924"
       }
     },
@@ -2408,6 +2408,8 @@
         "price": "0",
         "currency": "TWD",
         "formatted_price": "免費",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/tw/app/id6806779853"
       }
     },
@@ -2584,7 +2586,7 @@
         "currency": "TWD",
         "formatted_price": "免費",
         "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_count": 2,
         "storefront_url": "https://apps.apple.com/tw/app/id6788236641"
       }
     },
@@ -2938,8 +2940,7 @@
         "搭車",
         "週末",
         "海島",
-        "動物園",
-        "親子旅遊"
+        "動物園"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3143,8 +3144,8 @@
         "price": "190",
         "currency": "TWD",
         "formatted_price": "$190.00",
-        "rating_value": 4.7,
-        "rating_count": 3,
+        "rating_value": 4.8,
+        "rating_count": 4,
         "storefront_url": "https://apps.apple.com/tw/app/id6787754435"
       }
     },
@@ -3232,7 +3233,7 @@
         "請求",
         "ai 用量追蹤",
         "claude 額度",
-        "codex 額度"
+        "token 用量"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3369,6 +3370,8 @@
         "price": "0",
         "currency": "TWD",
         "formatted_price": "免費",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/tw/app/id6793414462"
       }
     },
@@ -3482,7 +3485,7 @@
         "currency": "TWD",
         "formatted_price": "$290.00",
         "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_count": 2,
         "storefront_url": "https://apps.apple.com/tw/app/id6789917808"
       }
     },
@@ -3534,9 +3537,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/zipbox.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "150",
+        "price": "120",
         "currency": "TWD",
-        "formatted_price": "$150.00",
+        "formatted_price": "$120.00",
         "rating_value": 5.0,
         "rating_count": 1,
         "storefront_url": "https://apps.apple.com/tw/app/id6806776579"

@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-04",
-  "content_digest": "0cc2b4df40fa670bef0d8fd2c860115c5e6fea082b4528805af0fb5a1bb8e2a0",
+  "date_modified": "2026-12-07",
+  "content_digest": "9d65011ff1424cce4d9b88dd44b6c42cbbfa24d6322aa81d17c69b56f886f453",
   "locale": "ja",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -972,6 +972,7 @@
         "日程",
         "時間割",
         "寝る前",
+        "1日 スケジュール",
         "寝る前 ルーティン"
       ],
       "purchase_model": "free_with_lifetime_unlock",
@@ -1074,7 +1075,8 @@
         "文字盤",
         "横断幕",
         "メッセージ",
-        "テロップ"
+        "テロップ",
+        "お迎え ボード"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1600,9 +1602,9 @@
         "UV",
         "おしゃれ",
         "コーディネート",
+        "今日何着る？気温",
         "服装 天気",
-        "今日の服装",
-        "降水確率"
+        "今日の服装"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1725,9 +1727,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/ja/foldparty.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "1000",
+        "price": "500",
         "currency": "JPY",
-        "formatted_price": "¥1,000",
+        "formatted_price": "¥500",
         "storefront_url": "https://apps.apple.com/jp/app/id6829184924"
       }
     },
@@ -1815,8 +1817,7 @@
         "ToDoリスト",
         "やること",
         "リスト",
-        "繰り返し",
-        "かわいいtodoリスト"
+        "繰り返し"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2667,8 +2668,7 @@
         "旅費",
         "精算",
         "遠征",
-        "卒業",
-        "友達 旅行計画"
+        "卒業"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2831,7 +2831,7 @@
         "ホワイトボード",
         "ぼやけた 写真 修正",
         "ぼやけ補正",
-        "ぼかし 除去"
+        "古い写真の復元"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2881,10 +2881,7 @@
         "プログラミング",
         "アカウント",
         "コーディング",
-        "ai開発",
-        "ai 使用量 管理",
-        "claude 使用制限",
-        "トークン 使用量"
+        "ai開発"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2904,6 +2901,8 @@
         "price": "0",
         "currency": "JPY",
         "formatted_price": "無料",
+        "rating_value": 1.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/jp/app/id6818607603"
       }
     },
@@ -3155,9 +3154,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/ja/zipbox.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "800",
+        "price": "600",
         "currency": "JPY",
-        "formatted_price": "¥800",
+        "formatted_price": "¥600",
         "storefront_url": "https://apps.apple.com/jp/app/id6806776579"
       }
     }

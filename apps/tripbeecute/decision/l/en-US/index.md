@@ -2,7 +2,7 @@
 title: "cute travel itinerary app to share a trip plan with friends on iphone"
 lang: "en-US"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/tripbeecute/decision/l/en-US/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6826987407"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -16,6 +16,7 @@ A trip plan that lives in a spreadsheet or a long chat thread is hard to read on
 - Travel
 - Free to start · one-time unlock
 - App Store · Free
+- ★ 5.0/5 · 1
 
 [Get TripBee Cute：可愛旅行手帳 on the App Store →](https://apps.apple.com/us/app/id6826987407?pt=118326163&ct=geo_pick&mt=8)
 

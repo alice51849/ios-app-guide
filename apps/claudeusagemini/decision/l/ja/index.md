@@ -2,7 +2,7 @@
 title: "iPhoneでClaudeとCodexの使用制限とリセット時刻を確認するアプリ"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/claudeusagemini/decision/l/ja/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6818607603"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -20,6 +20,7 @@ publisher: "Lumi Studio"
 - ウィジェット
 - Apple Watch
 - App Store · 無料
+- ★ 1.0/5 · 1
 
 [App StoreでUsageNowを入手 →](https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=geo_pick&mt=8)
 

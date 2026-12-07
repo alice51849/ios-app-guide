@@ -4,9 +4,9 @@
   "name": "Lumi Studio App Install Decision Routes",
   "description": "First-party install decision routes for every verified live iOS app and Apple locale, with a direct App Store path, purchase model, privacy facts, device surfaces and provenance.",
   "identifier": "https://open.cait518.cc/ios-app-guide/data/app-install-decision-routes.json",
-  "dateModified": "2026-12-04",
-  "content_digest": "1fd775fabe62f5d73b98a74ed36496a8a715b99a9fc9c1d98303511b5cc09678",
-  "generation_digest": "929eaca1ac641d3ecac74a303e0aee6851cec8a92cb93d055bb9272bfddc8797",
+  "dateModified": "2026-12-07",
+  "content_digest": "b345d6d948fde3d62ee4e22089575b613f2e838c91c826b3922d6a93af4c8cf0",
+  "generation_digest": "9007b53a2986170fb8f4c483339e6d242c164be6245db1bab49fa08b582b7a18",
   "publisher_disclosure": "First-party decision-support material published by Lumi Studio, the developer of every listed app; not an independent ranking or measured search-volume product.",
   "ordering": "official_locale_order_then_priority_then_alphabetical_app_name",
   "priority_app_keys": [
@@ -2485,7 +2485,8 @@
         "بدون حساب",
         "بدون تتبع",
         "خاص / على الجهاز",
-        "App Store · مجاني"
+        "App Store · مجاني",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ar-SA/onepageppt.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/onepageppt/decision/l/ar-SA/index.html",
@@ -2498,7 +2499,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "SAR",
-        "formatted_price": "مجاني"
+        "formatted_price": "مجاني",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "اقرأ الدليل الكامل",
       "publisher_disclosure": "هذه مادة ينشرها Lumi Studio مباشرةً بصفته مطور جميع التطبيقات المدرجة.",
@@ -31336,7 +31339,7 @@
         "Widget",
         "Apple Watch",
         "App Store · Free",
-        "★ 4.8/5 · 4"
+        "★ 4.8/5 · 5"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-CA/answers/best-simple-to-do-list-app-iphone-no-subscription.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/mochi/decision/l/en-CA/index.html",
@@ -31351,7 +31354,7 @@
         "currency": "CAD",
         "formatted_price": "Free",
         "rating_value": 4.8,
-        "rating_count": 4
+        "rating_count": 5
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -34747,7 +34750,7 @@
       "badge_labels": [
         "More",
         "Paid download",
-        "App Store · £5.99"
+        "App Store · £2.99"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-GB/answers/2-player-games-for-two-people-on-one-iphone-offline-without-ads.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/en-GB/index.html",
@@ -34758,9 +34761,9 @@
       "app_store_url": "https://apps.apple.com/gb/app/id6829184924?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "Get Meow Party on the App Store →",
       "storefront_facts": {
-        "price": "5.99",
+        "price": "2.99",
         "currency": "GBP",
-        "formatted_price": "£5.99"
+        "formatted_price": "£2.99"
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -36259,7 +36262,7 @@
         "No adverts",
         "No tracking",
         "Private / on-device",
-        "App Store · £4.99"
+        "App Store · £3.99"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-GB/answers/paid-app-to-open-rar-and-7z-files-on-iphone-without-ads.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/zipbox/decision/l/en-GB/index.html",
@@ -36270,9 +36273,9 @@
       "app_store_url": "https://apps.apple.com/gb/app/id6806776579?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "Get Zipbox on the App Store →",
       "storefront_facts": {
-        "price": "4.99",
+        "price": "3.99",
         "currency": "GBP",
-        "formatted_price": "£4.99"
+        "formatted_price": "£3.99"
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -37189,7 +37192,8 @@
         "Photo & utility",
         "Free to start · one-time unlock",
         "No ads",
-        "App Store · Free"
+        "App Store · Free",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-US/answers/wallpapers-for-both-screens-of-a-foldable-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/en-US/index.html",
@@ -37202,7 +37206,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "USD",
-        "formatted_price": "Free"
+        "formatted_price": "Free",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -38272,7 +38278,7 @@
       "badge_labels": [
         "More",
         "Paid download",
-        "App Store · $5.99"
+        "App Store · $2.99"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-US/answers/2-player-games-for-two-people-on-one-iphone-offline-without-ads.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/en-US/index.html",
@@ -38283,9 +38289,9 @@
       "app_store_url": "https://apps.apple.com/us/app/id6829184924?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "Get Meow Party on the App Store →",
       "storefront_facts": {
-        "price": "5.99",
+        "price": "2.99",
         "currency": "USD",
-        "formatted_price": "$5.99"
+        "formatted_price": "$2.99"
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -38371,7 +38377,7 @@
         "Widget",
         "Apple Watch",
         "App Store · Free",
-        "★ 4.2/5 · 60"
+        "★ 4.2/5 · 61"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-US/answers/best-simple-to-do-list-app-iphone-no-subscription.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/mochi/decision/l/en-US/index.html",
@@ -38386,7 +38392,7 @@
         "currency": "USD",
         "formatted_price": "Free",
         "rating_value": 4.2,
-        "rating_count": 60
+        "rating_count": 61
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -39158,7 +39164,8 @@
         "Private / on-device",
         "Widget",
         "Apple Watch",
-        "App Store · Free"
+        "App Store · Free",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-US/answers/best-app-to-turn-an-old-iphone-into-an-always-on-desk-clock.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/stayclock/decision/l/en-US/index.html",
@@ -39171,7 +39178,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "USD",
-        "formatted_price": "Free"
+        "formatted_price": "Free",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -39320,7 +39329,8 @@
       "badge_labels": [
         "Travel",
         "Free to start · one-time unlock",
-        "App Store · Free"
+        "App Store · Free",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-US/answers/cute-travel-itinerary-app-to-share-a-trip-plan-with-friends-on-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/tripbeecute/decision/l/en-US/index.html",
@@ -39333,7 +39343,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "USD",
-        "formatted_price": "Free"
+        "formatted_price": "Free",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -39790,7 +39802,7 @@
         "No ads",
         "No tracking",
         "Private / on-device",
-        "App Store · $4.99"
+        "App Store · $3.99"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/en-US/answers/paid-app-to-open-rar-and-7z-files-on-iphone-without-ads.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/zipbox/decision/l/en-US/index.html",
@@ -39801,9 +39813,9 @@
       "app_store_url": "https://apps.apple.com/us/app/id6806776579?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "Get Zipbox on the App Store →",
       "storefront_facts": {
-        "price": "4.99",
+        "price": "3.99",
         "currency": "USD",
-        "formatted_price": "$4.99"
+        "formatted_price": "$3.99"
       },
       "guide_cta_label": "Read the full guide",
       "publisher_disclosure": "Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.",
@@ -52369,7 +52381,7 @@
         "Widget",
         "Apple Watch",
         "App Store · Gratuit",
-        "★ 4.8/5 · 4"
+        "★ 4.8/5 · 5"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/fr-CA/answers/best-simple-to-do-list-app-iphone-no-subscription.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/mochi/decision/l/fr-CA/index.html",
@@ -52384,7 +52396,7 @@
         "currency": "CAD",
         "formatted_price": "Gratuit",
         "rating_value": 4.8,
-        "rating_count": 4
+        "rating_count": 5
       },
       "guide_cta_label": "Lire le guide complet",
       "publisher_disclosure": "Guide rédigé par Lumi Studio, le développeur de l'app. Les noms d'apps sont des marques de commerce de leurs propriétaires et servent uniquement à les identifier. Pour les décisions concernant les documents, la santé, l'école et la productivité, vérifiez les exigences officielles applicables.",
@@ -84994,7 +85006,8 @@
         "プライベート／端末内",
         "ウィジェット",
         "Apple Watch",
-        "App Store · 無料"
+        "App Store · 無料",
+        "★ 1.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ja/answers/app-to-see-claude-and-codex-usage-limits-and-reset-times-on-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/claudeusagemini/decision/l/ja/index.html",
@@ -85007,7 +85020,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "JPY",
-        "formatted_price": "無料"
+        "formatted_price": "無料",
+        "rating_value": 1.0,
+        "rating_count": 1
       },
       "guide_cta_label": "完全ガイドを読む",
       "publisher_disclosure": "アプリ開発者であるLumi Studioが自ら作成したガイドです。アプリ名は各所有者の商標であり、識別目的でのみ使用されています。文書、健康、学校、生産性に関する決定を下す際は、必要に応じて関連機関の正式な要件をご確認ください。",
@@ -85229,7 +85244,7 @@
         "広告なし",
         "追跡なし",
         "プライベート／端末内",
-        "App Store · ¥800"
+        "App Store · ¥600"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ja/answers/paid-app-to-open-rar-and-7z-files-on-iphone-without-ads.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/zipbox/decision/l/ja/index.html",
@@ -85240,9 +85255,9 @@
       "app_store_url": "https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "App Store で Zipbox を入手 →",
       "storefront_facts": {
-        "price": "800",
+        "price": "600",
         "currency": "JPY",
-        "formatted_price": "¥800"
+        "formatted_price": "¥600"
       },
       "guide_cta_label": "完全ガイドを読む",
       "publisher_disclosure": "アプリ開発者であるLumi Studioが自ら作成したガイドです。アプリ名は各所有者の商標であり、識別目的でのみ使用されています。文書、健康、学校、生産性に関する決定を下す際は、必要に応じて関連機関の正式な要件をご確認ください。",
@@ -85274,7 +85289,7 @@
       "badge_labels": [
         "その他",
         "有料ダウンロード",
-        "App Store · ¥1,000"
+        "App Store · ¥500"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ja/foldparty.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/ja/index.html",
@@ -85285,9 +85300,9 @@
       "app_store_url": "https://apps.apple.com/jp/app/id6829184924?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "App Store で にゃんにゃんパーティー：2人で遊べるミニゲーム集 を入手",
       "storefront_facts": {
-        "price": "1000",
+        "price": "500",
         "currency": "JPY",
-        "formatted_price": "¥1,000"
+        "formatted_price": "¥500"
       },
       "guide_cta_label": "完全ガイドを読む",
       "publisher_disclosure": "これは、掲載するすべてのアプリの開発元である Lumi Studio が公開する一次資料です。",
@@ -173310,7 +173325,8 @@
         "免費開始 · 一次性解鎖",
         "免帳號",
         "隱私優先／裝置端",
-        "App Store · 免費"
+        "App Store · 免費",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-on-device-file-redaction-app-for-freelancers-sharing-client-documents.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/maskmyfile/decision/l/zh-Hant/index.html",
@@ -173323,7 +173339,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "TWD",
-        "formatted_price": "免費"
+        "formatted_price": "免費",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -173964,7 +173982,7 @@
         "主畫面小工具",
         "Apple Watch",
         "App Store · $390.00",
-        "★ 5.0/5 · 1"
+        "★ 5.0/5 · 2"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-practical-language-phrase-app-for-travelers-with-apple-watch.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/dailymate/decision/l/zh-Hant/index.html",
@@ -173979,7 +173997,7 @@
         "currency": "TWD",
         "formatted_price": "$390.00",
         "rating_value": 5.0,
-        "rating_count": 1
+        "rating_count": 2
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -174227,7 +174245,7 @@
         "無追蹤",
         "隱私優先／裝置端",
         "App Store · $150.00",
-        "★ 5.0/5 · 1"
+        "★ 5.0/5 · 2"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-travel-budget-tracker-app-no-subscription-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/gmoney/decision/l/zh-Hant/index.html",
@@ -174242,7 +174260,7 @@
         "currency": "TWD",
         "formatted_price": "$150.00",
         "rating_value": 5.0,
-        "rating_count": 1
+        "rating_count": 2
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -174409,7 +174427,7 @@
         "無追蹤",
         "隱私優先／裝置端",
         "App Store · $150.00",
-        "★ 5.0/5 · 1"
+        "★ 5.0/5 · 2"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-app-to-track-where-my-money-goes-and-save-more.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/hourstag/decision/l/zh-Hant/index.html",
@@ -174424,7 +174442,7 @@
         "currency": "TWD",
         "formatted_price": "$150.00",
         "rating_value": 5.0,
-        "rating_count": 1
+        "rating_count": 2
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -174830,7 +174848,7 @@
         "無廣告",
         "隱私優先／裝置端",
         "App Store · $290.00",
-        "★ 4.3/5 · 3"
+        "★ 4.5/5 · 4"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-complete-zhuyin-app-for-bilingual-children.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/lumibopomofopro/decision/l/zh-Hant/index.html",
@@ -174844,8 +174862,8 @@
         "price": "290",
         "currency": "TWD",
         "formatted_price": "$290.00",
-        "rating_value": 4.3,
-        "rating_count": 3
+        "rating_value": 4.5,
+        "rating_count": 4
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -175603,7 +175621,8 @@
         "更多",
         "免費開始 · 一次性解鎖",
         "隱私優先／裝置端",
-        "App Store · 免費"
+        "App Store · 免費",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/qr-code-scanner-app-that-shows-the-link-before-opening-it.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/qrcodehalo/decision/l/zh-Hant/index.html",
@@ -175616,7 +175635,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "TWD",
-        "formatted_price": "免費"
+        "formatted_price": "免費",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -175798,7 +175819,7 @@
         "無追蹤",
         "隱私優先／裝置端",
         "App Store · 免費",
-        "★ 5.0/5 · 1"
+        "★ 5.0/5 · 2"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-white-noise-app-for-falling-asleep-no-subscription.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/sereno/decision/l/zh-Hant/index.html",
@@ -175813,7 +175834,7 @@
         "currency": "TWD",
         "formatted_price": "免費",
         "rating_value": 5.0,
-        "rating_count": 1
+        "rating_count": 2
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -176396,7 +176417,7 @@
         "無追蹤",
         "隱私優先／裝置端",
         "App Store · $190.00",
-        "★ 4.7/5 · 3"
+        "★ 4.8/5 · 4"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-trip-itinerary-planner-app-for-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/tripbee/decision/l/zh-Hant/index.html",
@@ -176410,8 +176431,8 @@
         "price": "190",
         "currency": "TWD",
         "formatted_price": "$190.00",
-        "rating_value": 4.7,
-        "rating_count": 3
+        "rating_value": 4.8,
+        "rating_count": 4
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -176574,7 +176595,8 @@
         "更多",
         "免費開始 · 一次性解鎖",
         "免帳號",
-        "App Store · 免費"
+        "App Store · 免費",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/wifiaidlite.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/wifiaidlite/decision/l/zh-Hant/index.html",
@@ -176587,7 +176609,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "TWD",
-        "formatted_price": "免費"
+        "formatted_price": "免費",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "這是由 Lumi Studio 發布的第一方資料；Lumi Studio 是每款列出 App 的開發者。",
@@ -176701,7 +176725,7 @@
         "主畫面小工具",
         "Apple Watch",
         "App Store · $290.00",
-        "★ 5.0/5 · 1"
+        "★ 5.0/5 · 2"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/best-vocabulary-app-for-busy-commuters-with-apple-watch.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/wordmate/decision/l/zh-Hant/index.html",
@@ -176716,7 +176740,7 @@
         "currency": "TWD",
         "formatted_price": "$290.00",
         "rating_value": 5.0,
-        "rating_count": 1
+        "rating_count": 2
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "由 App 開發團隊 Lumi Studio 親自撰寫的指南。App 名稱為其各自所有權人的商標，僅供識別使用。若涉及文件、健康、學校及生產力相關的決定，請視情況核對相關單位的正式規定。",
@@ -176765,7 +176789,7 @@
         "無廣告",
         "無追蹤",
         "隱私優先／裝置端",
-        "App Store · $150.00",
+        "App Store · $120.00",
         "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/answers/paid-app-to-open-rar-and-7z-files-on-iphone-without-ads.html",
@@ -176777,9 +176801,9 @@
       "app_store_url": "https://apps.apple.com/tw/app/id6806776579?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "到 App Store 下載 Zipbox →",
       "storefront_facts": {
-        "price": "150",
+        "price": "120",
         "currency": "TWD",
-        "formatted_price": "$150.00",
+        "formatted_price": "$120.00",
         "rating_value": 5.0,
         "rating_count": 1
       },
@@ -176813,7 +176837,7 @@
       "badge_labels": [
         "更多",
         "付費下載",
-        "App Store · $190.00"
+        "App Store · $90.00"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hant/foldparty.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/zh-Hant/index.html",
@@ -176824,9 +176848,9 @@
       "app_store_url": "https://apps.apple.com/tw/app/id6829184924?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "在 App Store 取得 喵喵派對：雙人遊戲 貓咪小遊戲",
       "storefront_facts": {
-        "price": "190",
+        "price": "90",
         "currency": "TWD",
-        "formatted_price": "$190.00"
+        "formatted_price": "$90.00"
       },
       "guide_cta_label": "閱讀完整指南",
       "publisher_disclosure": "這是由 Lumi Studio 發布的第一方資料；Lumi Studio 是每款列出 App 的開發者。",

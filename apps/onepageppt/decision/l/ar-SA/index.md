@@ -2,7 +2,7 @@
 title: "OnePage PPT: عرض تقديمي — من الملاحظات إلى شريحة واحدة | iOS App"
 lang: "ar-SA"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/onepageppt/decision/l/ar-SA/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6798814385"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -20,6 +20,7 @@ publisher: "Lumi Studio"
 - بدون تتبع
 - خاص / على الجهاز
 - App Store · مجاني
+- ★ 5.0/5 · 1
 
 [احصل على OnePage PPT: عرض تقديمي من App Store](https://apps.apple.com/sa/app/id6798814385?pt=118326163&ct=geo_pick&mt=8)
 

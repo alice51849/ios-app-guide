@@ -2,7 +2,7 @@
 title: "WiFi Aid Lite — 無法上網？一鍵找出原因 | iOS App"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/wifiaidlite/decision/l/zh-Hant/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6793414462"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -17,6 +17,7 @@ publisher: "Lumi Studio"
 - 免費開始 · 一次性解鎖
 - 免帳號
 - App Store · 免費
+- ★ 5.0/5 · 1
 
 [在 App Store 取得 WiFi Aid Lite](https://apps.apple.com/tw/app/id6793414462?pt=118326163&ct=geo_pick&mt=8)
 

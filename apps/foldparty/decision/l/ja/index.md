@@ -2,7 +2,7 @@
 title: "にゃんにゃんパーティー：2人で遊べるミニゲーム集 — 折りたたみスマホでもっと楽しい！かわいい猫ゲーム200種 | iOS App"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/ja/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6829184924"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -15,7 +15,7 @@ publisher: "Lumi Studio"
 
 - その他
 - 有料ダウンロード
-- App Store · ¥1,000
+- App Store · ¥500
 
 [App Store で にゃんにゃんパーティー：2人で遊べるミニゲーム集 を入手](https://apps.apple.com/jp/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

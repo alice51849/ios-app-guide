@@ -585,10 +585,19 @@ def run_indexation(
         gated = gate.gated
         # 停新增網址期間，閘門自己蓋的 noindex 只加不解：解除後該頁要進網站地圖，
         # 但凍結守門會把 HEAD 網站地圖沒有的網址剝掉，留下可索引卻不在地圖的頁。
-        held = gate.marked - gated
-        if held and new_url_freeze.freeze_applies(pages):
-            print(f"new-url-freeze[locale-indexation]: held_scaled_noindex={len(held)}")
-            gated = gated | held
+        # 標記以「工作樹或 HEAD 任一帶閘門標記」為準：整頁重產的步驟會洗掉檔內標記
+        # （12-07 id／pt-PT／tr／vi 語系頁被 curated 詞典重寫），只看工作樹會漏。
+        if new_url_freeze.freeze_applies(pages):
+            head_marked = new_url_freeze.head_changed_containing(
+                pages, scaled_content_gate.MARK
+            )
+            held = (gate.marked | head_marked) - gated
+            if held:
+                print(
+                    f"new-url-freeze[locale-indexation]: held_scaled_noindex={len(held)} "
+                    f"held_from_head={len(head_marked - gate.marked - gated)}"
+                )
+                gated = gated | held
     page_stats = (
         rewrite_pages(pages, dead, check, tree, gated)
         if rewrite_html

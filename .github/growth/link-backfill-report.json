@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-06T17:59:02Z",
+ "generated": "2026-12-07T00:21:29Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 122,
-  "ok_backfilled_earlier": 177,
+  "ok_backfilled_earlier": 179,
   "unknown_app": 47,
-  "ok_store_only": 554,
+  "ok_store_only": 552,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -2909,11 +2909,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/Dctafvaj-Lc",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "MoneyTag: Einnahmen & Ausgaben Projekte · Tags · Bericht Nebenjob, Marktstand, Mietwohnung, Klassenkasse: jedes bekommt ein eigenes Buch – u",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18101059466449774",
+   "at": "2026-12-07T00:19:00Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3747,16 +3752,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctakZjDdAT",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper Notizbuch, Handschrift & PDF Privates Offline-Notizstudio für Tablet und Stift. Schreiben Sie von Hand, kommen",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18397590898164815",
-   "at": "2026-12-06T17:56:32Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4524,16 +4524,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctapH5D3xZ",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "OnePage PPT: KI Folien Notizen zu einer Folie Notizen, Screenshots oder PDF einfügen. Eine fertige 16:9-Folie mit echten Diagrammen — präsen",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18030676052874415",
-   "at": "2026-12-06T17:56:32Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4901,11 +4896,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaaUziD5e",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi DoneStamp: Zuletzt Merkt sich, wann es war Erledigen, antippen – wir merken uns, wann. Halte jedes gelegentliche oder wiederkehrende L",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18430203742155760",
+   "at": "2026-12-07T00:19:00Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

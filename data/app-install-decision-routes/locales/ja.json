@@ -2,9 +2,9 @@
   "schema_version": 1,
   "name": "Lumi Studio App Install Decision Routes",
   "locale": "ja",
-  "dateModified": "2026-12-04",
-  "content_digest": "1fd775fabe62f5d73b98a74ed36496a8a715b99a9fc9c1d98303511b5cc09678",
-  "generation_digest": "929eaca1ac641d3ecac74a303e0aee6851cec8a92cb93d055bb9272bfddc8797",
+  "dateModified": "2026-12-07",
+  "content_digest": "b345d6d948fde3d62ee4e22089575b613f2e838c91c826b3922d6a93af4c8cf0",
+  "generation_digest": "9007b53a2986170fb8f4c483339e6d242c164be6245db1bab49fa08b582b7a18",
   "priority_app_keys": [
     "maskmyfile",
     "wifiaid",
@@ -3079,7 +3079,8 @@
         "プライベート／端末内",
         "ウィジェット",
         "Apple Watch",
-        "App Store · 無料"
+        "App Store · 無料",
+        "★ 1.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ja/answers/app-to-see-claude-and-codex-usage-limits-and-reset-times-on-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/claudeusagemini/decision/l/ja/index.html",
@@ -3092,7 +3093,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "JPY",
-        "formatted_price": "無料"
+        "formatted_price": "無料",
+        "rating_value": 1.0,
+        "rating_count": 1
       },
       "guide_cta_label": "完全ガイドを読む",
       "publisher_disclosure": "アプリ開発者であるLumi Studioが自ら作成したガイドです。アプリ名は各所有者の商標であり、識別目的でのみ使用されています。文書、健康、学校、生産性に関する決定を下す際は、必要に応じて関連機関の正式な要件をご確認ください。",
@@ -3314,7 +3317,7 @@
         "広告なし",
         "追跡なし",
         "プライベート／端末内",
-        "App Store · ¥800"
+        "App Store · ¥600"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ja/answers/paid-app-to-open-rar-and-7z-files-on-iphone-without-ads.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/zipbox/decision/l/ja/index.html",
@@ -3325,9 +3328,9 @@
       "app_store_url": "https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "App Store で Zipbox を入手 →",
       "storefront_facts": {
-        "price": "800",
+        "price": "600",
         "currency": "JPY",
-        "formatted_price": "¥800"
+        "formatted_price": "¥600"
       },
       "guide_cta_label": "完全ガイドを読む",
       "publisher_disclosure": "アプリ開発者であるLumi Studioが自ら作成したガイドです。アプリ名は各所有者の商標であり、識別目的でのみ使用されています。文書、健康、学校、生産性に関する決定を下す際は、必要に応じて関連機関の正式な要件をご確認ください。",
@@ -3359,7 +3362,7 @@
       "badge_labels": [
         "その他",
         "有料ダウンロード",
-        "App Store · ¥1,000"
+        "App Store · ¥500"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/ja/foldparty.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/ja/index.html",
@@ -3370,9 +3373,9 @@
       "app_store_url": "https://apps.apple.com/jp/app/id6829184924?pt=118326163&ct=geo_pick&mt=8",
       "app_store_cta_label": "App Store で にゃんにゃんパーティー：2人で遊べるミニゲーム集 を入手",
       "storefront_facts": {
-        "price": "1000",
+        "price": "500",
         "currency": "JPY",
-        "formatted_price": "¥1,000"
+        "formatted_price": "¥500"
       },
       "guide_cta_label": "完全ガイドを読む",
       "publisher_disclosure": "これは、掲載するすべてのアプリの開発元である Lumi Studio が公開する一次資料です。",

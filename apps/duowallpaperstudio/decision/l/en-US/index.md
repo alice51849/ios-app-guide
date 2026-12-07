@@ -2,7 +2,7 @@
 title: "wallpapers for both screens of a foldable iphone"
 lang: "en-US"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/en-US/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -17,6 +17,7 @@ Foldable Wallpaper Studio — Wallpapers made in pairs for the two screens of iP
 - Free to start · one-time unlock
 - No ads
 - App Store · Free
+- ★ 5.0/5 · 1
 
 [Get Foldable Wallpaper Studio on the App Store →](https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=geo_pick&mt=8)
 

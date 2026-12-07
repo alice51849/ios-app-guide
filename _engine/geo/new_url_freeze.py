@@ -196,6 +196,21 @@ def is_listable(
     return relative in tracked or relative in allowed or _structural(relative)
 
 
+def freeze_applies(pages, *, flag_path: Path | None = None) -> bool:
+    """凍結開啟、且站台目錄是 git 儲存庫根目錄（``enforce`` 會實際生效）時 True。
+
+    給「不新增網址」以外、但會讓網站地圖多出網址的步驟判斷用（例：規模內容閘門解除
+    既有頁的 noindex）；判定範圍與 ``enforce`` 一致，暫存站台、測試站台一律 False。
+    """
+    if not is_frozen(FLAG_PATH if flag_path is None else flag_path):
+        return False
+    try:
+        toplevel = Path(_git(Path(pages), "rev-parse", "--show-toplevel").strip()).resolve()
+    except (OSError, subprocess.CalledProcessError):
+        return False
+    return toplevel == Path(pages).resolve()
+
+
 def allow_new_page(
     path,
     pages,

@@ -2,7 +2,7 @@
 title: "best simple to do list app iphone no subscription"
 lang: "en-CA"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/mochi/decision/l/en-CA/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6785004775"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -18,7 +18,7 @@ If most to-do apps feel bloated, the right one is a clean checklist with reminde
 - Widget
 - Apple Watch
 - App Store · Free
-- ★ 4.8/5 · 4
+- ★ 4.8/5 · 5
 
 [Get Mochi on the App Store →](https://apps.apple.com/ca/app/id6785004775?pt=118326163&ct=geo_pick&mt=8)
 

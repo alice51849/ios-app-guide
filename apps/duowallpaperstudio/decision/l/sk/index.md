@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — Párové tapety pre dva displeje | iOS App"
 lang: "sk"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/sk/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

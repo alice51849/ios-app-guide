@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-04",
-  "content_digest": "0cc2b4df40fa670bef0d8fd2c860115c5e6fea082b4528805af0fb5a1bb8e2a0",
+  "date_modified": "2026-12-07",
+  "content_digest": "9d65011ff1424cce4d9b88dd44b6c42cbbfa24d6322aa81d17c69b56f886f453",
   "locale": "en-US",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -282,7 +282,8 @@
         "recruiter",
         "interview",
         "professional",
-        "docx"
+        "docx",
+        "ats resume"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -564,6 +565,8 @@
         "price": "0",
         "currency": "USD",
         "formatted_price": "Free",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/us/app/id6824946559"
       }
     },
@@ -969,6 +972,7 @@
         "writing",
         "stroke",
         "order",
+        "learn zhuyin",
         "bopomofo",
         "zhuyin"
       ],
@@ -1012,8 +1016,7 @@
         "first",
         "grade",
         "zhuyin",
-        "bopomofo",
-        "learn zhuyin"
+        "bopomofo"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1405,9 +1408,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/en-US/foldparty.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "5.99",
+        "price": "2.99",
         "currency": "USD",
-        "formatted_price": "$5.99",
+        "formatted_price": "$2.99",
         "storefront_url": "https://apps.apple.com/us/app/id6829184924"
       }
     },
@@ -1498,7 +1501,7 @@
         "currency": "USD",
         "formatted_price": "Free",
         "rating_value": 4.2,
-        "rating_count": 60,
+        "rating_count": 61,
         "storefront_url": "https://apps.apple.com/us/app/id6785004775"
       }
     },
@@ -1522,7 +1525,8 @@
         "days",
         "since",
         "car",
-        "oil"
+        "oil",
+        "when did i last do"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2099,6 +2103,8 @@
         "price": "0",
         "currency": "USD",
         "formatted_price": "Free",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/us/app/id6814035888"
       }
     },
@@ -2226,6 +2232,8 @@
         "price": "0",
         "currency": "USD",
         "formatted_price": "Free",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "storefront_url": "https://apps.apple.com/us/app/id6826987407"
       }
     },
@@ -2375,7 +2383,10 @@
         "requests",
         "widget",
         "remaining",
-        "llm"
+        "llm",
+        "copilot usage",
+        "claude usage limit",
+        "codex usage limit"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2604,9 +2615,9 @@
       "guide_url": "https://open.cait518.cc/ios-app-guide/en-US/zipbox.html",
       "verified_live": true,
       "storefront_facts": {
-        "price": "4.99",
+        "price": "3.99",
         "currency": "USD",
-        "formatted_price": "$4.99",
+        "formatted_price": "$3.99",
         "storefront_url": "https://apps.apple.com/us/app/id6806776579"
       }
     }

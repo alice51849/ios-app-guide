@@ -2,7 +2,7 @@
 title: "best on-device file redaction app for freelancers sharing client documents"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/maskmyfile/decision/l/zh-Hant/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6792850916"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -18,6 +18,7 @@ Before a client document leaves your phone, the safest workflow is to hide only 
 - 免帳號
 - 隱私優先／裝置端
 - App Store · 免費
+- ★ 5.0/5 · 1
 
 [前往 App Store 取得 Mask My File →](https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=geo_pick&mt=8)
 

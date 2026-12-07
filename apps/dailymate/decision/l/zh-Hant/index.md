@@ -2,7 +2,7 @@
 title: "適合旅客搭配 Apple Watch 使用的最佳實用語言短句應用程式"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/dailymate/decision/l/zh-Hant/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6790418321"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -18,7 +18,7 @@ publisher: "Lumi Studio"
 - 主畫面小工具
 - Apple Watch
 - App Store · $390.00
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [前往 App Store 下載 DailyMate →](https://apps.apple.com/tw/app/id6790418321?pt=118326163&ct=geo_pick&mt=8)
 

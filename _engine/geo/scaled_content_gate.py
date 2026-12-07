@@ -333,6 +333,8 @@ class GateResult:
     verdicts: dict[str, Verdict] = field(default_factory=dict)
     gated: frozenset[str] = frozenset()
     evidence_loaded: bool = False
+    # Pages that currently carry this gate's own noindex mark (reversible stamp).
+    marked: frozenset[str] = frozenset()
 
     def counts(self) -> Counter:
         return Counter(v.reason or v.exempt or "kept" for v in self.verdicts.values())
@@ -394,10 +396,13 @@ def evaluate(
     queries = _local_queries() if with_signals else {}
     result = GateResult(evidence_loaded=evidence_loaded)
     gated: set[str] = set()
+    marked: set[str] = set()
     for relative, locale in localized:
         rest = relative.split("/", 1)[1]
         verdict = Verdict(relative=relative, locale=locale, page_type=page_type(rest))
         signature = signatures[relative]
+        if signature.gate_marked:
+            marked.add(relative)
         verdict.segments = len(signature)
         verdict.main_chars = signature.total_chars
         boiler = frequency[locale]
@@ -504,6 +509,7 @@ def evaluate(
         if reason:
             gated.add(relative)
     result.gated = frozenset(gated)
+    result.marked = frozenset(marked)
     return result
 
 

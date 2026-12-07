@@ -2,7 +2,7 @@
 title: "最佳無訂閱白噪音助眠App"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/sereno/decision/l/zh-Hant/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6788236641"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -21,7 +21,7 @@ publisher: "Lumi Studio"
 - 無追蹤
 - 隱私優先／裝置端
 - App Store · 免費
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [在 App Store 取得 Sereno →](https://apps.apple.com/tw/app/id6788236641?pt=118326163&ct=geo_pick&mt=8)
 

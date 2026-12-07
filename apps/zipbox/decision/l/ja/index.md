@@ -2,7 +2,7 @@
 title: "iPhone で RAR や 7z を広告なしで開ける有料アプリ"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/zipbox/decision/l/ja/index.html"
-modified: "2026-12-04"
+modified: "2026-12-07"
 app_store_id: "6806776579"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -20,7 +20,7 @@ Zipbox — 暗号化・分割された ZIP・RAR・RAR5・7z を端末内で展�
 - 広告なし
 - 追跡なし
 - プライベート／端末内
-- App Store · ¥800
+- App Store · ¥600
 
 [App Store で Zipbox を入手 →](https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=geo_pick&mt=8)
 

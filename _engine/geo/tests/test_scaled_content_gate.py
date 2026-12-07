@@ -247,6 +247,35 @@ class ScaledContentGateTests(unittest.TestCase):
         self.assertNotIn(gate.MARK, text)
         self.assertIn('<meta name="robots" content="index,follow,max-image-preview:large">', text)
 
+    def test_new_url_freeze_holds_the_gate_noindex(self):
+        # 停新增網址期間解除 noindex 會讓網站地圖多一個網址、又被凍結守門剝掉；
+        # 閘門自己的 noindex 只加不解，凍結解除後才照常恢復。
+        gen_locale_indexation.run_indexation(self.root)
+        marked = self.site.read("ja/answers/budget.html")
+        translated = marked.replace(
+            "".join(f"<p>{b}</p>" for b in ["ホーム", "回答"] + ENGLISH),
+            "".join(f"<p>{b}</p>" for b in JAPANESE),
+        )
+        self.site.write("ja/answers/budget.html", translated)
+        with mock.patch.object(
+            gen_locale_indexation.new_url_freeze, "freeze_applies", return_value=True
+        ):
+            stats = gen_locale_indexation.run_indexation(self.root)
+        self.assertIn("ja/answers/budget.html", stats.scaled_gated)
+        self.assertEqual(0, stats.page_stats["scaled_reindexed"])
+        text = self.site.read("ja/answers/budget.html")
+        self.assertIn(gate.MARK, text)
+        self.assertIn('<meta name="robots" content="noindex,follow">', text)
+        self.assertNotIn(url("ja/answers/budget.html"), self.site.read("sitemap_answers.xml"))
+        self.assertNotIn('hreflang="ja"', self.site.read("answers/budget.html"))
+
+        with mock.patch.object(
+            gen_locale_indexation.new_url_freeze, "freeze_applies", return_value=False
+        ):
+            stats = gen_locale_indexation.run_indexation(self.root)
+        self.assertNotIn("ja/answers/budget.html", stats.scaled_gated)
+        self.assertEqual(1, stats.page_stats["scaled_reindexed"])
+
     def test_noindex_stamp_round_trips_the_prior_directive(self):
         for source in (
             '<html><head><meta name="robots" content="index,follow"></head><body></body></html>',

@@ -35,6 +35,7 @@ from canonical_urls import canonical_url_for_html  # noqa: E402
 from site_tree_index import SiteTreeIndex  # noqa: E402
 from site_config import PUBLIC_SITE  # noqa: E402
 import scaled_content_gate  # noqa: E402
+import new_url_freeze  # noqa: E402
 import indexation_priority  # noqa: E402
 
 PAGES = Path(os.environ.get("GEO_PAGES", HERE / "pages"))
@@ -578,11 +579,16 @@ def run_indexation(
     pages = pages.resolve()
     tree = tree or SiteTreeIndex.scan(pages)
     dead = non_store_locales(pages, tree)
-    gated = (
-        scaled_content_gate.evaluate(pages, tree, site=SITE).gated
-        if rewrite_html
-        else frozenset()
-    )
+    gated: frozenset[str] = frozenset()
+    if rewrite_html:
+        gate = scaled_content_gate.evaluate(pages, tree, site=SITE)
+        gated = gate.gated
+        # 停新增網址期間，閘門自己蓋的 noindex 只加不解：解除後該頁要進網站地圖，
+        # 但凍結守門會把 HEAD 網站地圖沒有的網址剝掉，留下可索引卻不在地圖的頁。
+        held = gate.marked - gated
+        if held and new_url_freeze.freeze_applies(pages):
+            print(f"new-url-freeze[locale-indexation]: held_scaled_noindex={len(held)}")
+            gated = gated | held
     page_stats = (
         rewrite_pages(pages, dead, check, tree, gated)
         if rewrite_html

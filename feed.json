@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-07",
- "generated_at": "2026-12-07T02:04:01Z",
+ "generated_at": "2026-12-07T10:34:49Z",
  "items": {
   "bluesky": [
    {
@@ -138,42 +138,43 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/en",
+    "key": "cvdesk/en",
     "locale": "en",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q1lb4b.mp4",
-    "hook": "Export PDF or CSV",
-    "name": "MoneyTag: Income & Expense",
-    "title": "Export PDF or CSV | Side Hustle Tracker · Tags | MoneyTag",
+    "app": "cvdesk",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
+    "hook": "Export PDF or Word",
+    "name": "CV Desk: ATS Resume Builder",
+    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
     "tags": [
-     "#IncomeExpense",
-     "#SideHustleTracker",
-     "#SideHustle",
-     "#MoneyTag"
+     "#ATSResumeBuilder",
+     "#ResumeChecker",
+     "#ApplicantTracking",
+     "#TrackingSystem",
+     "#CVDeskATSResume"
     ],
-    "caption": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #MoneyTag",
+    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #CVDeskATSResume",
     "button": "Get it on the App Store",
     "variant": "c",
-    "alt": "MoneyTag: Income & Expense — Export PDF or CSV — One tag adds up across projects — Side Hustle Tracker · Tags",
-    "store": "https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
+    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
     },
     "keywords": [
-     "profit",
-     "loss",
-     "side hustle",
-     "freelance",
-     "business",
-     "accounting"
+     "maker",
+     "score",
+     "docx",
+     "keywords",
+     "parse",
+     "watermark"
     ],
-    "keyline": "Side Hustle Tracker · Tags",
+    "keyline": "Resume Checker & Templates",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "586d998433c4f736",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -181,90 +182,111 @@
    },
    {
     "kind": "clip",
-    "key": "tripbee_t10b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "tripbee_t10b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yxyphs.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "必要、想要，還是衝動？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#朋友",
-     "#閨蜜",
-     "#團體",
-     "#親子",
-     "#TripBee旅遊行程規劃"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #TripBee旅遊行程規劃",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "旅遊行程規劃",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "3df04ea2e8540bd3",
-     "real_recording": false,
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "aim990_t10/fr",
-    "locale": "fr",
-    "app": "aim990_t10",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/67ju1p.mp4",
-    "hook": "Un plan sur 30 jours autour de vos faiblesses",
-    "name": "Aim990 : entraîneur anglais",
-    "title": "Un plan sur 30 jours autour de vos faiblesses | TOEIC L&R : diagnostic 8 min | Aim990",
+    "key": "studydown/ja",
+    "locale": "ja",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
+    "hook": "スタートして、伏せるだけ",
+    "name": "Studydown：伏せて時間記録",
+    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
     "tags": [
-     "#TOEICLR",
-     "#Diagnostic8Min",
-     "#Anglais",
-     "#Aim990"
+     "#伏せて時間記録",
+     "#勉強",
+     "#集中",
+     "#タイマー",
+     "#Studydown"
     ],
-    "caption": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Aim990",
-    "button": "Télécharger sur l'App Store",
+    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #Studydown",
+    "button": "App Storeで入手",
     "variant": "b",
-    "alt": "Aim990 : entraîneur anglais — Un plan sur 30 jours autour de vos faiblesses — Diagnostiquer, réparer, vérifier — TOEIC L&R : diagnostic 8 min",
-    "store": "https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
+    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "grammaire",
-     "compréhension",
-     "lecture",
-     "vocabulaire",
-     "dictée",
-     "score"
+     "勉強",
+     "集中",
+     "タイマー",
+     "自習",
+     "読書",
+     "習慣化"
     ],
-    "keyline": "TOEIC L&R : diagnostic 8 min",
+    "keyline": "机に伏せるだけ",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "32ad5ea014cc97d3",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/checklist/mochi/monday-reset/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261207.jpg",
+    "caption": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo",
+    "title": "Today's 4-task checklist: Monday reset",
+    "alt": "Mochi Cute Checklist — Today's 4-task checklist: Monday reset — ○ Clear the kitchen counter — ○ Check this week's calendar — Cozy To-Do List Widget, Chores",
+    "name": "Mochi Cute Checklist",
+    "hook": "Today's 4-task checklist: Monday reset",
+    "tags": [
+     "#CuteChecklist",
+     "#CozyToDoListWidget",
+     "#ToDo",
+     "#MochiCuteChecklist"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=bluesky&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dbluesky%26utm_campaign%3Dmochi"
    },
    {
     "kind": "card",
@@ -525,42 +547,43 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/en",
+    "key": "cvdesk/en",
     "locale": "en",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q1lb4b.mp4",
-    "hook": "Export PDF or CSV",
-    "name": "MoneyTag: Income & Expense",
-    "title": "Export PDF or CSV | Side Hustle Tracker · Tags | MoneyTag",
+    "app": "cvdesk",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
+    "hook": "Export PDF or Word",
+    "name": "CV Desk: ATS Resume Builder",
+    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
     "tags": [
-     "#IncomeExpense",
-     "#SideHustleTracker",
-     "#SideHustle",
-     "#MoneyTag"
+     "#ATSResumeBuilder",
+     "#ResumeChecker",
+     "#ApplicantTracking",
+     "#TrackingSystem",
+     "#CVDeskATSResume"
     ],
-    "caption": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #SideHustle #MoneyTag",
+    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
     "button": "Get it on the App Store",
     "variant": "c",
-    "alt": "MoneyTag: Income & Expense — Export PDF or CSV — One tag adds up across projects — Side Hustle Tracker · Tags",
-    "store": "https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
+    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
     },
     "keywords": [
-     "profit",
-     "loss",
-     "side hustle",
-     "freelance",
-     "business",
-     "accounting"
+     "maker",
+     "score",
+     "docx",
+     "keywords",
+     "parse",
+     "watermark"
     ],
-    "keyline": "Side Hustle Tracker · Tags",
+    "keyline": "Resume Checker & Templates",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "586d998433c4f736",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -568,90 +591,111 @@
    },
    {
     "kind": "clip",
-    "key": "tripbee_t10b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "tripbee_t10b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yxyphs.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "必要、想要，還是衝動？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#朋友",
-     "#閨蜜",
-     "#團體",
-     "#親子",
-     "#TripBee旅遊行程規劃"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #團體 #親子 #TripBee旅遊行程規劃",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "旅遊行程規劃",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "3df04ea2e8540bd3",
-     "real_recording": false,
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "aim990_t10/fr",
-    "locale": "fr",
-    "app": "aim990_t10",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/67ju1p.mp4",
-    "hook": "Un plan sur 30 jours autour de vos faiblesses",
-    "name": "Aim990 : entraîneur anglais",
-    "title": "Un plan sur 30 jours autour de vos faiblesses | TOEIC L&R : diagnostic 8 min | Aim990",
+    "key": "studydown/ja",
+    "locale": "ja",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
+    "hook": "スタートして、伏せるだけ",
+    "name": "Studydown：伏せて時間記録",
+    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
     "tags": [
-     "#TOEICLR",
-     "#Diagnostic8Min",
-     "#Anglais",
-     "#Aim990"
+     "#伏せて時間記録",
+     "#勉強",
+     "#集中",
+     "#タイマー",
+     "#Studydown"
     ],
-    "caption": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Anglais #Aim990",
-    "button": "Télécharger sur l'App Store",
+    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
+    "button": "App Storeで入手",
     "variant": "b",
-    "alt": "Aim990 : entraîneur anglais — Un plan sur 30 jours autour de vos faiblesses — Diagnostiquer, réparer, vérifier — TOEIC L&R : diagnostic 8 min",
-    "store": "https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
+    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "grammaire",
-     "compréhension",
-     "lecture",
-     "vocabulaire",
-     "dictée",
-     "score"
+     "勉強",
+     "集中",
+     "タイマー",
+     "自習",
+     "読書",
+     "習慣化"
     ],
-    "keyline": "TOEIC L&R : diagnostic 8 min",
+    "keyline": "机に伏せるだけ",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "32ad5ea014cc97d3",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/checklist/mochi/monday-reset/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261207.jpg",
+    "caption": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "title": "Today's 4-task checklist: Monday reset",
+    "alt": "Mochi Cute Checklist — Today's 4-task checklist: Monday reset — ○ Clear the kitchen counter — ○ Check this week's calendar — Cozy To-Do List Widget, Chores",
+    "name": "Mochi Cute Checklist",
+    "hook": "Today's 4-task checklist: Monday reset",
+    "tags": [
+     "#CuteChecklist",
+     "#CozyToDoListWidget",
+     "#ToDo",
+     "#MochiCuteChecklist"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
    }
   ],
   "youtube": [
@@ -834,177 +878,179 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/en",
+    "key": "cvdesk/en",
     "locale": "en",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q1lb4b.mp4",
-    "hook": "Export PDF or CSV",
-    "name": "MoneyTag: Income & Expense",
-    "title": "Export PDF or CSV | Side Hustle Tracker · Tags | MoneyTag",
+    "app": "cvdesk",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
+    "hook": "Export PDF or Word",
+    "name": "CV Desk: ATS Resume Builder",
+    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
     "tags": [
-     "#IncomeExpense",
-     "#SideHustleTracker",
-     "#SideHustle",
-     "#MoneyTag"
+     "#ATSResumeBuilder",
+     "#ResumeChecker",
+     "#ApplicantTracking",
+     "#TrackingSystem",
+     "#CVDeskATSResume"
     ],
-    "caption": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #SideHustle #MoneyTag",
+    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
     "button": "Get it on the App Store",
     "variant": "c",
-    "alt": "MoneyTag: Income & Expense — Export PDF or CSV — One tag adds up across projects — Side Hustle Tracker · Tags",
-    "store": "https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
+    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
     },
     "keywords": [
-     "profit",
-     "loss",
-     "side hustle",
-     "freelance",
-     "business",
-     "accounting"
+     "maker",
+     "score",
+     "docx",
+     "keywords",
+     "parse",
+     "watermark"
     ],
-    "keyline": "Side Hustle Tracker · Tags",
+    "keyline": "Resume Checker & Templates",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "586d998433c4f736",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Export PDF or CSV | MoneyTag #Shorts",
-     "description": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\n\nMoneyTag: Income & Expense\nApp Store: https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6801956402?action=write-review\n\nprofit · loss · side hustle · freelance · business · accounting\n\n#Shorts #IncomeExpense #MoneyTag",
+     "title": "Export PDF or Word | CV Desk ATS Resume #Shorts",
+     "description": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\n\nCV Desk: ATS Resume Builder\nApp Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6781337213?action=write-review\n\nmaker · score · docx · keywords · parse · watermark\n\n#Shorts #ATSResumeBuilder #CVDeskATSResume",
      "tags": [
-      "profit",
-      "loss",
-      "side hustle",
-      "freelance",
-      "business",
-      "accounting",
-      "IncomeExpense",
-      "SideHustleTracker",
-      "SideHustle",
-      "MoneyTag"
+      "maker",
+      "score",
+      "docx",
+      "keywords",
+      "parse",
+      "watermark",
+      "ATSResumeBuilder",
+      "ResumeChecker",
+      "ApplicantTracking",
+      "TrackingSystem",
+      "CVDeskATSResume",
+      "CV Desk ATS Resume"
      ]
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "tripbee_t10b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "tripbee_t10b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yxyphs.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "必要、想要，還是衝動？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#朋友",
-     "#閨蜜",
-     "#團體",
-     "#親子",
-     "#TripBee旅遊行程規劃"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #團體 #親子 #TripBee旅遊行程規劃",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "旅遊行程規劃",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "3df04ea2e8540bd3",
-     "real_recording": false,
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Apple 地圖，一鍵導航 | TripBee 旅遊行程規劃 #Shorts",
-     "description": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\n旅遊行程規劃\n\nTripBee: 旅遊行程規劃\nApp Store: https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6787754435?action=write-review\n\n旅伴 · 親友 · 家人 · 朋友 · 閨蜜 · 團體\n\n#Shorts #朋友 #TripBee旅遊行程規劃",
+     "title": "必要、想要，還是衝動？ | HoursTag Lite #Shorts",
+     "description": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\n\nHoursTag Lite：買前先算工時\nApp Store: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6794039979?action=write-review\n\n存錢 · 省錢 · 開銷 · 預算 · 理財 · 支出\n\n#Shorts #買前先算工時 #HoursTagLite",
      "tags": [
-      "旅伴",
-      "親友",
-      "家人",
-      "朋友",
-      "閨蜜",
-      "團體",
-      "親子",
-      "TripBee旅遊行程規劃",
-      "TripBee 旅遊行程規劃"
+      "存錢",
+      "省錢",
+      "開銷",
+      "預算",
+      "理財",
+      "支出",
+      "買前先算工時",
+      "HoursTagLite",
+      "HoursTag Lite"
      ]
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "aim990_t10/fr",
-    "locale": "fr",
-    "app": "aim990_t10",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/67ju1p.mp4",
-    "hook": "Un plan sur 30 jours autour de vos faiblesses",
-    "name": "Aim990 : entraîneur anglais",
-    "title": "Un plan sur 30 jours autour de vos faiblesses | TOEIC L&R : diagnostic 8 min | Aim990",
+    "key": "studydown/ja",
+    "locale": "ja",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
+    "hook": "スタートして、伏せるだけ",
+    "name": "Studydown：伏せて時間記録",
+    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
     "tags": [
-     "#TOEICLR",
-     "#Diagnostic8Min",
-     "#Anglais",
-     "#Aim990"
+     "#伏せて時間記録",
+     "#勉強",
+     "#集中",
+     "#タイマー",
+     "#Studydown"
     ],
-    "caption": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Anglais #Aim990",
-    "button": "Télécharger sur l'App Store",
+    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
+    "button": "App Storeで入手",
     "variant": "b",
-    "alt": "Aim990 : entraîneur anglais — Un plan sur 30 jours autour de vos faiblesses — Diagnostiquer, réparer, vérifier — TOEIC L&R : diagnostic 8 min",
-    "store": "https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
+    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "grammaire",
-     "compréhension",
-     "lecture",
-     "vocabulaire",
-     "dictée",
-     "score"
+     "勉強",
+     "集中",
+     "タイマー",
+     "自習",
+     "読書",
+     "習慣化"
     ],
-    "keyline": "TOEIC L&R : diagnostic 8 min",
+    "keyline": "机に伏せるだけ",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "32ad5ea014cc97d3",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Un plan sur 30 jours autour de vos faiblesses | Aim990 #Shorts",
-     "description": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\n\nAim990 : entraîneur anglais\nApp Store: https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990\nVous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store\nhttps://apps.apple.com/app/id6784974530?action=write-review\n\ngrammaire · compréhension · lecture · vocabulaire · dictée · score\n\n#Shorts #TOEICLR #Aim990",
+     "title": "スタートして、伏せるだけ | Studydown #Shorts",
+     "description": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\n\nStudydown：伏せて時間記録\nApp Store: https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6807335593?action=write-review\n\n勉強 · 集中 · タイマー · 自習 · 読書 · 習慣化\n\n#Shorts #伏せて時間記録 #Studydown",
      "tags": [
-      "grammaire",
-      "compréhension",
-      "lecture",
-      "vocabulaire",
-      "dictée",
-      "score",
-      "TOEICLR",
-      "Diagnostic8Min",
-      "Anglais",
-      "Aim990"
+      "勉強",
+      "集中",
+      "タイマー",
+      "自習",
+      "読書",
+      "習慣化",
+      "伏せて時間記録",
+      "Studydown"
      ]
     },
     "slot": 15
@@ -1157,145 +1203,171 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/en",
+    "key": "cvdesk/en",
     "locale": "en",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q1lb4b.mp4",
-    "hook": "Export PDF or CSV",
-    "name": "MoneyTag: Income & Expense",
-    "title": "Export PDF or CSV | Side Hustle Tracker · Tags | MoneyTag",
+    "app": "cvdesk",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
+    "hook": "Export PDF or Word",
+    "name": "CV Desk: ATS Resume Builder",
+    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
     "tags": [
-     "#IncomeExpense",
-     "#SideHustleTracker",
-     "#SideHustle",
-     "#MoneyTag"
+     "#ATSResumeBuilder",
+     "#ResumeChecker",
+     "#ApplicantTracking",
+     "#TrackingSystem",
+     "#CVDeskATSResume"
     ],
-    "caption": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #SideHustle #MoneyTag",
+    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
     "button": "Get it on the App Store",
     "variant": "c",
-    "alt": "MoneyTag: Income & Expense — Export PDF or CSV — One tag adds up across projects — Side Hustle Tracker · Tags",
-    "store": "https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
+    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
     },
     "keywords": [
-     "profit",
-     "loss",
-     "side hustle",
-     "freelance",
-     "business",
-     "accounting"
+     "maker",
+     "score",
+     "docx",
+     "keywords",
+     "parse",
+     "watermark"
     ],
-    "keyline": "Side Hustle Tracker · Tags",
+    "keyline": "Resume Checker & Templates",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "586d998433c4f736",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #SideHustle #MoneyTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
-     "link": "https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8"
+     "description": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+     "link": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "tripbee_t10b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "tripbee_t10b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yxyphs.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "必要、想要，還是衝動？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#朋友",
-     "#閨蜜",
-     "#團體",
-     "#親子",
-     "#TripBee旅遊行程規劃"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #團體 #親子 #TripBee旅遊行程規劃",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "旅遊行程規劃",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "3df04ea2e8540bd3",
-     "real_recording": false,
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #團體 #親子 #TripBee旅遊行程規劃\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
-     "link": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8"
+     "description": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+     "link": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "aim990_t10/fr",
-    "locale": "fr",
-    "app": "aim990_t10",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/67ju1p.mp4",
-    "hook": "Un plan sur 30 jours autour de vos faiblesses",
-    "name": "Aim990 : entraîneur anglais",
-    "title": "Un plan sur 30 jours autour de vos faiblesses | TOEIC L&R : diagnostic 8 min | Aim990",
+    "key": "studydown/ja",
+    "locale": "ja",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
+    "hook": "スタートして、伏せるだけ",
+    "name": "Studydown：伏せて時間記録",
+    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
     "tags": [
-     "#TOEICLR",
-     "#Diagnostic8Min",
-     "#Anglais",
-     "#Aim990"
+     "#伏せて時間記録",
+     "#勉強",
+     "#集中",
+     "#タイマー",
+     "#Studydown"
     ],
-    "caption": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Anglais #Aim990",
-    "button": "Télécharger sur l'App Store",
+    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
+    "button": "App Storeで入手",
     "variant": "b",
-    "alt": "Aim990 : entraîneur anglais — Un plan sur 30 jours autour de vos faiblesses — Diagnostiquer, réparer, vérifier — TOEIC L&R : diagnostic 8 min",
-    "store": "https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
+    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "grammaire",
-     "compréhension",
-     "lecture",
-     "vocabulaire",
-     "dictée",
-     "score"
+     "勉強",
+     "集中",
+     "タイマー",
+     "自習",
+     "読書",
+     "習慣化"
     ],
-    "keyline": "TOEIC L&R : diagnostic 8 min",
+    "keyline": "机に伏せるだけ",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "32ad5ea014cc97d3",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Anglais #Aim990\n\nTélécharger sur l'App Store: https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
-     "link": "https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8"
+     "description": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
+     "link": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/checklist/mochi/monday-reset/en",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261207.jpg",
+    "caption": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "title": "Today's 4-task checklist: Monday reset",
+    "alt": "Mochi Cute Checklist — Today's 4-task checklist: Monday reset — ○ Clear the kitchen counter — ○ Check this week's calendar — Cozy To-Do List Widget, Chores",
+    "name": "Mochi Cute Checklist",
+    "hook": "Today's 4-task checklist: Monday reset",
+    "tags": [
+     "#CuteChecklist",
+     "#CozyToDoListWidget",
+     "#ToDo",
+     "#MochiCuteChecklist"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+    "pinterest": {
+     "description": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -1442,140 +1514,142 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/en",
+    "key": "cvdesk/en",
     "locale": "en",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q1lb4b.mp4",
-    "hook": "Export PDF or CSV",
-    "name": "MoneyTag: Income & Expense",
-    "title": "Export PDF or CSV | Side Hustle Tracker · Tags | MoneyTag",
+    "app": "cvdesk",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
+    "hook": "Export PDF or Word",
+    "name": "CV Desk: ATS Resume Builder",
+    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
     "tags": [
-     "#IncomeExpense",
-     "#SideHustleTracker",
-     "#SideHustle",
-     "#MoneyTag"
+     "#ATSResumeBuilder",
+     "#ResumeChecker",
+     "#ApplicantTracking",
+     "#TrackingSystem",
+     "#CVDeskATSResume"
     ],
-    "caption": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #SideHustle #MoneyTag",
+    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
     "button": "Get it on the App Store",
     "variant": "c",
-    "alt": "MoneyTag: Income & Expense — Export PDF or CSV — One tag adds up across projects — Side Hustle Tracker · Tags",
-    "store": "https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
+    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
     },
     "keywords": [
-     "profit",
-     "loss",
-     "side hustle",
-     "freelance",
-     "business",
-     "accounting"
+     "maker",
+     "score",
+     "docx",
+     "keywords",
+     "parse",
+     "watermark"
     ],
-    "keyline": "Side Hustle Tracker · Tags",
+    "keyline": "Resume Checker & Templates",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "586d998433c4f736",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Export PDF or CSV\nOne tag adds up across projects\nSide Hustle Tracker · Tags\nMoneyTag: Income & Expense\nSearch “MoneyTag” on the App Store\nAlso on Google Play\n\n#IncomeExpense #SideHustleTracker #SideHustle #MoneyTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag"
+     "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "tripbee_t10b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "tripbee_t10b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yxyphs.mp4",
-    "hook": "Apple 地圖，一鍵導航",
-    "name": "TripBee: 旅遊行程規劃",
-    "title": "Apple 地圖，一鍵導航 | 旅遊行程規劃 | TripBee 旅遊行程規劃",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "必要、想要，還是衝動？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#朋友",
-     "#閨蜜",
-     "#團體",
-     "#親子",
-     "#TripBee旅遊行程規劃"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #團體 #親子 #TripBee旅遊行程規劃",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "TripBee: 旅遊行程規劃 — Apple 地圖，一鍵導航 — 每趟旅程，離線也能規劃",
-    "store": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6787754435?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "旅伴",
-     "親友",
-     "家人",
-     "朋友",
-     "閨蜜",
-     "團體"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "旅遊行程規劃",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "3df04ea2e8540bd3",
-     "real_recording": false,
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Apple 地圖，一鍵導航\n每趟旅程，離線也能規劃\nTripBee: 旅遊行程規劃\n在 App Store 搜尋「TripBee 旅遊行程規劃」\nAndroid 版在 Google Play\n\n#朋友 #閨蜜 #團體 #親子 #TripBee旅遊行程規劃\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
+     "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "aim990_t10/fr",
-    "locale": "fr",
-    "app": "aim990_t10",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/67ju1p.mp4",
-    "hook": "Un plan sur 30 jours autour de vos faiblesses",
-    "name": "Aim990 : entraîneur anglais",
-    "title": "Un plan sur 30 jours autour de vos faiblesses | TOEIC L&R : diagnostic 8 min | Aim990",
+    "key": "studydown/ja",
+    "locale": "ja",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
+    "hook": "スタートして、伏せるだけ",
+    "name": "Studydown：伏せて時間記録",
+    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
     "tags": [
-     "#TOEICLR",
-     "#Diagnostic8Min",
-     "#Anglais",
-     "#Aim990"
+     "#伏せて時間記録",
+     "#勉強",
+     "#集中",
+     "#タイマー",
+     "#Studydown"
     ],
-    "caption": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Anglais #Aim990",
-    "button": "Télécharger sur l'App Store",
+    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
+    "button": "App Storeで入手",
     "variant": "b",
-    "alt": "Aim990 : entraîneur anglais — Un plan sur 30 jours autour de vos faiblesses — Diagnostiquer, réparer, vérifier — TOEIC L&R : diagnostic 8 min",
-    "store": "https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
+    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "grammaire",
-     "compréhension",
-     "lecture",
-     "vocabulaire",
-     "dictée",
-     "score"
+     "勉強",
+     "集中",
+     "タイマー",
+     "自習",
+     "読書",
+     "習慣化"
     ],
-    "keyline": "TOEIC L&R : diagnostic 8 min",
+    "keyline": "机に伏せるだけ",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "32ad5ea014cc97d3",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Un plan sur 30 jours autour de vos faiblesses\nDiagnostiquer, réparer, vérifier\nTOEIC L&R : diagnostic 8 min\nAim990 : entraîneur anglais\nRecherchez « Aim990 » sur l'App Store\nAussi sur Google Play\n\n#TOEICLR #Diagnostic8Min #Anglais #Aim990\n\nTélécharger sur l'App Store: https://apps.apple.com/fr/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
+     "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown"
     },
     "slot": 15
    }
@@ -9001,7 +9075,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
+    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Quest — Tiny missions, big smiles — Flight-day missions in one tap — Road Trip & Flight Missions",
@@ -9984,7 +10058,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Now you know when it resets — UsageNow shows every account",
@@ -14470,7 +14544,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -18386,7 +18460,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
+    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Travel Games — A trip story card to keep — Mission done? Earn a reward — Road Trip & Flight Missions",
@@ -28711,7 +28785,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Quest — Tiny missions, big smiles — Flight-day missions in one tap — Road Trip & Flight Missions",
@@ -30044,7 +30118,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
+    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Now you know when it resets — UsageNow shows every account",
@@ -36165,7 +36239,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -41506,7 +41580,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Travel Games — A trip story card to keep — Mission done? Earn a reward — Road Trip & Flight Missions",
@@ -49895,7 +49969,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Quest — Tiny missions, big smiles — Flight-day missions in one tap — Road Trip & Flight Missions",
@@ -49922,7 +49996,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50970,7 +51044,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
+    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Now you know when it resets — UsageNow shows every account",
@@ -50997,7 +51071,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55876,7 +55950,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -55903,7 +55977,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -60160,7 +60234,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Travel Games — A trip story card to keep — Mission done? Earn a reward — Road Trip & Flight Missions",
@@ -60187,7 +60261,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -68317,7 +68391,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Quest — Tiny missions, big smiles — Flight-day missions in one tap — Road Trip & Flight Missions",
@@ -68344,7 +68418,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Tiny missions, big smiles\nFlight-day missions in one tap\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -69369,7 +69443,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
+    "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Now you know when it resets — UsageNow shows every account",
@@ -69396,7 +69470,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "Now you know when it resets\nUsageNow shows every account\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -74170,7 +74244,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -74197,7 +74271,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -78362,7 +78436,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Trip Planet: Kids Travel Games — A trip story card to keep — Mission done? Earn a reward — Road Trip & Flight Missions",
@@ -78389,7 +78463,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "A trip story card to keep\nMission done? Earn a reward\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -78646,17 +78720,17 @@
     "en": {
      "hour": 9,
      "avg_views": 55.5,
-     "posts": 89,
+     "posts": 91,
      "hours": {
       "0": 24.2,
       "5": 0.0,
       "9": 55.5,
       "14": 6.0,
-      "15": 19.6,
+      "15": 19.8,
       "18": 32.6,
       "19": 0.0,
       "20": 11.3,
-      "22": 10.0
+      "22": 9.7
      }
     },
     "id": {
@@ -78670,17 +78744,17 @@
     },
     "ja": {
      "hour": 18,
-     "avg_views": 43.3,
-     "posts": 53,
+     "avg_views": 43.4,
+     "posts": 55,
      "hours": {
-      "1": 37.9,
+      "1": 35.0,
       "4": 26.0,
       "5": 5.0,
       "7": 0.0,
       "9": 28.0,
       "12": 10.5,
       "14": 21.5,
-      "18": 43.3,
+      "18": 43.4,
       "20": 23.5,
       "22": 24.7
      }
@@ -78693,7 +78767,7 @@
       "1": 89.4,
       "5": 0.0,
       "9": 65.5,
-      "12": 41.0,
+      "12": 41.4,
       "18": 67.8,
       "22": 88.0
      }
@@ -78709,15 +78783,15 @@
     },
     "zh-Hant": {
      "hour": 12,
-     "avg_views": 24.4,
-     "posts": 79,
+     "avg_views": 24.5,
+     "posts": 81,
      "hours": {
-      "1": 7.7,
+      "1": 7.8,
       "4": 14.0,
       "5": 0.4,
       "7": 0.1,
-      "9": 0.3,
-      "12": 24.4,
+      "9": 1.5,
+      "12": 24.5,
       "13": 1.5,
       "14": 5.0,
       "15": 0.7,
@@ -78747,12 +78821,12 @@
       "3": 284.0,
       "6": 30.5,
       "13": 82.5,
-      "16": 13.7,
+      "16": 14.3,
       "23": 6.0
      }
     }
    }
   },
-  "updated_at": "2026-12-06T07:14:20Z"
+  "updated_at": "2026-12-07T07:49:51Z"
  }
 }

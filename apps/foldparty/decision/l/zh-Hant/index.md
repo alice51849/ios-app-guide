@@ -16,6 +16,7 @@ publisher: "Lumi Studio"
 - 更多
 - 付費下載
 - App Store · $90.00
+- ★ 5.0/5 · 1
 
 [在 App Store 取得 喵喵派對：雙人遊戲 貓咪小遊戲](https://apps.apple.com/tw/app/id6829184924?pt=118326163&ct=geo_pick&mt=8)
 

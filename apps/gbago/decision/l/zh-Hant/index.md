@@ -17,6 +17,7 @@ publisher: "Lumi Studio"
 - 付費下載
 - 離線使用
 - App Store · $90.00
+- ★ 5.0/5 · 1
 
 [在 App Store 取得 GBAGo：視覺存檔](https://apps.apple.com/tw/app/id6804564400?pt=118326163&ct=geo_pick&mt=8)
 

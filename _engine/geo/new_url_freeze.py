@@ -211,6 +211,50 @@ def freeze_applies(pages, *, flag_path: Path | None = None) -> bool:
     return toplevel == Path(pages).resolve()
 
 
+def head_changed_containing(pages, needle: str) -> frozenset[str]:
+    """工作樹相對 HEAD 有改動、且 HEAD 版內容含 ``needle`` 的 ``*.html``（站台相對路徑）。
+
+    整頁重產的步驟（例：Localize from curated dictionaries 重寫語系頁）會把閘門蓋在檔內的
+    標記一起洗掉，只看工作樹就不知道 HEAD 原本是閘門 noindex；這裡回 HEAD 原狀。
+    站台目錄不是 git 儲存庫根目錄（暫存站台、測試站台）回空集合。
+    """
+    pages = Path(pages).resolve()
+    try:
+        toplevel = Path(_git(pages, "rev-parse", "--show-toplevel").strip()).resolve()
+        if toplevel != pages:
+            return frozenset()
+        raw = _git(pages, "diff", "--name-only", "-z", "--no-renames",
+                   "--diff-filter=M", "HEAD", "--", "*.html")
+    except (OSError, subprocess.CalledProcessError):
+        return frozenset()
+    changed = [p for p in raw.split("\0") if p and "\n" not in p]
+    if not changed:
+        return frozenset()
+    request = "".join(f"HEAD:{p}\n" for p in changed).encode("utf-8")
+    try:
+        result = subprocess.run(
+            ["git", "cat-file", "--batch"], cwd=pages, input=request,
+            capture_output=True, check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return frozenset()
+    data, offset, found = result.stdout, 0, set()
+    needle_bytes = needle.encode("utf-8")
+    for relative in changed:
+        end = data.find(b"\n", offset)
+        if end < 0:
+            break  # 輸出不完整：已解析的照用，其餘視為沒有標記
+        header = data[offset:end].split(b" ")
+        offset = end + 1
+        if len(header) != 3 or header[1] != b"blob":
+            continue  # "<name> missing" 之類：HEAD 沒這個 blob
+        size = int(header[2])
+        if needle_bytes in data[offset:offset + size]:
+            found.add(relative)
+        offset += size + 1
+    return frozenset(found)
+
+
 def allow_new_page(
     path,
     pages,

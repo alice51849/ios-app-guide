@@ -5,6 +5,7 @@ from __future__ import annotations
 import dataclasses
 import json
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -275,6 +276,40 @@ class ScaledContentGateTests(unittest.TestCase):
             stats = gen_locale_indexation.run_indexation(self.root)
         self.assertNotIn("ja/answers/budget.html", stats.scaled_gated)
         self.assertEqual(1, stats.page_stats["scaled_reindexed"])
+
+    def test_new_url_freeze_holds_the_head_noindex_after_a_regenerated_page(self):
+        # 12-07 geo-daily：HEAD 版帶閘門 noindex 的語系頁被「Localize from curated
+        # dictionaries」整頁重寫（標記消失、譯文比例上升閘門不再擋）；凍結期間它不可
+        # 變成可索引，否則凍結守門剝掉網站地圖網址、留下可索引卻不在地圖的頁。
+        gen_locale_indexation.run_indexation(self.root)
+        self.assertIn(gate.MARK, self.site.read("ja/answers/budget.html"))
+        git = ["git", "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false"]
+        subprocess.run(["git", "init", "-q", str(self.root)], check=True)
+        subprocess.run([*git, "add", "-A"], cwd=self.root, check=True)
+        subprocess.run([*git, "commit", "-q", "-m", "head"], cwd=self.root, check=True)
+        self.site.write(
+            "ja/answers/budget.html",
+            page("ja", url("ja/answers/budget.html"), JAPANESE,
+                 robots="index,follow,max-image-preview:large",
+                 alternates=self.site.alternates),
+        )
+        with mock.patch.object(
+            gen_locale_indexation.new_url_freeze, "freeze_applies", return_value=True
+        ):
+            stats = gen_locale_indexation.run_indexation(self.root)
+        self.assertIn("ja/answers/budget.html", stats.scaled_gated)
+        text = self.site.read("ja/answers/budget.html")
+        self.assertIn(gate.MARK, text)
+        self.assertIn('<meta name="robots" content="noindex,follow">', text)
+        self.assertNotIn(url("ja/answers/budget.html"), self.site.read("sitemap_answers.xml"))
+
+        with mock.patch.object(
+            gen_locale_indexation.new_url_freeze, "freeze_applies", return_value=False
+        ):
+            stats = gen_locale_indexation.run_indexation(self.root)
+        self.assertNotIn("ja/answers/budget.html", stats.scaled_gated)
+        self.assertEqual(1, stats.page_stats["scaled_reindexed"])
+        self.assertNotIn(gate.MARK, self.site.read("ja/answers/budget.html"))
 
     def test_noindex_stamp_round_trips_the_prior_directive(self):
         for source in (

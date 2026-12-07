@@ -18,7 +18,7 @@ When Wi-Fi says connected but work still cannot get online, the useful first ste
 - 免帳號
 - Apple Watch
 - App Store · $190.00
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [前往 App Store 取得 WiFi Aid →](https://apps.apple.com/tw/app/id6790467886?pt=118326163&ct=geo_pick&mt=8)
 

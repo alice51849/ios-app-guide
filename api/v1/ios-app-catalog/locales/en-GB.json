@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-07",
-  "content_digest": "7b4c9c8a10d8529b01e4503f2c58d1236c2cf4b79cbefb47acd0493e69f022f7",
+  "date_modified": "2026-12-08",
+  "content_digest": "b48f01d0b048de347a3f3d500e860f8f55c2a66102e60621870fc4070d8f23c4",
   "locale": "en-GB",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -365,8 +365,7 @@
         "replies",
         "dialogue",
         "audio",
-        "levels",
-        "everyday phrases"
+        "levels"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -496,9 +495,7 @@
         "digital",
         "wake",
         "up",
-        "cute",
-        "holiday alarm clock",
-        "alarm skip holidays"
+        "cute"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -965,10 +962,7 @@
         "preschool",
         "writing",
         "stroke",
-        "order",
-        "learn zhuyin",
-        "bopomofo",
-        "zhuyin"
+        "order"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1008,9 +1002,7 @@
         "printable",
         "pronunciation",
         "reception",
-        "quiz",
-        "bopomofo",
-        "zhuyin"
+        "quiz"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1596,8 +1588,7 @@
         "page",
         "pager",
         "pdf",
-        "notes",
-        "one page summary"
+        "notes"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2141,8 +2132,7 @@
         "memories",
         "museum",
         "airport",
-        "abroad",
-        "travel for kids"
+        "abroad"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2348,10 +2338,7 @@
         "remaining",
         "requests",
         "meter",
-        "cli",
-        "copilot usage",
-        "ai usage tracker",
-        "claude usage limit"
+        "cli"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

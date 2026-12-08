@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T13:38:48Z",
+ "generated": "2026-12-08T04:29:38Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 124,
-  "ok_backfilled_earlier": 181,
+  "ok_backfilled_earlier": 183,
   "unknown_app": 47,
-  "ok_store_only": 550,
+  "ok_store_only": 548,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3603,16 +3603,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaPjfDHVV",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mask My File: Daten entfernen Daten vor dem Teilen schützen Schwärze private Daten, bevor du teilst. Jede Kopie wird erneut geöffnet und gep",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18129830905920895",
-   "at": "2026-12-07T13:36:22Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4132,16 +4127,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaU5lDW1W",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: Süße To-do-Liste Plane deinen Tag entspannt Die To-do-Liste, die du wirklich gern nutzt. Gemütlich, niedlich und so befriedigend zum ",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17879828586693020",
-   "at": "2026-12-07T13:36:22Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4889,11 +4879,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaIGpD70e",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "G+Money Lite: Reiseausgaben Budget, Ausgaben & Währung Reisegeld, ganz einfach · Kostenlos: Kurse, Budget, Übersicht · 1 Reise · 3 Ausgaben ",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18123195016991901",
+   "at": "2026-12-08T04:27:11Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4913,11 +4908,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaC9ekuF9",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate Lite: Sprechen 50 Sprachen, echte Dialoge Üben Sie 8.400 alltagstaugliche Dialogpaare in 50 Sprachen. Das Reisethema für Anfänger ",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18042472073903976",
+   "at": "2026-12-08T04:27:11Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

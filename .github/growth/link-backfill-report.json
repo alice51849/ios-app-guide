@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T04:29:38Z",
+ "generated": "2026-12-08T18:39:23Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 124,
-  "ok_backfilled_earlier": 183,
+  "ok_reply": 127,
+  "ok_backfilled_earlier": 185,
   "unknown_app": 47,
-  "ok_store_only": 548,
+  "ok_store_only": 546,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,42 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18491779909112876",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dgr4O1pFbCp",
+   "date": "2026-12-08",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Not waiting for Monday, or January, to restart anymore. One cute list on my Home Screen: move a little, save a little, sleep earlier, call m",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18131516869657829",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgsFRPFljPy",
+   "date": "2026-12-08",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/9 週三）穿什麼？ 台北 21–24°C 台中 22–28°C 高雄 25–30°C 以台北來說，舒服：短袖或薄長袖，進冷氣房帶一件薄外套。 台北、台中、高雄明天可能下雨，記得帶傘。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 ",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18050803340827323",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgsMfYhm7q-",
+   "date": "2026-12-08",
+   "app": "countdaysnow",
+   "status": "ok_reply",
+   "text": "2027年 お正月 あと24日 よい年を迎えましょう App Store・Google Playで「CountDaysNow」を検索",
+   "why": "brand",
+   "ios_id": "6807079789",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18132450478880027",
@@ -4175,11 +4211,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZ9Z_kbmP",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate: Sprachen im Alltag Ganze Sätze statt Einzelwörter Lerne mit 8.400 ganzen Sätzen statt losen Vokabeln: 47 Sprachen, passende Syste",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18124408087749259",
+   "at": "2026-12-08T18:36:45Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4449,11 +4490,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZ3v9mzZ8",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "CalDaily: Rechner & Designs Widget, Tools, Verlauf Jedes Ergebnis lässt sich benennen, einordnen und später wiederfinden. Acht Tools, ein Wi",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18421989181080340",
+   "at": "2026-12-08T18:36:45Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4879,16 +4925,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaIGpD70e",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money Lite: Reiseausgaben Budget, Ausgaben & Währung Reisegeld, ganz einfach · Kostenlos: Kurse, Budget, Übersicht · 1 Reise · 3 Ausgaben ",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18123195016991901",
-   "at": "2026-12-08T04:27:11Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4908,16 +4949,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctaC9ekuF9",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate Lite: Sprechen 50 Sprachen, echte Dialoge Üben Sie 8.400 alltagstaugliche Dialogpaare in 50 Sprachen. Das Reisethema für Anfänger ",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18042472073903976",
-   "at": "2026-12-08T04:27:11Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

@@ -1,12 +1,25 @@
 {
   "schema": 2,
   "note": "geo-daily 停新增網址守門每場被擋新網址數（只有數字，不含網址）；來源 _engine/geo/new_url_freeze.py＋aeo_answers/aeo_pages 的 FROZEN 輸出；K1 讀 days[].blocked_total_max",
-  "updated_at": "2026-12-04T21:11:42Z",
+  "updated_at": "2026-12-08T01:18:49Z",
   "latest": {
-    "date": "2026-12-05",
-    "run_at": "2026-12-04T21:11:42Z",
-    "status": "no_log",
-    "blocked_new_urls": null,
+    "date": "2026-12-08",
+    "run_at": "2026-12-08T01:18:49Z",
+    "status": "frozen",
+    "blocked_new_urls": 0,
+    "stripped_sitemap_url_count": 11,
+    "allowed_exception_count": 0,
+    "stages": {
+      "gen_link_hubs": {
+        "blocked_new_urls": 0,
+        "stripped_sitemap_urls": 0
+      },
+      "gen_sitemap_lastmod": {
+        "blocked_new_urls": 0,
+        "stripped_sitemap_urls": 0
+      }
+    },
+    "source_date": "2026-12-08",
     "frozen_answer_pages": 0,
     "frozen_alternative_pages": 0,
     "frozen_new_pages": 0,
@@ -111,6 +124,20 @@
       "status_last": "no_log",
       "last_run_at": "2026-12-04T21:11:42Z",
       "last_run_id": "47372481668"
+    },
+    {
+      "date": "2026-12-08",
+      "runs": 2,
+      "blocked_new_urls_max": 0,
+      "blocked_new_urls_last": 0,
+      "frozen_new_pages_max": 0,
+      "frozen_new_pages_last": 0,
+      "blocked_total_max": 0,
+      "blocked_total_last": 0,
+      "stripped_sitemap_url_count_last": 11,
+      "status_last": "frozen",
+      "last_run_at": "2026-12-08T01:18:49Z",
+      "last_run_id": "47916712031"
     }
   ]
 }

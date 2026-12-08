@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — କାଉଣ୍ଟଡାଉନ ଓ ଦିନ ଗଣନା ୱିଜେଟ | iOS App"
 lang: "or-IN"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/or-IN/index.html"
-modified: "2026-12-07"
+modified: "2026-12-08"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

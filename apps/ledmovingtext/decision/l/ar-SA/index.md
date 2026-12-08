@@ -2,7 +2,7 @@
 title: "LED Moving Text — لافتة مضيئة بنص متحرك للتشجيع | iOS App"
 lang: "ar-SA"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/ledmovingtext/decision/l/ar-SA/index.html"
-modified: "2026-12-07"
+modified: "2026-12-08"
 app_store_id: "6806639602"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

@@ -1,48 +1,48 @@
 {
  "schema": "lumi.social-feed/v1",
- "date": "2026-12-07",
- "generated_at": "2026-12-07T10:34:49Z",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T08:52:38Z",
  "items": {
   "bluesky": [
    {
     "kind": "clip",
-    "key": "notesstudio100/ja",
-    "locale": "ja",
-    "app": "notesstudio100",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oozx8i.mp4",
-    "hook": "ノートごとに、違うデザイン",
-    "name": "100 Notes Studio：手書きノート",
-    "title": "ノートごとに、違うデザイン | メモ帳・PDF注釈・講義録音 | 100 Notes Studio",
+    "key": "moneytag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "moneytag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
+    "hook": "同一個標籤，跨專案一次加總",
+    "name": "MoneyTag: 收入與支出",
+    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
     "tags": [
-     "#手書きノート",
-     "#手帳",
-     "#日記",
-     "#暗記",
-     "#100NotesStudio"
+     "#收入與支出",
+     "#記帳",
+     "#損益",
+     "#利潤",
+     "#MoneyTag"
     ],
-    "caption": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #100NotesStudio",
-    "button": "App Storeで入手",
+    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #MoneyTag",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "100 Notes Studio：手書きノート — ノートごとに、違うデザイン — 録音は、そのページに保存 — メモ帳・PDF注釈・講義録音",
-    "store": "https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100",
+    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
+    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6798813048?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
     },
     "keywords": [
-     "手帳",
-     "日記",
-     "暗記",
-     "単語帳",
-     "筆記",
-     "オフライン"
+     "記帳",
+     "損益",
+     "利潤",
+     "淨利",
+     "毛利",
+     "營收"
     ],
-    "keyline": "メモ帳・PDF注釈・講義録音",
+    "keyline": "專案 · 標籤 · 報表",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "09d545c91056ba06",
+     "board": "2f51dc9855d60b64",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -50,43 +50,43 @@
    },
    {
     "kind": "clip",
-    "key": "picclear/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "picclear",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f304cc.mp4",
-    "hook": "重複照片，幫你分好組",
-    "name": "PicClear Pro：照片清理·釋放空間",
-    "title": "重複照片，幫你分好組 | 截圖清理・手機空間不足 | PicClear 照片清理",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#照片清理釋放空間",
-     "#重複照片",
-     "#相似照片",
-     "#相片清理",
-     "#PicClear照片清理"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #PicClear照片清理",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "PicClear Pro：照片清理·釋放空間 — 重複照片，幫你分好組 — 舊截圖，一次找出來 — 截圖清理・手機空間不足",
-    "store": "https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6780223070?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "重複照片",
-     "相似照片",
-     "相片清理",
-     "刪除照片",
-     "相簿整理",
-     "圖庫清理"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "截圖清理・手機空間不足",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "562edfd587f5f970",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -94,87 +94,42 @@
    },
    {
     "kind": "clip",
-    "key": "battai/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "battai",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/n2ybth.mp4",
-    "hook": "電池健康分數，連評分依據都看得到",
-    "name": "BattAI: 電池健康分數",
-    "title": "電池健康分數，連評分依據都看得到 | 電池檢測・充電保養・充飽提醒 | BattAI 電池健康",
-    "tags": [
-     "#電池健康度檢測分數",
-     "#最大容量",
-     "#健康度",
-     "#充電速度",
-     "#BattAI電池健康"
-    ],
-    "caption": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #BattAI電池健康",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "BattAI: 電池健康分數 — 電池健康分數，連評分依據都看得到 — 最大容量，隨時間的趨勢 — 電池檢測・充電保養・充飽提醒",
-    "store": "https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6802423998?action=write-review"
-    },
-    "keywords": [
-     "最大容量",
-     "健康度",
-     "充電速度",
-     "耗電",
-     "快充",
-     "滿電"
-    ],
-    "keyline": "電池檢測・充電保養・充飽提醒",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "922844988a1008d7",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "slot": 1
-   },
-   {
-    "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "tripbeelite/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "tripbeelite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
+    "hook": "Every day on one timeline",
+    "name": "TripBee Lite: Trip Planner",
+    "title": "Every day on one timeline | Trip Planner | TripBee Lite",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#TripPlanner",
+     "#TravelItinerary",
+     "#Vacation",
+     "#TripBeeLite"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #CVDeskATSResume",
+    "caption": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "b",
+    "alt": "TripBee Lite: Trip Planner — Every day on one timeline — Reminders in local time",
+    "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6791299610?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "agenda",
+     "holiday",
+     "schedule",
+     "timeline",
+     "tickets",
+     "road"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "Trip Planner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f46624e3a45ba48f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -182,87 +137,42 @@
    },
    {
     "kind": "clip",
-    "key": "hourstaglite/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "hourstaglite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
-    "hook": "必要、想要，還是衝動？",
-    "name": "HoursTag Lite：買前先算工時",
-    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
+    "key": "caldaily_b/en",
+    "locale": "en",
+    "app": "caldaily_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a13096d4fb.mp4",
+    "hook": "Pick your key style",
+    "name": "CalDaily: Calculator & Themes",
+    "title": "Pick your key style | Cute Widget·Tip·Discount·Loan | CalDaily: Calculator",
     "tags": [
-     "#買前先算工時",
-     "#存錢",
-     "#省錢",
-     "#開銷",
-     "#HoursTagLite"
+     "#CuteWidget",
+     "#Loan",
+     "#Calculator",
+     "#CalDailyCalculator"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
-    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+    "caption": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #CalDailyCalculator",
+    "button": "Get it on the App Store",
+    "variant": "c",
+    "alt": "CalDaily: Calculator & Themes — Pick your key style — Tip and split in one go — Cute Widget·Tip·Discount·Loan",
+    "store": "https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily",
     "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6794178671?action=write-review"
     },
     "keywords": [
-     "存錢",
-     "省錢",
-     "開銷",
-     "預算",
-     "理財",
-     "支出"
+     "percent",
+     "cute",
+     "split",
+     "bill",
+     "mortgage",
+     "unit"
     ],
-    "keyline": "衝動購物前，先換算成工時",
+    "keyline": "Cute Widget·Tip·Discount·Loan",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2c132c2ab95f8db8",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "studydown/ja",
-    "locale": "ja",
-    "app": "studydown",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
-    "hook": "スタートして、伏せるだけ",
-    "name": "Studydown：伏せて時間記録",
-    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
-    "tags": [
-     "#伏せて時間記録",
-     "#勉強",
-     "#集中",
-     "#タイマー",
-     "#Studydown"
-    ],
-    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #Studydown",
-    "button": "App Storeで入手",
-    "variant": "b",
-    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
-    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
-    },
-    "keywords": [
-     "勉強",
-     "集中",
-     "タイマー",
-     "自習",
-     "読書",
-     "習慣化"
-    ],
-    "keyline": "机に伏せるだけ",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "5c7b92390f83895f",
+     "board": "252231a74a97005e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -270,23 +180,24 @@
    },
    {
     "kind": "card",
-    "key": "utility/checklist/mochi/monday-reset/en",
-    "locale": "en",
-    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261207.jpg",
-    "caption": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo",
-    "title": "Today's 4-task checklist: Monday reset",
-    "alt": "Mochi Cute Checklist — Today's 4-task checklist: Monday reset — ○ Clear the kitchen counter — ○ Check this week's calendar — Cozy To-Do List Widget, Chores",
-    "name": "Mochi Cute Checklist",
-    "hook": "Today's 4-task checklist: Monday reset",
+    "key": "utility/word/aim990/applicant/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261208.jpg",
+    "caption": "오늘의 토익 비즈니스 영단어: applicant  (n.)\n지원자\n예문: Each applicant will be interviewed in person.\n\nAim990: 8분이면 보이는 토익 약점\nApp Store · Google Play에서 'Aim990' 검색\n\n#영어약점코치 #벼락치기 #독해",
+    "title": "오늘의 토익 비즈니스 영단어: applicant  (n.)",
+    "alt": "Aim990 — 오늘의 토익 비즈니스 영단어: applicant  (n.) — 지원자 — 예문: Each applicant will be interviewed in person. — 토익 LC RC 8분 진단",
+    "name": "Aim990",
+    "hook": "오늘의 토익 비즈니스 영단어: applicant  (n.)",
     "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
+     "#영어약점코치",
+     "#벼락치기",
+     "#독해",
+     "#받아쓰기",
+     "#Aim990"
     ],
-    "button": "Get it on the App Store",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=bluesky&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dbluesky%26utm_campaign%3Dmochi"
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
    },
    {
     "kind": "card",
@@ -415,43 +326,43 @@
   "mastodon": [
    {
     "kind": "clip",
-    "key": "notesstudio100/ja",
-    "locale": "ja",
-    "app": "notesstudio100",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oozx8i.mp4",
-    "hook": "ノートごとに、違うデザイン",
-    "name": "100 Notes Studio：手書きノート",
-    "title": "ノートごとに、違うデザイン | メモ帳・PDF注釈・講義録音 | 100 Notes Studio",
+    "key": "moneytag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "moneytag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
+    "hook": "同一個標籤，跨專案一次加總",
+    "name": "MoneyTag: 收入與支出",
+    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
     "tags": [
-     "#手書きノート",
-     "#手帳",
-     "#日記",
-     "#暗記",
-     "#100NotesStudio"
+     "#收入與支出",
+     "#記帳",
+     "#損益",
+     "#利潤",
+     "#MoneyTag"
     ],
-    "caption": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #日記 #暗記 #100NotesStudio",
-    "button": "App Storeで入手",
+    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "100 Notes Studio：手書きノート — ノートごとに、違うデザイン — 録音は、そのページに保存 — メモ帳・PDF注釈・講義録音",
-    "store": "https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100",
+    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
+    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6798813048?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
     },
     "keywords": [
-     "手帳",
-     "日記",
-     "暗記",
-     "単語帳",
-     "筆記",
-     "オフライン"
+     "記帳",
+     "損益",
+     "利潤",
+     "淨利",
+     "毛利",
+     "營收"
     ],
-    "keyline": "メモ帳・PDF注釈・講義録音",
+    "keyline": "專案 · 標籤 · 報表",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "09d545c91056ba06",
+     "board": "2f51dc9855d60b64",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -459,43 +370,43 @@
    },
    {
     "kind": "clip",
-    "key": "picclear/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "picclear",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f304cc.mp4",
-    "hook": "重複照片，幫你分好組",
-    "name": "PicClear Pro：照片清理·釋放空間",
-    "title": "重複照片，幫你分好組 | 截圖清理・手機空間不足 | PicClear 照片清理",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#照片清理釋放空間",
-     "#重複照片",
-     "#相似照片",
-     "#相片清理",
-     "#PicClear照片清理"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #相似照片 #相片清理 #PicClear照片清理",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "PicClear Pro：照片清理·釋放空間 — 重複照片，幫你分好組 — 舊截圖，一次找出來 — 截圖清理・手機空間不足",
-    "store": "https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6780223070?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "重複照片",
-     "相似照片",
-     "相片清理",
-     "刪除照片",
-     "相簿整理",
-     "圖庫清理"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "截圖清理・手機空間不足",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "562edfd587f5f970",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -503,87 +414,42 @@
    },
    {
     "kind": "clip",
-    "key": "battai/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "battai",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/n2ybth.mp4",
-    "hook": "電池健康分數，連評分依據都看得到",
-    "name": "BattAI: 電池健康分數",
-    "title": "電池健康分數，連評分依據都看得到 | 電池檢測・充電保養・充飽提醒 | BattAI 電池健康",
-    "tags": [
-     "#電池健康度檢測分數",
-     "#最大容量",
-     "#健康度",
-     "#充電速度",
-     "#BattAI電池健康"
-    ],
-    "caption": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #健康度 #充電速度 #BattAI電池健康",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "BattAI: 電池健康分數 — 電池健康分數，連評分依據都看得到 — 最大容量，隨時間的趨勢 — 電池檢測・充電保養・充飽提醒",
-    "store": "https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6802423998?action=write-review"
-    },
-    "keywords": [
-     "最大容量",
-     "健康度",
-     "充電速度",
-     "耗電",
-     "快充",
-     "滿電"
-    ],
-    "keyline": "電池檢測・充電保養・充飽提醒",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "922844988a1008d7",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "slot": 1
-   },
-   {
-    "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "tripbeelite/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "tripbeelite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
+    "hook": "Every day on one timeline",
+    "name": "TripBee Lite: Trip Planner",
+    "title": "Every day on one timeline | Trip Planner | TripBee Lite",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#TripPlanner",
+     "#TravelItinerary",
+     "#Vacation",
+     "#TripBeeLite"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
+    "caption": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "b",
+    "alt": "TripBee Lite: Trip Planner — Every day on one timeline — Reminders in local time",
+    "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6791299610?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "agenda",
+     "holiday",
+     "schedule",
+     "timeline",
+     "tickets",
+     "road"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "Trip Planner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f46624e3a45ba48f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -591,87 +457,42 @@
    },
    {
     "kind": "clip",
-    "key": "hourstaglite/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "hourstaglite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
-    "hook": "必要、想要，還是衝動？",
-    "name": "HoursTag Lite：買前先算工時",
-    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
+    "key": "caldaily_b/en",
+    "locale": "en",
+    "app": "caldaily_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a13096d4fb.mp4",
+    "hook": "Pick your key style",
+    "name": "CalDaily: Calculator & Themes",
+    "title": "Pick your key style | Cute Widget·Tip·Discount·Loan | CalDaily: Calculator",
     "tags": [
-     "#買前先算工時",
-     "#存錢",
-     "#省錢",
-     "#開銷",
-     "#HoursTagLite"
+     "#CuteWidget",
+     "#Loan",
+     "#Calculator",
+     "#CalDailyCalculator"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
-    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+    "caption": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #Calculator #CalDailyCalculator",
+    "button": "Get it on the App Store",
+    "variant": "c",
+    "alt": "CalDaily: Calculator & Themes — Pick your key style — Tip and split in one go — Cute Widget·Tip·Discount·Loan",
+    "store": "https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily",
     "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6794178671?action=write-review"
     },
     "keywords": [
-     "存錢",
-     "省錢",
-     "開銷",
-     "預算",
-     "理財",
-     "支出"
+     "percent",
+     "cute",
+     "split",
+     "bill",
+     "mortgage",
+     "unit"
     ],
-    "keyline": "衝動購物前，先換算成工時",
+    "keyline": "Cute Widget·Tip·Discount·Loan",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2c132c2ab95f8db8",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "studydown/ja",
-    "locale": "ja",
-    "app": "studydown",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
-    "hook": "スタートして、伏せるだけ",
-    "name": "Studydown：伏せて時間記録",
-    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
-    "tags": [
-     "#伏せて時間記録",
-     "#勉強",
-     "#集中",
-     "#タイマー",
-     "#Studydown"
-    ],
-    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
-    "button": "App Storeで入手",
-    "variant": "b",
-    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
-    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
-    },
-    "keywords": [
-     "勉強",
-     "集中",
-     "タイマー",
-     "自習",
-     "読書",
-     "習慣化"
-    ],
-    "keyline": "机に伏せるだけ",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "5c7b92390f83895f",
+     "board": "252231a74a97005e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -679,378 +500,260 @@
    },
    {
     "kind": "card",
-    "key": "utility/checklist/mochi/monday-reset/en",
-    "locale": "en",
-    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261207.jpg",
-    "caption": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
-    "title": "Today's 4-task checklist: Monday reset",
-    "alt": "Mochi Cute Checklist — Today's 4-task checklist: Monday reset — ○ Clear the kitchen counter — ○ Check this week's calendar — Cozy To-Do List Widget, Chores",
-    "name": "Mochi Cute Checklist",
-    "hook": "Today's 4-task checklist: Monday reset",
+    "key": "utility/word/aim990/applicant/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261208.jpg",
+    "caption": "오늘의 토익 비즈니스 영단어: applicant  (n.)\n지원자\n예문: Each applicant will be interviewed in person.\n\nAim990: 8분이면 보이는 토익 약점\nApp Store · Google Play에서 'Aim990' 검색\n\n#영어약점코치 #벼락치기 #독해 #받아쓰기 #Aim990",
+    "title": "오늘의 토익 비즈니스 영단어: applicant  (n.)",
+    "alt": "Aim990 — 오늘의 토익 비즈니스 영단어: applicant  (n.) — 지원자 — 예문: Each applicant will be interviewed in person. — 토익 LC RC 8분 진단",
+    "name": "Aim990",
+    "hook": "오늘의 토익 비즈니스 영단어: applicant  (n.)",
     "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
+     "#영어약점코치",
+     "#벼락치기",
+     "#독해",
+     "#받아쓰기",
+     "#Aim990"
     ],
-    "button": "Get it on the App Store",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
    }
   ],
   "youtube": [
    {
     "kind": "clip",
-    "key": "notesstudio100/ja",
-    "locale": "ja",
-    "app": "notesstudio100",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oozx8i.mp4",
-    "hook": "ノートごとに、違うデザイン",
-    "name": "100 Notes Studio：手書きノート",
-    "title": "ノートごとに、違うデザイン | メモ帳・PDF注釈・講義録音 | 100 Notes Studio",
+    "key": "moneytag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "moneytag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
+    "hook": "同一個標籤，跨專案一次加總",
+    "name": "MoneyTag: 收入與支出",
+    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
     "tags": [
-     "#手書きノート",
-     "#手帳",
-     "#日記",
-     "#暗記",
-     "#100NotesStudio"
+     "#收入與支出",
+     "#記帳",
+     "#損益",
+     "#利潤",
+     "#MoneyTag"
     ],
-    "caption": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #日記 #暗記 #100NotesStudio",
-    "button": "App Storeで入手",
+    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "100 Notes Studio：手書きノート — ノートごとに、違うデザイン — 録音は、そのページに保存 — メモ帳・PDF注釈・講義録音",
-    "store": "https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100",
+    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
+    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6798813048?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
     },
     "keywords": [
-     "手帳",
-     "日記",
-     "暗記",
-     "単語帳",
-     "筆記",
-     "オフライン"
+     "記帳",
+     "損益",
+     "利潤",
+     "淨利",
+     "毛利",
+     "營收"
     ],
-    "keyline": "メモ帳・PDF注釈・講義録音",
+    "keyline": "專案 · 標籤 · 報表",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "09d545c91056ba06",
+     "board": "2f51dc9855d60b64",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "ノートごとに、違うデザイン | 100 Notes Studio #Shorts",
-     "description": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n\n100 Notes Studio：手書きノート\nApp Store: https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6798813048?action=write-review\n\n手帳 · 日記 · 暗記 · 単語帳 · 筆記 · オフライン\n\n#Shorts #手書きノート #100NotesStudio",
+     "title": "同一個標籤，跨專案一次加總 | MoneyTag #Shorts",
+     "description": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\n\nMoneyTag: 收入與支出\nApp Store: https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6801956402?action=write-review\n\n記帳 · 損益 · 利潤 · 淨利 · 毛利 · 營收\n\n#Shorts #收入與支出 #MoneyTag",
      "tags": [
-      "手帳",
-      "日記",
-      "暗記",
-      "単語帳",
-      "筆記",
-      "オフライン",
-      "手書きノート",
-      "100NotesStudio",
-      "100 Notes Studio"
+      "記帳",
+      "損益",
+      "利潤",
+      "淨利",
+      "毛利",
+      "營收",
+      "收入與支出",
+      "MoneyTag"
      ]
     },
     "slot": 1
    },
    {
     "kind": "clip",
-    "key": "picclear/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "picclear",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f304cc.mp4",
-    "hook": "重複照片，幫你分好組",
-    "name": "PicClear Pro：照片清理·釋放空間",
-    "title": "重複照片，幫你分好組 | 截圖清理・手機空間不足 | PicClear 照片清理",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#照片清理釋放空間",
-     "#重複照片",
-     "#相似照片",
-     "#相片清理",
-     "#PicClear照片清理"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #相似照片 #相片清理 #PicClear照片清理",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "PicClear Pro：照片清理·釋放空間 — 重複照片，幫你分好組 — 舊截圖，一次找出來 — 截圖清理・手機空間不足",
-    "store": "https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6780223070?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "重複照片",
-     "相似照片",
-     "相片清理",
-     "刪除照片",
-     "相簿整理",
-     "圖庫清理"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "截圖清理・手機空間不足",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "562edfd587f5f970",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "重複照片，幫你分好組 | PicClear 照片清理 #Shorts",
-     "description": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\n\nPicClear Pro：照片清理·釋放空間\nApp Store: https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6780223070?action=write-review\n\n重複照片 · 相似照片 · 相片清理 · 刪除照片 · 相簿整理 · 圖庫清理\n\n#Shorts #照片清理釋放空間 #PicClear照片清理",
+     "title": "幾秒就掃成 PDF | ScanTo Pro 離線PDF掃描 #Shorts",
+     "description": "幾秒就掃成 PDF\n不上雲，完全離線\n離線PDF掃描\n\nScanTo Pro: 離線PDF掃描\nApp Store: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6779977651?action=write-review\n\n掃描器 · 掃描檔 · 圖片轉文字 · 文字掃描 · 名片 · 合約\n\n#Shorts #離線PDF掃描 #ScanToPro離線PDF掃描",
      "tags": [
-      "重複照片",
-      "相似照片",
-      "相片清理",
-      "刪除照片",
-      "相簿整理",
-      "圖庫清理",
-      "照片清理釋放空間",
-      "PicClear照片清理",
-      "PicClear 照片清理"
+      "掃描器",
+      "掃描檔",
+      "圖片轉文字",
+      "文字掃描",
+      "名片",
+      "合約",
+      "離線PDF掃描",
+      "ScanToPro離線PDF掃描",
+      "ScanTo Pro 離線PDF掃描"
      ]
     },
     "slot": 1
    },
    {
     "kind": "clip",
-    "key": "battai/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "battai",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/n2ybth.mp4",
-    "hook": "電池健康分數，連評分依據都看得到",
-    "name": "BattAI: 電池健康分數",
-    "title": "電池健康分數，連評分依據都看得到 | 電池檢測・充電保養・充飽提醒 | BattAI 電池健康",
-    "tags": [
-     "#電池健康度檢測分數",
-     "#最大容量",
-     "#健康度",
-     "#充電速度",
-     "#BattAI電池健康"
-    ],
-    "caption": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #健康度 #充電速度 #BattAI電池健康",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "BattAI: 電池健康分數 — 電池健康分數，連評分依據都看得到 — 最大容量，隨時間的趨勢 — 電池檢測・充電保養・充飽提醒",
-    "store": "https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=youtube&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dyoutube%26utm_campaign%3Dbattai",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6802423998?action=write-review"
-    },
-    "keywords": [
-     "最大容量",
-     "健康度",
-     "充電速度",
-     "耗電",
-     "快充",
-     "滿電"
-    ],
-    "keyline": "電池檢測・充電保養・充飽提醒",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "922844988a1008d7",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "電池健康分數，連評分依據都看得到 | BattAI 電池健康 #Shorts",
-     "description": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\n\nBattAI: 電池健康分數\nApp Store: https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=youtube&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dyoutube%26utm_campaign%3Dbattai\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6802423998?action=write-review\n\n最大容量 · 健康度 · 充電速度 · 耗電 · 快充 · 滿電\n\n#Shorts #電池健康度檢測分數 #BattAI電池健康",
-     "tags": [
-      "最大容量",
-      "健康度",
-      "充電速度",
-      "耗電",
-      "快充",
-      "滿電",
-      "電池健康度檢測分數",
-      "BattAI電池健康",
-      "BattAI 電池健康"
-     ]
-    },
-    "slot": 1
-   },
-   {
-    "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "tripbeelite/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "tripbeelite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
+    "hook": "POV: you're the planner friend",
+    "name": "TripBee Lite: Trip Planner",
+    "title": "POV: you're the planner friend | Trip Planner | TripBee Lite",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#TripPlanner",
+     "#TravelItinerary",
+     "#Vacation",
+     "#TripBeeLite"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
+    "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "a",
+    "alt": "TripBee Lite: Trip Planner — POV: you're the planner friend — Every day on one timeline",
+    "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6791299610?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "agenda",
+     "holiday",
+     "schedule",
+     "timeline",
+     "tickets",
+     "road"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "Trip Planner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f46624e3a45ba48f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Export PDF or Word | CV Desk ATS Resume #Shorts",
-     "description": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\n\nCV Desk: ATS Resume Builder\nApp Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6781337213?action=write-review\n\nmaker · score · docx · keywords · parse · watermark\n\n#Shorts #ATSResumeBuilder #CVDeskATSResume",
+     "title": "POV: you're the planner friend | TripBee Lite #Shorts",
+     "description": "POV: you're the planner friend\nEvery day on one timeline\nTrip Planner\n\nTripBee Lite: Trip Planner\nApp Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6791299610?action=write-review\n\nagenda · holiday · schedule · timeline · tickets · road\n\n#Shorts #TripPlanner #TripBeeLite",
      "tags": [
-      "maker",
-      "score",
-      "docx",
-      "keywords",
-      "parse",
-      "watermark",
-      "ATSResumeBuilder",
-      "ResumeChecker",
-      "ApplicantTracking",
-      "TrackingSystem",
-      "CVDeskATSResume",
-      "CV Desk ATS Resume"
+      "agenda",
+      "holiday",
+      "schedule",
+      "timeline",
+      "tickets",
+      "road",
+      "TripPlanner",
+      "TravelItinerary",
+      "Vacation",
+      "TripBeeLite",
+      "TripBee Lite"
      ]
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "hourstaglite/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "hourstaglite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
-    "hook": "必要、想要，還是衝動？",
-    "name": "HoursTag Lite：買前先算工時",
-    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
+    "key": "caldaily_b/en",
+    "locale": "en",
+    "app": "caldaily_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a13096d4fb.mp4",
+    "hook": "Pick your key style",
+    "name": "CalDaily: Calculator & Themes",
+    "title": "Pick your key style | Cute Widget·Tip·Discount·Loan | CalDaily: Calculator",
     "tags": [
-     "#買前先算工時",
-     "#存錢",
-     "#省錢",
-     "#開銷",
-     "#HoursTagLite"
+     "#CuteWidget",
+     "#Loan",
+     "#Calculator",
+     "#CalDailyCalculator"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
-    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+    "caption": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #Calculator #CalDailyCalculator",
+    "button": "Get it on the App Store",
+    "variant": "c",
+    "alt": "CalDaily: Calculator & Themes — Pick your key style — Tip and split in one go — Cute Widget·Tip·Discount·Loan",
+    "store": "https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily",
     "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6794178671?action=write-review"
     },
     "keywords": [
-     "存錢",
-     "省錢",
-     "開銷",
-     "預算",
-     "理財",
-     "支出"
+     "percent",
+     "cute",
+     "split",
+     "bill",
+     "mortgage",
+     "unit"
     ],
-    "keyline": "衝動購物前，先換算成工時",
+    "keyline": "Cute Widget·Tip·Discount·Loan",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2c132c2ab95f8db8",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "必要、想要，還是衝動？ | HoursTag Lite #Shorts",
-     "description": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\n\nHoursTag Lite：買前先算工時\nApp Store: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6794039979?action=write-review\n\n存錢 · 省錢 · 開銷 · 預算 · 理財 · 支出\n\n#Shorts #買前先算工時 #HoursTagLite",
-     "tags": [
-      "存錢",
-      "省錢",
-      "開銷",
-      "預算",
-      "理財",
-      "支出",
-      "買前先算工時",
-      "HoursTagLite",
-      "HoursTag Lite"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "studydown/ja",
-    "locale": "ja",
-    "app": "studydown",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
-    "hook": "スタートして、伏せるだけ",
-    "name": "Studydown：伏せて時間記録",
-    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
-    "tags": [
-     "#伏せて時間記録",
-     "#勉強",
-     "#集中",
-     "#タイマー",
-     "#Studydown"
-    ],
-    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
-    "button": "App Storeで入手",
-    "variant": "b",
-    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
-    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
-    },
-    "keywords": [
-     "勉強",
-     "集中",
-     "タイマー",
-     "自習",
-     "読書",
-     "習慣化"
-    ],
-    "keyline": "机に伏せるだけ",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "5c7b92390f83895f",
+     "board": "252231a74a97005e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "スタートして、伏せるだけ | Studydown #Shorts",
-     "description": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\n\nStudydown：伏せて時間記録\nApp Store: https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6807335593?action=write-review\n\n勉強 · 集中 · タイマー · 自習 · 読書 · 習慣化\n\n#Shorts #伏せて時間記録 #Studydown",
+     "title": "Pick your key style | CalDaily: Calculator #Shorts",
+     "description": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\n\nCalDaily: Calculator & Themes\nApp Store: https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6794178671?action=write-review\n\npercent · cute · split · bill · mortgage · unit\n\n#Shorts #CuteWidget #CalDailyCalculator",
      "tags": [
-      "勉強",
-      "集中",
-      "タイマー",
-      "自習",
-      "読書",
-      "習慣化",
-      "伏せて時間記録",
-      "Studydown"
+      "percent",
+      "cute",
+      "split",
+      "bill",
+      "mortgage",
+      "unit",
+      "CuteWidget",
+      "Loan",
+      "Calculator",
+      "CalDailyCalculator",
+      "CalDaily: Calculator"
      ]
     },
     "slot": 15
@@ -1059,597 +762,404 @@
   "pinterest": [
    {
     "kind": "clip",
-    "key": "notesstudio100/ja",
-    "locale": "ja",
-    "app": "notesstudio100",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oozx8i.mp4",
-    "hook": "ノートごとに、違うデザイン",
-    "name": "100 Notes Studio：手書きノート",
-    "title": "ノートごとに、違うデザイン | メモ帳・PDF注釈・講義録音 | 100 Notes Studio",
+    "key": "moneytag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "moneytag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
+    "hook": "同一個標籤，跨專案一次加總",
+    "name": "MoneyTag: 收入與支出",
+    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
     "tags": [
-     "#手書きノート",
-     "#手帳",
-     "#日記",
-     "#暗記",
-     "#100NotesStudio"
+     "#收入與支出",
+     "#記帳",
+     "#損益",
+     "#利潤",
+     "#MoneyTag"
     ],
-    "caption": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #日記 #暗記 #100NotesStudio",
-    "button": "App Storeで入手",
+    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "100 Notes Studio：手書きノート — ノートごとに、違うデザイン — 録音は、そのページに保存 — メモ帳・PDF注釈・講義録音",
-    "store": "https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100",
+    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
+    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6798813048?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
     },
     "keywords": [
-     "手帳",
-     "日記",
-     "暗記",
-     "単語帳",
-     "筆記",
-     "オフライン"
+     "記帳",
+     "損益",
+     "利潤",
+     "淨利",
+     "毛利",
+     "營收"
     ],
-    "keyline": "メモ帳・PDF注釈・講義録音",
+    "keyline": "專案 · 標籤 · 報表",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "09d545c91056ba06",
+     "board": "2f51dc9855d60b64",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #日記 #暗記 #100NotesStudio\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100",
-     "link": "https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8"
+     "description": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+     "link": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8"
     },
     "slot": 1
    },
    {
     "kind": "clip",
-    "key": "picclear/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "picclear",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f304cc.mp4",
-    "hook": "重複照片，幫你分好組",
-    "name": "PicClear Pro：照片清理·釋放空間",
-    "title": "重複照片，幫你分好組 | 截圖清理・手機空間不足 | PicClear 照片清理",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#照片清理釋放空間",
-     "#重複照片",
-     "#相似照片",
-     "#相片清理",
-     "#PicClear照片清理"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #相似照片 #相片清理 #PicClear照片清理",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "PicClear Pro：照片清理·釋放空間 — 重複照片，幫你分好組 — 舊截圖，一次找出來 — 截圖清理・手機空間不足",
-    "store": "https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6780223070?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "重複照片",
-     "相似照片",
-     "相片清理",
-     "刪除照片",
-     "相簿整理",
-     "圖庫清理"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "截圖清理・手機空間不足",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "562edfd587f5f970",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #相似照片 #相片清理 #PicClear照片清理\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear",
-     "link": "https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8"
+     "description": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+     "link": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8"
     },
     "slot": 1
    },
    {
     "kind": "clip",
-    "key": "battai/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "battai",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/n2ybth.mp4",
-    "hook": "電池健康分數，連評分依據都看得到",
-    "name": "BattAI: 電池健康分數",
-    "title": "電池健康分數，連評分依據都看得到 | 電池檢測・充電保養・充飽提醒 | BattAI 電池健康",
-    "tags": [
-     "#電池健康度檢測分數",
-     "#最大容量",
-     "#健康度",
-     "#充電速度",
-     "#BattAI電池健康"
-    ],
-    "caption": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #健康度 #充電速度 #BattAI電池健康",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "BattAI: 電池健康分數 — 電池健康分數，連評分依據都看得到 — 最大容量，隨時間的趨勢 — 電池檢測・充電保養・充飽提醒",
-    "store": "https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6802423998?action=write-review"
-    },
-    "keywords": [
-     "最大容量",
-     "健康度",
-     "充電速度",
-     "耗電",
-     "快充",
-     "滿電"
-    ],
-    "keyline": "電池檢測・充電保養・充飽提醒",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "922844988a1008d7",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #健康度 #充電速度 #BattAI電池健康\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
-     "link": "https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 1
-   },
-   {
-    "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "tripbeelite/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "tripbeelite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
+    "hook": "POV: you're the planner friend",
+    "name": "TripBee Lite: Trip Planner",
+    "title": "POV: you're the planner friend | Trip Planner | TripBee Lite",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#TripPlanner",
+     "#TravelItinerary",
+     "#Vacation",
+     "#TripBeeLite"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
+    "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "a",
+    "alt": "TripBee Lite: Trip Planner — POV: you're the planner friend — Every day on one timeline",
+    "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6791299610?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "agenda",
+     "holiday",
+     "schedule",
+     "timeline",
+     "tickets",
+     "road"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "Trip Planner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f46624e3a45ba48f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
-     "link": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8"
+     "description": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
+     "link": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "hourstaglite/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "hourstaglite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
-    "hook": "必要、想要，還是衝動？",
-    "name": "HoursTag Lite：買前先算工時",
-    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
+    "key": "caldaily_b/en",
+    "locale": "en",
+    "app": "caldaily_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a13096d4fb.mp4",
+    "hook": "Pick your key style",
+    "name": "CalDaily: Calculator & Themes",
+    "title": "Pick your key style | Cute Widget·Tip·Discount·Loan | CalDaily: Calculator",
     "tags": [
-     "#買前先算工時",
-     "#存錢",
-     "#省錢",
-     "#開銷",
-     "#HoursTagLite"
+     "#CuteWidget",
+     "#Loan",
+     "#Calculator",
+     "#CalDailyCalculator"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
-    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+    "caption": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #Calculator #CalDailyCalculator",
+    "button": "Get it on the App Store",
+    "variant": "c",
+    "alt": "CalDaily: Calculator & Themes — Pick your key style — Tip and split in one go — Cute Widget·Tip·Discount·Loan",
+    "store": "https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily",
     "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6794178671?action=write-review"
     },
     "keywords": [
-     "存錢",
-     "省錢",
-     "開銷",
-     "預算",
-     "理財",
-     "支出"
+     "percent",
+     "cute",
+     "split",
+     "bill",
+     "mortgage",
+     "unit"
     ],
-    "keyline": "衝動購物前，先換算成工時",
+    "keyline": "Cute Widget·Tip·Discount·Loan",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2c132c2ab95f8db8",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
-     "link": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "studydown/ja",
-    "locale": "ja",
-    "app": "studydown",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
-    "hook": "スタートして、伏せるだけ",
-    "name": "Studydown：伏せて時間記録",
-    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
-    "tags": [
-     "#伏せて時間記録",
-     "#勉強",
-     "#集中",
-     "#タイマー",
-     "#Studydown"
-    ],
-    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
-    "button": "App Storeで入手",
-    "variant": "b",
-    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
-    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
-    },
-    "keywords": [
-     "勉強",
-     "集中",
-     "タイマー",
-     "自習",
-     "読書",
-     "習慣化"
-    ],
-    "keyline": "机に伏せるだけ",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "5c7b92390f83895f",
+     "board": "252231a74a97005e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
-     "link": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8"
+     "description": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #Calculator #CalDailyCalculator\n\nGet it on the App Store: https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily",
+     "link": "https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
     "kind": "card",
-    "key": "utility/checklist/mochi/monday-reset/en",
-    "locale": "en",
-    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261207.jpg",
-    "caption": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
-    "title": "Today's 4-task checklist: Monday reset",
-    "alt": "Mochi Cute Checklist — Today's 4-task checklist: Monday reset — ○ Clear the kitchen counter — ○ Check this week's calendar — Cozy To-Do List Widget, Chores",
-    "name": "Mochi Cute Checklist",
-    "hook": "Today's 4-task checklist: Monday reset",
+    "key": "utility/word/aim990/applicant/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261208.jpg",
+    "caption": "오늘의 토익 비즈니스 영단어: applicant  (n.)\n지원자\n예문: Each applicant will be interviewed in person.\n\nAim990: 8분이면 보이는 토익 약점\nApp Store · Google Play에서 'Aim990' 검색\n\n#영어약점코치 #벼락치기 #독해 #받아쓰기 #Aim990",
+    "title": "오늘의 토익 비즈니스 영단어: applicant  (n.)",
+    "alt": "Aim990 — 오늘의 토익 비즈니스 영단어: applicant  (n.) — 지원자 — 예문: Each applicant will be interviewed in person. — 토익 LC RC 8분 진단",
+    "name": "Aim990",
+    "hook": "오늘의 토익 비즈니스 영단어: applicant  (n.)",
     "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
+     "#영어약점코치",
+     "#벼락치기",
+     "#독해",
+     "#받아쓰기",
+     "#Aim990"
     ],
-    "button": "Get it on the App Store",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
     "pinterest": {
-     "description": "Today's 4-task checklist: Monday reset\n○ Clear the kitchen counter\n○ Check this week's calendar\n○ Pick 3 must-dos for the week\n○ Fill your water bottle\nSmall and specific beats long and vague.\n\nMochi Cute Checklist: Add tasks, tap the little circle when you finish\nSearch “Mochi Cute Checklist” on App Store or Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
+     "description": "오늘의 토익 비즈니스 영단어: applicant  (n.)\n지원자\n예문: Each applicant will be interviewed in person.\n\nAim990: 8분이면 보이는 토익 약점\nApp Store · Google Play에서 'Aim990' 검색\n\n#영어약점코치 #벼락치기 #독해 #받아쓰기 #Aim990\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+     "link": "https://apps.apple.com/kr/app/id6784974530?pt=118326163&ct=social&mt=8"
     }
    }
   ],
   "tiktok": [
    {
     "kind": "clip",
-    "key": "notesstudio100/ja",
-    "locale": "ja",
-    "app": "notesstudio100",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oozx8i.mp4",
-    "hook": "ノートごとに、違うデザイン",
-    "name": "100 Notes Studio：手書きノート",
-    "title": "ノートごとに、違うデザイン | メモ帳・PDF注釈・講義録音 | 100 Notes Studio",
+    "key": "moneytag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "moneytag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
+    "hook": "同一個標籤，跨專案一次加總",
+    "name": "MoneyTag: 收入與支出",
+    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
     "tags": [
-     "#手書きノート",
-     "#手帳",
-     "#日記",
-     "#暗記",
-     "#100NotesStudio"
+     "#收入與支出",
+     "#記帳",
+     "#損益",
+     "#利潤",
+     "#MoneyTag"
     ],
-    "caption": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #日記 #暗記 #100NotesStudio",
-    "button": "App Storeで入手",
+    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "100 Notes Studio：手書きノート — ノートごとに、違うデザイン — 録音は、そのページに保存 — メモ帳・PDF注釈・講義録音",
-    "store": "https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100",
+    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
+    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6798813048?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
     },
     "keywords": [
-     "手帳",
-     "日記",
-     "暗記",
-     "単語帳",
-     "筆記",
-     "オフライン"
+     "記帳",
+     "損益",
+     "利潤",
+     "淨利",
+     "毛利",
+     "營收"
     ],
-    "keyline": "メモ帳・PDF注釈・講義録音",
+    "keyline": "專案 · 標籤 · 報表",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "09d545c91056ba06",
+     "board": "2f51dc9855d60b64",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "ノートごとに、違うデザイン\n録音は、そのページに保存\nメモ帳・PDF注釈・講義録音\n100 Notes Studio：手書きノート\nApp Storeで「100 Notes Studio」を検索\nAndroidはGoogle Playで\n\n#手書きノート #手帳 #日記 #暗記 #100NotesStudio\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6798813048?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.NotesStudio100&referrer=utm_source%3Dsocial%26utm_campaign%3Dnotesstudio100"
+     "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag"
     },
     "slot": 1
    },
    {
     "kind": "clip",
-    "key": "picclear/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "picclear",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f304cc.mp4",
-    "hook": "重複照片，幫你分好組",
-    "name": "PicClear Pro：照片清理·釋放空間",
-    "title": "重複照片，幫你分好組 | 截圖清理・手機空間不足 | PicClear 照片清理",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#照片清理釋放空間",
-     "#重複照片",
-     "#相似照片",
-     "#相片清理",
-     "#PicClear照片清理"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #相似照片 #相片清理 #PicClear照片清理",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "PicClear Pro：照片清理·釋放空間 — 重複照片，幫你分好組 — 舊截圖，一次找出來 — 截圖清理・手機空間不足",
-    "store": "https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6780223070?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "重複照片",
-     "相似照片",
-     "相片清理",
-     "刪除照片",
-     "相簿整理",
-     "圖庫清理"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "截圖清理・手機空間不足",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "562edfd587f5f970",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "重複照片，幫你分好組\n舊截圖，一次找出來\n截圖清理・手機空間不足\nPicClear Pro：照片清理·釋放空間\n在 App Store 搜尋「PicClear 照片清理」\nAndroid 版在 Google Play\n\n#照片清理釋放空間 #重複照片 #相似照片 #相片清理 #PicClear照片清理\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6780223070?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.picclear.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dpicclear"
+     "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto"
     },
     "slot": 1
    },
    {
     "kind": "clip",
-    "key": "battai/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "battai",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/n2ybth.mp4",
-    "hook": "電池健康分數，連評分依據都看得到",
-    "name": "BattAI: 電池健康分數",
-    "title": "電池健康分數，連評分依據都看得到 | 電池檢測・充電保養・充飽提醒 | BattAI 電池健康",
-    "tags": [
-     "#電池健康度檢測分數",
-     "#最大容量",
-     "#健康度",
-     "#充電速度",
-     "#BattAI電池健康"
-    ],
-    "caption": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #健康度 #充電速度 #BattAI電池健康",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "BattAI: 電池健康分數 — 電池健康分數，連評分依據都看得到 — 最大容量，隨時間的趨勢 — 電池檢測・充電保養・充飽提醒",
-    "store": "https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6802423998?action=write-review"
-    },
-    "keywords": [
-     "最大容量",
-     "健康度",
-     "充電速度",
-     "耗電",
-     "快充",
-     "滿電"
-    ],
-    "keyline": "電池檢測・充電保養・充飽提醒",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "922844988a1008d7",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "電池健康分數，連評分依據都看得到\n最大容量，隨時間的趨勢\n電池檢測・充電保養・充飽提醒\nBattAI: 電池健康分數\n在 App Store 搜尋「電池檢測」\nAndroid 版在 Google Play\n\n#電池健康度檢測分數 #最大容量 #健康度 #充電速度 #BattAI電池健康\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai"
-    },
-    "slot": 1
-   },
-   {
-    "kind": "clip",
-    "key": "cvdesk/en",
+    "key": "tripbeelite/en",
     "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Export PDF or Word",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Export PDF or Word | Resume Checker & Templates | CV Desk ATS Resume",
+    "app": "tripbeelite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
+    "hook": "POV: you're the planner friend",
+    "name": "TripBee Lite: Trip Planner",
+    "title": "POV: you're the planner friend | Trip Planner | TripBee Lite",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#TripPlanner",
+     "#TravelItinerary",
+     "#Vacation",
+     "#TripBeeLite"
     ],
-    "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
+    "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "CV Desk: ATS Resume Builder — Export PDF or Word — Tap a fix, lift your score — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "variant": "a",
+    "alt": "TripBee Lite: Trip Planner — POV: you're the planner friend — Every day on one timeline",
+    "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "url": "https://apps.apple.com/app/id6791299610?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "agenda",
+     "holiday",
+     "schedule",
+     "timeline",
+     "tickets",
+     "road"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "Trip Planner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "f46624e3a45ba48f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Export PDF or Word\nTap a fix, lift your score\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
+     "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
     },
     "slot": 15
    },
    {
     "kind": "clip",
-    "key": "hourstaglite/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "hourstaglite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
-    "hook": "必要、想要，還是衝動？",
-    "name": "HoursTag Lite：買前先算工時",
-    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
+    "key": "caldaily_b/en",
+    "locale": "en",
+    "app": "caldaily_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a13096d4fb.mp4",
+    "hook": "Pick your key style",
+    "name": "CalDaily: Calculator & Themes",
+    "title": "Pick your key style | Cute Widget·Tip·Discount·Loan | CalDaily: Calculator",
     "tags": [
-     "#買前先算工時",
-     "#存錢",
-     "#省錢",
-     "#開銷",
-     "#HoursTagLite"
+     "#CuteWidget",
+     "#Loan",
+     "#Calculator",
+     "#CalDailyCalculator"
     ],
-    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
-    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+    "caption": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #Calculator #CalDailyCalculator",
+    "button": "Get it on the App Store",
+    "variant": "c",
+    "alt": "CalDaily: Calculator & Themes — Pick your key style — Tip and split in one go — Cute Widget·Tip·Discount·Loan",
+    "store": "https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily",
     "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
+     "label": "Already using this app? Rate or review it on the App Store",
+     "url": "https://apps.apple.com/app/id6794178671?action=write-review"
     },
     "keywords": [
-     "存錢",
-     "省錢",
-     "開銷",
-     "預算",
-     "理財",
-     "支出"
+     "percent",
+     "cute",
+     "split",
+     "bill",
+     "mortgage",
+     "unit"
     ],
-    "keyline": "衝動購物前，先換算成工時",
+    "keyline": "Cute Widget·Tip·Discount·Loan",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2c132c2ab95f8db8",
-     "real_recording": true,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "studydown/ja",
-    "locale": "ja",
-    "app": "studydown",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1gzw3r.mp4",
-    "hook": "スタートして、伏せるだけ",
-    "name": "Studydown：伏せて時間記録",
-    "title": "スタートして、伏せるだけ | 机に伏せるだけ | Studydown",
-    "tags": [
-     "#伏せて時間記録",
-     "#勉強",
-     "#集中",
-     "#タイマー",
-     "#Studydown"
-    ],
-    "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown",
-    "button": "App Storeで入手",
-    "variant": "b",
-    "alt": "Studydown：伏せて時間記録 — スタートして、伏せるだけ — 今週の積み上げが、ひと目で — 机に伏せるだけ",
-    "store": "https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
-    },
-    "keywords": [
-     "勉強",
-     "集中",
-     "タイマー",
-     "自習",
-     "読書",
-     "習慣化"
-    ],
-    "keyline": "机に伏せるだけ",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "5c7b92390f83895f",
+     "board": "252231a74a97005e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "スタートして、伏せるだけ\n今週の積み上げが、ひと目で\n机に伏せるだけ\nStudydown：伏せて時間記録\nApp Storeで「Studydown」を検索\nAndroidはGoogle Playで\n\n#伏せて時間記録 #勉強 #集中 #タイマー #Studydown\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown"
+     "caption": "Pick your key style\nTip and split in one go\nCute Widget·Tip·Discount·Loan\nCalDaily: Calculator & Themes\nSearch “CalDaily: Calculator” on the App Store\nAlso on Google Play\n\n#CuteWidget #Loan #Calculator #CalDailyCalculator\n\nGet it on the App Store: https://apps.apple.com/us/app/id6794178671?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CalDaily&referrer=utm_source%3Dsocial%26utm_campaign%3Dcaldaily"
     },
     "slot": 15
    }
@@ -1676,8 +1186,8 @@
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Make it yours with themes — School, work, errands: one cute list — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_bs_1207&mt=8&ppid=bc6d9ed3-398d-48d2-9a4e-82ab53f81ea2",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_bs_1208&mt=8&ppid=bc6d9ed3-398d-48d2-9a4e-82ab53f81ea2",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -1719,8 +1229,8 @@
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Mochi: Lista fofa — Estudos, trabalho, compras: um só lugar fofo — Um toque e pronto",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2418,8 +1928,8 @@
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Right on your Home Screen — Tap to check it off — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2461,8 +1971,8 @@
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi: 可愛待辦清單 — 點一下就完成 — 101 款可愛主題 — 待辦清單・待辦事項・療癒手帳",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_soft_tw_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_tw_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2504,8 +2014,8 @@
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — タップで完了 — かわいいテーマ101種 — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_soft_jp_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_jp_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "このアプリをお使いですか？App Store で評価・レビューできます",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2547,8 +2057,8 @@
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 홈 화면에 바로 — 톡 누르면 완료 — 할 일 목록, 데일리 플래너, 위젯",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_kr_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_kr_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2589,8 +2099,8 @@
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Mochi: Lista fofa — Um toque e pronto — 101 temas fofos — Lista de tarefas e checklist",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2631,8 +2141,8 @@
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Mochi: Süße To-do-Liste — Antippen und abhaken — 101 süße Designs — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_soft_de_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_de_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -2673,8 +2183,8 @@
     "button": "Télécharger sur l'App Store",
     "variant": "b",
     "alt": "Mochi: Liste toute mignonne — Touche pour cocher — 101 thèmes mignons — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_fr_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_fr_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -8894,19 +8404,19 @@
     "locale": "en",
     "app": "tripbeelite",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
-    "hook": "POV: you're the planner friend",
+    "hook": "Every day on one timeline",
     "name": "TripBee Lite: Trip Planner",
-    "title": "POV: you're the planner friend | Trip Planner | TripBee Lite",
+    "title": "Every day on one timeline | Trip Planner | TripBee Lite",
     "tags": [
      "#TripPlanner",
      "#TravelItinerary",
      "#Vacation",
      "#TripBeeLite"
     ],
-    "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #TripBeeLite",
+    "caption": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "a",
-    "alt": "TripBee Lite: Trip Planner — POV: you're the planner friend — Every day on one timeline",
+    "variant": "b",
+    "alt": "TripBee Lite: Trip Planner — Every day on one timeline — Reminders in local time",
     "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
@@ -9022,9 +8532,9 @@
     "locale": "ko",
     "app": "tripbeelite",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jycl28.mp4",
-    "hook": "매일 일정을 타임라인 하나로",
+    "hook": "여행 계획은 이번에도 나?",
     "name": "TripBee Lite: 여행 플래너",
-    "title": "매일 일정을 타임라인 하나로 | 날짜별 일정표·항공권·숙소 알림 | TripBee Lite 여행 플래너",
+    "title": "여행 계획은 이번에도 나? | 날짜별 일정표·항공권·숙소 알림 | TripBee Lite 여행 플래너",
     "tags": [
      "#여행플래너",
      "#여행일정",
@@ -9032,10 +8542,10 @@
      "#해외여행",
      "#TripBeeLite여행플래너"
     ],
-    "caption": "매일 일정을 타임라인 하나로\n알림은 현지 시간 기준\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #TripBeeLite여행플래너",
+    "caption": "여행 계획은 이번에도 나?\n매일 일정을 타임라인 하나로\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #TripBeeLite여행플래너",
     "button": "App Store에서 받기",
-    "variant": "b",
-    "alt": "TripBee Lite: 여행 플래너 — 매일 일정을 타임라인 하나로 — 알림은 현지 시간 기준 — 날짜별 일정표·항공권·숙소 알림",
+    "variant": "a",
+    "alt": "TripBee Lite: 여행 플래너 — 여행 계획은 이번에도 나? — 매일 일정을 타임라인 하나로 — 날짜별 일정표·항공권·숙소 알림",
     "store": "https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
@@ -10487,8 +9997,8 @@
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Make it yours with themes — Work, errands, groceries in one place",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -10530,8 +10040,8 @@
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi: 可愛待辦清單 — 讀書、工作、購物，一個 App 整理 — 輕點打勾，超有成就感",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_soft_tw_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_tw_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -10573,8 +10083,8 @@
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — 勉強も仕事も買い物も、ぜんぶ管理 — 丸をタップして、気持ちもふわっと — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_soft_jp_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_jp_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "このアプリをお使いですか？App Store で評価・レビューできます",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -10616,8 +10126,8 @@
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 테마로 나만의 리스트 — 공부, 업무, 장보기 한 곳에서 — 귀여운 투두리스트 & 체크리스트",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_kr_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_kr_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -10658,8 +10168,8 @@
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Mochi: Lista fofa — Estudos, trabalho, compras em um só lugar — Toque e veja o dia ficar em ordem",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -10700,8 +10210,8 @@
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Mochi: Süße To-do-Liste — Studium, Arbeit, Einkauf an einem Ort — Abhaken bringt Klarheit — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_soft_de_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_de_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -10742,8 +10252,8 @@
     "button": "Télécharger sur l'App Store",
     "variant": "b",
     "alt": "Mochi: Liste toute mignonne — Études, travail, courses au même endroit — Cocher, ça rend les idées claires — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_fr_bs_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_fr_bs_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_bs_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_bs_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -14021,9 +13531,9 @@
     "locale": "en",
     "app": "tripbee",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Trip plans buried in screenshots?",
+    "hook": "Open in Maps in one tap",
     "name": "TripBee Pro: Trip Planner",
-    "title": "Trip plans buried in screenshots? | Trip Planner | TripBee Pro",
+    "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
      "#GroupTravel",
@@ -14031,10 +13541,10 @@
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #TripBeePro",
+    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #TripBeePro",
     "button": "Get it on the App Store",
-    "variant": "a",
-    "alt": "TripBee Pro: Trip Planner — Trip plans buried in screenshots? — Open in Maps in one tap",
+    "variant": "b",
+    "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
     "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
     "review": {
@@ -14150,9 +13660,9 @@
     "locale": "ko",
     "app": "tripbee",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q53ux9.mp4",
-    "hook": "Apple 지도 원탭 길찾기",
+    "hook": "여행 일정, 아직도 캡처로?",
     "name": "TripBee: 여행 플래너",
-    "title": "Apple 지도 원탭 길찾기 | 여행 플래너 | TripBee 여행 플래너",
+    "title": "여행 일정, 아직도 캡처로? | 여행 플래너 | TripBee 여행 플래너",
     "tags": [
      "#여행플래너",
      "#단체",
@@ -14160,10 +13670,10 @@
      "#동행",
      "#TripBee여행플래너"
     ],
-    "caption": "Apple 지도 원탭 길찾기\n오프라인에서도 여행 계획 가능\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #TripBee여행플래너",
+    "caption": "여행 일정, 아직도 캡처로?\nApple 지도 원탭 길찾기\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #TripBee여행플래너",
     "button": "App Store에서 받기",
-    "variant": "b",
-    "alt": "TripBee: 여행 플래너 — Apple 지도 원탭 길찾기 — 오프라인에서도 여행 계획 가능",
+    "variant": "a",
+    "alt": "TripBee: 여행 플래너 — 여행 일정, 아직도 캡처로? — Apple 지도 원탭 길찾기",
     "store": "https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
     "review": {
@@ -18679,8 +18189,8 @@
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Make it yours with themes — School, work, errands: one cute list — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_yt_1207&mt=8&ppid=bc6d9ed3-398d-48d2-9a4e-82ab53f81ea2",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1208&mt=8&ppid=bc6d9ed3-398d-48d2-9a4e-82ab53f81ea2",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -18703,7 +18213,7 @@
     },
     "youtube": {
      "title": "Make it yours with themes | Mochi Cute Checklist #Shorts",
-     "description": "Make it yours with themes\nSchool, work, errands: one cute list\nCozy To-Do List Widget, Chores\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_yt_1207&mt=8&ppid=bc6d9ed3-398d-48d2-9a4e-82ab53f81ea2\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_yt_1207%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CozyToDoListWidget #MochiCuteChecklist",
+     "description": "Make it yours with themes\nSchool, work, errands: one cute list\nCozy To-Do List Widget, Chores\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1208&mt=8&ppid=bc6d9ed3-398d-48d2-9a4e-82ab53f81ea2\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1208%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CozyToDoListWidget #MochiCuteChecklist",
      "tags": [
       "planner",
       "todo",
@@ -18739,8 +18249,8 @@
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Mochi: Lista fofa — Estudos, trabalho, compras: um só lugar fofo — Um toque e pronto",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -18763,7 +18273,7 @@
     },
     "youtube": {
      "title": "Estudos, trabalho, compras: um só lugar fofo | Mochi Lista fofa #Shorts",
-     "description": "Estudos, trabalho, compras: um só lugar fofo\nUm toque e pronto\nLista fofa\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_yt_1207%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaDeTarefas #MochiListafofa",
+     "description": "Estudos, trabalho, compras: um só lugar fofo\nUm toque e pronto\nLista fofa\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1208%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaDeTarefas #MochiListafofa",
      "tags": [
       "lembrete",
       "afazeres",
@@ -19684,8 +19194,8 @@
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Right on your Home Screen — Tap to check it off — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -19708,7 +19218,7 @@
     },
     "youtube": {
      "title": "Right on your Home Screen | Mochi Cute Checklist #Shorts",
-     "description": "Right on your Home Screen\nTap to check it off\nCozy To-Do List Widget, Chores\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_yt_1207%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CuteChecklist #MochiCuteChecklist",
+     "description": "Right on your Home Screen\nTap to check it off\nCozy To-Do List Widget, Chores\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1208%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CuteChecklist #MochiCuteChecklist",
      "tags": [
       "planner",
       "todo",
@@ -19743,8 +19253,8 @@
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi: 可愛待辦清單 — 點一下就完成 — 101 款可愛主題 — 待辦清單・待辦事項・療癒手帳",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_soft_tw_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_tw_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -19767,7 +19277,7 @@
     },
     "youtube": {
      "title": "點一下就完成 | Mochi 可愛待辦清單 #Shorts",
-     "description": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\n\nMochi: 可愛待辦清單\nApp Store: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_soft_tw_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_tw_yt_1207%26utm_campaign%3Dmochi\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n代辦事項 · 任務清單 · 日程 · 提醒 · 備忘錄 · 習慣\n\n#Shorts #可愛待辦清單 #Mochi可愛待辦清單",
+     "description": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\n\nMochi: 可愛待辦清單\nApp Store: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_yt_1208%26utm_campaign%3Dmochi\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n代辦事項 · 任務清單 · 日程 · 提醒 · 備忘錄 · 習慣\n\n#Shorts #可愛待辦清單 #Mochi可愛待辦清單",
      "tags": [
       "代辦事項",
       "任務清單",
@@ -19801,8 +19311,8 @@
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — タップで完了 — かわいいテーマ101種 — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_soft_jp_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_jp_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "このアプリをお使いですか？App Store で評価・レビューできます",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -19825,7 +19335,7 @@
     },
     "youtube": {
      "title": "タップで完了 | Mochi かわいいToDo #Shorts",
-     "description": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\n\nMochi: かわいいToDo\nApp Store: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_soft_jp_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_jp_yt_1207%26utm_campaign%3Dmochi\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nリマインダー · 予定 · メモ · 習慣 · ルーティン · スケジュール\n\n#Shorts #かわいいToDoリストタスク管理 #MochiかわいいToDo",
+     "description": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\n\nMochi: かわいいToDo\nApp Store: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_yt_1208%26utm_campaign%3Dmochi\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nリマインダー · 予定 · メモ · 習慣 · ルーティン · スケジュール\n\n#Shorts #かわいいToDoリストタスク管理 #MochiかわいいToDo",
      "tags": [
       "リマインダー",
       "予定",
@@ -19859,8 +19369,8 @@
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 홈 화면에 바로 — 톡 누르면 완료 — 할 일 목록, 데일리 플래너, 위젯",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_kr_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_kr_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -19883,7 +19393,7 @@
     },
     "youtube": {
      "title": "홈 화면에 바로 | Mochi 귀여운 할 일 #Shorts",
-     "description": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\n\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_kr_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_kr_yt_1207%26utm_campaign%3Dmochi\n이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n할일 · 할일목록 · 할일관리 · 투두 · 알림 · 메모\n\n#Shorts #귀여운투두리스트체크리스트 #Mochi귀여운할일",
+     "description": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\n\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_yt_1208%26utm_campaign%3Dmochi\n이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n할일 · 할일목록 · 할일관리 · 투두 · 알림 · 메모\n\n#Shorts #귀여운투두리스트체크리스트 #Mochi귀여운할일",
      "tags": [
       "할일",
       "할일목록",
@@ -19916,8 +19426,8 @@
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Mochi: Lista fofa — Um toque e pronto — 101 temas fofos — Lista de tarefas e checklist",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -19940,7 +19450,7 @@
     },
     "youtube": {
      "title": "Um toque e pronto | Mochi Lista fofa #Shorts",
-     "description": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_yt_1207%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaFofa #MochiListafofa",
+     "description": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1208%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaFofa #MochiListafofa",
      "tags": [
       "lembrete",
       "afazeres",
@@ -19975,8 +19485,8 @@
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Mochi: Süße To-do-Liste — Antippen und abhaken — 101 süße Designs — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_soft_de_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_de_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -19999,7 +19509,7 @@
     },
     "youtube": {
      "title": "Antippen und abhaken | Mochi Süße To-do-Liste #Shorts",
-     "description": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\n\nMochi: Süße To-do-Liste\nApp Store: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_soft_de_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_de_yt_1207%26utm_campaign%3Dmochi\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · aufgaben · erinnerung · planer · notizen · gewohnheiten\n\n#Shorts #SüßeTodoListe #MochiSüßeTodoListe",
+     "description": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\n\nMochi: Süße To-do-Liste\nApp Store: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_yt_1208%26utm_campaign%3Dmochi\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · aufgaben · erinnerung · planer · notizen · gewohnheiten\n\n#Shorts #SüßeTodoListe #MochiSüßeTodoListe",
      "tags": [
       "todo",
       "aufgaben",
@@ -20033,8 +19543,8 @@
     "button": "Télécharger sur l'App Store",
     "variant": "b",
     "alt": "Mochi: Liste toute mignonne — Touche pour cocher — 101 thèmes mignons — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_fr_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_fr_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -20057,7 +19567,7 @@
     },
     "youtube": {
      "title": "Touche pour cocher | Mochi Liste toute mignonne #Shorts",
-     "description": "Touche pour cocher\n101 thèmes mignons\nListe de tâches kawaii\n\nMochi: Liste toute mignonne\nApp Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_fr_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_fr_yt_1207%26utm_campaign%3Dmochi\nVous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · ménage · agenda · notes · habitudes · routine\n\n#Shorts #ListeDeTâchesKawaii #MochiListetoutemignonne",
+     "description": "Touche pour cocher\n101 thèmes mignons\nListe de tâches kawaii\n\nMochi: Liste toute mignonne\nApp Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_yt_1208%26utm_campaign%3Dmochi\nVous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · ménage · agenda · notes · habitudes · routine\n\n#Shorts #ListeDeTâchesKawaii #MochiListetoutemignonne",
      "tags": [
       "todo",
       "ménage",
@@ -30696,8 +30206,8 @@
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "Mochi: Cute Checklist — Make it yours with themes — Work, errands, groceries in one place",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -30720,7 +30230,7 @@
     },
     "youtube": {
      "title": "Make it yours with themes | Mochi Cute Checklist #Shorts",
-     "description": "Make it yours with themes\nWork, errands, groceries in one place\nCute Checklist\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_soft_us_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_us_yt_1207%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CozyToDoListWidget #MochiCuteChecklist",
+     "description": "Make it yours with themes\nWork, errands, groceries in one place\nCute Checklist\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1208%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CozyToDoListWidget #MochiCuteChecklist",
      "tags": [
       "planner",
       "todo",
@@ -30756,8 +30266,8 @@
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi: 可愛待辦清單 — 讀書、工作、購物，一個 App 整理 — 輕點打勾，超有成就感",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_soft_tw_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_tw_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -30780,7 +30290,7 @@
     },
     "youtube": {
      "title": "讀書、工作、購物，一個 App 整理 | Mochi 可愛待辦清單 #Shorts",
-     "description": "讀書、工作、購物，一個 App 整理\n輕點打勾，超有成就感\n可愛待辦清單\n\nMochi: 可愛待辦清單\nApp Store: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_soft_tw_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_tw_yt_1207%26utm_campaign%3Dmochi\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n代辦事項 · 任務清單 · 日程 · 提醒 · 備忘錄 · 習慣\n\n#Shorts #提醒 #Mochi可愛待辦清單",
+     "description": "讀書、工作、購物，一個 App 整理\n輕點打勾，超有成就感\n可愛待辦清單\n\nMochi: 可愛待辦清單\nApp Store: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_yt_1208%26utm_campaign%3Dmochi\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n代辦事項 · 任務清單 · 日程 · 提醒 · 備忘錄 · 習慣\n\n#Shorts #提醒 #Mochi可愛待辦清單",
      "tags": [
       "代辦事項",
       "任務清單",
@@ -30814,8 +30324,8 @@
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — 勉強も仕事も買い物も、ぜんぶ管理 — 丸をタップして、気持ちもふわっと — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_soft_jp_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_jp_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "このアプリをお使いですか？App Store で評価・レビューできます",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -30838,7 +30348,7 @@
     },
     "youtube": {
      "title": "勉強も仕事も買い物も、ぜんぶ管理 | Mochi かわいいToDo #Shorts",
-     "description": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\n\nMochi: かわいいToDo\nApp Store: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_soft_jp_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_jp_yt_1207%26utm_campaign%3Dmochi\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nリマインダー · 予定 · メモ · 習慣 · ルーティン · スケジュール\n\n#Shorts #習慣 #MochiかわいいToDo",
+     "description": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\n\nMochi: かわいいToDo\nApp Store: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_yt_1208%26utm_campaign%3Dmochi\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nリマインダー · 予定 · メモ · 習慣 · ルーティン · スケジュール\n\n#Shorts #習慣 #MochiかわいいToDo",
      "tags": [
       "リマインダー",
       "予定",
@@ -30872,8 +30382,8 @@
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 테마로 나만의 리스트 — 공부, 업무, 장보기 한 곳에서 — 귀여운 투두리스트 & 체크리스트",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_kr_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_kr_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -30896,7 +30406,7 @@
     },
     "youtube": {
      "title": "테마로 나만의 리스트 | Mochi 귀여운 할 일 #Shorts",
-     "description": "테마로 나만의 리스트\n공부, 업무, 장보기 한 곳에서\n귀여운 투두리스트 & 체크리스트\n\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_kr_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_kr_yt_1207%26utm_campaign%3Dmochi\n이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n할일 · 할일목록 · 할일관리 · 투두 · 알림 · 메모\n\n#Shorts #투두 #Mochi귀여운할일",
+     "description": "테마로 나만의 리스트\n공부, 업무, 장보기 한 곳에서\n귀여운 투두리스트 & 체크리스트\n\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_yt_1208%26utm_campaign%3Dmochi\n이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n할일 · 할일목록 · 할일관리 · 투두 · 알림 · 메모\n\n#Shorts #투두 #Mochi귀여운할일",
      "tags": [
       "할일",
       "할일목록",
@@ -30929,8 +30439,8 @@
     "button": "Baixar na App Store",
     "variant": "b",
     "alt": "Mochi: Lista fofa — Estudos, trabalho, compras em um só lugar — Toque e veja o dia ficar em ordem",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -30953,7 +30463,7 @@
     },
     "youtube": {
      "title": "Estudos, trabalho, compras em um só lugar | Mochi Lista fofa #Shorts",
-     "description": "Estudos, trabalho, compras em um só lugar\nToque e veja o dia ficar em ordem\nLista fofa\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_soft_br_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_br_yt_1207%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaDeTarefas #MochiListafofa",
+     "description": "Estudos, trabalho, compras em um só lugar\nToque e veja o dia ficar em ordem\nLista fofa\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1208%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaDeTarefas #MochiListafofa",
      "tags": [
       "lembrete",
       "afazeres",
@@ -30987,8 +30497,8 @@
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Mochi: Süße To-do-Liste — Studium, Arbeit, Einkauf an einem Ort — Abhaken bringt Klarheit — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_soft_de_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_de_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -31011,7 +30521,7 @@
     },
     "youtube": {
      "title": "Studium, Arbeit, Einkauf an einem Ort | Mochi Süße To-do-Liste #Shorts",
-     "description": "Studium, Arbeit, Einkauf an einem Ort\nAbhaken bringt Klarheit\nAufgabenliste & Checkliste\n\nMochi: Süße To-do-Liste\nApp Store: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_soft_de_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_de_yt_1207%26utm_campaign%3Dmochi\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · aufgaben · erinnerung · planer · notizen · gewohnheiten\n\n#Shorts #Gewohnheiten #MochiSüßeTodoListe",
+     "description": "Studium, Arbeit, Einkauf an einem Ort\nAbhaken bringt Klarheit\nAufgabenliste & Checkliste\n\nMochi: Süße To-do-Liste\nApp Store: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_yt_1208%26utm_campaign%3Dmochi\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · aufgaben · erinnerung · planer · notizen · gewohnheiten\n\n#Shorts #Gewohnheiten #MochiSüßeTodoListe",
      "tags": [
       "todo",
       "aufgaben",
@@ -31044,8 +30554,8 @@
     "button": "Télécharger sur l'App Store",
     "variant": "b",
     "alt": "Mochi: Liste toute mignonne — Études, travail, courses au même endroit — Cocher, ça rend les idées claires — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_fr_yt_1207&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_fr_yt_1207%26utm_campaign%3Dmochi",
+    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_yt_1208&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_yt_1208%26utm_campaign%3Dmochi",
     "review": {
      "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
      "url": "https://apps.apple.com/app/id6785004775?action=write-review"
@@ -31068,7 +30578,7 @@
     },
     "youtube": {
      "title": "Études, travail, courses au même endroit | Mochi Liste toute mignonne #Shorts",
-     "description": "Études, travail, courses au même endroit\nCocher, ça rend les idées claires\nListe de tâches kawaii\n\nMochi: Liste toute mignonne\nApp Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_soft_fr_yt_1207&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_soft_fr_yt_1207%26utm_campaign%3Dmochi\nVous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · ménage · agenda · notes · habitudes · routine\n\n#Shorts #Liste #MochiListetoutemignonne",
+     "description": "Études, travail, courses au même endroit\nCocher, ça rend les idées claires\nListe de tâches kawaii\n\nMochi: Liste toute mignonne\nApp Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_yt_1208&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_yt_1208%26utm_campaign%3Dmochi\nVous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · ménage · agenda · notes · habitudes · routine\n\n#Shorts #Liste #MochiListetoutemignonne",
      "tags": [
       "todo",
       "ménage",
@@ -49772,19 +49282,19 @@
     "locale": "en",
     "app": "tripbeelite",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
-    "hook": "Every day on one timeline",
+    "hook": "POV: you're the planner friend",
     "name": "TripBee Lite: Trip Planner",
-    "title": "Every day on one timeline | Trip Planner | TripBee Lite",
+    "title": "POV: you're the planner friend | Trip Planner | TripBee Lite",
     "tags": [
      "#TripPlanner",
      "#TravelItinerary",
      "#Vacation",
      "#TripBeeLite"
     ],
-    "caption": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
+    "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "TripBee Lite: Trip Planner — Every day on one timeline — Reminders in local time",
+    "variant": "a",
+    "alt": "TripBee Lite: Trip Planner — POV: you're the planner friend — Every day on one timeline",
     "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
@@ -49808,7 +49318,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
+     "description": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
      "link": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49912,9 +49422,9 @@
     "locale": "ko",
     "app": "tripbeelite",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jycl28.mp4",
-    "hook": "여행 계획은 이번에도 나?",
+    "hook": "매일 일정을 타임라인 하나로",
     "name": "TripBee Lite: 여행 플래너",
-    "title": "여행 계획은 이번에도 나? | 날짜별 일정표·항공권·숙소 알림 | TripBee Lite 여행 플래너",
+    "title": "매일 일정을 타임라인 하나로 | 날짜별 일정표·항공권·숙소 알림 | TripBee Lite 여행 플래너",
     "tags": [
      "#여행플래너",
      "#여행일정",
@@ -49922,10 +49432,10 @@
      "#해외여행",
      "#TripBeeLite여행플래너"
     ],
-    "caption": "여행 계획은 이번에도 나?\n매일 일정을 타임라인 하나로\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너",
+    "caption": "매일 일정을 타임라인 하나로\n알림은 현지 시간 기준\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너",
     "button": "App Store에서 받기",
-    "variant": "a",
-    "alt": "TripBee Lite: 여행 플래너 — 여행 계획은 이번에도 나? — 매일 일정을 타임라인 하나로 — 날짜별 일정표·항공권·숙소 알림",
+    "variant": "b",
+    "alt": "TripBee Lite: 여행 플래너 — 매일 일정을 타임라인 하나로 — 알림은 현지 시간 기준 — 날짜별 일정표·항공권·숙소 알림",
     "store": "https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
@@ -49949,7 +49459,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "여행 계획은 이번에도 나?\n매일 일정을 타임라인 하나로\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
+     "description": "매일 일정을 타임라인 하나로\n알림은 현지 시간 기준\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
      "link": "https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55379,9 +54889,9 @@
     "locale": "en",
     "app": "tripbee",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Open in Maps in one tap",
+    "hook": "Trip plans buried in screenshots?",
     "name": "TripBee Pro: Trip Planner",
-    "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
+    "title": "Trip plans buried in screenshots? | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
      "#GroupTravel",
@@ -55389,10 +54899,10 @@
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
+    "variant": "a",
+    "alt": "TripBee Pro: Trip Planner — Trip plans buried in screenshots? — Open in Maps in one tap",
     "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
     "review": {
@@ -55416,7 +54926,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+     "description": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
      "link": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55520,9 +55030,9 @@
     "locale": "ko",
     "app": "tripbee",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q53ux9.mp4",
-    "hook": "여행 일정, 아직도 캡처로?",
+    "hook": "Apple 지도 원탭 길찾기",
     "name": "TripBee: 여행 플래너",
-    "title": "여행 일정, 아직도 캡처로? | 여행 플래너 | TripBee 여행 플래너",
+    "title": "Apple 지도 원탭 길찾기 | 여행 플래너 | TripBee 여행 플래너",
     "tags": [
      "#여행플래너",
      "#단체",
@@ -55530,10 +55040,10 @@
      "#동행",
      "#TripBee여행플래너"
     ],
-    "caption": "여행 일정, 아직도 캡처로?\nApple 지도 원탭 길찾기\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너",
+    "caption": "Apple 지도 원탭 길찾기\n오프라인에서도 여행 계획 가능\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너",
     "button": "App Store에서 받기",
-    "variant": "a",
-    "alt": "TripBee: 여행 플래너 — 여행 일정, 아직도 캡처로? — Apple 지도 원탭 길찾기",
+    "variant": "b",
+    "alt": "TripBee: 여행 플래너 — Apple 지도 원탭 길찾기 — 오프라인에서도 여행 계획 가능",
     "store": "https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
     "review": {
@@ -55557,7 +55067,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "여행 일정, 아직도 캡처로?\nApple 지도 원탭 길찾기\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+     "description": "Apple 지도 원탭 길찾기\n오프라인에서도 여행 계획 가능\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
      "link": "https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8"
     }
    },
@@ -68198,19 +67708,19 @@
     "locale": "en",
     "app": "tripbeelite",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eikxx2.mp4",
-    "hook": "Every day on one timeline",
+    "hook": "POV: you're the planner friend",
     "name": "TripBee Lite: Trip Planner",
-    "title": "Every day on one timeline | Trip Planner | TripBee Lite",
+    "title": "POV: you're the planner friend | Trip Planner | TripBee Lite",
     "tags": [
      "#TripPlanner",
      "#TravelItinerary",
      "#Vacation",
      "#TripBeeLite"
     ],
-    "caption": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
+    "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "TripBee Lite: Trip Planner — Every day on one timeline — Reminders in local time",
+    "variant": "a",
+    "alt": "TripBee Lite: Trip Planner — POV: you're the planner friend — Every day on one timeline",
     "store": "https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
@@ -68234,7 +67744,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Every day on one timeline\nReminders in local time\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
+     "caption": "POV: you're the planner friend\nEvery day on one timeline\nTripBee Lite: Trip Planner\nSearch “TripBee Lite” on the App Store\nAlso on Google Play\n\n#TripPlanner #TravelItinerary #Vacation #TripBeeLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
     }
    },
    {
@@ -68335,9 +67845,9 @@
     "locale": "ko",
     "app": "tripbeelite",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jycl28.mp4",
-    "hook": "여행 계획은 이번에도 나?",
+    "hook": "매일 일정을 타임라인 하나로",
     "name": "TripBee Lite: 여행 플래너",
-    "title": "여행 계획은 이번에도 나? | 날짜별 일정표·항공권·숙소 알림 | TripBee Lite 여행 플래너",
+    "title": "매일 일정을 타임라인 하나로 | 날짜별 일정표·항공권·숙소 알림 | TripBee Lite 여행 플래너",
     "tags": [
      "#여행플래너",
      "#여행일정",
@@ -68345,10 +67855,10 @@
      "#해외여행",
      "#TripBeeLite여행플래너"
     ],
-    "caption": "여행 계획은 이번에도 나?\n매일 일정을 타임라인 하나로\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너",
+    "caption": "매일 일정을 타임라인 하나로\n알림은 현지 시간 기준\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너",
     "button": "App Store에서 받기",
-    "variant": "a",
-    "alt": "TripBee Lite: 여행 플래너 — 여행 계획은 이번에도 나? — 매일 일정을 타임라인 하나로 — 날짜별 일정표·항공권·숙소 알림",
+    "variant": "b",
+    "alt": "TripBee Lite: 여행 플래너 — 매일 일정을 타임라인 하나로 — 알림은 현지 시간 기준 — 날짜별 일정표·항공권·숙소 알림",
     "store": "https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
     "review": {
@@ -68372,7 +67882,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "여행 계획은 이번에도 나?\n매일 일정을 타임라인 하나로\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
+     "caption": "매일 일정을 타임라인 하나로\n알림은 현지 시간 기준\n날짜별 일정표·항공권·숙소 알림\nTripBee Lite: 여행 플래너\nApp Store에서 'TripBee Lite 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #여행일정 #자유여행 #해외여행 #TripBeeLite여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
     }
    },
    {
@@ -73685,9 +73195,9 @@
     "locale": "en",
     "app": "tripbee",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/lt4l3w.mp4",
-    "hook": "Open in Maps in one tap",
+    "hook": "Trip plans buried in screenshots?",
     "name": "TripBee Pro: Trip Planner",
-    "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
+    "title": "Trip plans buried in screenshots? | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
      "#GroupTravel",
@@ -73695,10 +73205,10 @@
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
     "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
+    "variant": "a",
+    "alt": "TripBee Pro: Trip Planner — Trip plans buried in screenshots? — Open in Maps in one tap",
     "store": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
     "review": {
@@ -73722,7 +73232,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
+     "caption": "Trip plans buried in screenshots?\nOpen in Maps in one tap\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
     }
    },
    {
@@ -73823,9 +73333,9 @@
     "locale": "ko",
     "app": "tripbee",
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/q53ux9.mp4",
-    "hook": "여행 일정, 아직도 캡처로?",
+    "hook": "Apple 지도 원탭 길찾기",
     "name": "TripBee: 여행 플래너",
-    "title": "여행 일정, 아직도 캡처로? | 여행 플래너 | TripBee 여행 플래너",
+    "title": "Apple 지도 원탭 길찾기 | 여행 플래너 | TripBee 여행 플래너",
     "tags": [
      "#여행플래너",
      "#단체",
@@ -73833,10 +73343,10 @@
      "#동행",
      "#TripBee여행플래너"
     ],
-    "caption": "여행 일정, 아직도 캡처로?\nApple 지도 원탭 길찾기\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너",
+    "caption": "Apple 지도 원탭 길찾기\n오프라인에서도 여행 계획 가능\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너",
     "button": "App Store에서 받기",
-    "variant": "a",
-    "alt": "TripBee: 여행 플래너 — 여행 일정, 아직도 캡처로? — Apple 지도 원탭 길찾기",
+    "variant": "b",
+    "alt": "TripBee: 여행 플래너 — Apple 지도 원탭 길찾기 — 오프라인에서도 여행 계획 가능",
     "store": "https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
     "review": {
@@ -73860,7 +73370,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "여행 일정, 아직도 캡처로?\nApple 지도 원탭 길찾기\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
+     "caption": "Apple 지도 원탭 길찾기\n오프라인에서도 여행 계획 가능\nTripBee: 여행 플래너\nApp Store에서 'TripBee 여행 플래너' 검색\nAndroid는 Google Play에서\n\n#여행플래너 #단체 #모임 #동행 #TripBee여행플래너\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
     }
    },
    {

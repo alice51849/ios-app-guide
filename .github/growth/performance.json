@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:49:51Z",
+  "updated_at": "2026-12-08T10:47:58Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 43 posts",
@@ -48,7 +48,7 @@
     "locales": {
       "de": "b",
       "en": "c",
-      "ja": "b",
+      "ja": "c",
       "ko": "c",
       "pt-BR": "b",
       "zh-Hant": "b"
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 5.0,
+        "median_views": 9.5,
         "keep_slot": 9,
         "daily": 2
       },
@@ -121,7 +121,7 @@
         "avg_views": 43.4,
         "posts": 55,
         "hours": {
-          "1": 35.0,
+          "1": 35.8,
           "4": 26.0,
           "5": 5.0,
           "7": 0.0,
@@ -136,7 +136,7 @@
       "ko": {
         "hour": 1,
         "avg_views": 89.4,
-        "posts": 33,
+        "posts": 34,
         "hours": {
           "1": 89.4,
           "5": 0.0,
@@ -157,15 +157,15 @@
       },
       "zh-Hant": {
         "hour": 12,
-        "avg_views": 24.5,
+        "avg_views": 24.8,
         "posts": 81,
         "hours": {
           "1": 7.8,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
-          "9": 1.5,
-          "12": 24.5,
+          "9": 2.8,
+          "12": 24.8,
           "13": 1.5,
           "14": 5.0,
           "15": 0.7,
@@ -176,14 +176,14 @@
     "threads": {
       "en": {
         "hour": 15,
-        "avg_views": 16.2,
+        "avg_views": 16.5,
         "posts": 21,
         "hours": {
           "1": 9.3,
           "2": 6.5,
           "8": 12.7,
           "13": 11.0,
-          "15": 16.2,
+          "15": 16.5,
           "16": 8.0
         }
       },
@@ -195,7 +195,7 @@
           "3": 284.0,
           "6": 30.5,
           "13": 82.5,
-          "16": 14.3,
+          "16": 15.3,
           "23": 6.0
         }
       }
@@ -325,6 +325,14 @@
         "avg_score": 37.7
       },
       {
+        "key": "photocream",
+        "posts": 3,
+        "views": 110,
+        "engagement": 0,
+        "score": 110,
+        "avg_score": 36.7
+      },
+      {
         "key": "lumibopomofo_c",
         "posts": 5,
         "views": 183,
@@ -338,6 +346,14 @@
         "views": 210,
         "engagement": 0,
         "score": 210,
+        "avg_score": 35.0
+      },
+      {
+        "key": "notesstudio100",
+        "posts": 4,
+        "views": 137,
+        "engagement": 1,
+        "score": 140,
         "avg_score": 35.0
       },
       {
@@ -373,19 +389,19 @@
         "avg_score": 32.8
       },
       {
-        "key": "notesstudio100",
-        "posts": 4,
-        "views": 127,
-        "engagement": 1,
-        "score": 130,
-        "avg_score": 32.5
-      },
-      {
         "key": "sononote",
         "posts": 4,
-        "views": 123,
+        "views": 126,
         "engagement": 1,
-        "score": 128,
+        "score": 131,
+        "avg_score": 32.8
+      },
+      {
+        "key": "metrotimehelper",
+        "posts": 1,
+        "views": 32,
+        "engagement": 0,
+        "score": 32,
         "avg_score": 32.0
       },
       {
@@ -427,14 +443,6 @@
         "engagement": 0,
         "score": 76,
         "avg_score": 25.3
-      },
-      {
-        "key": "metrotimehelper",
-        "posts": 1,
-        "views": 25,
-        "engagement": 0,
-        "score": 25,
-        "avg_score": 25.0
       },
       {
         "key": "claudeusagemini_b",
@@ -509,20 +517,20 @@
         "avg_score": 20.7
       },
       {
+        "key": "hourstag",
+        "posts": 5,
+        "views": 102,
+        "engagement": 0,
+        "score": 102,
+        "avg_score": 20.4
+      },
+      {
         "key": "cvdesk_t10",
         "posts": 1,
         "views": 20,
         "engagement": 0,
         "score": 20,
         "avg_score": 20.0
-      },
-      {
-        "key": "hourstag",
-        "posts": 5,
-        "views": 97,
-        "engagement": 0,
-        "score": 97,
-        "avg_score": 19.4
       },
       {
         "key": "lumibopomofo_b",
@@ -621,14 +629,6 @@
         "avg_score": 9.5
       },
       {
-        "key": "photocream",
-        "posts": 3,
-        "views": 26,
-        "engagement": 0,
-        "score": 26,
-        "avg_score": 8.7
-      },
-      {
         "key": "tripbee",
         "posts": 6,
         "views": 51,
@@ -685,14 +685,6 @@
         "avg_score": 7.0
       },
       {
-        "key": "aim990",
-        "posts": 6,
-        "views": 27,
-        "engagement": 1,
-        "score": 32,
-        "avg_score": 5.3
-      },
-      {
         "key": "scanto",
         "posts": 1,
         "views": 5,
@@ -718,6 +710,14 @@
       },
       {
         "key": "moneytag",
+        "posts": 7,
+        "views": 28,
+        "engagement": 1,
+        "score": 33,
+        "avg_score": 4.7
+      },
+      {
+        "key": "aim990",
         "posts": 7,
         "views": 27,
         "engagement": 1,
@@ -840,11 +840,11 @@
     "locales": [
       {
         "key": "ko",
-        "posts": 34,
+        "posts": 35,
         "views": 2032,
         "engagement": 2,
         "score": 2040,
-        "avg_score": 60.0
+        "avg_score": 58.3
       },
       {
         "key": "ar",
@@ -871,6 +871,14 @@
         "avg_score": 38.0
       },
       {
+        "key": "ja",
+        "posts": 56,
+        "views": 1463,
+        "engagement": 3,
+        "score": 1474,
+        "avg_score": 26.3
+      },
+      {
         "key": "el",
         "posts": 3,
         "views": 74,
@@ -879,20 +887,12 @@
         "avg_score": 24.7
       },
       {
-        "key": "ja",
-        "posts": 56,
-        "views": 1369,
-        "engagement": 3,
-        "score": 1380,
-        "avg_score": 24.6
-      },
-      {
         "key": "zh-Hant",
         "posts": 97,
-        "views": 1819,
+        "views": 1834,
         "engagement": 19,
-        "score": 1904,
-        "avg_score": 19.6
+        "score": 1919,
+        "avg_score": 19.8
       },
       {
         "key": "fr",
@@ -905,9 +905,9 @@
       {
         "key": "en",
         "posts": 112,
-        "views": 1631,
+        "views": 1632,
         "engagement": 16,
-        "score": 1715,
+        "score": 1716,
         "avg_score": 15.3
       },
       {
@@ -1249,6 +1249,16 @@
         "engagement": 2,
         "score": 88,
         "avg_score": 88.0
+      },
+      {
+        "app": "photocream",
+        "locale": "ja",
+        "hook": "デカ目も体型も、自然に補正",
+        "posts": 1,
+        "views": 86,
+        "engagement": 0,
+        "score": 86,
+        "avg_score": 86.0
       },
       {
         "app": "cyca",
@@ -1681,6 +1691,16 @@
         "avg_score": 32.0
       },
       {
+        "app": "metrotimehelper",
+        "locale": "zh-Hant",
+        "hook": "幾點要到？反推最晚進站",
+        "posts": 1,
+        "views": 32,
+        "engagement": 0,
+        "score": 32,
+        "avg_score": 32.0
+      },
+      {
         "app": "lumiweather",
         "locale": "ja",
         "hook": "着る物も持ち物も、ひと目でわかる",
@@ -1691,11 +1711,31 @@
         "avg_score": 31.0
       },
       {
+        "app": "sononote",
+        "locale": "zh-Hant",
+        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
+        "posts": 1,
+        "views": 26,
+        "engagement": 1,
+        "score": 31,
+        "avg_score": 31.0
+      },
+      {
         "app": "lumiweather",
         "locale": "zh-Hant",
         "hook": "穿什麼、帶什麼 直接告訴你",
         "posts": 1,
         "views": 27,
+        "engagement": 1,
+        "score": 30,
+        "avg_score": 30.0
+      },
+      {
+        "app": "moneytag",
+        "locale": "en",
+        "hook": "Proyek, Tag, Laporan.",
+        "posts": 1,
+        "views": 25,
         "engagement": 1,
         "score": 30,
         "avg_score": 30.0
@@ -1721,16 +1761,6 @@
         "avg_score": 29.0
       },
       {
-        "app": "moneytag",
-        "locale": "en",
-        "hook": "Proyek, Tag, Laporan.",
-        "posts": 1,
-        "views": 24,
-        "engagement": 1,
-        "score": 29,
-        "avg_score": 29.0
-      },
-      {
         "app": "lumibopomofo_b",
         "locale": "zh-Hant",
         "hook": "今日複習 再練一次",
@@ -1747,16 +1777,6 @@
         "posts": 1,
         "views": 28,
         "engagement": 0,
-        "score": 28,
-        "avg_score": 28.0
-      },
-      {
-        "app": "sononote",
-        "locale": "zh-Hant",
-        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
-        "posts": 1,
-        "views": 23,
-        "engagement": 1,
         "score": 28,
         "avg_score": 28.0
       },
@@ -1844,16 +1864,6 @@
         "app": "dbhalo",
         "locale": "ko",
         "hook": "밤사이 충격음도 시간·dB로 기록",
-        "posts": 1,
-        "views": 25,
-        "engagement": 0,
-        "score": 25,
-        "avg_score": 25.0
-      },
-      {
-        "app": "metrotimehelper",
-        "locale": "zh-Hant",
-        "hook": "幾點要到？反推最晚進站",
         "posts": 1,
         "views": 25,
         "engagement": 0,
@@ -2511,6 +2521,26 @@
         "avg_score": 10.0
       },
       {
+        "app": "hourstag",
+        "locale": "zh-Hant",
+        "hook": "這個要工作，幾小時？",
+        "posts": 1,
+        "views": 10,
+        "engagement": 0,
+        "score": 10,
+        "avg_score": 10.0
+      },
+      {
+        "app": "notesstudio100",
+        "locale": "ja",
+        "hook": "手書きノートを彩る 100のスタイル",
+        "posts": 1,
+        "views": 10,
+        "engagement": 0,
+        "score": 10,
+        "avg_score": 10.0
+      },
+      {
         "app": "mochi",
         "locale": "en",
         "hook": "Right on your Home Screen",
@@ -2921,16 +2951,6 @@
         "avg_score": 5.0
       },
       {
-        "app": "hourstag",
-        "locale": "zh-Hant",
-        "hook": "這個要工作，幾小時？",
-        "posts": 1,
-        "views": 5,
-        "engagement": 0,
-        "score": 5,
-        "avg_score": 5.0
-      },
-      {
         "app": "maskmyfile",
         "locale": "zh-Hant",
         "hook": "分享前遮蔽個資與私密資訊。",
@@ -3284,16 +3304,6 @@
         "app": "wordmatelite",
         "locale": "vi",
         "hook": "Mỗi ngày chỉ 5 từ thôi",
-        "posts": 1,
-        "views": 2,
-        "engagement": 0,
-        "score": 2,
-        "avg_score": 2.0
-      },
-      {
-        "app": "photocream",
-        "locale": "ja",
-        "hook": "デカ目も体型も、自然に補正",
         "posts": 1,
         "views": 2,
         "engagement": 0,
@@ -4181,9 +4191,9 @@
         "avg_score": 0.0
       },
       {
-        "app": "notesstudio100",
-        "locale": "ja",
-        "hook": "手書きノートを彩る 100のスタイル",
+        "app": "aim990",
+        "locale": "ko",
+        "hook": "",
         "posts": 1,
         "views": 0,
         "engagement": 0,
@@ -4203,18 +4213,18 @@
       {
         "key": "c",
         "posts": 71,
-        "views": 2019,
+        "views": 2103,
         "engagement": 6,
-        "score": 2050,
-        "avg_score": 28.9
+        "score": 2134,
+        "avg_score": 30.1
       },
       {
         "key": "a",
         "posts": 87,
-        "views": 1268,
+        "views": 1290,
         "engagement": 4,
-        "score": 1280,
-        "avg_score": 14.7
+        "score": 1302,
+        "avg_score": 15.0
       }
     ]
   },
@@ -10793,12 +10803,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 24,
+        "views": 25,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 29
+      "score": 30
     },
     {
       "channel": "instagram",
@@ -10959,12 +10969,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 23,
+        "views": 26,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 28
+      "score": 31
     },
     {
       "channel": "instagram",
@@ -11440,14 +11450,14 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 5,
-        "reach": 4,
+        "views": 10,
+        "reach": 9,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 5
+      "score": 10
     },
     {
       "channel": "instagram",
@@ -11461,14 +11471,14 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 25,
-        "reach": 17,
+        "views": 32,
+        "reach": 23,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 25
+      "score": 32
     },
     {
       "channel": "instagram",
@@ -11482,14 +11492,14 @@
       "kind": "clip",
       "variant": "c",
       "metrics": {
-        "views": 2,
-        "reach": 2,
+        "views": 86,
+        "reach": 81,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 2
+      "score": 86
     },
     {
       "channel": "instagram",
@@ -11545,6 +11555,27 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
+        "views": 10,
+        "reach": 10,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 10
+    },
+    {
+      "channel": "instagram",
+      "id": "18119178326028363",
+      "link": "https://www.instagram.com/p/DgoqvQQlit5/",
+      "posted_at": "2026-12-07T05:22:36",
+      "app": "mochi",
+      "locale": "en",
+      "hook": "",
+      "clip": "utility/checklist/mochi/monday-reset/en",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
         "views": 0,
         "reach": 0,
         "likes": 0,
@@ -11556,13 +11587,13 @@
     },
     {
       "channel": "instagram",
-      "id": "18119178326028363",
-      "link": "https://www.instagram.com/p/DgoqvQQlit5/",
-      "posted_at": "2026-12-07T05:22:36",
-      "app": "mochi",
-      "locale": "en",
+      "id": "18127861984935244",
+      "link": "https://www.instagram.com/p/DgriNIZlkcz/",
+      "posted_at": "2026-12-08T08:05:47",
+      "app": "aim990",
+      "locale": "ko",
       "hook": "",
-      "clip": "utility/checklist/mochi/monday-reset/en",
+      "clip": "utility/word/aim990/applicant/ko",
       "kind": "utility",
       "variant": null,
       "metrics": {

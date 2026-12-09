@@ -10,6 +10,7 @@
       "17897902926611225": "ok_reply",
       "17899802076673830": "ok_reply",
       "17902077990610741": "ok_reply",
+      "17910012549670654": "ok_reply",
       "17910842442579717": "ok_reply",
       "17911693254472965": "ok_reply",
       "17912124807307852": "ok_reply",
@@ -45,8 +46,10 @@
       "18033020180887361": "ok_reply",
       "18035015273905337": "ok_reply",
       "18038181740851182": "ok_reply",
+      "18038757809911494": "ok_reply",
       "18040381412896622": "ok_reply",
       "18046458110835470": "ok_reply",
+      "18050803340827323": "ok_reply",
       "18056565971807893": "ok_reply",
       "18056790587589100": "ok_reply",
       "18064172375530876": "ok_reply",
@@ -83,9 +86,11 @@
       "18128780882475834": "ok_reply",
       "18129303886840704": "ok_reply",
       "18130051007514230": "ok_reply",
+      "18131516869657829": "ok_reply",
       "18131744458766668": "ok_reply",
       "18131934139788401": "ok_reply",
       "18132039509497305": "ok_reply",
+      "18132450478880027": "ok_reply",
       "18133826899750088": "ok_reply",
       "18133861984830390": "ok_reply",
       "18134346358682828": "ok_reply",
@@ -94,6 +99,7 @@
       "18135092653676798": "ok_reply",
       "18135141019775670": "ok_reply",
       "18138556660820932": "ok_reply",
+      "18139020394675973": "ok_reply",
       "18143110609552088": "ok_reply",
       "18143808043628734": "ok_reply",
       "18145028038611857": "ok_reply",
@@ -103,6 +109,7 @@
       "18156550522534193": "ok_reply",
       "18159555385515328": "ok_reply",
       "18167296789496256": "ok_reply",
+      "18175373455462415": "ok_reply",
       "18177623509447208": "ok_reply",
       "18181454776451300": "ok_reply",
       "18181840021450612": "ok_reply",
@@ -117,6 +124,7 @@
       "18387235468239990": "ok_reply",
       "18419251945083477": "ok_reply",
       "18460485562125306": "ok_reply",
+      "18491779909112876": "ok_reply",
       "18592081078071604": "ok_reply",
       "18598144369068136": "ok_reply",
       "18644767243003631": "ok_reply",
@@ -253,6 +261,15 @@
         "verified": true,
         "via": "list"
       },
+      "17890277388672606": {
+        "app": "aibriefpack",
+        "at": "2026-12-09T05:52:16Z",
+        "comment_id": "17952847779067300",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "17891754651672040": {
         "app": "wifiaid",
         "at": "2026-11-28T17:36:41Z",
@@ -298,6 +315,15 @@
         "verified": true,
         "via": "list"
       },
+      "17907748995496746": {
+        "app": "mochidonestamp",
+        "at": "2026-12-07T00:19:00Z",
+        "comment_id": "18430203742155760",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "17914035006260936": {
         "app": "wifiaidlite",
         "at": "2026-11-10T14:57:37Z",
@@ -316,10 +342,28 @@
         "verified": true,
         "via": "list"
       },
+      "17925245079177165": {
+        "app": "dailymatelite",
+        "at": "2026-12-08T04:27:11Z",
+        "comment_id": "18042472073903976",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "17925982158182875": {
         "app": "tripbee",
         "at": "2026-11-04T17:19:23Z",
         "comment_id": "17956146576295922",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
+      "17930093919146212": {
+        "app": "gmoneylite",
+        "at": "2026-12-08T04:27:11Z",
+        "comment_id": "18123195016991901",
         "count_before": null,
         "play_only": true,
         "verified": true,
@@ -486,6 +530,15 @@
         "verified": true,
         "via": "list"
       },
+      "17978396607114367": {
+        "app": "onepageppt",
+        "at": "2026-12-06T17:56:32Z",
+        "comment_id": "18030676052874415",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "17980999635070867": {
         "app": "zipbox",
         "at": "2026-11-12T00:47:47Z",
@@ -522,6 +575,15 @@
         "verified": true,
         "via": "list"
       },
+      "17987537622107793": {
+        "app": "caldaily",
+        "at": "2026-12-08T18:36:45Z",
+        "comment_id": "18421989181080340",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "17988109629021117": {
         "app": "snapport",
         "at": "2026-10-18T11:12:40Z",
@@ -534,6 +596,15 @@
         "app": "lumiweather",
         "at": "2026-11-24T02:15:33Z",
         "comment_id": "18147260941511692",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
+      "17992146075030448": {
+        "app": "aim990",
+        "at": "2026-12-09T05:52:16Z",
+        "comment_id": "18234940168333665",
         "count_before": null,
         "play_only": true,
         "verified": true,
@@ -692,6 +763,15 @@
         "verified": true,
         "via": "list"
       },
+      "18063110768685484": {
+        "app": "dailymate",
+        "at": "2026-12-08T18:36:45Z",
+        "comment_id": "18124408087749259",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "18068620448740782": {
         "app": "dailymate",
         "at": "2026-11-17T16:06:05Z",
@@ -705,6 +785,15 @@
         "app": "sononote",
         "at": "2026-11-21T02:21:48Z",
         "comment_id": "18125247799943225",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
+      "18075889112708724": {
+        "app": "mochi",
+        "at": "2026-12-07T13:36:22Z",
+        "comment_id": "17879828586693020",
         "count_before": null,
         "play_only": true,
         "verified": true,
@@ -887,6 +976,15 @@
         "verified": true,
         "via": "list"
       },
+      "18102007145609925": {
+        "app": "notesstudio100",
+        "at": "2026-12-06T17:56:32Z",
+        "comment_id": "18397590898164815",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
       "18104490049953208": {
         "app": "onepageppt",
         "at": "2026-11-30T00:22:34Z",
@@ -954,6 +1052,15 @@
         "app": "tripbeelite",
         "at": "2026-11-28T23:44:04Z",
         "comment_id": "18149943724576176",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
+      "18108669737275057": {
+        "app": "maskmyfile",
+        "at": "2026-12-07T13:36:22Z",
+        "comment_id": "18129830905920895",
         "count_before": null,
         "play_only": true,
         "verified": true,
@@ -1411,6 +1518,15 @@
         "app": "mochi",
         "at": "2026-11-07T13:09:15Z",
         "comment_id": "18122325985757564",
+        "count_before": null,
+        "play_only": true,
+        "verified": true,
+        "via": "list"
+      },
+      "18140075122586812": {
+        "app": "moneytag",
+        "at": "2026-12-07T00:19:00Z",
+        "comment_id": "18101059466449774",
         "count_before": null,
         "play_only": true,
         "verified": true,

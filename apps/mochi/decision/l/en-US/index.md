@@ -18,7 +18,7 @@ If most to-do apps feel bloated, the right one is a clean checklist with reminde
 - Widget
 - Apple Watch
 - App Store · Free
-- ★ 4.2/5 · 61
+- ★ 4.1/5 · 64
 
 [Get Mochi on the App Store →](https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=geo_pick&mt=8)
 

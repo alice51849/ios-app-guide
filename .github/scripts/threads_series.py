@@ -76,7 +76,7 @@ def evening_queued(day, queue):
 
 
 def queue_post(p):
-    return {"series": "CONV", "app": p["app"], "app_id": p["app_id"], "ct": p["ct"],
+    return {"series": "CONV", "app": p["app"], "app_id": p["app_id"], "ct": p["ct"], "lang": p.get("locale", ""),
             "locale": p.get("locale", ""), "text": p["text"], "image_url": p.get("image_url")}
 
 

@@ -306,6 +306,31 @@ class CountdownOnceADayTest(unittest.TestCase):
         self.assertIn('if [ "$rc" != 2 ]', due)
         self.assertIn("exit 1", due)
 
+    def test_threads_posts_only_inside_the_cards_03_utc_slot(self):
+        # 2026-12-07 13:06Z / 12-08 14:13Z: a late card took the account's 3rd share and the 15 UTC slot of
+        # threads-autopilot was a cap skip. Inside 03:00..05:59 UTC it posts; before or after (GitHub's usual
+        # 08:47-09:54Z delay included), Threads is skipped. A naive time counts as UTC.
+        import datetime as dt
+        utc = dt.timezone.utc
+        for hour, minute, open_ in ((3, 0, True), (3, 10, True), (5, 59, True), (2, 59, False), (6, 0, False),
+                                    (9, 54, False), (13, 6, False), (14, 13, False), (20, 0, False)):
+            at = dt.datetime(2026, 12, 8, hour, minute, tzinfo=utc)
+            self.assertEqual(open_, C.threads_slot_open(at), at.isoformat())
+        self.assertFalse(C.threads_slot_open(dt.datetime(2026, 12, 8, 14, 13)))
+        self.assertTrue(C.threads_slot_open(dt.datetime(2026, 12, 8, 3, 30)))
+        tw = dt.timezone(dt.timedelta(hours=8))
+        self.assertFalse(C.threads_slot_open(dt.datetime(2026, 12, 8, 22, 13, tzinfo=tw)), "22:13 Taipei = 14:13Z")
+        self.assertTrue(C.threads_slot_open(dt.datetime(2026, 12, 8, 11, 10, tzinfo=tw)), "11:10 Taipei = 03:10Z")
+        start = dt.datetime(2026, 12, 8, 3, 0, tzinfo=utc)
+        self.assertFalse(C.threads_slot_open(threads_cap.slot_deadline(start)), "the share ends with threads_cap's")
+        self.assertTrue(C.threads_slot_open(threads_cap.slot_deadline(start) - dt.timedelta(seconds=1)))
+        e = event()
+        with mock.patch.object(C, "threads_image", return_value="m1") as image, \
+                mock.patch("threads_post.queued_today", return_value=None):
+            self.assertIsNone(C.post_threads("u", meta(e), e, now=dt.datetime(2026, 12, 8, 9, 10, tzinfo=utc)))
+            image.assert_not_called()
+            self.assertEqual("m1", C.post_threads("u", meta(e), e, now=dt.datetime(2026, 12, 8, 3, 10, tzinfo=utc)))
+
     def test_the_receipt_push_retries_after_a_fetch(self):
         wf = (Path(__file__).resolve().parents[1] / "workflows" / "countdown-daily.yml").read_text()
         keep = wf[wf.index("Keep today's posted receipt"):]

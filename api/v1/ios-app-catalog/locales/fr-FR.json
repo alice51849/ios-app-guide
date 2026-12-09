@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-08",
-  "content_digest": "fe28b8d7e89d4999955d0b5b32b11cb8e9c14435a5495477702fd76bdbe871e4",
+  "date_modified": "2026-12-09",
+  "content_digest": "1e1162310b409e43cf2dc79075793d226fb2ac4a3119a933c1452a29b69a6228",
   "locale": "fr-FR",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -109,7 +109,8 @@
         "écoute",
         "niveau",
         "préparation",
-        "990"
+        "990",
+        "toeic lecture"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1493,7 +1494,8 @@
         "trésorerie",
         "association",
         "cagnotte",
-        "location"
+        "location",
+        "dépenses projet"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1978,7 +1980,8 @@
         "polices",
         "écran verrouillé",
         "format 24h",
-        "réveil"
+        "réveil",
+        "horloge de chevet"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

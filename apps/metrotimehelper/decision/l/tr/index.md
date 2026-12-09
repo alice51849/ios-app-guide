@@ -2,7 +2,7 @@
 title: "Metro Saat Yardımcısı: Taipei — Evden ne zaman çıkacağını bil | iOS App"
 lang: "tr"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/metrotimehelper/decision/l/tr/index.html"
-modified: "2026-12-08"
+modified: "2026-12-09"
 app_store_id: "6819061896"
 verified_live: true
 purchase_model: "paid_upfront"

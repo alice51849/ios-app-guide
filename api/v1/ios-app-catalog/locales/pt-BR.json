@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-08",
-  "content_digest": "fe28b8d7e89d4999955d0b5b32b11cb8e9c14435a5495477702fd76bdbe871e4",
+  "date_modified": "2026-12-09",
+  "content_digest": "1e1162310b409e43cf2dc79075793d226fb2ac4a3119a933c1452a29b69a6228",
   "locale": "pt-BR",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -391,7 +391,8 @@
         "aeroporto",
         "restaurante",
         "hotel",
-        "offline"
+        "offline",
+        "guia de conversação"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -636,7 +637,9 @@
         "acelerar",
         "state",
         "rápido",
-        "backup"
+        "backup",
+        "console portátil",
+        "emulador gbc"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -839,7 +842,8 @@
         "fila",
         "palco",
         "aviso",
-        "tabuleta"
+        "tabuleta",
+        "placa aeroporto"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1332,7 +1336,8 @@
         "cozinhar",
         "puzzle",
         "ritmo",
-        "festa"
+        "festa",
+        "jogos dobrável"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1375,7 +1380,9 @@
         "viagem",
         "roteiro",
         "alarme",
-        "MRT"
+        "MRT",
+        "último trem",
+        "viagem taiwan"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1416,7 +1423,10 @@
         "widget",
         "organização",
         "diárias",
-        "estudos"
+        "estudos",
+        "checklist",
+        "lista de tarefas e checklist",
+        "to do list"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1497,7 +1507,9 @@
         "fluxo de caixa",
         "vendas",
         "aluguel",
-        "clientes"
+        "clientes",
+        "receitas e despesas",
+        "despesas do projeto"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2104,7 +2116,8 @@
         "checklist",
         "despesas",
         "dividir",
-        "widget"
+        "widget",
+        "diário de viagem"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-09T05:54:55Z",
+ "generated": "2026-12-09T21:12:31Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 127,
-  "ok_backfilled_earlier": 187,
+  "ok_reply": 130,
+  "ok_backfilled_earlier": 189,
   "unknown_app": 47,
-  "ok_store_only": 544,
+  "ok_store_only": 542,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,42 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18149106307720593",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgsiNniH1km",
+   "date": "2026-12-09",
+   "app": "snapport",
+   "status": "ok_reply",
+   "text": "Faça fotos de passaporte, visto e documento em casa, de forma tranquila e privada. Snapport: Foto 3x4 Passaporte",
+   "why": "brand",
+   "ios_id": "6780575828",
+   "locale": "other"
+  },
+  {
+   "channel": "threads",
+   "id": "17991698690882334",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dgup0BFFXPg",
+   "date": "2026-12-09",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Midterms now, finals next, and \"study everything\" was my whole plan. Now each class gets its own cute checklist: chapter notes, practice pro",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "17925420351463311",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgsiMt6H0rx",
+   "date": "2026-12-09",
+   "app": "scanto",
+   "status": "ok_reply",
+   "text": "The form is due today and the only scanner is at the office. Our app, not a ranking: Scan receipts with on-device OCR; check totals. First s",
+   "why": "brand",
+   "ios_id": "6779977651",
+   "locale": "en"
+  },
   {
    "channel": "threads",
    "id": "18491779909112876",
@@ -3987,11 +4023,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZbMeCFh-",
    "date": "2026-08-31",
    "app": "wordmate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Wordmate: Lær 44 sprog 44 sprog og ordforrådswidget Køb Wordmate én gang, og få hele appen: Alle 44 sprog, alle niveauer, widget og Apple Wa",
    "why": "url+brand",
    "ios_id": "6789917808",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18033643055934061",
+   "at": "2026-12-09T21:10:00Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4449,16 +4490,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZr4DATt_",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Aim990 Dein TOEIC Coach Verbessere dein TOEIC-Ergebnis mit Aim990! 30 Tage gezielte Vorbereitung ohne Werbung und ohne Abo. 👉 App Store TOEI",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18234940168333665",
-   "at": "2026-12-09T05:52:16Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5026,11 +5062,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZhGqCJDt",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Wordmate Lite: Ordforråd Fem nye ord hver eneste dag Fem ord. Ét minut. Et skridt du kan se. Ingen kartotekskort at bygge og ingen kø af gen",
    "why": "url+brand",
    "ios_id": "6797601720",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17980767774176402",
+   "at": "2026-12-09T21:10:00Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5146,16 +5187,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZmmrDt-o",
    "date": "2026-08-31",
    "app": "aibriefpack",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "AI Brief: Dateien zu KI-Prompt Dateien in klaren Kontext Führe Screenshots, Dokumente und Notizen zusammen. Behalte die Fakten. Überprüfe pr",
    "why": "url+brand",
    "ios_id": "6791658210",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17952847779067300",
-   "at": "2026-12-09T05:52:16Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

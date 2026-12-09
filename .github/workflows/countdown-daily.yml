@@ -3,7 +3,9 @@ name: Countdown card daily
 # One countdown card a day for the nearest big date (수능, 學測, 共通テスト,
 # Christmas, Lunar New Year), branded CountDaysNow, to Telegram, Threads and
 # Instagram. On Threads it takes the place of that day's picture post, so the
-# account stays at 3 posts a day. Zero token: the card is drawn by
+# account stays at 3 posts a day; only inside its 03:00-06:00 UTC slot: a late run
+# (GitHub often starts it at 08:47-09:54Z) skips Threads and that share stays unused
+# (countdown_cards.threads_slot_open, coordinator ruling 2026-12-09). Zero token: the card is drawn by
 # .github/scripts/countdown_cards.py.
 #
 # Once a day (2026-11-19): the day's posted receipt, posted-YYYYMMDD.json (Taiwan date) on the

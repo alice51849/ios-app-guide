@@ -463,8 +463,34 @@ def post_telegram(card, meta, e):
     return str((result.get("result") or {}).get("message_id") or "ok")
 
 
-def post_threads(url, meta, e):
+# The card has the account's 03:00 UTC share (threads-post.yml skips its picture post on a countdown day), so on
+# Threads it posts only inside that slot: from 03:00 UTC to the slot's grace end (threads_cap.slot_deadline, 06:00
+# UTC), the same share threads_cap gives the 03:00 slot. 2026-12-07 / 12-08 the run started 13:06Z / 14:13Z, became
+# the account's 3rd post of the rolling 24 hours and made threads-autopilot's 15 UTC slot a cap skip both days; a
+# post later in the morning holds the rolling 24 hours into the next day and the 13:00 evening slot (its cap skips
+# 11-27, 12-02, 12-03, 12-05 in growth/threads-cap-skips.json). Coordinator ruling 2026-12-09 09:07 card 1: post
+# only in its own 03:xx slot, a late run skips Threads. GitHub usually starts this workflow at 08:47-09:54Z
+# (line_watchdog.py), so on most days the card now goes to Telegram and Instagram only and the day's 03:00 share
+# stays unused (::notice:: says so). The account cap itself is unchanged.
+COUNTDOWN_THREADS_SLOT = dt.time(3, 0)
+
+
+def threads_slot_open(now=None):
+    """True while the card's Threads share (today's 03:00 UTC slot, to its grace end) is open; naive = UTC."""
+    now = threads_cap._utc(now or dt.datetime.now(dt.timezone.utc))
+    start = dt.datetime.combine(now.date(), COUNTDOWN_THREADS_SLOT, tzinfo=dt.timezone.utc)
+    return start <= now < threads_cap.slot_deadline(start)
+
+
+def post_threads(url, meta, e, now=None):
     """The Threads media id, or None when nothing went out."""
+    if not threads_slot_open(now):
+        start = threads_cap.slot_deadline(dt.datetime.combine(dt.date(2000, 1, 1), COUNTDOWN_THREADS_SLOT,
+                                                              tzinfo=dt.timezone.utc))
+        print(f"::notice::countdown: 倒數卡的 Threads 格是世界時 {COUNTDOWN_THREADS_SLOT.strftime('%H:%M')}"
+              f"～{start.strftime('%H:%M')}，這次晚跑不發 Threads（免得佔到 13:00 晚間格與 threads-autopilot"
+              " 15 UTC 那格的額度，當天 03:00 份額空著）；Telegram、Instagram 照常")
+        return None
     from threads_post import queued_today
     if queued_today():
         print("countdown: a queued Threads post has today's slot; Threads skipped")

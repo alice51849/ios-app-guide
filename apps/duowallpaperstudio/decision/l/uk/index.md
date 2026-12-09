@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — HD шпалери на складний екран | iOS App"
 lang: "uk"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/uk/index.html"
-modified: "2026-12-08"
+modified: "2026-12-09"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

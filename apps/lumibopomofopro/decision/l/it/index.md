@@ -2,7 +2,7 @@
 title: "miglior app zhuyin completa per bambini bilingue"
 lang: "it"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/lumibopomofopro/decision/l/it/index.html"
-modified: "2026-12-08"
+modified: "2026-12-09"
 app_store_id: "6775773117"
 verified_live: true
 purchase_model: "paid_upfront"

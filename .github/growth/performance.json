@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T10:47:58Z",
+  "updated_at": "2026-12-09T11:02:27Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 43 posts",
+    "instagram": "ok: 42 posts",
     "threads": "ok: 5 posts"
   },
   "boost": [
@@ -47,7 +47,7 @@
     },
     "locales": {
       "de": "b",
-      "en": "c",
+      "en": "b",
       "ja": "c",
       "ko": "c",
       "pt-BR": "b",
@@ -61,8 +61,8 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 9.5,
-        "keep_slot": 9,
+        "median_views": 6.5,
+        "keep_slot": 15,
         "daily": 2
       },
       "threads": {
@@ -94,7 +94,7 @@
       "en": {
         "hour": 9,
         "avg_views": 55.5,
-        "posts": 91,
+        "posts": 92,
         "hours": {
           "0": 24.2,
           "5": 0.0,
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 81,
+        "posts": 84,
         "hours": {
-          "1": 7.8,
+          "1": 7.3,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -195,7 +195,7 @@
           "3": 284.0,
           "6": 30.5,
           "13": 82.5,
-          "16": 15.3,
+          "16": 16.3,
           "23": 6.0
         }
       }
@@ -381,19 +381,19 @@
         "avg_score": 34.2
       },
       {
+        "key": "sononote",
+        "posts": 4,
+        "views": 129,
+        "engagement": 1,
+        "score": 134,
+        "avg_score": 33.5
+      },
+      {
         "key": "onepageppt",
         "posts": 8,
         "views": 247,
         "engagement": 3,
         "score": 262,
-        "avg_score": 32.8
-      },
-      {
-        "key": "sononote",
-        "posts": 4,
-        "views": 126,
-        "engagement": 1,
-        "score": 131,
         "avg_score": 32.8
       },
       {
@@ -621,20 +621,20 @@
         "avg_score": 9.9
       },
       {
-        "key": "lumibopomofo",
-        "posts": 14,
-        "views": 120,
-        "engagement": 3,
-        "score": 133,
-        "avg_score": 9.5
-      },
-      {
         "key": "tripbee",
         "posts": 6,
         "views": 51,
         "engagement": 0,
         "score": 51,
         "avg_score": 8.5
+      },
+      {
+        "key": "lumibopomofo",
+        "posts": 16,
+        "views": 120,
+        "engagement": 3,
+        "score": 133,
+        "avg_score": 8.3
       },
       {
         "key": "lumimission_b",
@@ -709,14 +709,6 @@
         "avg_score": 4.7
       },
       {
-        "key": "moneytag",
-        "posts": 7,
-        "views": 28,
-        "engagement": 1,
-        "score": 33,
-        "avg_score": 4.7
-      },
-      {
         "key": "aim990",
         "posts": 7,
         "views": 27,
@@ -731,6 +723,14 @@
         "engagement": 0,
         "score": 17,
         "avg_score": 4.2
+      },
+      {
+        "key": "moneytag",
+        "posts": 8,
+        "views": 28,
+        "engagement": 1,
+        "score": 33,
+        "avg_score": 4.1
       },
       {
         "key": "qrcodehalo",
@@ -762,6 +762,14 @@
         "views": 2,
         "engagement": 2,
         "score": 10,
+        "avg_score": 2.0
+      },
+      {
+        "key": "caldaily_b",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
         "avg_score": 2.0
       },
       {
@@ -888,11 +896,11 @@
       },
       {
         "key": "zh-Hant",
-        "posts": 97,
-        "views": 1834,
+        "posts": 100,
+        "views": 1839,
         "engagement": 19,
-        "score": 1919,
-        "avg_score": 19.8
+        "score": 1924,
+        "avg_score": 19.2
       },
       {
         "key": "fr",
@@ -904,11 +912,11 @@
       },
       {
         "key": "en",
-        "posts": 112,
+        "posts": 113,
         "views": 1632,
         "engagement": 16,
         "score": 1716,
-        "avg_score": 15.3
+        "avg_score": 15.2
       },
       {
         "key": "de",
@@ -1671,6 +1679,16 @@
         "avg_score": 34.0
       },
       {
+        "app": "sononote",
+        "locale": "zh-Hant",
+        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
+        "posts": 1,
+        "views": 29,
+        "engagement": 1,
+        "score": 34,
+        "avg_score": 34.0
+      },
+      {
         "app": "gmoney",
         "locale": "ja",
         "hook": "カテゴリ別に、使い道が見える",
@@ -1707,16 +1725,6 @@
         "posts": 1,
         "views": 31,
         "engagement": 0,
-        "score": 31,
-        "avg_score": 31.0
-      },
-      {
-        "app": "sononote",
-        "locale": "zh-Hant",
-        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
-        "posts": 1,
-        "views": 26,
-        "engagement": 1,
         "score": 31,
         "avg_score": 31.0
       },
@@ -2711,16 +2719,6 @@
         "avg_score": 7.0
       },
       {
-        "app": "lumibopomofo",
-        "locale": "en",
-        "hook": "37 friends to collect",
-        "posts": 1,
-        "views": 7,
-        "engagement": 0,
-        "score": 7,
-        "avg_score": 7.0
-      },
-      {
         "app": "tripplanet",
         "locale": "ja",
         "hook": "移動日のミッションも ワンタップで",
@@ -3041,6 +3039,16 @@
         "avg_score": 4.0
       },
       {
+        "app": "lumibopomofo",
+        "locale": "en",
+        "hook": "37 friends to collect",
+        "posts": 2,
+        "views": 7,
+        "engagement": 0,
+        "score": 7,
+        "avg_score": 3.5
+      },
+      {
         "app": "hourstag",
         "locale": "en",
         "hook": "That impulse buy did not cost you money. It cost you a whole",
@@ -3311,6 +3319,16 @@
         "avg_score": 2.0
       },
       {
+        "app": "caldaily_b",
+        "locale": "zh-Hant",
+        "hook": "不開 App 也能算",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
+      },
+      {
         "app": "lumibopomofo",
         "locale": "zh-Hant",
         "hook": "注音 原來這麼好玩！",
@@ -3324,11 +3342,11 @@
         "app": "lumibopomofo",
         "locale": "zh-Hant",
         "hook": "",
-        "posts": 5,
+        "posts": 6,
         "views": 1,
         "engagement": 1,
         "score": 6,
-        "avg_score": 1.2
+        "avg_score": 1.0
       },
       {
         "app": "wordmate",
@@ -4199,32 +4217,42 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
+      },
+      {
+        "app": "moneytag",
+        "locale": "zh-Hant",
+        "hook": "同一個標籤，跨專案一次加總",
+        "posts": 1,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
       }
     ],
     "variants": [
       {
         "key": "b",
-        "posts": 108,
+        "posts": 109,
         "views": 3294,
         "engagement": 10,
         "score": 3335,
-        "avg_score": 30.9
+        "avg_score": 30.6
       },
       {
         "key": "c",
-        "posts": 71,
+        "posts": 72,
         "views": 2103,
         "engagement": 6,
         "score": 2134,
-        "avg_score": 30.1
+        "avg_score": 29.6
       },
       {
         "key": "a",
-        "posts": 87,
-        "views": 1290,
+        "posts": 88,
+        "views": 1292,
         "engagement": 4,
-        "score": 1302,
-        "avg_score": 15.0
+        "score": 1304,
+        "avg_score": 14.8
       }
     ]
   },
@@ -10969,12 +10997,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 26,
+        "views": 29,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 31
+      "score": 34
     },
     {
       "channel": "instagram",
@@ -11493,7 +11521,7 @@
       "variant": "c",
       "metrics": {
         "views": 86,
-        "reach": 81,
+        "reach": 82,
         "likes": 0,
         "saves": 0,
         "shares": 0,
@@ -11594,6 +11622,90 @@
       "locale": "ko",
       "hook": "",
       "clip": "utility/word/aim990/applicant/ko",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18120771419606839",
+      "link": "https://www.instagram.com/reel/Dgr4DFAOp54/",
+      "posted_at": "2026-12-08T11:16:40",
+      "app": "moneytag",
+      "locale": "zh-Hant",
+      "hook": "同一個標籤，跨專案一次加總",
+      "clip": "moneytag/zh-Hant",
+      "kind": "clip",
+      "variant": "b",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18140305789730478",
+      "link": "https://www.instagram.com/p/Dgsxbwkj12u/",
+      "posted_at": "2026-12-08T19:37:59",
+      "app": "lumibopomofo",
+      "locale": "en",
+      "hook": "37 friends to collect",
+      "clip": "lumibopomofo/en",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "17914886127311041",
+      "link": "https://www.instagram.com/reel/DgtaLLkgQI-/",
+      "posted_at": "2026-12-09T01:34:12",
+      "app": "caldaily_b",
+      "locale": "zh-Hant",
+      "hook": "不開 App 也能算",
+      "clip": "caldaily_b/zh-Hant",
+      "kind": "clip",
+      "variant": "a",
+      "metrics": {
+        "views": 2,
+        "reach": 1,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 2
+    },
+    {
+      "channel": "instagram",
+      "id": "17941466775268322",
+      "link": "https://www.instagram.com/p/Dgt0W3sDtLy/",
+      "posted_at": "2026-12-09T05:22:54",
+      "app": "lumibopomofo",
+      "locale": "zh-Hant",
+      "hook": "",
+      "clip": "utility/zhuyin/lumibopomofo/zy07/zh-Hant",
       "kind": "utility",
       "variant": null,
       "metrics": {

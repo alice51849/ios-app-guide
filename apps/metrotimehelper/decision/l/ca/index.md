@@ -2,7 +2,7 @@
 title: "Taipei · Assistent del Metro — Sàpigues quan has de sortir | iOS App"
 lang: "ca"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/metrotimehelper/decision/l/ca/index.html"
-modified: "2026-12-09"
+modified: "2026-12-10"
 app_store_id: "6819061896"
 verified_live: true
 purchase_model: "paid_upfront"

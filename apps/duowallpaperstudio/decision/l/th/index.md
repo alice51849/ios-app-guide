@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — วอลเปเปอร์คู่ มือถือจอพับ | iOS App"
 lang: "th"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/th/index.html"
-modified: "2026-12-09"
+modified: "2026-12-10"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

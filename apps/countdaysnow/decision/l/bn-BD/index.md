@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — কাউন্টডাউন ও দিন গণনা উইজেট | iOS App"
 lang: "bn-BD"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/bn-BD/index.html"
-modified: "2026-12-09"
+modified: "2026-12-10"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

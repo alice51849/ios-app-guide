@@ -374,6 +374,15 @@ def build(pages: Path = PAGES, *, today: str | None = None,
         "APP_IMAGE_GALLERY " + " ".join(f"{k}={v}" for k, v in gallery.items()),
         flush=True,
     )
+    # The MY Relax Life long videos on the sleep / noise / focus / study pages
+    # survive page rebuilds the same way (geo/data/relax_video_embeds.json).
+    import relax_video_embeds
+
+    relax = relax_video_embeds.build(pages, today=today)
+    print(
+        "RELAX_VIDEO " + " ".join(f"{k}={v}" for k, v in relax.items()),
+        flush=True,
+    )
     return records
 
 

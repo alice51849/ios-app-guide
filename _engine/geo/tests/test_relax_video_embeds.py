@@ -76,7 +76,7 @@ class RelaxVideoEmbedsTest(unittest.TestCase):
             "<h1>", f"{relax.START}old{relax.END}<h1>"))
         self.assertEqual(self.build()["answer_pages"], 2)
         self.assertIn(relax.END + '<section class="wrap related-tools">', hit.read_text())
-        self.assertRegex(focus.read_text(), "0SAD1Z5fMKI|MA2u77Eoj1E")
+        self.assertIn("0SAD1Z5fMKI", focus.read_text())
         for path in (rival, topic, stale):
             self.assertNotIn(relax.START, path.read_text())
 
@@ -90,13 +90,16 @@ class RelaxVideoEmbedsTest(unittest.TestCase):
         config = relax.load_config()
         long1, lapland = config["videos"]["long1"]["id"], config["videos"]["lapland"]["id"]
         usable = lambda probe, today="2026-12-11": relax.usable_videos(config, today, probe)
-        self.assertEqual(usable(public), {"flagship", "long1", "lapland"})
+        self.assertEqual(usable(public), set(config["videos"]))
         self.assertEqual(usable(lambda _v: None), {"flagship", "long1"})
         self.assertEqual(usable(lambda _v: False), {"flagship", "long1"})
-        self.assertEqual(usable(lambda v: v != lapland), {"flagship", "long1"})
-        self.assertEqual(usable(lambda v: v != long1), {"flagship", "lapland"})
-        self.assertEqual(usable(public, "2027-01-07"), {"flagship"})
+        self.assertEqual(usable(lambda v: v != lapland), set(config["videos"]) - {"lapland"})
+        self.assertEqual(usable(lambda v: v != long1), set(config["videos"]) - {"long1"})
+        self.assertEqual(usable(public, "2027-01-07"), {"flagship", "train", "cafe"})
         self.assertEqual(relax.choose(config, "focus", "x", {"flagship"}), "flagship")
+        self.assertEqual(relax.choose(config, "rain", "x", {"flagship"}), "flagship")
+        self.assertEqual(relax.choose(config, "sleep", "x", {"flagship", "cafe"}, {"x": "cafe"}), "cafe")
+        self.assertEqual(relax.choose(config, "sleep", "x", {"flagship"}, {"x": "cafe"}), "flagship")
 
     def test_pin_feed_lists_only_due_items_on_pages_with_that_video(self):
         pins = json.loads(relax.PINS_PATH.read_text(encoding="utf-8"))

@@ -18,13 +18,18 @@ the endpoint cannot be read nothing changes (``probation`` videos wait until it
 answers).  All pages of one App are treated alike, so the route-99 control
 comparison (internal links only) is not skewed.
 
+Also writes ``relax-video/pins.xml``, the RSS feed Pinterest's own RSS
+auto-publish reads (``geo/data/relax_video_pins.json``: 2-3 dated items a day,
+each a different 1000x1500 picture linking to a page that embeds that video).
+
 Called at the end of ``app_hook_clips.build`` so every pipeline step that
 re-injects the hook clip after a page rebuild re-injects this block too.
 """
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timezone
+from email.utils import format_datetime
 import hashlib
 import html
 import json
@@ -34,12 +39,22 @@ import re
 from typing import Callable
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 
 from official_locales import OFFICIAL_LOCALES
+from site_config import PUBLIC_SITE  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 CONFIG_PATH = HERE / "data" / "relax_video_embeds.json"
 SCHEMA = "lumi.relax-video-embeds/v1"
+SITE = os.environ.get("GEO_SITE", PUBLIC_SITE).rstrip("/")
+PINS_PATH = HERE / "data" / "relax_video_pins.json"
+PINS_SCHEMA = "lumi.relax-video-pins/v1"
+FEED_RELATIVE = Path("relax-video") / "pins.xml"
+PIN_IMAGES = Path("relax-video") / "pins"
+PIN_SIZE = (1000, 1500)
+MEDIA_NS = "http://search.yahoo.com/mrss/"
+ATOM_NS = "http://www.w3.org/2005/Atom"
 START = "<!-- relax-video:start -->"
 END = "<!-- relax-video:end -->"
 BLOCK_RE = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
@@ -214,6 +229,74 @@ def _targets(pages: Path, config: dict):
                 yield path, locale, topic, path.stem, ANSWER_ANCHORS, ids
 
 
+def pin_items(pages: Path, config: dict, pins: dict, today: str) -> list[dict]:
+    """Due items whose picture exists and whose page embeds that very video."""
+    ready = []
+    for item in pins["items"]:
+        image = pages / PIN_IMAGES / f"{item['id']}.jpg"
+        page = pages / item["page"]
+        if item["date"] > today or not image.is_file() or not page.is_file():
+            continue
+        block = BLOCK_RE.search(page.read_text(encoding="utf-8"))
+        if block and config["videos"][item["video"]]["id"] in block.group(0):
+            ready.append({**item, "bytes": image.stat().st_size})
+    return sorted(ready, key=lambda item: (item["date"], item["id"]), reverse=True)
+
+
+def render_feed(channel: dict, items: list[dict]) -> str:
+    ET.register_namespace("media", MEDIA_NS)
+    ET.register_namespace("atom", ATOM_NS)
+    rss = ET.Element("rss", {"version": "2.0"})
+    root = ET.SubElement(rss, "channel")
+
+    def add(parent, tag, text=None, **attributes):
+        node = ET.SubElement(parent, tag, {k: str(v) for k, v in attributes.items()})
+        node.text = text
+
+    def stamp(day: str) -> str:
+        return format_datetime(datetime.fromisoformat(day).replace(tzinfo=timezone.utc))
+
+    add(root, "title", channel["title"])
+    add(root, "link", f"{SITE}/")
+    add(root, "description", channel["description"])
+    add(root, "language", "en")
+    add(root, f"{{{ATOM_NS}}}link", href=f"{SITE}/{FEED_RELATIVE.as_posix()}",
+        rel="self", type="application/rss+xml")
+    if items:
+        add(root, "lastBuildDate", stamp(items[0]["date"]))
+    for item in items:
+        image = f"{SITE}/{PIN_IMAGES.as_posix()}/{item['id']}.jpg"
+        node = ET.SubElement(root, "item")
+        add(node, "title", item["title"])
+        add(node, "link", f"{SITE}/{item['page']}#relax-video")
+        add(node, "guid", f"relax-video-pin:{item['id']}", isPermaLink="false")
+        add(node, "pubDate", stamp(item["date"]))
+        add(node, "description", item["description"])
+        add(node, "enclosure", url=image, length=item["bytes"], type="image/jpeg")
+        add(node, f"{{{MEDIA_NS}}}content", url=image, type="image/jpeg",
+            medium="image", width=PIN_SIZE[0], height=PIN_SIZE[1])
+    ET.indent(rss, space="  ")
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        + ET.tostring(rss, encoding="unicode") + "\n"
+    )
+
+
+def build_feed(pages: Path, config: dict, today: str) -> int:
+    pins = json.loads(PINS_PATH.read_text(encoding="utf-8"))
+    if pins.get("schema") != PINS_SCHEMA:
+        raise RelaxVideoError(f"unexpected pins schema: {pins.get('schema')!r}")
+    if not (pages / PIN_IMAGES).is_dir():
+        return 0
+    items = pin_items(pages, config, pins, today)
+    path = pages / FEED_RELATIVE
+    if items:
+        text = render_feed(pins["channel"], items)
+        if not path.is_file() or path.read_text(encoding="utf-8") != text:
+            path.write_text(text, encoding="utf-8")
+    return len(items)
+
+
 def build(pages: Path, *, today: str | None = None,
           probe_video: Callable[[str], bool | None] = probe) -> dict[str, int]:
     config = load_config()
@@ -239,6 +322,7 @@ def build(pages: Path, *, today: str | None = None,
         if updated != source:
             path.write_text(updated, encoding="utf-8")
             stats["changed"] += 1
+    stats["pins"] = build_feed(pages, config, today)
     return stats
 
 

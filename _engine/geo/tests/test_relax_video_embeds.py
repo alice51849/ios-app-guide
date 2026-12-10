@@ -53,7 +53,7 @@ class RelaxVideoEmbedsTest(unittest.TestCase):
     def test_app_page_gets_localized_video_after_download_and_is_idempotent(self):
         path = self.put("ja/sereno.html", page(SERENO, tools=False))
         original = path.read_text(encoding="utf-8")
-        self.assertEqual(self.build(), {"app_pages": 1, "answer_pages": 0, "changed": 1})
+        self.assertEqual(self.build(), {"app_pages": 1, "answer_pages": 0, "changed": 1, "pins": 0})
         text = path.read_text(encoding="utf-8")
         self.assertIn("youtube-nocookie.com/embed/Rq8-SazTxGM", text)
         self.assertIn('loading="lazy"', text)
@@ -97,6 +97,25 @@ class RelaxVideoEmbedsTest(unittest.TestCase):
         self.assertEqual(usable(lambda v: v != long1), {"flagship", "lapland"})
         self.assertEqual(usable(public, "2027-01-07"), {"flagship"})
         self.assertEqual(relax.choose(config, "focus", "x", {"flagship"}), "flagship")
+
+    def test_pin_feed_lists_only_due_items_on_pages_with_that_video(self):
+        pins = json.loads(relax.PINS_PATH.read_text(encoding="utf-8"))
+        self.assertEqual(len({i["id"] for i in pins["items"]}), len(pins["items"]))
+        self.assertEqual(len({i["page"] for i in pins["items"]}), len(pins["items"]))
+        for item in pins["items"]:
+            self.assertIn("AI-generated", item["description"])
+            self.put(f"relax-video/pins/{item['id']}.jpg", "x")
+            topic = relax.topic_for_slug(Path(item["page"]).stem)
+            self.assertIsNotNone(topic, item["page"])
+            self.put(item["page"], page(SERENO if topic != "focus" else LOCKHOUR))
+        self.assertEqual(self.build("2026-12-10")["pins"], 2)
+        self.assertEqual(self.build("2026-12-31")["pins"], len(pins["items"]))
+        feed = (self.pages / relax.FEED_RELATIVE).read_text(encoding="utf-8")
+        self.assertEqual(feed.count("#relax-video"), len(pins["items"]))
+        self.assertIn('width="1000" height="1500"', feed)
+        # A page that stops embedding the video drops out of the feed.
+        self.assertLess(self.build("2026-12-31", lambda v: v == "Rq8-SazTxGM")["pins"],
+                        len(pins["items"]))
 
 
 if __name__ == "__main__":

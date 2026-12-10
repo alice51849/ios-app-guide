@@ -1,0 +1,18 @@
+{
+ "schema": "lumi.relax-video-pins/v1",
+ "note": "影片頻道 Pinterest 官方「RSS 自動發布」用的訂閱檔項目（relax-video/pins.xml）。一筆＝一張不同畫面的直式圖（1000×1500，片中真實畫面＋帶字標題＋AI 生成標示），連到指南站已嵌入該片的頁面；到了 date（世界協調時間）才放進訂閱檔，每天 2～3 筆。圖檔在指南站 relax-video/pins/<id>.jpg；圖檔不在、或該頁目前沒嵌這支片，就不放。加新片：先在 relax_video_embeds.json 加片，再加圖與項目。",
+ "channel": {
+  "title": "MY Relax Life – relaxing long videos",
+  "description": "Cozy fireplaces, snowy nights and calm background music for sleep, study and focus. AI-generated videos from the MY Relax Life YouTube channel."
+ },
+ "items": [
+  {"id": "flagship-hearth-puppy", "date": "2026-12-10", "video": "flagship", "page": "answers/fireplace-sounds-app-for-sleep-on-iphone.html", "title": "10 Hours of Crackling Fireplace Sounds for Sleep (No Music)", "description": "A puppy asleep by the hearth on a snowy night. Ten hours of crackling fire, no music, for deep sleep. AI-generated video by MY Relax Life."},
+  {"id": "christmas-chapel", "date": "2026-12-10", "video": "long1", "page": "answers/how-to-stay-focused-while-studying.html", "title": "Christmas Eve Ambience: Snowy Village View with Soft Piano Carols", "description": "Candles on the window seat and a little chapel in the snow. Three hours of gentle Christmas piano. AI-generated video by MY Relax Life."},
+  {"id": "flagship-lamplit-window", "date": "2026-12-11", "video": "flagship", "page": "answers/best-sleep-sounds-app.html", "title": "Snowy Night Cabin: Fireplace Sounds to Fall Asleep To", "description": "Lamplight, snow falling on the pines outside and a steady fire. Ten hours, no music. AI-generated video by MY Relax Life."},
+  {"id": "christmas-tree-cat", "date": "2026-12-11", "video": "long1", "page": "answers/best-focus-app-app.html", "title": "Cozy Christmas Tree and Sleeping Cat: 3 Hours of Piano", "description": "A ginger cat asleep under a glowing tree, with soft Christmas piano for reading, studying or wrapping gifts. AI-generated video by MY Relax Life."},
+  {"id": "christmas-hearth", "date": "2026-12-12", "video": "long1", "page": "answers/best-study-time-tracker-no-subscription-app.html", "title": "Cozy Christmas Fireplace with Gentle Piano, 3 Hours", "description": "A garlanded stone fireplace and quiet piano carols as a background for a slow evening. AI-generated video by MY Relax Life."},
+  {"id": "lapland-cabin", "date": "2026-12-12", "video": "lapland", "page": "answers/focus-sounds-app-pay-once-no-subscription.html", "title": "Snowy Christmas Cabin in the Woods with Harp Carols", "description": "Snow drifting past log cabins and lanterns, with three hours of Christmas harp. AI-generated video by MY Relax Life."},
+  {"id": "christmas-window-seat", "date": "2026-12-13", "video": "long1", "page": "answers/best-focus-app-to-stop-phone-distractions-working-from-home.html", "title": "Calm Focus: Gentle Christmas Piano for Work and Study", "description": "A lamplit window seat above a snowy village, with three hours of gentle piano in the background. AI-generated video by MY Relax Life."},
+  {"id": "lapland-path", "date": "2026-12-13", "video": "lapland", "page": "answers/best-focus-app.html", "title": "Quiet Snowfall: Winter Forest Path with Christmas Harp", "description": "A lantern-lit path through a snowy forest and three hours of harp carols. AI-generated video by MY Relax Life."}
+ ]
+}

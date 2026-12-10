@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — Visszaszámláló és widget | iOS App"
 lang: "hu"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/hu/index.html"
-modified: "2026-12-09"
+modified: "2026-12-10"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

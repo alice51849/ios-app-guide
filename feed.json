@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-10",
- "generated_at": "2026-12-10T06:00:44Z",
+ "generated_at": "2026-12-10T16:02:00Z",
  "items": {
   "bluesky": [
    {
@@ -138,86 +138,43 @@
    },
    {
     "kind": "clip",
-    "key": "shotinbox/en",
-    "locale": "en",
-    "app": "shotinbox",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8wjz03.mp4",
-    "hook": "Search the text inside them",
-    "name": "ShotInbox AI: Sort Screenshots",
-    "title": "Search the text inside them | OCR Search & Photo Cleaner | ShotInbox",
+    "key": "studydown/ko",
+    "locale": "ko",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c50eax.mp4",
+    "hook": "마감일까지 D-day 확인",
+    "name": "Studydown: 집중 타이머",
+    "title": "마감일까지 D-day 확인 | 책상에 엎어 두세요 | Studydown",
     "tags": [
-     "#SortScreenshots",
-     "#OCRSearch",
-     "#PhotoCleaner",
-     "#ShotInbox"
+     "#집중타이머",
+     "#공부",
+     "#공부시간",
+     "#스터디",
+     "#Studydown"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #ShotInbox",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
-    "store": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802166527?action=write-review"
-    },
-    "keywords": [
-     "organizer",
-     "manager",
-     "duplicate",
-     "similar",
-     "text",
-     "receipts"
-    ],
-    "keyline": "OCR Search & Photo Cleaner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f6c970e3cb08d22c",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lockhour_b/ja",
-    "locale": "ja",
-    "app": "lockhour_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/241j07.mp4",
-    "hook": "おやすみ前で、スクロールを止める",
-    "name": "LockHour Pro：アプリ制限・集中タイマー",
-    "title": "おやすみ前で、スクロールを止める | スマホ依存対策・スクリーンタイム管理 | LockHour Pro アプリ制限",
-    "tags": [
-     "#ロック",
-     "#時間管理",
-     "#デジタルデトックス",
-     "#自制",
-     "#LockHourProアプリ制限"
-    ],
-    "caption": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #LockHourProアプリ制限",
-    "button": "App Storeで入手",
+    "caption": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #Studydown",
+    "button": "App Store에서 받기",
     "variant": "c",
-    "alt": "LockHour Pro：アプリ制限・集中タイマー — おやすみ前で、スクロールを止める — 場面ごとの、集中モード — スマホ依存対策・スクリーンタイム管理",
-    "store": "https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+    "alt": "Studydown: 집중 타이머 — 마감일까지 D-day 확인 — 시작 누르고 엎어 두세요 — 책상에 엎어 두세요",
+    "store": "https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
+     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "スクリーンタイム",
-     "ポモドーロ",
-     "勉強タイマー",
-     "ロック",
-     "時間管理",
-     "デジタルデトックス"
+     "공부",
+     "공부시간",
+     "스터디",
+     "스톱워치",
+     "생산성",
+     "습관"
     ],
-    "keyline": "スマホ依存対策・スクリーンタイム管理",
+    "keyline": "책상에 엎어 두세요",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "6d4bb851490d5d7d",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -503,86 +460,43 @@
    },
    {
     "kind": "clip",
-    "key": "shotinbox/en",
-    "locale": "en",
-    "app": "shotinbox",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8wjz03.mp4",
-    "hook": "Search the text inside them",
-    "name": "ShotInbox AI: Sort Screenshots",
-    "title": "Search the text inside them | OCR Search & Photo Cleaner | ShotInbox",
+    "key": "studydown/ko",
+    "locale": "ko",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c50eax.mp4",
+    "hook": "마감일까지 D-day 확인",
+    "name": "Studydown: 집중 타이머",
+    "title": "마감일까지 D-day 확인 | 책상에 엎어 두세요 | Studydown",
     "tags": [
-     "#SortScreenshots",
-     "#OCRSearch",
-     "#PhotoCleaner",
-     "#ShotInbox"
+     "#집중타이머",
+     "#공부",
+     "#공부시간",
+     "#스터디",
+     "#Studydown"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
-    "store": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802166527?action=write-review"
-    },
-    "keywords": [
-     "organizer",
-     "manager",
-     "duplicate",
-     "similar",
-     "text",
-     "receipts"
-    ],
-    "keyline": "OCR Search & Photo Cleaner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f6c970e3cb08d22c",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lockhour_b/ja",
-    "locale": "ja",
-    "app": "lockhour_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/241j07.mp4",
-    "hook": "おやすみ前で、スクロールを止める",
-    "name": "LockHour Pro：アプリ制限・集中タイマー",
-    "title": "おやすみ前で、スクロールを止める | スマホ依存対策・スクリーンタイム管理 | LockHour Pro アプリ制限",
-    "tags": [
-     "#ロック",
-     "#時間管理",
-     "#デジタルデトックス",
-     "#自制",
-     "#LockHourProアプリ制限"
-    ],
-    "caption": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #デジタルデトックス #自制 #LockHourProアプリ制限",
-    "button": "App Storeで入手",
+    "caption": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #공부시간 #스터디 #Studydown",
+    "button": "App Store에서 받기",
     "variant": "c",
-    "alt": "LockHour Pro：アプリ制限・集中タイマー — おやすみ前で、スクロールを止める — 場面ごとの、集中モード — スマホ依存対策・スクリーンタイム管理",
-    "store": "https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+    "alt": "Studydown: 집중 타이머 — 마감일까지 D-day 확인 — 시작 누르고 엎어 두세요 — 책상에 엎어 두세요",
+    "store": "https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
+     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "スクリーンタイム",
-     "ポモドーロ",
-     "勉強タイマー",
-     "ロック",
-     "時間管理",
-     "デジタルデトックス"
+     "공부",
+     "공부시간",
+     "스터디",
+     "스톱워치",
+     "생산성",
+     "습관"
     ],
-    "keyline": "スマホ依存対策・スクリーンタイム管理",
+    "keyline": "책상에 엎어 두세요",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "6d4bb851490d5d7d",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -790,118 +704,58 @@
    },
    {
     "kind": "clip",
-    "key": "shotinbox/en",
-    "locale": "en",
-    "app": "shotinbox",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8wjz03.mp4",
-    "hook": "Search the text inside them",
-    "name": "ShotInbox AI: Sort Screenshots",
-    "title": "Search the text inside them | OCR Search & Photo Cleaner | ShotInbox",
+    "key": "studydown/ko",
+    "locale": "ko",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c50eax.mp4",
+    "hook": "마감일까지 D-day 확인",
+    "name": "Studydown: 집중 타이머",
+    "title": "마감일까지 D-day 확인 | 책상에 엎어 두세요 | Studydown",
     "tags": [
-     "#SortScreenshots",
-     "#OCRSearch",
-     "#PhotoCleaner",
-     "#ShotInbox"
+     "#집중타이머",
+     "#공부",
+     "#공부시간",
+     "#스터디",
+     "#Studydown"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
-    "store": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802166527?action=write-review"
-    },
-    "keywords": [
-     "organizer",
-     "manager",
-     "duplicate",
-     "similar",
-     "text",
-     "receipts"
-    ],
-    "keyline": "OCR Search & Photo Cleaner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f6c970e3cb08d22c",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Search the text inside them | ShotInbox #Shorts",
-     "description": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\n\nShotInbox AI: Sort Screenshots\nApp Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6802166527?action=write-review\n\norganizer · manager · duplicate · similar · text · receipts\n\n#Shorts #SortScreenshots #ShotInbox",
-     "tags": [
-      "organizer",
-      "manager",
-      "duplicate",
-      "similar",
-      "text",
-      "receipts",
-      "SortScreenshots",
-      "OCRSearch",
-      "PhotoCleaner",
-      "ShotInbox"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lockhour_b/ja",
-    "locale": "ja",
-    "app": "lockhour_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/241j07.mp4",
-    "hook": "おやすみ前で、スクロールを止める",
-    "name": "LockHour Pro：アプリ制限・集中タイマー",
-    "title": "おやすみ前で、スクロールを止める | スマホ依存対策・スクリーンタイム管理 | LockHour Pro アプリ制限",
-    "tags": [
-     "#ロック",
-     "#時間管理",
-     "#デジタルデトックス",
-     "#自制",
-     "#LockHourProアプリ制限"
-    ],
-    "caption": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #デジタルデトックス #自制 #LockHourProアプリ制限",
-    "button": "App Storeで入手",
+    "caption": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #공부시간 #스터디 #Studydown",
+    "button": "App Store에서 받기",
     "variant": "c",
-    "alt": "LockHour Pro：アプリ制限・集中タイマー — おやすみ前で、スクロールを止める — 場面ごとの、集中モード — スマホ依存対策・スクリーンタイム管理",
-    "store": "https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+    "alt": "Studydown: 집중 타이머 — 마감일까지 D-day 확인 — 시작 누르고 엎어 두세요 — 책상에 엎어 두세요",
+    "store": "https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
+     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "スクリーンタイム",
-     "ポモドーロ",
-     "勉強タイマー",
-     "ロック",
-     "時間管理",
-     "デジタルデトックス"
+     "공부",
+     "공부시간",
+     "스터디",
+     "스톱워치",
+     "생산성",
+     "습관"
     ],
-    "keyline": "スマホ依存対策・スクリーンタイム管理",
+    "keyline": "책상에 엎어 두세요",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "6d4bb851490d5d7d",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "おやすみ前で、スクロールを止める | LockHour Pro アプリ制限 #Shorts",
-     "description": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\n\nLockHour Pro：アプリ制限・集中タイマー\nApp Store: https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6780107485?action=write-review\n\nスクリーンタイム · ポモドーロ · 勉強タイマー · ロック · 時間管理 · デジタルデトックス\n\n#Shorts #ロック #LockHourProアプリ制限",
+     "title": "마감일까지 D-day 확인 | Studydown #Shorts",
+     "description": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\n\nStudydown: 집중 타이머\nApp Store: https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown\n이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다\nhttps://apps.apple.com/app/id6807335593?action=write-review\n\n공부 · 공부시간 · 스터디 · 스톱워치 · 생산성 · 습관\n\n#Shorts #집중타이머 #Studydown",
      "tags": [
-      "スクリーンタイム",
-      "ポモドーロ",
-      "勉強タイマー",
-      "ロック",
-      "時間管理",
-      "デジタルデトックス",
-      "自制",
-      "LockHourProアプリ制限",
-      "LockHour Pro アプリ制限"
+      "공부",
+      "공부시간",
+      "스터디",
+      "스톱워치",
+      "생산성",
+      "습관",
+      "집중타이머",
+      "Studydown"
      ]
     },
     "slot": 15
@@ -1054,96 +908,49 @@
    },
    {
     "kind": "clip",
-    "key": "shotinbox/en",
-    "locale": "en",
-    "app": "shotinbox",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8wjz03.mp4",
-    "hook": "Search the text inside them",
-    "name": "ShotInbox AI: Sort Screenshots",
-    "title": "Search the text inside them | OCR Search & Photo Cleaner | ShotInbox",
+    "key": "studydown/ko",
+    "locale": "ko",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c50eax.mp4",
+    "hook": "마감일까지 D-day 확인",
+    "name": "Studydown: 집중 타이머",
+    "title": "마감일까지 D-day 확인 | 책상에 엎어 두세요 | Studydown",
     "tags": [
-     "#SortScreenshots",
-     "#OCRSearch",
-     "#PhotoCleaner",
-     "#ShotInbox"
+     "#집중타이머",
+     "#공부",
+     "#공부시간",
+     "#스터디",
+     "#Studydown"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
-    "store": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802166527?action=write-review"
-    },
-    "keywords": [
-     "organizer",
-     "manager",
-     "duplicate",
-     "similar",
-     "text",
-     "receipts"
-    ],
-    "keyline": "OCR Search & Photo Cleaner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f6c970e3cb08d22c",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
-     "link": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lockhour_b/ja",
-    "locale": "ja",
-    "app": "lockhour_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/241j07.mp4",
-    "hook": "おやすみ前で、スクロールを止める",
-    "name": "LockHour Pro：アプリ制限・集中タイマー",
-    "title": "おやすみ前で、スクロールを止める | スマホ依存対策・スクリーンタイム管理 | LockHour Pro アプリ制限",
-    "tags": [
-     "#ロック",
-     "#時間管理",
-     "#デジタルデトックス",
-     "#自制",
-     "#LockHourProアプリ制限"
-    ],
-    "caption": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #デジタルデトックス #自制 #LockHourProアプリ制限",
-    "button": "App Storeで入手",
+    "caption": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #공부시간 #스터디 #Studydown",
+    "button": "App Store에서 받기",
     "variant": "c",
-    "alt": "LockHour Pro：アプリ制限・集中タイマー — おやすみ前で、スクロールを止める — 場面ごとの、集中モード — スマホ依存対策・スクリーンタイム管理",
-    "store": "https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+    "alt": "Studydown: 집중 타이머 — 마감일까지 D-day 확인 — 시작 누르고 엎어 두세요 — 책상에 엎어 두세요",
+    "store": "https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
+     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "スクリーンタイム",
-     "ポモドーロ",
-     "勉強タイマー",
-     "ロック",
-     "時間管理",
-     "デジタルデトックス"
+     "공부",
+     "공부시간",
+     "스터디",
+     "스톱워치",
+     "생산성",
+     "습관"
     ],
-    "keyline": "スマホ依存対策・スクリーンタイム管理",
+    "keyline": "책상에 엎어 두세요",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "6d4bb851490d5d7d",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #デジタルデトックス #自制 #LockHourProアプリ制限\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
-     "link": "https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8"
+     "description": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #공부시간 #스터디 #Studydown\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
+     "link": "https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
@@ -1317,94 +1124,48 @@
    },
    {
     "kind": "clip",
-    "key": "shotinbox/en",
-    "locale": "en",
-    "app": "shotinbox",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8wjz03.mp4",
-    "hook": "Search the text inside them",
-    "name": "ShotInbox AI: Sort Screenshots",
-    "title": "Search the text inside them | OCR Search & Photo Cleaner | ShotInbox",
+    "key": "studydown/ko",
+    "locale": "ko",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c50eax.mp4",
+    "hook": "마감일까지 D-day 확인",
+    "name": "Studydown: 집중 타이머",
+    "title": "마감일까지 D-day 확인 | 책상에 엎어 두세요 | Studydown",
     "tags": [
-     "#SortScreenshots",
-     "#OCRSearch",
-     "#PhotoCleaner",
-     "#ShotInbox"
+     "#집중타이머",
+     "#공부",
+     "#공부시간",
+     "#스터디",
+     "#Studydown"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
-    "store": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6802166527?action=write-review"
-    },
-    "keywords": [
-     "organizer",
-     "manager",
-     "duplicate",
-     "similar",
-     "text",
-     "receipts"
-    ],
-    "keyline": "OCR Search & Photo Cleaner",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "f6c970e3cb08d22c",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "lockhour_b/ja",
-    "locale": "ja",
-    "app": "lockhour_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/241j07.mp4",
-    "hook": "おやすみ前で、スクロールを止める",
-    "name": "LockHour Pro：アプリ制限・集中タイマー",
-    "title": "おやすみ前で、スクロールを止める | スマホ依存対策・スクリーンタイム管理 | LockHour Pro アプリ制限",
-    "tags": [
-     "#ロック",
-     "#時間管理",
-     "#デジタルデトックス",
-     "#自制",
-     "#LockHourProアプリ制限"
-    ],
-    "caption": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #デジタルデトックス #自制 #LockHourProアプリ制限",
-    "button": "App Storeで入手",
+    "caption": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #공부시간 #스터디 #Studydown",
+    "button": "App Store에서 받기",
     "variant": "c",
-    "alt": "LockHour Pro：アプリ制限・集中タイマー — おやすみ前で、スクロールを止める — 場面ごとの、集中モード — スマホ依存対策・スクリーンタイム管理",
-    "store": "https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+    "alt": "Studydown: 집중 타이머 — 마감일까지 D-day 확인 — 시작 누르고 엎어 두세요 — 책상에 엎어 두세요",
+    "store": "https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
+     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "スクリーンタイム",
-     "ポモドーロ",
-     "勉強タイマー",
-     "ロック",
-     "時間管理",
-     "デジタルデトックス"
+     "공부",
+     "공부시간",
+     "스터디",
+     "스톱워치",
+     "생산성",
+     "습관"
     ],
-    "keyline": "スマホ依存対策・スクリーンタイム管理",
+    "keyline": "책상에 엎어 두세요",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "6d4bb851490d5d7d",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "おやすみ前で、スクロールを止める\n場面ごとの、集中モード\nスマホ依存対策・スクリーンタイム管理\nLockHour Pro：アプリ制限・集中タイマー\nApp Storeで「LockHour Pro アプリ制限」を検索\nAndroidはGoogle Playで\n\n#ロック #時間管理 #デジタルデトックス #自制 #LockHourProアプリ制限\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour"
+     "caption": "마감일까지 D-day 확인\n시작 누르고 엎어 두세요\n책상에 엎어 두세요\nStudydown: 집중 타이머\nApp Store에서 'Studydown' 검색\nAndroid는 Google Play에서\n\n#집중타이머 #공부 #공부시간 #스터디 #Studydown\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown"
     },
     "slot": 15
    }
@@ -1558,7 +1319,7 @@
      "#求職",
      "#CVDeskATS履歷"
     ],
-    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「履歷範本」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #CVDeskATS履歷",
+    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「ats 履歷」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #CVDeskATS履歷",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "CV Desk ATS 履歷製作 — 點修正建議，提升分數 — 每款範本，都相容 ATS — 履歷範本・履歷健檢・PDF匯出",
@@ -2639,7 +2400,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -2682,7 +2443,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #Unblurry照片變清晰",
+    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 挑一張模糊照片 — AI 修復，全在手機完成 — 老照片修復・翻新舊相片",
@@ -2768,7 +2529,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -4307,7 +4068,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #BattAI배터리",
+    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 'BattAI 배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "BattAI: 배터리 상태 점수 — 수리·중고 판매에 쓰는 배터리 리포트 — 배터리 상태 점수와 점수를 만드는 요소 — 배터리 성능·수명 확인·완충 알림",
@@ -5246,7 +5007,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -6142,7 +5903,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #MochiDoneStamp上次何時",
+    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi DoneStamp：上次何時 — 做完，點一下 — 下次該做了沒，一眼就知道",
@@ -6781,7 +6542,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -8830,7 +8591,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -9513,7 +9274,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -9856,7 +9617,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -11092,7 +10853,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -11135,7 +10896,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #Unblurry照片變清晰",
+    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 銳化，拯救相機手震 — 太暗了？低光源幫你提亮 — 老照片修復・翻新舊相片",
@@ -11221,7 +10982,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -12843,7 +12604,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -14342,7 +14103,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -18215,7 +17976,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -18612,7 +18373,7 @@
      "#求職",
      "#CVDeskATS履歷"
     ],
-    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「履歷範本」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷",
+    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「ats 履歷」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "CV Desk ATS 履歷製作 — 點修正建議，提升分數 — 每款範本，都相容 ATS — 履歷範本・履歷健檢・PDF匯出",
@@ -20073,7 +19834,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -20134,7 +19895,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
+    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 挑一張模糊照片 — AI 修復，全在手機完成 — 老照片修復・翻新舊相片",
@@ -20250,7 +20011,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -22365,7 +22126,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
+    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 'BattAI 배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "BattAI: 배터리 상태 점수 — 수리·중고 판매에 쓰는 배터리 리포트 — 배터리 상태 점수와 점수를 만드는 요소 — 배터리 성능·수명 확인·완충 알림",
@@ -23647,7 +23408,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -24875,7 +24636,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
+    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi DoneStamp：上次何時 — 做完，點一下 — 下次該做了沒，一眼就知道",
@@ -25744,7 +25505,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -28540,7 +28301,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -29469,7 +29230,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -29931,7 +29692,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -31622,7 +31383,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -31683,7 +31444,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
+    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 銳化，拯救相機手震 — 太暗了？低光源幫你提亮 — 老照片修復・翻新舊相片",
@@ -31799,7 +31560,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -34016,7 +33777,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -36053,7 +35814,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -41335,7 +41096,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -41772,7 +41533,7 @@
      "#求職",
      "#CVDeskATS履歷"
     ],
-    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「履歷範本」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷",
+    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「ats 履歷」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "CV Desk ATS 履歷製作 — 點修正建議，提升分數 — 每款範本，都相容 ATS — 履歷範本・履歷健檢・PDF匯出",
@@ -41799,7 +41560,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「履歷範本」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+     "description": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「ats 履歷」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
      "link": "https://apps.apple.com/tw/app/id6781337213?pt=118326163&ct=social&mt=8"
     },
     "boost_rank": 3
@@ -42953,7 +42714,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -42980,7 +42741,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -43000,7 +42761,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
+    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 挑一張模糊照片 — AI 修復，全在手機完成 — 老照片修復・翻新舊相片",
@@ -43027,7 +42788,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -43094,7 +42855,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -43121,7 +42882,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -44777,7 +44538,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
+    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 'BattAI 배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "BattAI: 배터리 상태 점수 — 수리·중고 판매에 쓰는 배터리 리포트 — 배터리 상태 점수와 점수를 만드는 요소 — 배터리 성능·수명 확인·완충 알림",
@@ -44804,7 +44565,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
+     "description": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 'BattAI 배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
      "link": "https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8"
     }
    },
@@ -45804,7 +45565,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -45831,7 +45592,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters",
+     "description": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters",
      "link": "https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8"
     }
    },
@@ -46784,7 +46545,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
+    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi DoneStamp：上次何時 — 做完，點一下 — 下次該做了沒，一眼就知道",
@@ -46811,7 +46572,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
+     "description": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
      "link": "https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47483,7 +47244,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -47510,7 +47271,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
+     "description": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
      "link": "https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49724,7 +49485,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -49751,7 +49512,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50471,7 +50232,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -50498,7 +50259,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack",
+     "description": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack",
      "link": "https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50846,7 +50607,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -50873,7 +50634,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52198,7 +51959,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -52225,7 +51986,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52245,7 +52006,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
+    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 銳化，拯救相機手震 — 太暗了？低光源幫你提亮 — 老照片修復・翻新舊相片",
@@ -52272,7 +52033,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52339,7 +52100,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -52366,7 +52127,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -54113,7 +53874,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -54140,7 +53901,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro",
+     "description": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro",
      "link": "https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55752,7 +55513,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -55779,7 +55540,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -59989,7 +59750,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -60016,7 +59777,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -60364,7 +60125,7 @@
      "#求職",
      "#CVDeskATS履歷"
     ],
-    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「履歷範本」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷",
+    "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「ats 履歷」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "CV Desk ATS 履歷製作 — 點修正建議，提升分數 — 每款範本，都相容 ATS — 履歷範本・履歷健檢・PDF匯出",
@@ -60391,7 +60152,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「履歷範本」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
+     "caption": "點修正建議，提升分數\n每款範本，都相容 ATS\n履歷範本・履歷健檢・PDF匯出\nCV Desk ATS 履歷製作\n在 App Store 搜尋「ats 履歷」\nAndroid 版在 Google Play\n\n#ats履歷 #履歷表 #自傳 #求職 #CVDeskATS履歷\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
     },
     "boost_rank": 3
    },
@@ -61520,7 +61281,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -61547,7 +61308,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -61566,7 +61327,7 @@
      "#模糊照片修復",
      "#Unblurry照片變清晰"
     ],
-    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
+    "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 挑一張模糊照片 — AI 修復，全在手機完成 — 老照片修復・翻新舊相片",
@@ -61593,7 +61354,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "挑一張模糊照片\nAI 修復，全在手機完成\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片變清晰 #去模糊 #模糊變清晰 #模糊照片修復 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -61658,7 +61419,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -61685,7 +61446,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -63305,7 +63066,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
+    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 'BattAI 배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "BattAI: 배터리 상태 점수 — 수리·중고 판매에 쓰는 배터리 리포트 — 배터리 상태 점수와 점수를 만드는 요소 — 배터리 성능·수명 확인·완충 알림",
@@ -63332,7 +63093,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai"
+     "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 'BattAI 배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai"
     }
    },
    {
@@ -64310,7 +64071,7 @@
      "#認字母",
      "#Lumi字母星球Lite"
     ],
-    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
+    "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Lite：兒童英文ABC遊戲 — 照筆順描一描 — 聽發音，配對字母 — 英文啟蒙：英文字母描寫・自然發音",
@@ -64337,7 +64098,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「兒童 字母」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters"
+     "caption": "照筆順描一描\n聽發音，配對字母\n英文啟蒙：英文字母描寫・自然發音\nLumi 字母星球 Lite：兒童英文ABC遊戲\n在 App Store 搜尋「Lumi 字母星球 Lite」\nAndroid 版在 Google Play\n\n#兒童英文ABC遊戲 #學字母 #寫字母 #認字母 #Lumi字母星球Lite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778748533?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLettersLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletters"
     }
    },
    {
@@ -65269,7 +65030,7 @@
      "#家電",
      "#MochiDoneStamp上次何時"
     ],
-    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
+    "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Mochi DoneStamp：上次何時 — 做完，點一下 — 下次該做了沒，一眼就知道",
@@ -65296,7 +65057,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「Mochi DoneStamp 上次何時」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
+     "caption": "做完，點一下\n下次該做了沒，一眼就知道\nMochi DoneStamp：上次何時\n在 App Store 搜尋「上次 什麼時候」\nAndroid 版在 Google Play\n\n#上次何時 #機車保養 #換機油 #家電 #MochiDoneStamp上次何時\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
     }
    },
    {
@@ -65953,7 +65714,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -65980,7 +65741,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
+     "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
     }
    },
    {
@@ -68146,7 +67907,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -68173,7 +67934,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -68877,7 +68638,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -68904,7 +68665,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack"
+     "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「AI Brief」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack"
     }
    },
    {
@@ -69244,7 +69005,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -69271,7 +69032,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -70567,7 +70328,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -70594,7 +70355,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -70613,7 +70374,7 @@
      "#HD照片",
      "#Unblurry照片變清晰"
     ],
-    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
+    "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Unblurry Pro：照片變清晰 — 銳化，拯救相機手震 — 太暗了？低光源幫你提亮 — 老照片修復・翻新舊相片",
@@ -70640,7 +70401,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「照片 變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "銳化，拯救相機手震\n太暗了？低光源幫你提亮\n老照片修復・翻新舊相片\nUnblurry Pro：照片變清晰\n在 App Store 搜尋「Unblurry 照片變清晰」\nAndroid 版在 Google Play\n\n#照片銳化 #照片增強 #高畫質 #HD照片 #Unblurry照片變清晰\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -70705,7 +70466,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -70732,7 +70493,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -72441,7 +72202,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -72468,7 +72229,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro"
+     "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro"
     }
    },
    {
@@ -74045,7 +73806,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -74072,7 +73833,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -78191,7 +77952,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -78218,7 +77979,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -78500,11 +78261,11 @@
     "ja": {
      "hour": 18,
      "avg_views": 43.4,
-     "posts": 55,
+     "posts": 56,
      "hours": {
       "1": 35.8,
       "4": 26.0,
-      "5": 5.0,
+      "5": 4.2,
       "7": 0.0,
       "9": 28.0,
       "12": 10.5,
@@ -78539,9 +78300,9 @@
     "zh-Hant": {
      "hour": 12,
      "avg_views": 24.8,
-     "posts": 84,
+     "posts": 85,
      "hours": {
-      "1": 7.3,
+      "1": 7.1,
       "4": 14.0,
       "5": 0.4,
       "7": 0.1,
@@ -78558,7 +78319,7 @@
     "en": {
      "hour": 15,
      "avg_views": 16.5,
-     "posts": 21,
+     "posts": 22,
      "hours": {
       "1": 9.3,
       "2": 6.5,
@@ -78576,12 +78337,12 @@
       "3": 284.0,
       "6": 30.5,
       "13": 82.5,
-      "16": 16.3,
+      "16": 16.7,
       "23": 6.0
      }
     }
    }
   },
-  "updated_at": "2026-12-09T11:02:27Z"
+  "updated_at": "2026-12-10T14:16:54Z"
  }
 }

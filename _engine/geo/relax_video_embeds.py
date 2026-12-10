@@ -64,6 +64,7 @@ SLEEP_RE = re.compile(
     r"sleep|noise|rain-sounds|ocean-sounds|sound-machine|fireplace|thunderstorm|meditat"
     r"|tinnitus|calm-alternative|endel-|nightstand|bedside|bedtime-app"
 )
+RAIN_RE = re.compile(r"rain-sounds|rain-and-ocean|ocean-sounds|thunderstorm")
 FOCUS_RE = re.compile(
     r"focus|study|pomodoro|deep-work|face-down|phone-over|distract|concentrat|procrast"
 )
@@ -72,7 +73,7 @@ ANSWER_ANCHORS = (
     '<section class="wrap related-answers">',
     "</main>",
 )
-TOPICS = {"sleep", "focus", "focus_sound"}
+TOPICS = {"sleep", "focus", "focus_sound", "rain"}
 COPY_FIELDS = ("sleep", "focus", "flagship", "long1", "lapland", "note")
 
 
@@ -88,8 +89,11 @@ def load_config(path: Path = CONFIG_PATH) -> dict:
     for name, video in videos.items():
         if not VIDEO_ID_RE.fullmatch(video["id"]):
             raise RelaxVideoError(f"{name}: invalid video id")
-        if name not in COPY_FIELDS:
-            raise RelaxVideoError(f"{name}: no copy field")
+        titles = video.get("titles", {})
+        if name not in COPY_FIELDS and not all(
+            titles.get(copy_locale(locale), "").strip() for locale in OFFICIAL_LOCALES
+        ):
+            raise RelaxVideoError(f"{name}: no copy field and incomplete titles")
     used = {config["fallback"]} | {n for names in config["topics"].values() for n in names}
     if not used <= set(videos):
         raise RelaxVideoError(f"unknown videos: {sorted(used - set(videos))}")
@@ -141,7 +145,11 @@ def usable_videos(config: dict, today: str,
     }
 
 
-def choose(config: dict, topic: str, page_key: str, usable: set[str]) -> str | None:
+def choose(config: dict, topic: str, page_key: str, usable: set[str],
+           pinned: dict[str, str] | None = None) -> str | None:
+    # A page a pin links to keeps that pin's video, so the pin never misleads.
+    if (pinned or {}).get(page_key) in usable:
+        return pinned[page_key]
     names = [name for name in config["topics"][topic] if name in usable]
     if not names:
         return config["fallback"] if config["fallback"] in usable else None
@@ -154,7 +162,9 @@ def topic_for_slug(slug: str) -> str | None:
     focus = bool(FOCUS_RE.search(slug))
     if SLEEP_RE.search(slug):
         # "Brown noise for focus": the focus heading with the no-music fireplace.
-        return "focus_sound" if focus else "sleep"
+        if focus:
+            return "focus_sound"
+        return "rain" if RAIN_RE.search(slug) else "sleep"
     return "focus" if focus else None
 
 
@@ -170,7 +180,8 @@ def render_block(config: dict, locale: str, topic: str, name: str) -> str:
     video = config["videos"][name]
     texts = dict(zip(COPY_FIELDS, config["copy"][copy_locale(locale)]))
     heading = texts["focus" if topic.startswith("focus") else "sleep"]
-    title, note = texts[name], texts["note"]
+    note = texts["note"]
+    title = video.get("titles", {}).get(copy_locale(locale)) or texts[name]
     embed = f"https://www.youtube-nocookie.com/embed/{video['id']}"
     data = {
         "@context": "https://schema.org",
@@ -229,6 +240,13 @@ def _targets(pages: Path, config: dict):
                 yield path, locale, topic, path.stem, ANSWER_ANCHORS, ids
 
 
+def load_pins(path: Path = PINS_PATH) -> dict:
+    pins = json.loads(Path(path).read_text(encoding="utf-8"))
+    if pins.get("schema") != PINS_SCHEMA:
+        raise RelaxVideoError(f"unexpected pins schema: {pins.get('schema')!r}")
+    return pins
+
+
 def pin_items(pages: Path, config: dict, pins: dict, today: str) -> list[dict]:
     """Due items whose picture exists and whose page embeds that very video."""
     ready = []
@@ -282,10 +300,7 @@ def render_feed(channel: dict, items: list[dict]) -> str:
     )
 
 
-def build_feed(pages: Path, config: dict, today: str) -> int:
-    pins = json.loads(PINS_PATH.read_text(encoding="utf-8"))
-    if pins.get("schema") != PINS_SCHEMA:
-        raise RelaxVideoError(f"unexpected pins schema: {pins.get('schema')!r}")
+def build_feed(pages: Path, config: dict, pins: dict, today: str) -> int:
     if not (pages / PIN_IMAGES).is_dir():
         return 0
     items = pin_items(pages, config, pins, today)
@@ -300,6 +315,8 @@ def build_feed(pages: Path, config: dict, today: str) -> int:
 def build(pages: Path, *, today: str | None = None,
           probe_video: Callable[[str], bool | None] = probe) -> dict[str, int]:
     config = load_config()
+    pins = load_pins()
+    pinned = {Path(item["page"]).stem: item["video"] for item in pins["items"]}
     today = today or date.today().isoformat()
     usable: set[str] | None = None
     stats = {"app_pages": 0, "answer_pages": 0, "changed": 0}
@@ -312,7 +329,7 @@ def build(pages: Path, *, today: str | None = None,
         if eligible:
             if usable is None:
                 usable = usable_videos(config, today, probe_video)
-            name = choose(config, topic, page_key, usable)
+            name = choose(config, topic, page_key, usable, pinned)
             block = render_block(config, locale, topic, name) if name else None
         elif START not in source:
             continue
@@ -322,7 +339,7 @@ def build(pages: Path, *, today: str | None = None,
         if updated != source:
             path.write_text(updated, encoding="utf-8")
             stats["changed"] += 1
-    stats["pins"] = build_feed(pages, config, today)
+    stats["pins"] = build_feed(pages, config, pins, today)
     return stats
 
 

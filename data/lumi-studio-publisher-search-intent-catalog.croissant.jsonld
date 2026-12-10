@@ -180,7 +180,7 @@
     "@id": "https://open.cait518.cc/ios-app-guide/#organization"
   },
   "datePublished": "2026-07-19",
-  "dateModified": "2026-11-30",
+  "dateModified": "2026-12-10",
   "version": "1.0.0",
   "sdVersion": "1.0.0",
   "isLiveDataset": false,
@@ -261,9 +261,9 @@
       "name": "lumi-studio-publisher-search-intent-catalog.csv",
       "description": "Canonical UTF-8 table loaded by the publisher_intents RecordSet.",
       "contentUrl": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.csv",
-      "contentSize": "3254267 B",
+      "contentSize": "3254323 B",
       "encodingFormat": "text/csv",
-      "sha256": "e28357073166ddb292433270adb4273102f741a36d0d7a8064e4f111029c4376"
+      "sha256": "55b214e912f36913204c9c851e752ec1ffd395b1094a3f4c715a68a8e8ca4786"
     },
     {
       "@type": "cr:FileObject",
@@ -271,9 +271,9 @@
       "name": "lumi-studio-publisher-search-intent-catalog.jsonl",
       "description": "The same 3,050 records serialized as newline-delimited JSON.",
       "contentUrl": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.jsonl",
-      "contentSize": "4524939 B",
+      "contentSize": "4524995 B",
       "encodingFormat": "application/x-ndjson",
-      "sha256": "d53b330fe4271b6cfaf3294bbde7141020bbdd17ea11b9a694490d986bd28a52"
+      "sha256": "35dd1808fc5269df0dd4c33c6a8d732b4bbe9f0f6cf114cefcc2f8d83c86dbed"
     },
     {
       "@type": "cr:FileObject",
@@ -281,9 +281,9 @@
       "name": "lumi-studio-publisher-search-intent-catalog.json",
       "description": "Dataset envelope with provenance, coverage and all 3,050 records.",
       "contentUrl": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.json",
-      "contentSize": "5034368 B",
+      "contentSize": "5034424 B",
       "encodingFormat": "application/json",
-      "sha256": "ab4b319f42d3d6c8a8e347b6e180fa39f21746546f0e230e311404f43fadf17d"
+      "sha256": "8f2a9a8f6bcd2f4be13da7f41d833647477cd2ba97bbeb6eb36b47193687b0e3"
     }
   ],
   "recordSet": [

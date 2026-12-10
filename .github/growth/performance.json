@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T11:02:27Z",
+  "updated_at": "2026-12-10T14:16:54Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 42 posts",
-    "threads": "ok: 5 posts"
+    "instagram": "ok: 41 posts",
+    "threads": "ok: 6 posts"
   },
   "boost": [
     "mochi_suneung",
@@ -119,11 +119,11 @@
       "ja": {
         "hour": 18,
         "avg_views": 43.4,
-        "posts": 55,
+        "posts": 56,
         "hours": {
           "1": 35.8,
           "4": 26.0,
-          "5": 5.0,
+          "5": 4.2,
           "7": 0.0,
           "9": 28.0,
           "12": 10.5,
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 84,
+        "posts": 85,
         "hours": {
-          "1": 7.3,
+          "1": 7.1,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -177,7 +177,7 @@
       "en": {
         "hour": 15,
         "avg_views": 16.5,
-        "posts": 21,
+        "posts": 22,
         "hours": {
           "1": 9.3,
           "2": 6.5,
@@ -195,7 +195,7 @@
           "3": 284.0,
           "6": 30.5,
           "13": 82.5,
-          "16": 16.3,
+          "16": 16.7,
           "23": 6.0
         }
       }
@@ -383,10 +383,10 @@
       {
         "key": "sononote",
         "posts": 4,
-        "views": 129,
+        "views": 130,
         "engagement": 1,
-        "score": 134,
-        "avg_score": 33.5
+        "score": 135,
+        "avg_score": 33.8
       },
       {
         "key": "onepageppt",
@@ -621,6 +621,14 @@
         "avg_score": 9.9
       },
       {
+        "key": "scanto",
+        "posts": 2,
+        "views": 13,
+        "engagement": 1,
+        "score": 18,
+        "avg_score": 9.0
+      },
+      {
         "key": "tripbee",
         "posts": 6,
         "views": 51,
@@ -685,14 +693,6 @@
         "avg_score": 7.0
       },
       {
-        "key": "scanto",
-        "posts": 1,
-        "views": 5,
-        "engagement": 0,
-        "score": 5,
-        "avg_score": 5.0
-      },
-      {
         "key": "lumiletters",
         "posts": 9,
         "views": 39,
@@ -733,6 +733,14 @@
         "avg_score": 4.1
       },
       {
+        "key": "caldaily_b",
+        "posts": 1,
+        "views": 4,
+        "engagement": 0,
+        "score": 4,
+        "avg_score": 4.0
+      },
+      {
         "key": "qrcodehalo",
         "posts": 3,
         "views": 6,
@@ -742,6 +750,14 @@
       },
       {
         "key": "snapport_b",
+        "posts": 1,
+        "views": 3,
+        "engagement": 0,
+        "score": 3,
+        "avg_score": 3.0
+      },
+      {
+        "key": "gmoneylite_b",
         "posts": 1,
         "views": 3,
         "engagement": 0,
@@ -765,14 +781,6 @@
         "avg_score": 2.0
       },
       {
-        "key": "caldaily_b",
-        "posts": 1,
-        "views": 2,
-        "engagement": 0,
-        "score": 2,
-        "avg_score": 2.0
-      },
-      {
         "key": "snapport",
         "posts": 4,
         "views": 7,
@@ -781,20 +789,20 @@
         "avg_score": 1.8
       },
       {
-        "key": "snapportlite",
-        "posts": 4,
-        "views": 0,
-        "engagement": 1,
-        "score": 5,
-        "avg_score": 1.2
-      },
-      {
         "key": "wordmatelite",
         "posts": 7,
         "views": 8,
         "engagement": 0,
         "score": 8,
         "avg_score": 1.1
+      },
+      {
+        "key": "snapportlite",
+        "posts": 5,
+        "views": 0,
+        "engagement": 1,
+        "score": 5,
+        "avg_score": 1.0
       },
       {
         "key": "wordmate",
@@ -880,11 +888,11 @@
       },
       {
         "key": "ja",
-        "posts": 56,
+        "posts": 57,
         "views": 1463,
         "engagement": 3,
         "score": 1474,
-        "avg_score": 26.3
+        "avg_score": 25.9
       },
       {
         "key": "el",
@@ -896,11 +904,11 @@
       },
       {
         "key": "zh-Hant",
-        "posts": 100,
-        "views": 1839,
+        "posts": 101,
+        "views": 1845,
         "engagement": 19,
-        "score": 1924,
-        "avg_score": 19.2
+        "score": 1930,
+        "avg_score": 19.1
       },
       {
         "key": "fr",
@@ -912,10 +920,10 @@
       },
       {
         "key": "en",
-        "posts": 113,
-        "views": 1632,
-        "engagement": 16,
-        "score": 1716,
+        "posts": 114,
+        "views": 1640,
+        "engagement": 17,
+        "score": 1729,
         "avg_score": 15.2
       },
       {
@@ -1659,6 +1667,16 @@
         "avg_score": 35.0
       },
       {
+        "app": "sononote",
+        "locale": "zh-Hant",
+        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
+        "posts": 1,
+        "views": 30,
+        "engagement": 1,
+        "score": 35,
+        "avg_score": 35.0
+      },
+      {
         "app": "easyam",
         "locale": "ja",
         "hook": "祝日の朝は、目覚まし鳴らない",
@@ -1674,16 +1692,6 @@
         "hook": "Chọn đúng ký hiệu",
         "posts": 1,
         "views": 31,
-        "engagement": 1,
-        "score": 34,
-        "avg_score": 34.0
-      },
-      {
-        "app": "sononote",
-        "locale": "zh-Hant",
-        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
-        "posts": 1,
-        "views": 29,
         "engagement": 1,
         "score": 34,
         "avg_score": 34.0
@@ -2369,6 +2377,16 @@
         "avg_score": 13.0
       },
       {
+        "app": "scanto",
+        "locale": "en",
+        "hook": "The form is due today and the only scanner is at the office.",
+        "posts": 1,
+        "views": 8,
+        "engagement": 1,
+        "score": 13,
+        "avg_score": 13.0
+      },
+      {
         "app": "zipbox",
         "locale": "zh-Hant",
         "hook": "先看裡面有什麼 只取那一個",
@@ -3039,6 +3057,16 @@
         "avg_score": 4.0
       },
       {
+        "app": "caldaily_b",
+        "locale": "zh-Hant",
+        "hook": "不開 App 也能算",
+        "posts": 1,
+        "views": 4,
+        "engagement": 0,
+        "score": 4,
+        "avg_score": 4.0
+      },
+      {
         "app": "lumibopomofo",
         "locale": "en",
         "hook": "37 friends to collect",
@@ -3179,6 +3207,16 @@
         "avg_score": 3.0
       },
       {
+        "app": "gmoneylite_b",
+        "locale": "zh-Hant",
+        "hook": "約每 6 小時，自動抓最新匯率",
+        "posts": 1,
+        "views": 3,
+        "engagement": 0,
+        "score": 3,
+        "avg_score": 3.0
+      },
+      {
         "app": "ledmovingtext",
         "locale": "de",
         "hook": "Auch ganz hinten gut lesbar",
@@ -3312,16 +3350,6 @@
         "app": "wordmatelite",
         "locale": "vi",
         "hook": "Mỗi ngày chỉ 5 từ thôi",
-        "posts": 1,
-        "views": 2,
-        "engagement": 0,
-        "score": 2,
-        "avg_score": 2.0
-      },
-      {
-        "app": "caldaily_b",
-        "locale": "zh-Hant",
-        "hook": "不開 App 也能算",
         "posts": 1,
         "views": 2,
         "engagement": 0,
@@ -4227,16 +4255,26 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
+      },
+      {
+        "app": "snapportlite",
+        "locale": "ja",
+        "hook": "",
+        "posts": 1,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
       }
     ],
     "variants": [
       {
         "key": "b",
-        "posts": 109,
-        "views": 3294,
+        "posts": 110,
+        "views": 3297,
         "engagement": 10,
-        "score": 3335,
-        "avg_score": 30.6
+        "score": 3338,
+        "avg_score": 30.3
       },
       {
         "key": "c",
@@ -4249,9 +4287,9 @@
       {
         "key": "a",
         "posts": 88,
-        "views": 1292,
+        "views": 1294,
         "engagement": 4,
-        "score": 1304,
+        "score": 1306,
         "avg_score": 14.8
       }
     ]
@@ -10997,12 +11035,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 29,
+        "views": 30,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 34
+      "score": 35
     },
     {
       "channel": "instagram",
@@ -11688,14 +11726,14 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 2,
-        "reach": 1,
+        "views": 4,
+        "reach": 4,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 2
+      "score": 4
     },
     {
       "channel": "instagram",
@@ -11706,6 +11744,67 @@
       "locale": "zh-Hant",
       "hook": "",
       "clip": "utility/zhuyin/lumibopomofo/zy07/zh-Hant",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "threads",
+      "id": "17925420351463311",
+      "link": "https://www.threads.com/@hourstag.app/post/DgsiMt6H0rx",
+      "posted_at": "2026-12-09T16:20:22",
+      "app": "scanto",
+      "locale": "en",
+      "hook": "The form is due today and the only scanner is at the office.",
+      "clip": null,
+      "kind": "image",
+      "variant": null,
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 13
+    },
+    {
+      "channel": "instagram",
+      "id": "18083530013407293",
+      "link": "https://www.instagram.com/reel/Dgv-yRQhifF/",
+      "posted_at": "2026-12-10T01:32:34",
+      "app": "gmoneylite_b",
+      "locale": "zh-Hant",
+      "hook": "約每 6 小時，自動抓最新匯率",
+      "clip": "gmoneylite_b/zh-Hant",
+      "kind": "clip",
+      "variant": "b",
+      "metrics": {
+        "views": 3,
+        "reach": 1,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 3
+    },
+    {
+      "channel": "instagram",
+      "id": "18142862107726369",
+      "link": "https://www.instagram.com/p/DgwY-9ojjiy/",
+      "posted_at": "2026-12-10T05:21:23",
+      "app": "snapportlite",
+      "locale": "ja",
+      "hook": "",
+      "clip": "utility/photo/snapportlite/cn_passport/ja",
       "kind": "utility",
       "variant": null,
       "metrics": {

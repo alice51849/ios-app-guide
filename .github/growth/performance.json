@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T14:16:54Z",
+  "updated_at": "2026-12-11T14:53:17Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 41 posts",
-    "threads": "ok: 6 posts"
+    "threads": "ok: 5 posts"
   },
   "boost": [
     "mochi_suneung",
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 6.5,
+        "median_views": 4.5,
         "keep_slot": 15,
         "daily": 2
       },
@@ -119,11 +119,11 @@
       "ja": {
         "hour": 18,
         "avg_views": 43.4,
-        "posts": 56,
+        "posts": 57,
         "hours": {
           "1": 35.8,
           "4": 26.0,
-          "5": 4.2,
+          "5": 3.6,
           "7": 0.0,
           "9": 28.0,
           "12": 10.5,
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 85,
+        "posts": 86,
         "hours": {
-          "1": 7.1,
+          "1": 6.7,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -184,7 +184,7 @@
           "8": 12.7,
           "13": 11.0,
           "15": 16.5,
-          "16": 8.0
+          "16": 9.3
         }
       },
       "zh-Hant": {
@@ -195,7 +195,7 @@
           "3": 284.0,
           "6": 30.5,
           "13": 82.5,
-          "16": 16.7,
+          "16": 17.3,
           "23": 6.0
         }
       }
@@ -383,10 +383,10 @@
       {
         "key": "sononote",
         "posts": 4,
-        "views": 130,
+        "views": 132,
         "engagement": 1,
-        "score": 135,
-        "avg_score": 33.8
+        "score": 137,
+        "avg_score": 34.2
       },
       {
         "key": "onepageppt",
@@ -605,6 +605,14 @@
         "avg_score": 11.3
       },
       {
+        "key": "scanto",
+        "posts": 2,
+        "views": 17,
+        "engagement": 1,
+        "score": 22,
+        "avg_score": 11.0
+      },
+      {
         "key": "hourstaglite_b",
         "posts": 4,
         "views": 43,
@@ -619,14 +627,6 @@
         "engagement": 0,
         "score": 69,
         "avg_score": 9.9
-      },
-      {
-        "key": "scanto",
-        "posts": 2,
-        "views": 13,
-        "engagement": 1,
-        "score": 18,
-        "avg_score": 9.0
       },
       {
         "key": "tripbee",
@@ -693,14 +693,6 @@
         "avg_score": 7.0
       },
       {
-        "key": "lumiletters",
-        "posts": 9,
-        "views": 39,
-        "engagement": 1,
-        "score": 42,
-        "avg_score": 4.7
-      },
-      {
         "key": "maskmyfile",
         "posts": 7,
         "views": 28,
@@ -715,6 +707,14 @@
         "engagement": 1,
         "score": 32,
         "avg_score": 4.6
+      },
+      {
+        "key": "lumiletters",
+        "posts": 10,
+        "views": 39,
+        "engagement": 1,
+        "score": 42,
+        "avg_score": 4.2
       },
       {
         "key": "kumo",
@@ -814,11 +814,11 @@
       },
       {
         "key": "lumimath",
-        "posts": 5,
-        "views": 0,
+        "posts": 6,
+        "views": 2,
         "engagement": 0,
-        "score": 0,
-        "avg_score": 0.0
+        "score": 2,
+        "avg_score": 0.3
       },
       {
         "key": "dailymatelite",
@@ -888,11 +888,11 @@
       },
       {
         "key": "ja",
-        "posts": 57,
+        "posts": 58,
         "views": 1463,
         "engagement": 3,
         "score": 1474,
-        "avg_score": 25.9
+        "avg_score": 25.4
       },
       {
         "key": "el",
@@ -904,11 +904,11 @@
       },
       {
         "key": "zh-Hant",
-        "posts": 101,
-        "views": 1845,
+        "posts": 102,
+        "views": 1849,
         "engagement": 19,
-        "score": 1930,
-        "avg_score": 19.1
+        "score": 1934,
+        "avg_score": 19.0
       },
       {
         "key": "fr",
@@ -921,9 +921,9 @@
       {
         "key": "en",
         "posts": 114,
-        "views": 1640,
+        "views": 1644,
         "engagement": 17,
-        "score": 1729,
+        "score": 1733,
         "avg_score": 15.2
       },
       {
@@ -1647,6 +1647,16 @@
         "avg_score": 38.0
       },
       {
+        "app": "sononote",
+        "locale": "zh-Hant",
+        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
+        "posts": 1,
+        "views": 32,
+        "engagement": 1,
+        "score": 37,
+        "avg_score": 37.0
+      },
+      {
         "app": "claudeusagemini_t10",
         "locale": "ja",
         "hook": "Claude・Codex・ Copilot・Geminiをまとめて",
@@ -1660,16 +1670,6 @@
         "app": "aibriefpack",
         "locale": "en",
         "hook": "Turn screenshots, PDFs, files and notes into one well-organi",
-        "posts": 1,
-        "views": 30,
-        "engagement": 1,
-        "score": 35,
-        "avg_score": 35.0
-      },
-      {
-        "app": "sononote",
-        "locale": "zh-Hant",
-        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
         "posts": 1,
         "views": 30,
         "engagement": 1,
@@ -2137,6 +2137,16 @@
         "avg_score": 17.0
       },
       {
+        "app": "scanto",
+        "locale": "en",
+        "hook": "The form is due today and the only scanner is at the office.",
+        "posts": 1,
+        "views": 12,
+        "engagement": 1,
+        "score": 17,
+        "avg_score": 17.0
+      },
+      {
         "app": "mochi_b",
         "locale": "pt-BR",
         "hook": "Tanta coisa pra fazer e você esquece?",
@@ -2370,16 +2380,6 @@
         "app": "picclear",
         "locale": "zh-Hant",
         "hook": "清出占空间的照片,腾出好几 GB 的存储空间:重复照片、相似连拍、屏幕截图、模糊照片,还有最占空间的大视频。",
-        "posts": 1,
-        "views": 8,
-        "engagement": 1,
-        "score": 13,
-        "avg_score": 13.0
-      },
-      {
-        "app": "scanto",
-        "locale": "en",
-        "hook": "The form is due today and the only scanner is at the office.",
         "posts": 1,
         "views": 8,
         "engagement": 1,
@@ -3357,6 +3357,16 @@
         "avg_score": 2.0
       },
       {
+        "app": "lumimath",
+        "locale": "zh-Hant",
+        "hook": "答對一題，小星球就亮起來",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
+      },
+      {
         "app": "lumibopomofo",
         "locale": "zh-Hant",
         "hook": "注音 原來這麼好玩！",
@@ -4265,6 +4275,16 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
+      },
+      {
+        "app": "lumiletters",
+        "locale": "ja",
+        "hook": "",
+        "posts": 1,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
       }
     ],
     "variants": [
@@ -4286,11 +4306,11 @@
       },
       {
         "key": "a",
-        "posts": 88,
-        "views": 1294,
+        "posts": 89,
+        "views": 1296,
         "engagement": 4,
-        "score": 1306,
-        "avg_score": 14.8
+        "score": 1308,
+        "avg_score": 14.7
       }
     ]
   },
@@ -11035,12 +11055,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 30,
+        "views": 32,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 35
+      "score": 37
     },
     {
       "channel": "instagram",
@@ -11768,12 +11788,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 8,
+        "views": 12,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 13
+      "score": 17
     },
     {
       "channel": "instagram",
@@ -11805,6 +11825,48 @@
       "locale": "ja",
       "hook": "",
       "clip": "utility/photo/snapportlite/cn_passport/ja",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18039496040906652",
+      "link": "https://www.instagram.com/reel/DgyjYGAsino/",
+      "posted_at": "2026-12-11T01:30:47",
+      "app": "lumimath",
+      "locale": "zh-Hant",
+      "hook": "答對一題，小星球就亮起來",
+      "clip": "lumimath/zh-Hant",
+      "kind": "clip",
+      "variant": "a",
+      "metrics": {
+        "views": 2,
+        "reach": 2,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 2
+    },
+    {
+      "channel": "instagram",
+      "id": "18080960714763451",
+      "link": "https://www.instagram.com/p/Dgy-BWxEWkC/",
+      "posted_at": "2026-12-11T05:23:31",
+      "app": "lumiletters",
+      "locale": "ja",
+      "hook": "",
+      "clip": "utility/letter/lumiletters/letter_g/ja",
       "kind": "utility",
       "variant": null,
       "metrics": {

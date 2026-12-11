@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-09T12:36:27+0800",
+ "source_generated": "2026-12-12T03:18:13+0800",
  "count": 61,
- "content_sha256": "dddcd771b91f3415b99e94c520a293a2fc1944220ee89bc42300cfe9b6dd362b",
+ "content_sha256": "0175a550d0099b1166baefac4ae47f62699c7567b660dcb8ddb1a02513574c8a",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -430,7 +430,7 @@
    "copy": {
     "en-US": {
      "title": "Kumo: Weight & GLP-1 Tracker",
-     "short_description": "Weight tracking, fasting & shot logs in one app, plus a cloud that grows."
+     "short_description": "Weight tracker with 7-day average, injection tracker & shot log, fasting timer"
     },
     "zh-TW": {
      "title": "Kumo 體重紀錄・GLP-1 注射日記",
@@ -913,7 +913,7 @@
    "copy": {
     "en-US": {
      "title": "ScanTo Pro: PDF Scanner & OCR",
-     "short_description": "Document scanner: scan to PDF, search text with on-device OCR, nothing uploaded"
+     "short_description": "Receipt & ID scanner: scan to PDF, on-device OCR search, nothing uploaded"
     },
     "zh-TW": {
      "title": "ScanTo Pro: 離線PDF掃描器",
@@ -1121,7 +1121,7 @@
    "copy": {
     "en-US": {
      "title": "TripBee Lite: Travel Plan",
-     "short_description": "Travel planner: a vacation itinerary with your trip's flights, hotels and notes"
+     "short_description": "Simple day-by-day trip planner: flights, hotels and notes on one timeline"
     },
     "zh-TW": {
      "title": "TripBee Lite：行程規劃・旅遊行程表",

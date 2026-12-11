@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — 倒数日・倒计时小组件・纪念日 | iOS App"
 lang: "zh-Hans"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/zh-Hans/index.html"
-modified: "2026-12-10"
+modified: "2026-12-11"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

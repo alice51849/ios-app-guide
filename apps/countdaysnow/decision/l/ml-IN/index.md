@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — കൗണ്ട്ഡൗൺ, ദിവസ എണ്ണം വിജറ്റ് | iOS App"
 lang: "ml-IN"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/ml-IN/index.html"
-modified: "2026-12-10"
+modified: "2026-12-11"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

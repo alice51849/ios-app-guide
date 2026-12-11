@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — கவுண்ட்டவுன், நாள் விட்ஜெட் | iOS App"
 lang: "ta-IN"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/ta-IN/index.html"
-modified: "2026-12-10"
+modified: "2026-12-11"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

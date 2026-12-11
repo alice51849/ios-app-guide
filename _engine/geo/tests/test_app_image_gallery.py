@@ -115,6 +115,28 @@ class AppImageGalleryTest(unittest.TestCase):
         with self.assertRaises(gallery.GalleryError):
             self.build()
 
+    def test_optional_note_paragraph_renders_only_where_configured(self):
+        apps = config()
+        apps["demo"]["copy"]["en-US"]["note"] = "Make a pair from your own photo."
+        self.build(apps)
+        text = self.page.read_text(encoding="utf-8")
+        self.assertIn("<p>Make a pair from your own photo.</p>", text)
+        block = text[text.index(gallery.START):]
+        self.assertLess(block.index("Make a pair from your own photo."), block.index("<figure"))
+        self.build()  # config without a note: the paragraph disappears on the next pass
+        self.assertNotIn("Make a pair from your own photo.", self.page.read_text(encoding="utf-8"))
+        for word in ("Free download", "only $1", "무료로 만들기"):
+            bad = config()
+            bad["demo"]["copy"]["en-US"]["note"] = word
+            with self.subTest(word=word), self.assertRaises(gallery.GalleryError):
+                gallery.load_config(write_config(self.pages, bad))
+
+    def test_shipped_ko_note_is_the_reviewed_kr12_text(self):
+        note = gallery.load_config()["duowallpaperstudio"]["copy"]["ko"]["note"]
+        self.assertTrue(note.startswith("내 사진도 한 세트의 배경화면으로 만들 수 있어요."))
+        self.assertIn("iPhone에서는", note)  # widgets are iPhone-only; Play has none
+        self.assertNotIn("note", gallery.load_config()["duowallpaperstudio"]["copy"]["de-DE"])
+
     def test_shipped_data_is_valid_and_limited_to_the_pilot(self):
         apps = gallery.load_config()
         self.assertEqual({"duowallpaperstudio"}, set(apps))

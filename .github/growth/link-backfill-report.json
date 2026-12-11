@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T05:58:33Z",
+ "generated": "2026-12-11T23:40:55Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 131,
+  "ok_reply": 132,
   "unknown_app": 49,
-  "ok_backfilled_earlier": 193,
-  "ok_store_only": 538,
+  "ok_backfilled_earlier": 195,
+  "ok_store_only": 536,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -24,6 +24,18 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "17915691396667361",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg0GXQiCU2J",
+   "date": "2026-12-11",
+   "app": "battai",
+   "status": "ok_reply",
+   "text": "Уведомление о полной зарядке на выбранном уровне (50–100%), о низком заряде и перегреве. BattAI: Состояние батареи",
+   "why": "brand",
+   "ios_id": "6802423998",
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3599,16 +3611,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZFiuDwA_",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee Lite: Rejseplan Én rejse, smukt organiseret Giv den næste rejse din fulde opmærksomhed. TripBee Lite er en rolig, gennemarbejdet pla",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18651889663043543",
-   "at": "2026-12-11T05:56:01Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3748,11 +3755,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctY590mFf_",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport Lite: Pasfoto hjemme Lav ID-fotos derhjemme Tag pas-, visum- og dokumentfotos med vejledende størrelser, baggrundsværktøjer og klar",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18087903116556511",
+   "at": "2026-12-11T23:38:25Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3928,11 +3940,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZARZEuYO",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee: Rejseplanlægger Rejseplan og pakkeliste Planlæg smartere, pak lettere, rejs gladere. Engangskøb uden abonnement og reklamer — dine ",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17920604268472179",
+   "at": "2026-12-11T23:38:25Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5000,16 +5017,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZLS1DZed",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Trip Planet: Rejser Familierejseeventyr Drej 'er vi der endnu?' til sjov. Offline rejsemissioner, pakkehjælp og belønninger, der får he",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18380449018210354",
-   "at": "2026-12-11T05:56:01Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

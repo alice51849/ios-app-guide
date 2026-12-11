@@ -135,6 +135,9 @@ def render_block(key: str, app: dict, locale: str, images: list[dict],
                  app_store: str, play: str | None) -> str:
     section, grid, figure, img, caption = CSS
     copy = app["copy"][locale]
+    # Optional per-locale paragraph (copy["note"]); load_config already ran the
+    # FORBIDDEN_RE check over every copy value, note included.
+    note = f"<p>{html.escape(copy['note'])}</p>\n" if copy.get("note") else ""
     tiles = "".join(
         f'<figure style="{figure}"><img src="{html.escape(record["src"])}" '
         f'alt="{html.escape(record["alt"])}" width="{record["width"]}" '
@@ -157,6 +160,7 @@ def render_block(key: str, app: dict, locale: str, images: list[dict],
         f'data-campaign="{app["campaign"]}" style="{section}">\n'
         f"<h2>{html.escape(copy['heading'])}</h2>\n"
         f"<p>{html.escape(copy['intro'])}</p>\n"
+        f"{note}"
         f'<div style="{grid}">\n{tiles}</div>\n'
         f"<p>{links}</p>\n"
         f"</section>\n"

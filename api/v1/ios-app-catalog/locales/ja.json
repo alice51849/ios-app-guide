@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-10",
-  "content_digest": "65a975c5d0cf13d36767ce0c6e887bfa69d6aa4cc4baa92466eec086e6c0fdc6",
+  "date_modified": "2026-12-11",
+  "content_digest": "69744ffad5b6fb25a5278bc480cfbb5c342317983528f7d48148cabc02423d86",
   "locale": "ja",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -1602,8 +1602,8 @@
         "UV",
         "おしゃれ",
         "コーディネート",
-        "今日の服装",
         "服装 天気",
+        "今日の服装",
         "降水確率"
       ],
       "purchase_model": "free_with_lifetime_unlock",
@@ -1818,9 +1818,7 @@
         "ToDoリスト",
         "やること",
         "リスト",
-        "繰り返し",
-        "かわいいtodoリスト",
-        "チェックリスト"
+        "繰り返し"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2833,7 +2831,8 @@
         "ローライト",
         "ホワイトボード",
         "ぼやけた 写真 修正",
-        "ぼやけ補正"
+        "ぼやけ補正",
+        "古い写真の復元"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2883,10 +2882,7 @@
         "プログラミング",
         "アカウント",
         "コーディング",
-        "ai開発",
-        "ai 使用量 管理",
-        "claude 使用量",
-        "codex 使用制限"
+        "ai開発"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2936,8 +2932,7 @@
         "回線診断",
         "ネット接続",
         "不安定",
-        "つながらない",
-        "wifi 診断"
+        "つながらない"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,

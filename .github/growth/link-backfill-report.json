@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T09:46:27Z",
+ "generated": "2026-12-11T05:58:33Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 130,
-  "ok_backfilled_earlier": 191,
-  "unknown_app": 47,
-  "ok_store_only": 540,
+  "ok_reply": 131,
+  "unknown_app": 49,
+  "ok_backfilled_earlier": 193,
+  "ok_store_only": 538,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,38 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17924901579238812",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgyvHZpG84_",
+   "date": "2026-12-11",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Tiny night routine that fixed my mornings: Before bed I write tomorrow's three things in a cute checklist and set a reminder for the first o",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18055998962815833",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgxO1XVIBIa",
+   "date": "2026-12-10",
+   "app": "",
+   "status": "unknown_app",
+   "text": "折りたたみスマホ向けのペア壁紙アプリです。 2枚1組で、どちらも同じオリジナルの絵から作っています。外画面用はクローズアップ、内画面用は全景の構図です。 作った2枚は保存して、iPhoneはiOSの壁紙設定、Androidは「壁紙に設定」からご自身で適用します。 保存する前に、閉",
+   "why": ""
+  },
+  {
+   "channel": "threads",
+   "id": "17948251212375832",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DgxqZBkkshm",
+   "date": "2026-12-10",
+   "app": "",
+   "status": "unknown_app",
+   "text": "Bloco mais alto, atividade mais longa: veja quanto do seu dia já está ocupado antes de adicionar mais. JellyDay: Planner Diário",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "18149106307720593",
@@ -2587,16 +2619,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZQYkAfQU",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid: Find netværksfejl Netværksdiagnose med beviser Find den mest sandsynlige årsag med uafhængige test af ruter, DNS, TCP, TLS, svarti",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18126561359284561",
-   "at": "2026-12-10T09:44:02Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -2664,16 +2691,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZWMEgegz",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid Lite Netværksdiagnose med beviser Find det rigtige problem. Hvert værktøj har én gratis fuld brug. Valgfri livstidsoplåsning til ub",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17875682373648406",
-   "at": "2026-12-10T09:44:02Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3577,11 +3599,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZFiuDwA_",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee Lite: Rejseplan Én rejse, smukt organiseret Giv den næste rejse din fulde opmærksomhed. TripBee Lite er en rolig, gennemarbejdet pla",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18651889663043543",
+   "at": "2026-12-11T05:56:01Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4973,11 +5000,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZLS1DZed",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Trip Planet: Rejser Familierejseeventyr Drej 'er vi der endnu?' til sjov. Offline rejsemissioner, pakkehjælp og belønninger, der får he",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18380449018210354",
+   "at": "2026-12-11T05:56:01Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

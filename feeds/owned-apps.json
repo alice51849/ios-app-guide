@@ -290,7 +290,7 @@
       "record_count": 61
     },
     "bn-BD": {
-      "date_modified": "2026-12-11T14:34:24Z",
+      "date_modified": "2026-12-11T17:28:12Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -300,7 +300,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "32bdfa4307161041cab03a528bdcde39664d4bd65be61e56ff01a744c5f40594",
+          "sha256": "13329693eb82cd8b43897722ef56e15af1b5aa553aa24b02af32717b87ff749d",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -310,7 +310,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "9ac1de2222cd7331965280e6bbaf6a6282aadd3bf55aacc6c3e75562ba185bf4",
+          "sha256": "b3c3a20c180ac5403c42db75601ba00e88fc2b82f8f6f7259c1af04c6df7e6c7",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -321,7 +321,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "b91966e38d4d6d40276129634d36aa4f136b10b278ddfa54a11cca4309ca5ee1",
+          "sha256": "21bfd7f3f91bd017aa4cb6ea4b3b7ff00ca78b317fc0072fee92f12d4530ceda",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2250,7 +2250,7 @@
       "record_count": 61
     }
   },
-  "generation_digest": "edbe6a36c9b5c9a9dbfe3b1d5be95810a2789bba74efaf784d342e220f8f8539",
+  "generation_digest": "3b8c753d3249366e68d526f277ee7e852c7a1cbaac0fcdaad7de165f18e719e3",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2263,7 +2263,7 @@
   "site": "https://open.cait518.cc/ios-app-guide",
   "sitemap_sha256": "bb0baa0a33d372c97a854319e0704c8fbe93ddaeaed99087792ec4c821854fd0",
   "source": {
-    "catalog_content_digest": "65a975c5d0cf13d36767ce0c6e887bfa69d6aa4cc4baa92466eec086e6c0fdc6",
+    "catalog_content_digest": "69744ffad5b6fb25a5278bc480cfbb5c342317983528f7d48148cabc02423d86",
     "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",

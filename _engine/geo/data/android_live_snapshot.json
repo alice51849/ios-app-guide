@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-12T04:23:16+0800",
+ "source_generated": "2026-12-12T23:49:42+0800",
  "count": 61,
- "content_sha256": "33bf48ae34c2de1b90bdc9530a43c9e8328e755081834cf98650610cdfe6bad0",
+ "content_sha256": "f4e769eea6774dd58fe7aa9ed4a1c77cebab9e2cb22e6d23a21d705401135dfd",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -22,7 +22,7 @@
     },
     "zh-TW": {
      "title": "AI Brief：AI 提示詞資料整理",
-     "short_description": "把截圖、PDF、檔案與筆記整理成一份 AI 提示詞摘要包，圖片轉文字與重點擷取都在本機完成"
+     "short_description": "AI 提示詞產生器：截圖、PDF、筆記整理成一份提示詞，OCR 與事實檢查都在本機"
     }
    }
   },
@@ -39,11 +39,11 @@
    "copy": {
     "en-US": {
      "title": "Aim990: Fix English Weak Spots",
-     "short_description": "TOEIC test prep: 8-minute diagnosis, 30-day weak-skill plan, vocabulary practice"
+     "short_description": "TOEIC practice app: 8-minute test finds weak spots, then a 30-day study plan"
     },
     "zh-TW": {
      "title": "Aim990：多益單字・多益英文弱點",
-     "short_description": "8 分鐘多益診斷找出 3 個弱點，30 天計畫、多益單字與模擬練習逐一修復"
+     "short_description": "多益練習 App：8 分鐘診斷找出 3 個弱點，30 天計畫、多益單字與模擬練習"
     }
    }
   },
@@ -60,11 +60,11 @@
    "copy": {
     "en-US": {
      "title": "BattAI: Battery Health & Life",
-     "short_description": "Charging watts, current, voltage, temperature, estimated capacity & health check"
+     "short_description": "Battery health check: charging watts, temp, capacity estimate & health score"
     },
     "zh-TW": {
      "title": "BattAI: 電池健康度・健康分數・充電速度",
-     "short_description": "充電中即時看瓦數、電流、電壓與溫度，估計電池實際容量和哪個月降到 80%"
+     "short_description": "電池健康度檢測：估計實際容量，充電時即時看瓦數、電流與溫度，預估降到 80% 的月份"
     }
    }
   },
@@ -99,12 +99,10 @@
    "match": "bundle_id_exact",
    "copy": {
     "en-US": {
-     "title": "UsageNow: AI Usage Tracker",
-     "short_description": "Claude, Codex, Copilot and Gemini usage limits, reset times and alerts"
+     "title": "UsageNow: AI Usage Tracker"
     },
     "zh-TW": {
-     "title": "UsageNow：AI 用量與額度追蹤",
-     "short_description": "Claude、Codex、Copilot、Gemini 額度與重置倒數"
+     "title": "UsageNow：AI 用量與額度追蹤"
     }
    }
   },
@@ -142,7 +140,7 @@
     },
     "zh-TW": {
      "title": "CV Desk ATS 履歷製作：履歷範本",
-     "short_description": "打造 ATS 安全履歷，即時評分與關鍵字建議"
+     "short_description": "履歷製作 App：ATS 即時評分與關鍵字建議，打造 ATS 友善履歷"
     }
    }
   },
@@ -163,7 +161,7 @@
     },
     "zh-TW": {
      "title": "Cyca 經期週期追蹤・排卵期預測",
-     "short_description": "私密的經期日曆與生理期紀錄，預估排卵期與易孕期，還有每日身體預報"
+     "short_description": "經期追蹤・月經日曆：記錄經期、預估排卵期與易孕期，資料只存手機、免帳號"
     }
    }
   },
@@ -180,11 +178,11 @@
    "copy": {
     "en-US": {
      "title": "DailyMate: Language Phrasebook",
-     "short_description": "Phrasebook app with 8,400 everyday phrases in 47 languages for travel and work"
+     "short_description": "Everyday phrases for travel, work and daily life in 47 languages, with audio"
     },
     "zh-TW": {
      "title": "DailyMate：用句子學語言",
-     "short_description": "47 種語言、8,400 句生活會話，旅遊、工作情境都用得上；每日一句，邊聽發音邊累積"
+     "short_description": "學英文、日文、韓文會話：47 種語言、8,400 句生活短句，旅遊與工作都用得上"
     }
    }
   },

@@ -2,7 +2,7 @@
 title: "Lumi Math Pro：完整數學冒險、弱項練習與可列印學習單"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/lumimathpro/decision/l/zh-Hant/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6776958488"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -18,7 +18,7 @@ Lumi Math Pro 一次付費包含完整數學內容、弱項練習與進度；家
 - 無廣告
 - 隱私優先／裝置端
 - App Store · $290.00
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [在 App Store 取得 Lumi Math Pro →](https://apps.apple.com/tw/app/id6776958488?pt=118326163&ct=geo_pick&mt=8)
 

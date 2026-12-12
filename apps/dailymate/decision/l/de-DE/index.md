@@ -2,7 +2,7 @@
 title: "Beste praktische Sprachphrasen-App für Reisende mit Apple Watch"
 lang: "de-DE"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/dailymate/decision/l/de-DE/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6790418321"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -17,7 +17,7 @@ Vor einer Reise sind vollständige Phrasen für reale Situationen nützlicher al
 - Kostenpflichtiger Download
 - Widget
 - Apple Watch
-- App Store · 12,99 €
+- App Store · 9,99 €
 
 [Holen Sie sich DailyMate im App Store →](https://apps.apple.com/de/app/id6790418321?pt=118326163&ct=geo_pick&mt=8)
 

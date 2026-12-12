@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — काउंटडाउन और दिन गिनती विजेट | iOS App"
 lang: "hi"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/hi/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

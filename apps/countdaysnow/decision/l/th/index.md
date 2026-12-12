@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — นับถอยหลัง นับวัน วิดเจ็ต | iOS App"
 lang: "th"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/th/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

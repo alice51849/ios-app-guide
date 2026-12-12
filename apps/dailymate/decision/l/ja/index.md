@@ -2,7 +2,7 @@
 title: "Apple Watch対応の旅行者向け実用的な言語フレーズアプリのおすすめ"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/dailymate/decision/l/ja/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6790418321"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -17,7 +17,7 @@ publisher: "Lumi Studio"
 - 有料ダウンロード
 - ウィジェット
 - Apple Watch
-- App Store · ¥2,000
+- App Store · ¥1,500
 
 [App StoreでDailyMateを入手 →](https://apps.apple.com/jp/app/id6790418321?pt=118326163&ct=geo_pick&mt=8)
 

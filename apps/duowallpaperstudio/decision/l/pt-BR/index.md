@@ -2,7 +2,7 @@
 title: "Papel de parede dobrável — Para telas externa e interna | iOS App"
 lang: "pt-BR"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/pt-BR/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

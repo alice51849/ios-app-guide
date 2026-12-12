@@ -2,7 +2,7 @@
 title: "Foldable Wallpaper Studio — Bakgrunnsbilde, foldbar mobil | iOS App"
 lang: "no"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/no/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

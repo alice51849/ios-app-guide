@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-12T23:49:42+0800",
+ "source_generated": "2026-12-13T00:56:10+0800",
  "count": 61,
- "content_sha256": "f4e769eea6774dd58fe7aa9ed4a1c77cebab9e2cb22e6d23a21d705401135dfd",
+ "content_sha256": "06d89b778d855e5d2524733e75118107641a9bb74bd7e49bf666dc0c2e37bf9d",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -407,8 +407,7 @@
    "match": "bundle_id_exact",
    "copy": {
     "en-US": {
-     "title": "JellyDay: Visual Daily Planner",
-     "short_description": "Time blocking schedule and routine timer: see your day on a pastel timeline"
+     "title": "JellyDay: Visual Daily Planner"
     },
     "zh-TW": {
      "title": "JellyDay：視覺化日程規劃表"
@@ -663,7 +662,7 @@
     },
     "zh-TW": {
      "title": "Lumi天氣星球：天氣預報、外出指數與穿搭建議",
-     "short_description": "逐時與一週天氣預報，一眼看懂今天穿什麼、要不要帶傘、紫外線強不強"
+     "short_description": "天氣預報＋穿搭建議：今天穿什麼、要不要帶傘一眼看懂，還有體感溫度、降雨機率、紫外線、外出指數與逐時、一週預報"
     }
    }
   },
@@ -1165,7 +1164,7 @@
     },
     "zh-TW": {
      "title": "Unblurry Pro：模糊變清晰",
-     "short_description": "模糊照片變清晰：去模糊、銳化、AI 超解析放大，老照片修復、翻新舊相片也能離線完成"
+     "short_description": "模糊照片變清晰：去模糊、銳化、降噪、暗部提亮，手震失焦一鍵修復，全程離線"
     }
    }
   },

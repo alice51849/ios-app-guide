@@ -2,7 +2,7 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2026-12-12",
-  "content_digest": "927df52ed1f4a54aa24ef8f13c819c2603916bf70458b205f8add731638827b3",
+  "content_digest": "af0982d1413d79a33f4e88f244fb18758be9ee9f22928a5314752e492fc0a583",
   "locale": "zh-Hant",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -99,7 +99,8 @@
         "工作效率",
         "掃描",
         "提示詞管理",
-        "ai 提示詞"
+        "ai 提示詞",
+        "pdf 總結"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -218,8 +219,8 @@
         "發燙",
         "掉電",
         "電池檢測",
-        "電池健康度",
-        "電池"
+        "電池",
+        "電池健康度"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -391,7 +392,7 @@
         "畢業生",
         "打工",
         "實習",
-        "ats 履歷",
+        "履歷製作",
         "履歷範本"
       ],
       "purchase_model": "free_with_lifetime_unlock",
@@ -1686,9 +1687,7 @@
         "蓋章",
         "教養",
         "幼兒園",
-        "早睡早起",
-        "兒童 習慣",
-        "睡前 習慣"
+        "早睡早起"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1807,9 +1806,9 @@
         "即時",
         "逐時",
         "一週",
-        "天氣預報與穿搭建議",
-        "帶傘嗎",
-        "穿搭 天氣"
+        "天氣 穿搭",
+        "穿搭 天氣",
+        "帶傘嗎"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2043,8 +2042,7 @@
         "任務",
         "主題",
         "整理",
-        "行事曆",
-        "可愛 行事曆"
+        "行事曆"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2452,8 +2450,7 @@
         "社群收藏",
         "網頁書籤",
         "管理",
-        "整理",
-        "收藏 連結"
+        "整理"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2629,7 +2626,8 @@
         "截圖清理",
         "螢幕截圖",
         "連結",
-        "相簿清理"
+        "相簿清理",
+        "截圖 整理"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3180,8 +3178,7 @@
         "低光源修復",
         "人臉增強",
         "手震模糊",
-        "文件清晰",
-        "照片 變清晰"
+        "文件清晰"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3235,10 +3232,7 @@
         "寫程式",
         "ai編程",
         "超額",
-        "請求",
-        "codex 額度",
-        "ai 用量追蹤",
-        "token 用量"
+        "請求"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3297,8 +3291,8 @@
         "連不上",
         "延遲",
         "ping",
-        "wifi 診斷",
-        "網路 檢查"
+        "網路 檢查",
+        "wifi 診斷"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,

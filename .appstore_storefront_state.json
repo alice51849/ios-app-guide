@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "Apple iTunes Lookup API",
-  "checked_at": "2026-12-11T10:41:53Z",
+  "checked_at": "2026-12-12T06:53:26Z",
   "app_count": 61,
   "app_ids": [
     "6754218117",
@@ -304,6 +304,7 @@
     "cn": [
       "6754218117",
       "6755782939",
+      "6778748533",
       "6779552704",
       "6779745474",
       "6779750237",
@@ -2890,10 +2891,10 @@
         "currency_readback": "AUD"
       },
       "6790418321": {
-        "price": "19.99",
+        "price": "14.99",
         "currency": "AUD",
-        "formatted_price": "$19.99",
-        "price_readback": "19.99",
+        "formatted_price": "$14.99",
+        "price_readback": "14.99",
         "currency_readback": "AUD"
       },
       "6790467886": {
@@ -3370,10 +3371,10 @@
         "currency_readback": "BRL"
       },
       "6790418321": {
-        "price": "79.9",
+        "price": "59.9",
         "currency": "BRL",
-        "formatted_price": "R$ 79,90",
-        "price_readback": "79.9",
+        "formatted_price": "R$ 59,90",
+        "price_readback": "59.9",
         "currency_readback": "BRL"
       },
       "6790467886": {
@@ -3847,10 +3848,10 @@
         "currency_readback": "CAD"
       },
       "6790418321": {
-        "price": "14.99",
+        "price": "11.99",
         "currency": "CAD",
-        "formatted_price": "$14.99",
-        "price_readback": "14.99",
+        "formatted_price": "$11.99",
+        "price_readback": "11.99",
         "currency_readback": "CAD"
       },
       "6790467886": {
@@ -4136,6 +4137,14 @@
         "price_readback": "38",
         "currency_readback": "CNY"
       },
+      "6778748533": {
+        "price": "0",
+        "currency": "CNY",
+        "formatted_price": "免费",
+        "price_readback": "0",
+        "currency_readback": "CNY",
+        "zero_since": "2026-12-12T06:53:26Z"
+      },
       "6779552704": {
         "price": "0",
         "currency": "CNY",
@@ -4271,10 +4280,10 @@
         "currency_readback": "CNY"
       },
       "6790418321": {
-        "price": "88",
+        "price": "58",
         "currency": "CNY",
-        "formatted_price": "¥88.00",
-        "price_readback": "88",
+        "formatted_price": "¥58.00",
+        "price_readback": "58",
         "currency_readback": "CNY"
       },
       "6790467886": {
@@ -4739,10 +4748,10 @@
         "currency_readback": "CZK"
       },
       "6790418321": {
-        "price": "299",
+        "price": "249",
         "currency": "CZK",
-        "formatted_price": "299,00 Kč",
-        "price_readback": "299",
+        "formatted_price": "249,00 Kč",
+        "price_readback": "249",
         "currency_readback": "CZK"
       },
       "6790467886": {
@@ -5218,10 +5227,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -5697,10 +5706,10 @@
         "currency_readback": "DKK"
       },
       "6790418321": {
-        "price": "99",
+        "price": "79",
         "currency": "DKK",
-        "formatted_price": "99,00 kr",
-        "price_readback": "99",
+        "formatted_price": "79,00 kr",
+        "price_readback": "79",
         "currency_readback": "DKK"
       },
       "6790467886": {
@@ -6172,10 +6181,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -6647,10 +6656,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -7126,10 +7135,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -7596,10 +7605,10 @@
         "currency_readback": "GBP"
       },
       "6790418321": {
-        "price": "11.99",
+        "price": "8.99",
         "currency": "GBP",
-        "formatted_price": "£11.99",
-        "price_readback": "11.99",
+        "formatted_price": "£8.99",
+        "price_readback": "8.99",
         "currency_readback": "GBP"
       },
       "6790467886": {
@@ -8073,10 +8082,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -8370,7 +8379,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6775773117": {
         "price": "68",
@@ -8392,7 +8401,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6778491147": {
         "price": "68",
@@ -8407,7 +8416,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6779552704": {
         "price": "0",
@@ -8415,7 +8424,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6779745474": {
         "price": "48",
@@ -8430,7 +8439,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6779977651": {
         "price": "0",
@@ -8438,7 +8447,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6780107485": {
         "price": "0",
@@ -8448,7 +8457,7 @@
         "rating_count": 1,
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6780223070": {
         "price": "0",
@@ -8456,7 +8465,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6780575828": {
         "price": "48",
@@ -8471,7 +8480,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6781808054": {
         "price": "0",
@@ -8479,7 +8488,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6782139553": {
         "price": "0",
@@ -8487,7 +8496,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6782251621": {
         "price": "0",
@@ -8495,7 +8504,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6782275018": {
         "price": "0",
@@ -8503,7 +8512,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6784974530": {
         "price": "0",
@@ -8511,7 +8520,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6785004775": {
         "price": "0",
@@ -8521,7 +8530,7 @@
         "rating_count": 1,
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6787193643": {
         "price": "0",
@@ -8529,7 +8538,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6787754435": {
         "price": "48",
@@ -8544,7 +8553,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6789917808": {
         "price": "68",
@@ -8554,10 +8563,10 @@
         "currency_readback": "HKD"
       },
       "6790418321": {
-        "price": "88",
+        "price": "68",
         "currency": "HKD",
-        "formatted_price": "HK$ 88.00",
-        "price_readback": "88",
+        "formatted_price": "HK$ 68.00",
+        "price_readback": "68",
         "currency_readback": "HKD"
       },
       "6790467886": {
@@ -8573,7 +8582,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6791299610": {
         "price": "0",
@@ -8581,7 +8590,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6791658210": {
         "price": "0",
@@ -8589,7 +8598,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6792850916": {
         "price": "0",
@@ -8597,7 +8606,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6792856304": {
         "price": "0",
@@ -8605,7 +8614,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6793414462": {
         "price": "0",
@@ -8613,7 +8622,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6793436548": {
         "price": "0",
@@ -8621,7 +8630,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6794039979": {
         "price": "0",
@@ -8629,7 +8638,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6794178671": {
         "price": "0",
@@ -8637,7 +8646,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6794725568": {
         "price": "0",
@@ -8645,7 +8654,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6797601720": {
         "price": "0",
@@ -8653,7 +8662,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6798813048": {
         "price": "0",
@@ -8661,7 +8670,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6798814385": {
         "price": "0",
@@ -8669,7 +8678,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6801956402": {
         "price": "0",
@@ -8677,7 +8686,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6802166527": {
         "price": "0",
@@ -8685,7 +8694,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6802423998": {
         "price": "0",
@@ -8693,7 +8702,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6802505528": {
         "price": "0",
@@ -8701,7 +8710,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6804564400": {
         "price": "22",
@@ -8716,7 +8725,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6806776579": {
         "price": "32",
@@ -8731,7 +8740,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6806826699": {
         "price": "0",
@@ -8739,7 +8748,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6807079789": {
         "price": "0",
@@ -8747,7 +8756,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6807335593": {
         "price": "0",
@@ -8755,7 +8764,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6814035888": {
         "price": "0",
@@ -8763,7 +8772,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6818607603": {
         "price": "0",
@@ -8771,7 +8780,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6819061896": {
         "price": "22",
@@ -8786,7 +8795,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6824946559": {
         "price": "0",
@@ -8794,7 +8803,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6826987407": {
         "price": "0",
@@ -8802,7 +8811,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6829184924": {
         "price": "22",
@@ -8817,7 +8826,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6835673714": {
         "price": "0",
@@ -8825,7 +8834,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "HKD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       }
     },
     "hr": {
@@ -9029,10 +9038,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -9504,10 +9513,10 @@
         "currency_readback": "HUF"
       },
       "6790418321": {
-        "price": "4990",
+        "price": "3990",
         "currency": "HUF",
-        "formatted_price": "HUF4,990.00",
-        "price_readback": "4990",
+        "formatted_price": "HUF3,990.00",
+        "price_readback": "3990",
         "currency_readback": "HUF"
       },
       "6790467886": {
@@ -9979,10 +9988,10 @@
         "currency_readback": "IDR"
       },
       "6790418321": {
-        "price": "229000",
+        "price": "179000",
         "currency": "IDR",
-        "formatted_price": "Rp 229ribu",
-        "price_readback": "229000",
+        "formatted_price": "Rp 179ribu",
+        "price_readback": "179000",
         "currency_readback": "IDR"
       },
       "6790467886": {
@@ -10458,10 +10467,10 @@
         "currency_readback": "ILS"
       },
       "6790418321": {
-        "price": "39.9",
+        "price": "29.9",
         "currency": "ILS",
-        "formatted_price": "₪39.90",
-        "price_readback": "39.9",
+        "formatted_price": "₪29.90",
+        "price_readback": "29.9",
         "currency_readback": "ILS"
       },
       "6790467886": {
@@ -10935,10 +10944,10 @@
         "currency_readback": "INR"
       },
       "6790418321": {
-        "price": "1199",
+        "price": "999",
         "currency": "INR",
-        "formatted_price": "₹ 1,199",
-        "price_readback": "1199",
+        "formatted_price": "₹ 999",
+        "price_readback": "999",
         "currency_readback": "INR"
       },
       "6790467886": {
@@ -11416,10 +11425,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -11903,10 +11912,10 @@
         "currency_readback": "JPY"
       },
       "6790418321": {
-        "price": "2000",
+        "price": "1500",
         "currency": "JPY",
-        "formatted_price": "¥2,000",
-        "price_readback": "2000",
+        "formatted_price": "¥1,500",
+        "price_readback": "1500",
         "currency_readback": "JPY"
       },
       "6790467886": {
@@ -12382,10 +12391,10 @@
         "currency_readback": "KRW"
       },
       "6790418321": {
-        "price": "19000",
+        "price": "15000",
         "currency": "KRW",
-        "formatted_price": "￦19,000",
-        "price_readback": "19000",
+        "formatted_price": "￦15,000",
+        "price_readback": "15000",
         "currency_readback": "KRW"
       },
       "6790467886": {
@@ -12677,7 +12686,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6775773117": {
         "price": "8.99",
@@ -12699,7 +12708,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6778491147": {
         "price": "8.99",
@@ -12714,7 +12723,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6779552704": {
         "price": "0",
@@ -12722,7 +12731,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6779745474": {
         "price": "5.99",
@@ -12737,7 +12746,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6779977651": {
         "price": "0",
@@ -12745,7 +12754,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6780107485": {
         "price": "0",
@@ -12753,7 +12762,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6780223070": {
         "price": "0",
@@ -12761,7 +12770,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6780575828": {
         "price": "5.99",
@@ -12776,7 +12785,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6781808054": {
         "price": "0",
@@ -12784,7 +12793,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6782139553": {
         "price": "0",
@@ -12792,7 +12801,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6782251621": {
         "price": "0",
@@ -12800,7 +12809,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6782275018": {
         "price": "0",
@@ -12808,7 +12817,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6784974530": {
         "price": "0",
@@ -12816,7 +12825,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6785004775": {
         "price": "0",
@@ -12824,7 +12833,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6787193643": {
         "price": "0",
@@ -12832,7 +12841,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6787754435": {
         "price": "5.99",
@@ -12847,7 +12856,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6789917808": {
         "price": "8.99",
@@ -12857,10 +12866,10 @@
         "currency_readback": "USD"
       },
       "6790418321": {
-        "price": "11.99",
+        "price": "8.99",
         "currency": "USD",
-        "formatted_price": "USD 11.99",
-        "price_readback": "11.99",
+        "formatted_price": "USD 8.99",
+        "price_readback": "8.99",
         "currency_readback": "USD"
       },
       "6790467886": {
@@ -12876,7 +12885,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6791299610": {
         "price": "0",
@@ -12884,7 +12893,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6791658210": {
         "price": "0",
@@ -12892,7 +12901,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6792850916": {
         "price": "0",
@@ -12900,7 +12909,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6792856304": {
         "price": "0",
@@ -12908,7 +12917,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6793414462": {
         "price": "0",
@@ -12916,7 +12925,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6793436548": {
         "price": "0",
@@ -12924,7 +12933,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6794039979": {
         "price": "0",
@@ -12932,7 +12941,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6794178671": {
         "price": "0",
@@ -12940,7 +12949,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6794725568": {
         "price": "0",
@@ -12948,7 +12957,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6797601720": {
         "price": "0",
@@ -12956,7 +12965,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6798813048": {
         "price": "0",
@@ -12964,7 +12973,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6798814385": {
         "price": "0",
@@ -12972,7 +12981,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6801956402": {
         "price": "0",
@@ -12980,7 +12989,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6802166527": {
         "price": "0",
@@ -12988,7 +12997,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6802423998": {
         "price": "0",
@@ -12996,7 +13005,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6802505528": {
         "price": "0",
@@ -13004,7 +13013,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6804564400": {
         "price": "2.99",
@@ -13019,7 +13028,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6806776579": {
         "price": "3.99",
@@ -13034,7 +13043,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6806826699": {
         "price": "0",
@@ -13042,7 +13051,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6807079789": {
         "price": "0",
@@ -13050,7 +13059,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6807335593": {
         "price": "0",
@@ -13058,7 +13067,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6814035888": {
         "price": "0",
@@ -13066,7 +13075,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6818607603": {
         "price": "0",
@@ -13074,7 +13083,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6819061896": {
         "price": "2.99",
@@ -13089,7 +13098,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6824946559": {
         "price": "0",
@@ -13097,7 +13106,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6826987407": {
         "price": "0",
@@ -13105,7 +13114,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6829184924": {
         "price": "2.99",
@@ -13120,7 +13129,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       },
       "6835673714": {
         "price": "0",
@@ -13128,7 +13137,7 @@
         "formatted_price": "免費",
         "price_readback": "0",
         "currency_readback": "USD",
-        "zero_since": "2026-12-11T10:41:53Z"
+        "zero_since": "2026-12-12T06:53:26Z"
       }
     },
     "mx": {
@@ -13336,10 +13345,10 @@
         "currency_readback": "MXN"
       },
       "6790418321": {
-        "price": "249",
+        "price": "199",
         "currency": "MXN",
-        "formatted_price": "$249.00",
-        "price_readback": "249",
+        "formatted_price": "$199.00",
+        "price_readback": "199",
         "currency_readback": "MXN"
       },
       "6790467886": {
@@ -13811,10 +13820,10 @@
         "currency_readback": "MYR"
       },
       "6790418321": {
-        "price": "59.9",
+        "price": "39.9",
         "currency": "MYR",
-        "formatted_price": "RM59.90",
-        "price_readback": "59.9",
+        "formatted_price": "RM39.90",
+        "price_readback": "39.9",
         "currency_readback": "MYR"
       },
       "6790467886": {
@@ -14288,10 +14297,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "€ 12,99",
-        "price_readback": "12.99",
+        "formatted_price": "€ 9,99",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -14763,10 +14772,10 @@
         "currency_readback": "NOK"
       },
       "6790418321": {
-        "price": "149",
+        "price": "99",
         "currency": "NOK",
-        "formatted_price": "149,00 kr",
-        "price_readback": "149",
+        "formatted_price": "99,00 kr",
+        "price_readback": "99",
         "currency_readback": "NOK"
       },
       "6790467886": {
@@ -15238,10 +15247,10 @@
         "currency_readback": "PKR"
       },
       "6790418321": {
-        "price": "3500",
+        "price": "2500",
         "currency": "PKR",
-        "formatted_price": "Rs 3,500.00",
-        "price_readback": "3500",
+        "formatted_price": "Rs 2,500.00",
+        "price_readback": "2500",
         "currency_readback": "PKR"
       },
       "6790467886": {
@@ -15713,10 +15722,10 @@
         "currency_readback": "PLN"
       },
       "6790418321": {
-        "price": "49.99",
+        "price": "39.99",
         "currency": "PLN",
-        "formatted_price": "49,99 zł",
-        "price_readback": "49.99",
+        "formatted_price": "39,99 zł",
+        "price_readback": "39.99",
         "currency_readback": "PLN"
       },
       "6790467886": {
@@ -16188,10 +16197,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -16665,10 +16674,10 @@
         "currency_readback": "RON"
       },
       "6790418321": {
-        "price": "69.99",
+        "price": "49.99",
         "currency": "RON",
-        "formatted_price": "69,99 lei",
-        "price_readback": "69.99",
+        "formatted_price": "49,99 lei",
+        "price_readback": "49.99",
         "currency_readback": "RON"
       },
       "6790467886": {
@@ -17140,10 +17149,10 @@
         "currency_readback": "RUB"
       },
       "6790418321": {
-        "price": "999",
+        "price": "799",
         "currency": "RUB",
-        "formatted_price": "999,00 ₽",
-        "price_readback": "999",
+        "formatted_price": "799,00 ₽",
+        "price_readback": "799",
         "currency_readback": "RUB"
       },
       "6790467886": {
@@ -17619,10 +17628,10 @@
         "currency_readback": "SAR"
       },
       "6790418321": {
-        "price": "49.99",
+        "price": "39.99",
         "currency": "SAR",
-        "formatted_price": "SAR 49.99",
-        "price_readback": "49.99",
+        "formatted_price": "SAR 39.99",
+        "price_readback": "39.99",
         "currency_readback": "SAR"
       },
       "6790467886": {
@@ -18098,10 +18107,10 @@
         "currency_readback": "SEK"
       },
       "6790418321": {
-        "price": "149",
+        "price": "119",
         "currency": "SEK",
-        "formatted_price": "149,00 kr",
-        "price_readback": "149",
+        "formatted_price": "119,00 kr",
+        "price_readback": "119",
         "currency_readback": "SEK"
       },
       "6790467886": {
@@ -18573,10 +18582,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -19050,10 +19059,10 @@
         "currency_readback": "EUR"
       },
       "6790418321": {
-        "price": "12.99",
+        "price": "9.99",
         "currency": "EUR",
-        "formatted_price": "12,99 €",
-        "price_readback": "12.99",
+        "formatted_price": "9,99 €",
+        "price_readback": "9.99",
         "currency_readback": "EUR"
       },
       "6790467886": {
@@ -19529,10 +19538,10 @@
         "currency_readback": "THB"
       },
       "6790418321": {
-        "price": "399",
+        "price": "299",
         "currency": "THB",
-        "formatted_price": "฿399.00",
-        "price_readback": "399",
+        "formatted_price": "฿299.00",
+        "price_readback": "299",
         "currency_readback": "THB"
       },
       "6790467886": {
@@ -20006,10 +20015,10 @@
         "currency_readback": "TRY"
       },
       "6790418321": {
-        "price": "799.99",
+        "price": "599.99",
         "currency": "TRY",
-        "formatted_price": "₺799,99",
-        "price_readback": "799.99",
+        "formatted_price": "₺599,99",
+        "price_readback": "599.99",
         "currency_readback": "TRY"
       },
       "6790467886": {
@@ -20323,7 +20332,7 @@
         "currency": "TWD",
         "formatted_price": "$290.00",
         "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_count": 2,
         "price_readback": "290",
         "currency_readback": "TWD"
       },
@@ -20370,6 +20379,8 @@
         "price": "190",
         "currency": "TWD",
         "formatted_price": "$190.00",
+        "rating_value": 5.0,
+        "rating_count": 1,
         "price_readback": "190",
         "currency_readback": "TWD"
       },
@@ -20529,12 +20540,12 @@
         "currency_readback": "TWD"
       },
       "6790418321": {
-        "price": "390",
+        "price": "290",
         "currency": "TWD",
-        "formatted_price": "$390.00",
+        "formatted_price": "$290.00",
         "rating_value": 5.0,
         "rating_count": 2,
-        "price_readback": "390",
+        "price_readback": "290",
         "currency_readback": "TWD"
       },
       "6790467886": {
@@ -21072,10 +21083,10 @@
         "currency_readback": "USD"
       },
       "6790418321": {
-        "price": "14.99",
+        "price": "9.99",
         "currency": "USD",
-        "formatted_price": "14,99 USD",
-        "price_readback": "14.99",
+        "formatted_price": "9,99 USD",
+        "price_readback": "9.99",
         "currency_readback": "USD"
       },
       "6790467886": {
@@ -21521,7 +21532,7 @@
         "currency": "USD",
         "formatted_price": "Free",
         "rating_value": 4.2,
-        "rating_count": 65,
+        "rating_count": 67,
         "price_readback": "0",
         "currency_readback": "USD",
         "zero_since": "2026-11-26T08:19:04Z"
@@ -21557,10 +21568,10 @@
         "currency_readback": "USD"
       },
       "6790418321": {
-        "price": "11.99",
+        "price": "8.99",
         "currency": "USD",
-        "formatted_price": "$11.99",
-        "price_readback": "11.99",
+        "formatted_price": "$8.99",
+        "price_readback": "8.99",
         "currency_readback": "USD"
       },
       "6790467886": {
@@ -22046,10 +22057,10 @@
         "currency_readback": "VND"
       },
       "6790418321": {
-        "price": "399000",
+        "price": "299000",
         "currency": "VND",
-        "formatted_price": "399.000đ",
-        "price_readback": "399000",
+        "formatted_price": "299.000đ",
+        "price_readback": "299000",
         "currency_readback": "VND"
       },
       "6790467886": {

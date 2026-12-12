@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T23:40:55Z",
+ "generated": "2026-12-12T14:54:27Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 132,
-  "unknown_app": 49,
-  "ok_backfilled_earlier": 195,
-  "ok_store_only": 536,
+  "ok_reply": 133,
+  "unknown_app": 50,
+  "ok_backfilled_earlier": 197,
+  "ok_store_only": 534,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,28 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18499742116111720",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg1T1MXDgbG",
+   "date": "2026-12-12",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "시험 전 투두리스트는 작게 쪼개는 게 답이더라 ✏️ '영어 공부' 말고 '단어 30개', '기출 1회'처럼 나눠서 적고, 하나 끝낼 때마다 톡 체크. 귀여운 테마로 바꿔두니까 앱 여는 게 덜 부담스러움. 오늘도 체크 하나씩.",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "ko"
+  },
+  {
+   "channel": "threads",
+   "id": "18149032930607629",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg2YZhIEf1z",
+   "date": "2026-12-12",
+   "app": "",
+   "status": "unknown_app",
+   "text": "Hintergrundbilder als Paar für Foldables. Zwei Bilder aus demselben Originalmotiv: eine Nahaufnahme fürs Außendisplay, die ganze Szene fürs ",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "17924901579238812",
@@ -3599,11 +3621,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYzyqDnqe",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sereno: Sovelyde Hvid støj til ro & fokus Køb én gang, sov for evigt. Bland dusinvis af levende lyde til over 1000 unikke lydlandskaber — i ",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18017323547764333",
+   "at": "2026-12-12T14:51:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3755,16 +3782,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctY590mFf_",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport Lite: Pasfoto hjemme Lav ID-fotos derhjemme Tag pas-, visum- og dokumentfotos med vejledende størrelser, baggrundsværktøjer og klar",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18087903116556511",
-   "at": "2026-12-11T23:38:25Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3940,16 +3962,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctZARZEuYO",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee: Rejseplanlægger Rejseplan og pakkeliste Planlæg smartere, pak lettere, rejs gladere. Engangskøb uden abonnement og reklamer — dine ",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17920604268472179",
-   "at": "2026-12-11T23:38:25Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4111,11 +4128,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYtHVEVXJ",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "OnePage PPT: AI-slides Fra noter til ét færdigt dias Indsæt noter, skærmbilleder eller en PDF og få ét lækkert 16:9-dias med rigtige diagram",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17995820954858855",
+   "at": "2026-12-12T14:51:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

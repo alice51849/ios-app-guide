@@ -358,6 +358,10 @@ def _storefront_detail(
     country = LOCALE_STOREFRONTS[locale]
     if app_id not in availability.get(country, frozenset()):
         return None
+    # 市場層例外（market_availability）優先：被判不可售／未驗證的格不出商店事實，
+    # 讓 HTML 的 og:product、oEmbed 的價格欄與測試對「有 storefront」同一定義。
+    if market.is_unavailable(locale, app_id):
+        return None
     detail = details.get(country, {}).get(app_id)
     if detail is None:
         return None

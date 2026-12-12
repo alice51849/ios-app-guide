@@ -2,7 +2,7 @@
 title: "CountDaysNow: Event Counter — ಕೌಂಟ್‌ಡೌನ್, ದಿನ ಎಣಿಕೆ ವಿಜೆಟ್ | iOS App"
 lang: "kn-IN"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/countdaysnow/decision/l/kn-IN/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6807079789"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

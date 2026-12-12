@@ -2,7 +2,7 @@
 title: "aplikasi frasa bahasa praktis terbaik untuk pelancong dengan Apple Watch"
 lang: "id"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/dailymate/decision/l/id/index.html"
-modified: "2026-12-11"
+modified: "2026-12-12"
 app_store_id: "6790418321"
 verified_live: true
 purchase_model: "paid_upfront"
@@ -17,7 +17,7 @@ Sebelum perjalanan, frasa lengkap untuk situasi nyata lebih berguna daripada kos
 - Unduhan berbayar
 - Widget
 - Apple Watch
-- App Store · Rp 229ribu
+- App Store · Rp 179ribu
 
 [Dapatkan DailyMate di App Store →](https://apps.apple.com/id/app/id6790418321?pt=118326163&ct=geo_pick&mt=8)
 

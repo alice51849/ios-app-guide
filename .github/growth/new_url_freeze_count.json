@@ -1,10 +1,10 @@
 {
   "schema": 2,
   "note": "geo-daily 停新增網址守門每場被擋新網址數（只有數字，不含網址）；來源 _engine/geo/new_url_freeze.py＋aeo_answers/aeo_pages 的 FROZEN 輸出；K1 讀 days[].blocked_total_max",
-  "updated_at": "2026-12-12T18:22:06Z",
+  "updated_at": "2026-12-13T04:05:58Z",
   "latest": {
-    "date": "2026-12-12",
-    "run_at": "2026-12-12T18:22:06Z",
+    "date": "2026-12-13",
+    "run_at": "2026-12-13T04:05:58Z",
     "status": "frozen",
     "blocked_new_urls": 0,
     "stripped_sitemap_url_count": 11,
@@ -24,7 +24,7 @@
     "frozen_alternative_pages": 0,
     "frozen_new_pages": 0,
     "blocked_total": 0,
-    "source_date_mismatch": true
+    "source_date_mismatch": false
   },
   "days": [
     {
@@ -194,6 +194,20 @@
       "status_last": "frozen",
       "last_run_at": "2026-12-12T18:22:06Z",
       "last_run_id": "48987476816"
+    },
+    {
+      "date": "2026-12-13",
+      "runs": 1,
+      "blocked_new_urls_max": 0,
+      "blocked_new_urls_last": 0,
+      "frozen_new_pages_max": 0,
+      "frozen_new_pages_last": 0,
+      "blocked_total_max": 0,
+      "blocked_total_last": 0,
+      "stripped_sitemap_url_count_last": 11,
+      "status_last": "frozen",
+      "last_run_at": "2026-12-13T04:05:58Z",
+      "last_run_id": "49038879645"
     }
   ]
 }

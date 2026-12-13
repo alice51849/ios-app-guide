@@ -838,7 +838,7 @@
    "brands": [
     "dB Halo"
    ],
-   "live_updated": "2026-12-07",
+   "live_updated": "2026-12-13",
    "live_version": "1.0.10",
    "locales": {
     "de-DE": {
@@ -879,15 +879,15 @@
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     },
     "pt-BR": {
@@ -927,69 +927,69 @@
     "折叠屏壁纸"
    ],
    "live_updated": "2026-12-12",
-   "live_version": "1.0.11",
+   "live_version": "1.0.10",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.11",
+     "live_updated": "2026-12-06",
+     "live_version": "1.0.10",
      "same": true
     },
     "zh-Hant": {
@@ -1250,7 +1250,7 @@
    "brands": [
     "G+Money"
    ],
-   "live_updated": "2026-12-06",
+   "live_updated": "2026-12-13",
    "live_version": "2.1.17",
    "locales": {
     "de-DE": {
@@ -1258,48 +1258,48 @@
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "en-GB": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "en-US": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "es-ES": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
      "same": true
     },
     "pt-BR": {
@@ -1307,24 +1307,24 @@
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-06",
      "live_version": "2.1.17",
-     "same": true
+     "same": false
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "gmoneylite": {
    "blocked_terms": [],
@@ -3748,42 +3748,42 @@
     "ScanTo Pro"
    ],
    "live_updated": "2026-12-12",
-   "live_version": "1.2.15",
+   "live_version": "1.2.14",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "ja": {
      "added": [],
@@ -3802,26 +3802,26 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.2.15",
-     "same": true
+     "live_updated": "2026-11-30",
+     "live_version": "1.2.14",
+     "same": false
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "sereno": {
    "blocked_terms": [],
@@ -3910,42 +3910,42 @@
     "ShotInbox AI"
    ],
    "live_updated": "2026-12-12",
-   "live_version": "1.0.10",
+   "live_version": "1.0.9",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "ja": {
      "added": [],
@@ -3964,26 +3964,26 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-11-24",
+     "live_version": "1.0.9",
+     "same": false
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "snapport": {
    "blocked_terms": [],
@@ -4235,69 +4235,69 @@
     "Stay Clock"
    ],
    "live_updated": "2026-12-12",
-   "live_version": "1.0.13",
+   "live_version": "1.0.12",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-07",
+     "live_version": "1.0.12",
      "same": true
     },
     "zh-Hant": {
@@ -5254,11 +5254,11 @@
   "gb"
  ],
  "counts": {
-  "green": 57,
-  "red": 4,
+  "green": 54,
+  "red": 7,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-13T00:20:36Z",
+ "generated_at": "2026-12-13T10:28:34Z",
  "schema": "growth.store-copy-drift/v1"
 }

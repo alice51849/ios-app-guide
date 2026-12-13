@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-13T06:01:45Z",
+ "generated": "2026-12-13T21:48:06Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 135,
+  "ok_reply": 136,
   "unknown_app": 50,
-  "ok_backfilled_earlier": 199,
-  "ok_store_only": 532,
+  "ok_backfilled_earlier": 201,
+  "ok_store_only": 530,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18490114963117614",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg5OrfiAX8x",
+   "date": "2026-12-13",
+   "app": "cyca",
+   "status": "ok_reply",
+   "text": "ปฏิทินรอบเดือน วันตกไข่ บันทึกประจำเดือน แล้ว Cyca จะคาดการณ์รอบเดือนถัดไป ช่วงเจริญพันธุ์ และวันไข่ตกให้ ทั้งหมดอยู่บนปฏิทินที่ดูสบายตาและป",
+   "why": "brand",
+   "ios_id": "6782251621",
+   "locale": "th"
+  },
   {
    "channel": "threads",
    "id": "18137016583773151",
@@ -2797,16 +2809,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYibKESq5",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag Projekter · Tags · Rapport Freelanceopgaver, en bod, en udlejningslejlighed, klassekassen – hver sit regnskab, og ét tag afslører, ",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18126729508943632",
-   "at": "2026-12-13T05:59:12Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3040,11 +3047,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYYRaFEOa",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi: Sød huskeliste Planlæg dagen blidt To-do-listen, du faktisk kan lide. Hyggelig, sød og så tilfredsstillende at krydse af – gratis, in",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18656171275033981",
+   "at": "2026-12-13T21:45:39Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3328,11 +3340,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYdSkkvV6",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi DoneStamp: Sidst Husk hvornår du gjorde det Gør det, tryk – vi husker hvornår. Registrér enhver lejlighedsvis eller tilbagevendende hæ",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18140322700706072",
+   "at": "2026-12-13T21:45:39Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4950,16 +4967,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYnp-AZ3-",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper Håndskrift, noter og PDF Skriv og tegn med 29 karakterfulde værktøjer, markér i PDF'er, udforsk 100 stile og l",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17951879196385307",
-   "at": "2026-12-13T05:59:12Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

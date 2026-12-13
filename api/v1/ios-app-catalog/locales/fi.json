@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-12",
-  "content_digest": "af0982d1413d79a33f4e88f244fb18758be9ee9f22928a5314752e492fc0a583",
+  "date_modified": "2026-12-13",
+  "content_digest": "ce8a6cf28ddc489802a3d41fcf450891be2d5fda75014bfa4519c10ae6594c20",
   "locale": "fi",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -1679,7 +1679,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: PDF ja OCR",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Skannaa sopimukset, kuitit ja henkilöllisyystodistukset teräviksi PDF-tiedostoiksi – ja löydä mikä tahansa niistä myöhemmin kirjoittamalla yksi sana sen sisällöstä. Laitteella toimiva tekstintunnistus (OCR) lukee jokaisen skannauksen ja lajittelee sen automaattisesti kuitteihin, henkilöpapereihin, kortteihin ja sopimuksiin, joten tiedostonimiä ei tarvitse muistaa. Kaikki toimii offline-tilassa: mitään ei ladata pilveen, tiliä ei tarvita ja sama toimii lentokonetilassa. Lukitse appi Face ID:llä; kertaosto tuo mukaan salasanasuojatut PDF:t.",
       "category": "productivity",
       "search_terms": [
         "skannaa",
@@ -1758,7 +1758,7 @@
       "key": "shotinbox",
       "app_store_id": "6802166527",
       "name": "ShotInbox AI: Sort Screenshots",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Näyttökuvat lajitellaan automaattisesti: Ostokset, Kuitit, Liput, Matkat, Kartat ja paikat, Keskustelut ja some, Työ ja muut. Hae jopa näyttökuvien sisältämästä tekstistä. Linkit, puhelinnumerot, osoitteet, QR-koodit ja seurantanumerot tunnistetaan, joten voit yhdellä napautuksella avata Kartat, seurata pakettia tai lisätä muistutuksen tai kalenteritapahtuman. Siivoa pois kuvat, joita et enää tarvitse, ja vapauta tilaa. Mitään ei koskaan poisteta automaattisesti, ja Kuvat pyytää aina vahvistuksen ensin.",
       "category": "photo-utility",
       "search_terms": [
         "kuvakaappaus",

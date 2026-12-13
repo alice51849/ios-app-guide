@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-12",
-  "content_digest": "af0982d1413d79a33f4e88f244fb18758be9ee9f22928a5314752e492fc0a583",
+  "date_modified": "2026-12-13",
+  "content_digest": "ce8a6cf28ddc489802a3d41fcf450891be2d5fda75014bfa4519c10ae6594c20",
   "locale": "ko",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -2281,7 +2281,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: 오프라인 PDF",
-      "summary": "iPhone Duo에 최적화되었습니다. 최신 개발 도구로 빌드되어 안쪽 디스플레이 전체를 가득 채우며, 접거나 펼쳐도 레이아웃이 자동으로 조정됩니다.",
+      "summary": "계약서, 영수증, 신분증을 선명한 PDF로 스캔하고, 나중에 문서 속 단어 하나만 입력하면 그 문서를 바로 찾을 수 있어요. 기기 내 문자 인식(OCR)이 모든 스캔을 읽고 영수증·신분증·명함·계약서로 자동 분류해, 파일 이름으로 찾을 필요가 없어요. 모든 과정이 오프라인: 업로드 없음, 계정 없음, 비행기 모드에서도 똑같이 작동해요. Face ID로 앱을 잠그고 암호로 보호된 PDF도 내보낼 수 있어요.",
       "category": "productivity",
       "search_terms": [
         "스캔",
@@ -2388,7 +2388,7 @@
       "key": "shotinbox",
       "app_store_id": "6802166527",
       "name": "ShotInbox AI: 스크린샷 정리",
-      "summary": "iPhone Duo에 최적화되었습니다. 최신 개발 도구로 빌드되어 안쪽 디스플레이 전체를 가득 채우며, 접거나 펼쳐도 레이아웃이 자동으로 조정됩니다.",
+      "summary": "스크린샷을 자동으로 분류합니다: 쇼핑, 영수증, 티켓, 여행, 지도 및 장소, 채팅 및 소셜, 업무 등 한 장 한 장 알맞은 곳으로. 이미지 속 글자도 검색됩니다. 링크, 전화번호, 주소, QR 코드, 운송장 번호를 자동으로 찾아 한 번의 탭으로 지도를 열고, 택배를 조회하고, 캘린더나 미리 알림에 추가할 수 있습니다. 다 본 스크린샷은 바로 정리해 사진 보관함 공간을 확보하세요. 자동으로 삭제하는 일은 없으며, 삭제 전에는 항상 '사진' 앱이 한 번 더 확인합니다.",
       "category": "photo-utility",
       "search_terms": [
         "캡처",

@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-13",
- "generated_at": "2026-12-13T06:07:59Z",
+ "generated_at": "2026-12-13T15:05:45Z",
  "items": {
   "bluesky": [
    {
@@ -138,43 +138,87 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "studydown/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/m3bay1.mp4",
+    "hook": "按開始，手機翻面放桌上",
+    "name": "Studydown：翻面專注計時",
+    "title": "按開始，手機翻面放桌上 | 翻面專注計時 | Studydown",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#翻面專注計時",
+     "#讀書",
+     "#唸書",
+     "#自習",
+     "#Studydown"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #Studydown",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "Studydown：翻面專注計時 — 按開始，手機翻面放桌上 — 本週累積，一眼看清",
+    "store": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "讀書",
+     "唸書",
+     "自習",
+     "時間管理",
+     "閱讀",
+     "習慣養成"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "翻面專注計時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "5c7b92390f83895f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "savetag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "savetag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oqnvsf.mp4",
+    "hook": "一存下，就自動分類",
+    "name": "SaveTag:AI 連結收藏",
+    "title": "一存下，就自動分類 | 書籤與稍後閱讀・購物願望清單・自動分類 | SaveTag",
+    "tags": [
+     "#AI連結收藏",
+     "#影片",
+     "#貼文",
+     "#文章",
+     "#SaveTag"
+    ],
+    "caption": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #SaveTag",
+    "button": "在 App Store 下載",
+    "variant": "b",
+    "alt": "SaveTag:AI 連結收藏 — 一存下，就自動分類 — 每天翻出幾則，還有連續天數 — 書籤與稍後閱讀・購物願望清單・自動分類",
+    "store": "https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+    "review": {
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
+    },
+    "keywords": [
+     "影片",
+     "貼文",
+     "文章",
+     "稍後觀看",
+     "閱讀清單",
+     "網址"
+    ],
+    "keyline": "書籤與稍後閱讀・購物願望清單・自動分類",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "07a95526b41a775f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -337,43 +381,87 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "studydown/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/m3bay1.mp4",
+    "hook": "按開始，手機翻面放桌上",
+    "name": "Studydown：翻面專注計時",
+    "title": "按開始，手機翻面放桌上 | 翻面專注計時 | Studydown",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#翻面專注計時",
+     "#讀書",
+     "#唸書",
+     "#自習",
+     "#Studydown"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #唸書 #自習 #Studydown",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "Studydown：翻面專注計時 — 按開始，手機翻面放桌上 — 本週累積，一眼看清",
+    "store": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "讀書",
+     "唸書",
+     "自習",
+     "時間管理",
+     "閱讀",
+     "習慣養成"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "翻面專注計時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "5c7b92390f83895f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "savetag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "savetag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oqnvsf.mp4",
+    "hook": "一存下，就自動分類",
+    "name": "SaveTag:AI 連結收藏",
+    "title": "一存下，就自動分類 | 書籤與稍後閱讀・購物願望清單・自動分類 | SaveTag",
+    "tags": [
+     "#AI連結收藏",
+     "#影片",
+     "#貼文",
+     "#文章",
+     "#SaveTag"
+    ],
+    "caption": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #貼文 #文章 #SaveTag",
+    "button": "在 App Store 下載",
+    "variant": "b",
+    "alt": "SaveTag:AI 連結收藏 — 一存下，就自動分類 — 每天翻出幾則，還有連續天數 — 書籤與稍後閱讀・購物願望清單・自動分類",
+    "store": "https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+    "review": {
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
+    },
+    "keywords": [
+     "影片",
+     "貼文",
+     "文章",
+     "稍後觀看",
+     "閱讀清單",
+     "網址"
+    ],
+    "keyline": "書籤與稍後閱讀・購物願望清單・自動分類",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "07a95526b41a775f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -580,62 +668,116 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "studydown/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/m3bay1.mp4",
+    "hook": "按開始，手機翻面放桌上",
+    "name": "Studydown：翻面專注計時",
+    "title": "按開始，手機翻面放桌上 | 翻面專注計時 | Studydown",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#翻面專注計時",
+     "#讀書",
+     "#唸書",
+     "#自習",
+     "#Studydown"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #唸書 #自習 #Studydown",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "Studydown：翻面專注計時 — 按開始，手機翻面放桌上 — 本週累積，一眼看清",
+    "store": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "讀書",
+     "唸書",
+     "自習",
+     "時間管理",
+     "閱讀",
+     "習慣養成"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "翻面專注計時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Tap a fix, lift your score | CV Desk ATS Resume #Shorts",
-     "description": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\n\nCV Desk: ATS Resume Builder\nApp Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6781337213?action=write-review\n\nmaker · score · docx · keywords · parse · watermark\n\n#Shorts #ATSResumeBuilder #CVDeskATSResume",
+     "title": "按開始，手機翻面放桌上 | Studydown #Shorts",
+     "description": "按開始，手機翻面放桌上\n本週累積，一眼看清\n翻面專注計時\n\nStudydown：翻面專注計時\nApp Store: https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6807335593?action=write-review\n\n讀書 · 唸書 · 自習 · 時間管理 · 閱讀 · 習慣養成\n\n#Shorts #翻面專注計時 #Studydown",
      "tags": [
-      "maker",
-      "score",
-      "docx",
-      "keywords",
-      "parse",
-      "watermark",
-      "ATSResumeBuilder",
-      "ResumeChecker",
-      "ApplicantTracking",
-      "TrackingSystem",
-      "CVDeskATSResume",
-      "CV Desk ATS Resume"
+      "讀書",
+      "唸書",
+      "自習",
+      "時間管理",
+      "閱讀",
+      "習慣養成",
+      "翻面專注計時",
+      "Studydown"
+     ]
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "savetag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "savetag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oqnvsf.mp4",
+    "hook": "一存下，就自動分類",
+    "name": "SaveTag:AI 連結收藏",
+    "title": "一存下，就自動分類 | 書籤與稍後閱讀・購物願望清單・自動分類 | SaveTag",
+    "tags": [
+     "#AI連結收藏",
+     "#影片",
+     "#貼文",
+     "#文章",
+     "#SaveTag"
+    ],
+    "caption": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #貼文 #文章 #SaveTag",
+    "button": "在 App Store 下載",
+    "variant": "b",
+    "alt": "SaveTag:AI 連結收藏 — 一存下，就自動分類 — 每天翻出幾則，還有連續天數 — 書籤與稍後閱讀・購物願望清單・自動分類",
+    "store": "https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+    "review": {
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
+    },
+    "keywords": [
+     "影片",
+     "貼文",
+     "文章",
+     "稍後觀看",
+     "閱讀清單",
+     "網址"
+    ],
+    "keyline": "書籤與稍後閱讀・購物願望清單・自動分類",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "07a95526b41a775f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "youtube": {
+     "title": "一存下，就自動分類 | SaveTag #Shorts",
+     "description": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\n\nSaveTag:AI 連結收藏\nApp Store: https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6802505528?action=write-review\n\n影片 · 貼文 · 文章 · 稍後觀看 · 閱讀清單 · 網址\n\n#Shorts #AI連結收藏 #SaveTag",
+     "tags": [
+      "影片",
+      "貼文",
+      "文章",
+      "稍後觀看",
+      "閱讀清單",
+      "網址",
+      "AI連結收藏",
+      "SaveTag"
      ]
     },
     "slot": 15
@@ -788,49 +930,97 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "studydown/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/m3bay1.mp4",
+    "hook": "按開始，手機翻面放桌上",
+    "name": "Studydown：翻面專注計時",
+    "title": "按開始，手機翻面放桌上 | 翻面專注計時 | Studydown",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#翻面專注計時",
+     "#讀書",
+     "#唸書",
+     "#自習",
+     "#Studydown"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #唸書 #自習 #Studydown",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "Studydown：翻面專注計時 — 按開始，手機翻面放桌上 — 本週累積，一眼看清",
+    "store": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "讀書",
+     "唸書",
+     "自習",
+     "時間管理",
+     "閱讀",
+     "習慣養成"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "翻面專注計時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
-     "link": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8"
+     "description": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #唸書 #自習 #Studydown\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
+     "link": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "savetag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "savetag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oqnvsf.mp4",
+    "hook": "一存下，就自動分類",
+    "name": "SaveTag:AI 連結收藏",
+    "title": "一存下，就自動分類 | 書籤與稍後閱讀・購物願望清單・自動分類 | SaveTag",
+    "tags": [
+     "#AI連結收藏",
+     "#影片",
+     "#貼文",
+     "#文章",
+     "#SaveTag"
+    ],
+    "caption": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #貼文 #文章 #SaveTag",
+    "button": "在 App Store 下載",
+    "variant": "b",
+    "alt": "SaveTag:AI 連結收藏 — 一存下，就自動分類 — 每天翻出幾則，還有連續天數 — 書籤與稍後閱讀・購物願望清單・自動分類",
+    "store": "https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+    "review": {
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
+    },
+    "keywords": [
+     "影片",
+     "貼文",
+     "文章",
+     "稍後觀看",
+     "閱讀清單",
+     "網址"
+    ],
+    "keyline": "書籤與稍後閱讀・購物願望清單・自動分類",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "07a95526b41a775f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #貼文 #文章 #SaveTag\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+     "link": "https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
@@ -1004,48 +1194,95 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "studydown/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "studydown",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/m3bay1.mp4",
+    "hook": "按開始，手機翻面放桌上",
+    "name": "Studydown：翻面專注計時",
+    "title": "按開始，手機翻面放桌上 | 翻面專注計時 | Studydown",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#翻面專注計時",
+     "#讀書",
+     "#唸書",
+     "#自習",
+     "#Studydown"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #唸書 #自習 #Studydown",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "Studydown：翻面專注計時 — 按開始，手機翻面放桌上 — 本週累積，一眼看清",
+    "store": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807335593?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "讀書",
+     "唸書",
+     "自習",
+     "時間管理",
+     "閱讀",
+     "習慣養成"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "翻面專注計時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "5c7b92390f83895f",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
+     "caption": "按開始，手機翻面放桌上\n本週累積，一眼看清\nStudydown：翻面專注計時\n在 App Store 搜尋「Studydown」\nAndroid 版在 Google Play\n\n#翻面專注計時 #讀書 #唸書 #自習 #Studydown\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Studydown&referrer=utm_source%3Dsocial%26utm_campaign%3Dstudydown"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "savetag/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "savetag",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/oqnvsf.mp4",
+    "hook": "一存下，就自動分類",
+    "name": "SaveTag:AI 連結收藏",
+    "title": "一存下，就自動分類 | 書籤與稍後閱讀・購物願望清單・自動分類 | SaveTag",
+    "tags": [
+     "#AI連結收藏",
+     "#影片",
+     "#貼文",
+     "#文章",
+     "#SaveTag"
+    ],
+    "caption": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #貼文 #文章 #SaveTag",
+    "button": "在 App Store 下載",
+    "variant": "b",
+    "alt": "SaveTag:AI 連結收藏 — 一存下，就自動分類 — 每天翻出幾則，還有連續天數 — 書籤與稍後閱讀・購物願望清單・自動分類",
+    "store": "https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+    "review": {
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6802505528?action=write-review"
+    },
+    "keywords": [
+     "影片",
+     "貼文",
+     "文章",
+     "稍後觀看",
+     "閱讀清單",
+     "網址"
+    ],
+    "keyline": "書籤與稍後閱讀・購物願望清單・自動分類",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "07a95526b41a775f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "tiktok": {
+     "caption": "一存下，就自動分類\n每天翻出幾則，還有連續天數\n書籤與稍後閱讀・購物願望清單・自動分類\nSaveTag:AI 連結收藏\n在 App Store 搜尋「SaveTag」\nAndroid 版在 Google Play\n\n#AI連結收藏 #影片 #貼文 #文章 #SaveTag\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag"
     },
     "slot": 15
    }
@@ -2280,7 +2517,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -6422,7 +6659,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -7951,17 +8188,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
     "hook": "Transcribed and tidied up",
     "name": "Sono Note: Voice to Text Notes",
-    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "title": "Transcribed and tidied up | Voice to Text Notes | Sono Note",
     "tags": [
      "#VoiceToTextNotes",
-     "#TranscribeMeetings",
-     "#Lectures",
+     "#MeetingRecorder",
+     "#Lecture",
      "#SonoNote"
     ],
-    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #SonoNote",
+    "caption": "Transcribed and tidied up\nA summary and the key points\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #MeetingRecorder #SonoNote",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points",
     "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
@@ -7969,14 +8206,14 @@
      "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
+     "transcribe",
      "transcription",
      "speech",
      "audio",
      "dictation",
-     "class",
-     "interview"
+     "class"
     ],
-    "keyline": "Transcribe Meetings & Lectures",
+    "keyline": "Voice to Text Notes",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -8471,7 +8708,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -9454,7 +9691,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #UsageNow",
+    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "UsageNow: AI Usage Tracker — UsageNow shows every account — A heads-up at 90% for 5-hour & weekly",
@@ -10733,7 +10970,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -13422,12 +13659,12 @@
     "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
-     "#GroupTravel",
+     "#FamilyItinerary",
      "#PackingList",
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #TripBeePro",
+    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #FamilyItinerary #TripBeePro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
@@ -13438,12 +13675,12 @@
      "url": "https://apps.apple.com/app/id6787754435?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
+     "group",
+     "travel",
      "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "friends",
+     "together",
+     "vacation"
     ],
     "keyline": "Trip Planner",
     "compliance": {
@@ -13940,7 +14177,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -17856,7 +18093,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -19714,7 +19951,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -25385,7 +25622,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -27470,17 +27707,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
     "hook": "Transcribed and tidied up",
     "name": "Sono Note: Voice to Text Notes",
-    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "title": "Transcribed and tidied up | Voice to Text Notes | Sono Note",
     "tags": [
      "#VoiceToTextNotes",
-     "#TranscribeMeetings",
-     "#Lectures",
+     "#MeetingRecorder",
+     "#Lecture",
      "#SonoNote"
     ],
-    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
+    "caption": "Transcribed and tidied up\nA summary and the key points\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #MeetingRecorder #Lecture #SonoNote",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points",
     "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
@@ -27488,14 +27725,14 @@
      "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
+     "transcribe",
      "transcription",
      "speech",
      "audio",
      "dictation",
-     "class",
-     "interview"
+     "class"
     ],
-    "keyline": "Transcribe Meetings & Lectures",
+    "keyline": "Voice to Text Notes",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -27505,17 +27742,17 @@
     },
     "youtube": {
      "title": "Transcribed and tidied up | Sono Note #Shorts",
-     "description": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\n\nSono Note: Voice to Text Notes\nApp Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6782139553?action=write-review\n\ntranscription · speech · audio · dictation · class · interview\n\n#Shorts #VoiceToTextNotes #SonoNote",
+     "description": "Transcribed and tidied up\nA summary and the key points\nVoice to Text Notes\n\nSono Note: Voice to Text Notes\nApp Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6782139553?action=write-review\n\ntranscribe · transcription · speech · audio · dictation · class\n\n#Shorts #VoiceToTextNotes #SonoNote",
      "tags": [
+      "transcribe",
       "transcription",
       "speech",
       "audio",
       "dictation",
       "class",
-      "interview",
       "VoiceToTextNotes",
-      "TranscribeMeetings",
-      "Lectures",
+      "MeetingRecorder",
+      "Lecture",
       "SonoNote",
       "Sono Note"
      ]
@@ -28181,7 +28418,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -29514,7 +29751,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
+    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "UsageNow: AI Usage Tracker — UsageNow shows every account — A heads-up at 90% for 5-hour & weekly",
@@ -31263,7 +31500,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -34932,12 +35169,12 @@
     "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
-     "#GroupTravel",
+     "#FamilyItinerary",
      "#PackingList",
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #FamilyItinerary #PackingList #BoardingPass #TripBeePro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
@@ -34948,12 +35185,12 @@
      "url": "https://apps.apple.com/app/id6787754435?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
+     "group",
+     "travel",
      "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "friends",
+     "together",
+     "vacation"
     ],
     "keyline": "Trip Planner",
     "compliance": {
@@ -34965,16 +35202,16 @@
     },
     "youtube": {
      "title": "Open in Maps in one tap | TripBee Pro #Shorts",
-     "description": "Open in Maps in one tap\nPlan every trip, even offline\nTrip Planner\n\nTripBee Pro: Trip Planner\nApp Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6787754435?action=write-review\n\nfamily · friends · shared · notes · rainy · boarding\n\n#Shorts #TripPlanner #TripBeePro",
+     "description": "Open in Maps in one tap\nPlan every trip, even offline\nTrip Planner\n\nTripBee Pro: Trip Planner\nApp Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6787754435?action=write-review\n\ngroup · travel · shared · friends · together · vacation\n\n#Shorts #TripPlanner #TripBeePro",
      "tags": [
-      "family",
-      "friends",
+      "group",
+      "travel",
       "shared",
-      "notes",
-      "rainy",
-      "boarding",
+      "friends",
+      "together",
+      "vacation",
       "TripPlanner",
-      "GroupTravel",
+      "FamilyItinerary",
       "PackingList",
       "BoardingPass",
       "TripBeePro",
@@ -35635,7 +35872,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -40976,7 +41213,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -42594,7 +42831,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -42621,7 +42858,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47124,7 +47361,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -47151,7 +47388,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
+     "description": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
      "link": "https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48797,17 +49034,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
     "hook": "Transcribed and tidied up",
     "name": "Sono Note: Voice to Text Notes",
-    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "title": "Transcribed and tidied up | Voice to Text Notes | Sono Note",
     "tags": [
      "#VoiceToTextNotes",
-     "#TranscribeMeetings",
-     "#Lectures",
+     "#MeetingRecorder",
+     "#Lecture",
      "#SonoNote"
     ],
-    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
+    "caption": "Transcribed and tidied up\nA summary and the key points\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #MeetingRecorder #Lecture #SonoNote",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points",
     "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
@@ -48815,14 +49052,14 @@
      "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
+     "transcribe",
      "transcription",
      "speech",
      "audio",
      "dictation",
-     "class",
-     "interview"
+     "class"
     ],
-    "keyline": "Transcribe Meetings & Lectures",
+    "keyline": "Voice to Text Notes",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -48831,7 +49068,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+     "description": "Transcribed and tidied up\nA summary and the key points\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #MeetingRecorder #Lecture #SonoNote\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
      "link": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49365,7 +49602,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -49392,7 +49629,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50440,7 +50677,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
+    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "UsageNow: AI Usage Tracker — UsageNow shows every account — A heads-up at 90% for 5-hour & weekly",
@@ -50467,7 +50704,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -51839,7 +52076,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -51866,7 +52103,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -54780,12 +55017,12 @@
     "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
-     "#GroupTravel",
+     "#FamilyItinerary",
      "#PackingList",
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #FamilyItinerary #PackingList #BoardingPass #TripBeePro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
@@ -54796,12 +55033,12 @@
      "url": "https://apps.apple.com/app/id6787754435?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
+     "group",
+     "travel",
      "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "friends",
+     "together",
+     "vacation"
     ],
     "keyline": "Trip Planner",
     "compliance": {
@@ -54812,7 +55049,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
+     "description": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #FamilyItinerary #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee",
      "link": "https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55346,7 +55583,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -55373,7 +55610,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -59630,7 +59867,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -59657,7 +59894,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -61161,7 +61398,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -61188,7 +61425,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -65594,7 +65831,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -65621,7 +65858,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
+     "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
     }
    },
    {
@@ -67231,17 +67468,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/wb09yz.mp4",
     "hook": "Transcribed and tidied up",
     "name": "Sono Note: Voice to Text Notes",
-    "title": "Transcribed and tidied up | Transcribe Meetings & Lectures | Sono Note",
+    "title": "Transcribed and tidied up | Voice to Text Notes | Sono Note",
     "tags": [
      "#VoiceToTextNotes",
-     "#TranscribeMeetings",
-     "#Lectures",
+     "#MeetingRecorder",
+     "#Lecture",
      "#SonoNote"
     ],
-    "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote",
+    "caption": "Transcribed and tidied up\nA summary and the key points\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #MeetingRecorder #Lecture #SonoNote",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points — Transcribe Meetings & Lectures",
+    "alt": "Sono Note: Voice to Text Notes — Transcribed and tidied up — A summary and the key points",
     "store": "https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
@@ -67249,14 +67486,14 @@
      "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
+     "transcribe",
      "transcription",
      "speech",
      "audio",
      "dictation",
-     "class",
-     "interview"
+     "class"
     ],
-    "keyline": "Transcribe Meetings & Lectures",
+    "keyline": "Voice to Text Notes",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -67265,7 +67502,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Transcribed and tidied up\nA summary and the key points\nTranscribe Meetings & Lectures\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #TranscribeMeetings #Lectures #SonoNote\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote"
+     "caption": "Transcribed and tidied up\nA summary and the key points\nSono Note: Voice to Text Notes\nSearch “Sono Note” on the App Store\nAlso on Google Play\n\n#VoiceToTextNotes #MeetingRecorder #Lecture #SonoNote\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote"
     }
    },
    {
@@ -67787,7 +68024,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -67814,7 +68051,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -68839,7 +69076,7 @@
      "#Quota",
      "#UsageNow"
     ],
-    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
+    "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "UsageNow: AI Usage Tracker — UsageNow shows every account — A heads-up at 90% for 5-hour & weekly",
@@ -68866,7 +69103,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "UsageNow shows every account\nA heads-up at 90% for 5-hour & weekly\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#CopilotLimits #UsageLimit #Quota #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -70208,7 +70445,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -70235,7 +70472,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “unblur & hd” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -73086,12 +73323,12 @@
     "title": "Open in Maps in one tap | Trip Planner | TripBee Pro",
     "tags": [
      "#TripPlanner",
-     "#GroupTravel",
+     "#FamilyItinerary",
      "#PackingList",
      "#BoardingPass",
      "#TripBeePro"
     ],
-    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro",
+    "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #FamilyItinerary #PackingList #BoardingPass #TripBeePro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "TripBee Pro: Trip Planner — Open in Maps in one tap — Plan every trip, even offline",
@@ -73102,12 +73339,12 @@
      "url": "https://apps.apple.com/app/id6787754435?action=write-review"
     },
     "keywords": [
-     "family",
-     "friends",
+     "group",
+     "travel",
      "shared",
-     "notes",
-     "rainy",
-     "boarding"
+     "friends",
+     "together",
+     "vacation"
     ],
     "keyline": "Trip Planner",
     "compliance": {
@@ -73118,7 +73355,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #GroupTravel #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
+     "caption": "Open in Maps in one tap\nPlan every trip, even offline\nTripBee Pro: Trip Planner\nSearch “TripBee Pro” on the App Store\nAlso on Google Play\n\n#TripPlanner #FamilyItinerary #PackingList #BoardingPass #TripBeePro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787754435?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Tripbee&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbee"
     }
    },
    {
@@ -73640,7 +73877,7 @@
      "#UsageLimit",
      "#UsageNow"
     ],
-    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
+    "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow",
     "button": "Get it on the App Store",
     "variant": "c",
     "alt": "UsageNow: AI Usage Tracker — Translated into 50 languages — Claude, Codex, Copilot & Gemini — Claude, Codex & Copilot Limits",
@@ -73667,7 +73904,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “copilot usage” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "Translated into 50 languages\nClaude, Codex, Copilot & Gemini\nClaude, Codex & Copilot Limits\nUsageNow: AI Usage Tracker\nSearch “UsageNow” on the App Store\nAlso on Google Play\n\n#AIUsageTracker #CopilotLimits #UsageLimit #UsageNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -77832,7 +78069,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -77859,7 +78096,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -78056,8 +78293,8 @@
    "wifiaidlite"
   ],
   "demote": [
+   "wordmate",
    "lumimath",
-   "dailymatelite",
    "tripplanet_b",
    "tripbee_t10",
    "tripbee_t10b"
@@ -78141,11 +78378,11 @@
     "ja": {
      "hour": 18,
      "avg_views": 43.4,
-     "posts": 58,
+     "posts": 59,
      "hours": {
       "1": 35.8,
       "4": 26.0,
-      "5": 3.1,
+      "5": 2.8,
       "7": 0.0,
       "9": 28.0,
       "12": 10.5,
@@ -78180,9 +78417,9 @@
     "zh-Hant": {
      "hour": 12,
      "avg_views": 24.8,
-     "posts": 87,
+     "posts": 88,
      "hours": {
-      "1": 8.7,
+      "1": 10.1,
       "4": 14.0,
       "5": 0.4,
       "7": 0.1,
@@ -78198,15 +78435,15 @@
    "threads": {
     "en": {
      "hour": 15,
-     "avg_views": 16.8,
+     "avg_views": 17.0,
      "posts": 23,
      "hours": {
       "1": 9.3,
       "2": 6.5,
       "8": 12.7,
       "13": 11.0,
-      "15": 16.8,
-      "16": 10.8
+      "15": 17.0,
+      "16": 11.2
      }
     },
     "zh-Hant": {
@@ -78217,12 +78454,12 @@
       "3": 284.0,
       "6": 30.5,
       "13": 82.5,
-      "16": 17.7,
+      "16": 18.0,
       "23": 6.0
      }
     }
    }
   },
-  "updated_at": "2026-12-12T14:40:00Z"
+  "updated_at": "2026-12-13T13:10:26Z"
  }
 }

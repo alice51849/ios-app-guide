@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-12",
-  "content_digest": "af0982d1413d79a33f4e88f244fb18758be9ee9f22928a5314752e492fc0a583",
+  "date_modified": "2026-12-13",
+  "content_digest": "ce8a6cf28ddc489802a3d41fcf450891be2d5fda75014bfa4519c10ae6594c20",
   "locale": "ja",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -2200,7 +2200,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: オフラインPDF",
-      "summary": "iPhone Duoに最適化。最新の開発キットでビルドしており、内側のディスプレイ全体に表示され、折りたたんでも開いても自動でレイアウトが調整されます。",
+      "summary": "契約書・レシート・身分証を鮮明なPDFにスキャン。あとから中身の単語をひとつ入力するだけで、その書類が見つかります。 端末内の文字認識（OCR）がスキャンごとに文字を読み取り、レシート・証明書・名刺・契約書に自動で分類。ファイル名で探す必要はありません。 すべてオフラインで完結：アップロードなし、アカウント不要、機内モードでも同じように使えます。Face IDでアプリをロックし、パスワード付きPDFも書き出せます。",
       "category": "productivity",
       "search_terms": [
         "スキャン",
@@ -2305,7 +2305,7 @@
       "key": "shotinbox",
       "app_store_id": "6802166527",
       "name": "ShotInbox AI：スクショ整理",
-      "summary": "iPhone Duoに最適化。最新の開発キットでビルドしており、内側のディスプレイ全体に表示され、折りたたんでも開いても自動でレイアウトが調整されます。",
+      "summary": "スクショを自動で仕分け：買い物、レシート、チケット、旅行、地図・場所、チャット・SNS、仕事など、1枚ずつ正しい場所へ。 画像の中の文字も検索できます。リンク、電話番号、住所、QRコード、追跡番号を自動で見つけ、タップひとつでマップを開く、荷物を追跡する、カレンダーやリマインダーに追加する、といった操作ができます。 用が済んだスクショは片づけて、写真の容量を節約。自動で削除することはなく、削除の前には必ず「写真」が確認します。",
       "category": "photo-utility",
       "search_terms": [
         "スクリーンショット",

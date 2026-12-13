@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-12",
-  "content_digest": "af0982d1413d79a33f4e88f244fb18758be9ee9f22928a5314752e492fc0a583",
+  "date_modified": "2026-12-13",
+  "content_digest": "ce8a6cf28ddc489802a3d41fcf450891be2d5fda75014bfa4519c10ae6594c20",
   "locale": "zh-Hans",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -2446,7 +2446,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: 离线PDF扫描",
-      "summary": "已针对 iPhone Duo 优化。本应用使用最新开发工具包构建，铺满整块内屏，无论折叠还是展开都会自动调整布局。",
+      "summary": "把合同、收据、证件扫描成清晰 PDF，之后输入一个词，就能找到正文里有这个词的那一份。 每次扫描都会在设备上自动识别文字（OCR），并归类为收据、证件、名片、合同，不用记文件名，也不用一页页翻。 全部离线完成：不上传、不用账号，开飞行模式也照样能用；还能用 Face ID 锁住应用，一次解锁后可导出带密码的 PDF。",
       "category": "productivity",
       "search_terms": [
         "扫描仪",
@@ -2558,7 +2558,7 @@
       "key": "shotinbox",
       "app_store_id": "6802166527",
       "name": "ShotInbox AI: Sort Screenshots",
-      "summary": "已针对 iPhone Duo 优化。本应用使用最新开发工具包构建，铺满整块内屏，无论折叠还是展开都会自动调整布局。",
+      "summary": "截图自动分好类：购物、收据、票券、旅行、地图与地点、聊天与社交、工作……每张都归到对的地方。 图里的文字也能搜到；链接、电话、地址、二维码和快递单号自动识别出来，一点就能打开地图、追踪快递、添加日历或提醒事项。 看完的截图直接清掉，腾出相册空间；绝不自动删除，删除前“照片”一定会再请你确认。",
       "category": "photo-utility",
       "search_terms": [
         "相册",

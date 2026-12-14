@@ -290,7 +290,7 @@
       "record_count": 61
     },
     "bn-BD": {
-      "date_modified": "2026-12-14T16:16:12Z",
+      "date_modified": "2026-12-14T21:52:46Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -300,7 +300,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "01efa62e33c4d6faaa86b6249fa0f23c82dbd45db167b35a5909a49427319066",
+          "sha256": "207478d96775d2b4a0d4679e717c17a8e02aff265ba89b52240909e32bfc1650",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -310,7 +310,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "aba56d39ed59c544581931719b7be9058a6efc45efde723a6a4ac4d0ed6036ae",
+          "sha256": "0d70fd42aa40d127e8f253ec5d1c679472793b704ea43f634315b7ea851d066f",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -321,7 +321,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "ca4db632d9818ea43bb583d2d3489f18d52dcb99862af70eb8a4202cc75e516a",
+          "sha256": "ad87ff0c2973c8a75e0970845bee473709ef468485f784375e6d7631b67b9184",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2170,7 +2170,7 @@
       "record_count": 61
     },
     "zh-Hans": {
-      "date_modified": "2026-12-13T07:08:04Z",
+      "date_modified": "2026-12-14T20:24:46Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2180,7 +2180,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "zh-Hans/feed.xml",
-          "sha256": "b4cf49e154e081169d9fd612eac11860afcfab63d522d76de301b9f5153dd2b2",
+          "sha256": "a0fab11bfa52ae4adb2bc066fa145cb517075be8b9d1ae0d85588169faccbd74",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/feed.xml"
         },
         "json_feed": {
@@ -2190,7 +2190,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "zh-Hans/feed.json",
-          "sha256": "c8fd7e37f46078f2c8d0510f4e151f639d92b06283e9b97691fd6561f9ed0fbf",
+          "sha256": "a7793ef5a75dcd20187ea2d26a5bbb99ee6ceeb45e1a43d9bb3d6ebeb6190a0c",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/feed.json"
         },
         "rss": {
@@ -2201,7 +2201,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "zh-Hans/rss.xml",
-          "sha256": "53f6bb3fb361044c3391eb155d9ea343bec2063f8c4201d9d9aa0e5cae65587a",
+          "sha256": "ff8a18ee3b3745541b9ed9da07e9c49ebfe1f8ff8cd4e0df3fe05d9b219dfd06",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/rss.xml"
         }
       },
@@ -2250,7 +2250,7 @@
       "record_count": 61
     }
   },
-  "generation_digest": "1aa99c410e8af20752fd40f1bc08470a265e01ae6ca2e31d62c3a3433e6b9285",
+  "generation_digest": "2608383460d3d91a8711a099538f83f31fe902337c727e0d4f194cf95410d410",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2261,9 +2261,9 @@
   "record_count": 3050,
   "schema": "lumi.owned-app-feeds/v2",
   "site": "https://open.cait518.cc/ios-app-guide",
-  "sitemap_sha256": "f976b41433bf44efda6ab3c4b10c5902340cab560a1bca13681fc3c46486037b",
+  "sitemap_sha256": "1cb16a4d313ed47f6c40544920dd3ac29f5990ecc8601af4b3b6618d23ad3734",
   "source": {
-    "catalog_content_digest": "aed75ba9e9876093b66e6e7918278266bf26800fd16566a5bb515be5aa1fb666",
+    "catalog_content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
     "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",
@@ -2277,7 +2277,7 @@
       "indexnow_submit.py": "7093732431554588484d89c90679931d340cb29dcc8ea5e87c8d76aa9fbd54ef",
       "live_app_manifest.json": "cb7fab8755daf44210b3b96d42bedfa4406a5a9b1c64aedf39685f452372bd39",
       "locale_storefronts.json": "1b9d27a304b0b2031fbdbb26e816e0bc416d0a8df8d9cf5a1593d72fdaaab5de",
-      "market_availability.py": "e4ad7d8db822b2809ea3adb4e9698ded3506931486388cedb7f33cbafd386b0c",
+      "market_availability.py": "64bb810658942ebcbdd27c50fd06ed10e797d28585da2a1a82d8f729b329ee24",
       "notification_policy.json": "25ca6e5de0c561b369589892426bbbc396d0a54ddf7f24a3def9b3a21852bd0c",
       "notification_release.py": "9515cfb8acbf24fd60e1bc676ad6b0b7eaf57e90eb28cb510962155351c6ce83",
       "notify_rsscloud.py": "38a644424c666ca9aaf10b9b6dffdb9800829fa6adc8cb3295522c5adc8b599c",

@@ -98,9 +98,12 @@ UNAVAILABLE_MARKETS: Final[dict[str, dict[str, str]]] = {
 
 UNAVAILABLE_APP_MARKETS: Final = {
     "zh-Hans": frozenset({
-        "6778748533", "6778269699", "6776958488", "6787193643", "6775773117",
+        "6778269699", "6776958488", "6787193643", "6775773117",
     }),
 }
+#: 2026-09-12 共同查詢(當時查無 6778748533 與另外三款)。6778748533 已於 2026-12-13
+#: 依 APP_MARKET_LOOKUP_RECHECKS 移出名單;這筆舊證據仍是其餘三款不可售的一手紀錄,
+#: 原樣保留(值一改,三款已發佈的 market_availability 紀錄就全部失配)。
 APP_MARKET_LOOKUP_EVIDENCE: Final = {
     "source_url": (
         "https://itunes.apple.com/lookup?"
@@ -131,6 +134,99 @@ APP_MARKET_LOOKUP_EVIDENCE_BY_APP: Final = {
         "response_sha256": "b7b0e4b47a45c55db79c96a129e9f4b38b99b1214afde2078f894f4c41a9fb3f",
     },
 }
+#: 名單異動的複查紀錄(只記錄、不寫進已發佈頁面)。每筆都是同一網址連查 3 次。
+#: 停損:6778748533 之後若 country=cn 連續 12 小時查無(查核列在 reports/yi30/
+#: critical_calendar.md,統籌四輪連續 4 輪每輪連查 3 次皆 0),套用 GE 的
+#: reports/geo_cn_lumiletters_1213/rollback_ge.patch 與 rollback_guide.patch(名單、
+#: 同步契約、復原步驟、測試釘值一起還原;只改名單會讓同步契約與測試變紅),並在同一個
+#: 指南站提交裡跑 `python3 _engine/geo/gen_market_availability.py --pages .`(不加
+#: --reinstate),否則 Telegram/Threads 的 load_pool 會因殘留紀錄失敗。
+#: 復原:REMOVED_NOW_SOLD 列(要有 locale、storefront、連查 ≥3 次全查得到)由
+#: reinstated_app_markets() 交給 gen_market_availability.py --reinstate(geo-daily
+#: Materialize 第一步)把舊隔離痕跡改回可售;名單裡的格不會被復原。
+APP_MARKET_LOOKUP_RECHECKS: Final = (
+    {
+        # Lumi Letters Lite:2026-12-12 06:53 起快照查得到;移出名單。
+        "app_store_id": "6778748533",
+        "decision": "REMOVED_NOW_SOLD",
+        "source_url": "https://itunes.apple.com/lookup?id=6778748533&country=cn",
+        "observed_at": "2026-12-13",
+        "country": "CN",
+        "lookup_results": (1, 1, 1),
+        "response_sha256": "d26d123ba29d86b2e86b340fccfad859e72eebe7307143449f460327a50501b4",
+        "locale": "zh-Hans",
+        "storefront": "cn",
+        "storefront_redirect": (
+            "https://apps.apple.com/cn/app/lumi-letters-lite-abc-kids/id6778748533"
+        ),
+        "rollback": "country=cn 連續 12 小時查無就套用回退補丁（rollback_ge.patch＋rollback_guide.patch），同一提交跑 gen_market_availability.py --pages .",
+    },
+    *(
+        {
+            # 仍被擋;6778269699(Lumi 數學星球)接手當測試裡的「中國不可售」範例。
+            "app_store_id": app_id,
+            "decision": "STILL_NOT_SOLD",
+            "source_url": f"https://itunes.apple.com/lookup?id={app_id}&country=cn",
+            "observed_at": "2026-12-13",
+            "country": "CN",
+            "lookup_results": (0, 0, 0),
+            "response_sha256": (
+                "7f5ce663b726607eae2fde2a6dc438052ac0d1681e636de7cc3377c0bb77e047"
+            ),
+        }
+        for app_id in ("6778269699", "6776958488", "6787193643", "6775773117")
+    ),
+)
+
+
+def reinstated_app_markets() -> dict[str, frozenset[str]]:
+    """移出名單且有複查證據的 locale × App(只有這些格的舊隔離痕跡可以復原)。
+
+    條件全部要成立:複查紀錄 decision=REMOVED_NOW_SOLD、連查至少 3 次且每次都查得到、
+    記錄了 locale 與 storefront,而且現在不在不可售名單裡。依停損加回名單後
+    ``is_unavailable`` 為真,這裡自動不再回傳,頁面照舊由 enforce_html 隔離。
+    """
+    result: dict[str, set[str]] = {}
+    for row in APP_MARKET_LOOKUP_RECHECKS:
+        results = tuple(row.get("lookup_results", ()))
+        locale, app_id = row.get("locale"), str(row.get("app_store_id", ""))
+        if (
+            row.get("decision") != "REMOVED_NOW_SOLD"
+            or len(results) < 3
+            or not all(isinstance(count, int) and count > 0 for count in results)
+            or not isinstance(locale, str)
+            or locale in UNAVAILABLE_MARKETS
+            or not row.get("storefront")
+            or not app_id.isdigit()
+            or is_unavailable(locale, app_id)
+        ):
+            continue
+        result.setdefault(locale, set()).add(app_id)
+    return {locale: frozenset(ids) for locale, ids in result.items()}
+
+
+def reinstated_storefront(locale: str, app_id) -> str | None:
+    """復原格該用的商店區碼;不是復原格就回 ``None``。"""
+    if str(app_id) not in reinstated_app_markets().get(locale, frozenset()):
+        return None
+    for row in APP_MARKET_LOOKUP_RECHECKS:
+        if row.get("locale") == locale and str(row.get("app_store_id")) == str(app_id):
+            return str(row["storefront"])
+    return None
+
+
+def withdrawn_app_record(app_id) -> dict[str, object]:
+    """App 還在名單時 ``record_fields`` 會寫進頁面的那筆 market_availability(逐字相同)。"""
+    return {
+        "state": MARKET_UNAVAILABLE_OR_UNVERIFIED,
+        "reason": REASON_APP_NOT_SOLD,
+        "evidence": app_market_evidence(app_id),
+        "value": "N/A",
+        "content_retained": True,
+        "publishable": False,
+        "facts_allowed": False,
+        "outbox_count": 0,
+    }
 
 
 def app_market_evidence(app_id) -> dict[str, object]:
@@ -230,18 +326,7 @@ def record_fields(locale: str, app_id: str | None = None) -> dict[str, object]:
     if not is_unavailable(locale, app_id):
         return {}
     if locale not in UNAVAILABLE_MARKETS:
-        return {
-            "market_availability": {
-                "state": MARKET_UNAVAILABLE_OR_UNVERIFIED,
-                "reason": REASON_APP_NOT_SOLD,
-                "evidence": app_market_evidence(app_id),
-                "value": "N/A",
-                "content_retained": True,
-                "publishable": False,
-                "facts_allowed": False,
-                "outbox_count": 0,
-            }
-        }
+        return {"market_availability": withdrawn_app_record(app_id)}
     evidence = market_evidence(locale)
     return {
         "market_availability": {
@@ -285,14 +370,20 @@ def validate_record(record, *, url_fields=("canonical_app_store_url", "app_store
     return True
 
 
+#: App 層級不可售(MARKET_APP_NOT_SOLD)時頁面上的說明文字;復原時用來辨認逐字相同的舊說明。
+APP_NOT_SOLD_NOTES: Final = {
+    "zh-Hans": (
+        "Apple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。"
+        "这里保留产品介绍，不提供跨区下载链接。"
+    ),
+}
+
+
 def note(locale: str, name: str | None = None, app_id: str | None = None) -> str:
     if not is_unavailable(locale, app_id):
         raise ValueError(f"Market is available: {locale}")
-    if locale == "zh-Hans":
-        return (
-            "Apple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。"
-            "这里保留产品介绍，不提供跨区下载链接。"
-        )
+    if locale in APP_NOT_SOLD_NOTES:
+        return APP_NOT_SOLD_NOTES[locale]
     subject = f"{name}-এর" if name else "অ্যাপের"
     return (
         f"Apple App Store এখনো বাংলাদেশে চালু হয়নি, তাই এখান থেকে {subject} "

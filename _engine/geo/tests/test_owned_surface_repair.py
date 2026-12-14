@@ -23,7 +23,7 @@ import app_install_decision_feeds as install_feeds
 import queries
 from official_locales import OFFICIAL_LOCALES
 
-TARGET_IDS = {"6778748533", "6778269699", "6776958488", "6787193643", "6775773117"}
+TARGET_IDS = {"6778269699", "6776958488", "6787193643", "6775773117"}
 CONTROL_ID = "6791658210"
 
 
@@ -40,6 +40,27 @@ class AppMarketContract(unittest.TestCase):
         self.assertFalse(market.is_unavailable("zh-Hans", CONTROL_ID))
         self.assertEqual(50, len(OFFICIAL_LOCALES))
         self.assertEqual("cn", stores.LOCALE_STOREFRONTS["zh-Hans"])
+
+    def test_lumi_letters_lite_left_the_cn_list_on_recorded_lookups(self):
+        """2026-12-13 country=cn 連查 3 次都查得到才移出;其餘四款同日複查仍查無。"""
+        removed = "6778748533"
+        self.assertFalse(market.is_unavailable("zh-Hans", removed))
+        self.assertEqual({}, market.record_fields("zh-Hans", removed))
+        self.assertEqual(
+            f"https://apps.apple.com/cn/app/id{removed}",
+            market.canonical_app_store_url_for(removed, "zh-Hans", "cn"),
+        )
+        rechecks = {row["app_store_id"]: row for row in market.APP_MARKET_LOOKUP_RECHECKS}
+        self.assertEqual({removed, *TARGET_IDS}, set(rechecks))
+        for app_id, row in rechecks.items():
+            with self.subTest(app_id=app_id):
+                self.assertEqual("2026-12-13", row["observed_at"])
+                self.assertEqual("CN", row["country"])
+                self.assertIn(f"id={app_id}", row["source_url"])
+                self.assertIn("country=cn", row["source_url"])
+                expected = (1, 1, 1) if app_id == removed else (0, 0, 0)
+                self.assertEqual(expected, row["lookup_results"])
+        self.assertIn("12 小時", rechecks[removed]["rollback"])
 
     def test_all_four_cn_cells_keep_content_without_a_fallback(self):
         for app_id in TARGET_IDS:
@@ -229,6 +250,172 @@ class ExistingSurfaceContract(unittest.TestCase):
         self.assertFalse(queries.is_inherited_query(
             "lumimathpro", question, {"lumimathpro", "lumimath"}
         ))
+
+
+
+class ReinstatedCellContract(unittest.TestCase):
+    """移出名單後的復原只動當初隔離寫下的痕跡;名單裡的格與 bn-BD 一律不碰。"""
+
+    REINSTATED = "6778748533"
+
+    def quarantined(self, app_id, *, locale="zh-Hans"):
+        software = {
+            "@type": "MobileApplication", "name": "Lumi Letters",
+            "url": f"https://apps.apple.com/app/id{app_id}",
+            "offers": {"price": "0"},
+        }
+        webpage = {
+            "@type": "WebPage",
+            "@id": f"https://open.cait518.cc/ios-app-guide/{locale}/lumiletters.html#webpage",
+            "mainEntity": {"@id": f"https://apps.apple.com/app/id{app_id}"},
+        }
+        source = (
+            f'<html lang="{locale}"><head>'
+            f'<link rel="canonical" href="https://open.cait518.cc/ios-app-guide/{locale}/lumiletters.html">'
+            '<script type="application/ld+json">' + json.dumps(software) + '</script>'
+            '<script type="application/ld+json">' + json.dumps(webpage) + '</script>'
+            '</head><body><main><p>保留完整的字母课程介绍。</p>'
+            f'<a href="https://apps.apple.com/app/id{app_id}">下载</a>'
+            '</main></body></html>'
+        )
+        listed = {**market.UNAVAILABLE_APP_MARKETS, "zh-Hans": market.UNAVAILABLE_APP_MARKETS["zh-Hans"] | {app_id}}
+        with patch.dict(market.UNAVAILABLE_APP_MARKETS, listed):
+            return policy.enforce_html(source, locale)
+
+    def test_only_the_rechecked_removal_is_reinstated(self):
+        self.assertEqual({"zh-Hans": frozenset({self.REINSTATED})}, market.reinstated_app_markets())
+        self.assertEqual("cn", market.reinstated_storefront("zh-Hans", self.REINSTATED))
+        for app_id in TARGET_IDS:
+            with self.subTest(app_id=app_id):
+                self.assertIsNone(market.reinstated_storefront("zh-Hans", app_id))
+        self.assertEqual(frozenset(), policy.reinstated_ids("bn-BD"))
+        self.assertEqual(frozenset(), policy.reinstated_ids("zh-Hant"))
+
+    def test_rollback_to_the_list_stops_reinstatement(self):
+        listed = {**market.UNAVAILABLE_APP_MARKETS, "zh-Hans": market.UNAVAILABLE_APP_MARKETS["zh-Hans"] | {self.REINSTATED}}
+        page = self.quarantined(self.REINSTATED)
+        with patch.dict(market.UNAVAILABLE_APP_MARKETS, listed):
+            self.assertEqual({}, market.reinstated_app_markets())
+            self.assertEqual(page, policy.reinstate_html(page, "zh-Hans"))
+            self.assertEqual(page, policy.enforce_html(page, "zh-Hans"))
+
+    def test_quarantine_artifacts_are_reversed_to_the_cn_storefront(self):
+        page = self.quarantined(self.REINSTATED)
+        self.assertIn(f"urn:apple:app:id{self.REINSTATED}", page)
+        self.assertIn('class="market-availability"', page)
+        restored = policy.reinstate_html(page, "zh-Hans")
+        self.assertNotIn("urn:apple:app:id", restored)
+        self.assertNotIn("market-availability", restored)
+        self.assertNotIn(market.REASON_APP_NOT_SOLD, restored)
+        self.assertIn("保留完整的字母课程介绍。", restored)
+        self.assertIn(f'"@id":"https://apps.apple.com/app/id{self.REINSTATED}"', restored)
+        self.assertIn(f'"url":"https://apps.apple.com/cn/app/id{self.REINSTATED}"', restored)
+        self.assertIn(f'"mainEntity":{{"@id":"https://apps.apple.com/app/id{self.REINSTATED}"}}', restored)
+        self.assertEqual({self.REINSTATED}, policy.application_ids(restored))
+        # enforce_html 把第一個商店連結換成「連結文字＋說明」;復原時把那段文字包回 cn 連結。
+        self.assertIn(
+            f'<a href="https://apps.apple.com/cn/app/id{self.REINSTATED}" rel="nofollow noopener">下载</a>',
+            restored,
+        )
+        answer = policy.reinstate_html(page, "zh-Hans", "zh-Hans/answers/best-learn-letters-app.html")
+        self.assertIn(f'<a class="cta" href="https://apps.apple.com/cn/app/id{self.REINSTATED}"', answer)
+        self.assertEqual(restored, policy.reinstate_html(restored, "zh-Hans"))
+        # 已可售的格不會被 enforce_html 再隔離。
+        self.assertEqual(restored, policy.enforce_html(restored, "zh-Hans"))
+
+    def test_listed_and_locale_level_cells_are_never_reinstated(self):
+        for app_id in TARGET_IDS:
+            with self.subTest(app_id=app_id):
+                page = policy.enforce_html(ExistingSurfaceContract.page(None, app_id), "zh-Hans")
+                self.assertEqual(page, policy.reinstate_html(page, "zh-Hans"))
+        bengali = policy.enforce_html(ExistingSurfaceContract.page(None, self.REINSTATED).replace(
+            'lang="zh-Hans"', 'lang="bn-BD"').replace("/zh-Hans/", "/bn-BD/"), "bn-BD")
+        self.assertIn(f"urn:apple:app:id{self.REINSTATED}", bengali)
+        self.assertEqual(bengali, policy.reinstate_html(bengali, "bn-BD"))
+
+    def test_catalog_feed_item_regains_store_link_without_the_note(self):
+        note = market.APP_NOT_SOLD_NOTES["zh-Hans"]
+        item = {
+            "id": f"urn:apple:app:id{self.REINSTATED}",
+            "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/lumiletters.html",
+            "content_text": f"先试玩字母 A。 {note}",
+            "language": "zh-Hans",
+            "_market_availability": market.withdrawn_app_record(self.REINSTATED),
+        }
+        listed_id = sorted(TARGET_IDS)[0]
+        listed = {
+            **item, "id": f"urn:apple:app:id{listed_id}",
+            "_market_availability": market.record_fields("zh-Hans", listed_id)["market_availability"],
+        }
+        restored = policy.reinstate_json([item, listed], "zh-Hans")
+        self.assertEqual(
+            {
+                "id": f"https://apps.apple.com/app/id{self.REINSTATED}",
+                "url": item["url"],
+                "content_text": "先试玩字母 A。",
+                "language": "zh-Hans",
+                "external_url": f"https://apps.apple.com/cn/app/id{self.REINSTATED}",
+            },
+            restored[0],
+        )
+        self.assertEqual(listed, restored[1])
+
+    def test_tree_pass_rewraps_with_the_final_attributed_link(self):
+        import os
+        import gen_market_availability as gen
+
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"APP_STORE_PROVIDER_TOKEN": "118326163"}):
+            pages = Path(tmp)
+            (pages / "zh-Hans/answers").mkdir(parents=True)
+            target = pages / "zh-Hans/answers/best-learn-letters-app.html"
+            target.write_text(self.quarantined(self.REINSTATED), encoding="utf-8")
+            self.assertEqual(["zh-Hans/answers/best-learn-letters-app.html"], gen.reinstate(pages)["paths"])
+            restored = target.read_text(encoding="utf-8")
+            self.assertIn(
+                f'<a class="cta" href="https://apps.apple.com/cn/app/id{self.REINSTATED}'
+                '?pt=118326163&amp;ct=geo_ask&amp;mt=8" rel="nofollow noopener">下载</a>',
+                restored,
+            )
+            self.assertEqual(0, gen.reinstate(pages)["changed"])
+
+    def test_tree_pass_touches_only_reinstated_cells_and_is_idempotent(self):
+        import gen_market_availability as gen
+
+        listed_id = sorted(TARGET_IDS)[0]
+        record = {
+            "locale": "zh-Hans", "app_store_id": self.REINSTATED, "app_store_url": None,
+            **{"market_availability": market.withdrawn_app_record(self.REINSTATED)},
+        }
+        still_listed = {
+            "locale": "zh-Hans", "app_store_id": listed_id, "app_store_url": None,
+            **market.record_fields("zh-Hans", listed_id),
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            (pages / "zh-Hans").mkdir()
+            (pages / "bn-BD").mkdir()
+            (pages / "api").mkdir()
+            (pages / "zh-Hans/lumiletters.html").write_text(self.quarantined(self.REINSTATED), encoding="utf-8")
+            listed_page = policy.enforce_html(ExistingSurfaceContract.page(None, listed_id), "zh-Hans")
+            (pages / "zh-Hans/lumimath.html").write_text(listed_page, encoding="utf-8")
+            bengali = self.quarantined(self.REINSTATED, locale="bn-BD")
+            (pages / "bn-BD/lumiletters.html").write_text(bengali, encoding="utf-8")
+            feed = json.dumps({"records": [record, still_listed]}, ensure_ascii=False, indent=4) + "\n"
+            (pages / "api/zh-Hans.json").write_text(feed, encoding="utf-8")
+            report = gen.reinstate(pages)
+            self.assertEqual({"zh-Hans": [self.REINSTATED]}, report["reinstated"])
+            self.assertEqual(["api/zh-Hans.json", "zh-Hans/lumiletters.html"], sorted(report["paths"]))
+            self.assertEqual(listed_page, (pages / "zh-Hans/lumimath.html").read_text(encoding="utf-8"))
+            self.assertEqual(bengali, (pages / "bn-BD/lumiletters.html").read_text(encoding="utf-8"))
+            rewritten = (pages / "api/zh-Hans.json").read_text(encoding="utf-8")
+            self.assertTrue(rewritten.startswith('{\n    "records": [\n        {'))  # 4-space indent kept
+            records = json.loads(rewritten)["records"]
+            self.assertEqual(f"https://apps.apple.com/cn/app/id{self.REINSTATED}", records[0]["app_store_url"])
+            self.assertNotIn("market_availability", records[0])
+            self.assertTrue(market.validate_record(records[0], url_fields=("app_store_url",)))
+            self.assertEqual(still_listed, records[1])
+            self.assertEqual(0, gen.reinstate(pages)["changed"])
+            self.assertEqual(0, gen.reinstate(pages, check=True)["changed"])
 
 
 if __name__ == "__main__":

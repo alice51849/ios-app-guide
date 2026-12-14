@@ -177,8 +177,10 @@ def replace_locale(
 
 # Real portfolio identities: the first is sold in the CN storefront, the
 # second is verified not sold there (market_availability MARKET_APP_NOT_SOLD).
+# 6778748533 left the CN list on 2026-12-13 rechecks; 6778269699 (Lumi Math
+# Planet) is still not sold there and takes over as the N/A example.
 SOLD_APP_ID = "6791658210"
-NA_APP_ID = "6778748533"
+NA_APP_ID = "6778269699"
 
 
 def mixed_market_documents() -> dict[str, dict]:

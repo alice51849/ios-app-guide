@@ -175,7 +175,8 @@ class PortfolioOfferCatalogTests(unittest.TestCase):
         unavailable_app_pairs = sum(
             len(ids) for ids in market.UNAVAILABLE_APP_MARKETS.values()
         )
-        self.assertEqual(5, unavailable_app_pairs)
+        # 2026-12-13: Lumi Letters Lite (6778748533) left the zh-Hans list on rechecks.
+        self.assertEqual(4, unavailable_app_pairs)
         self.assertEqual(
             expected_app_count * (expected_locale_count - 1) - unavailable_app_pairs,
             self.index["offer_count"],

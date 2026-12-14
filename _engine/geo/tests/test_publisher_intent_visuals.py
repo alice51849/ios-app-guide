@@ -243,13 +243,13 @@ class PublisherIntentVisualUnitTests(unittest.TestCase):
             self.assertIn(f'hreflang="{locale}"', alternates)
 
     def test_gallery_schema_omits_blocked_download_and_binds_evidence(self) -> None:
-        app_id = "6778748533"
+        app_id = "6778269699"
         record = {
             "locale": "zh-Hans",
-            "app_name": "LumiLetters",
+            "app_name": "LumiMath",
             "app_store_id": app_id,
             "app_store_url": None,
-            "canonical_guide_url": "https://example.com/zh-Hans/lumiletters.html",
+            "canonical_guide_url": "https://example.com/zh-Hans/lumimath.html",
             **visuals.market.record_fields("zh-Hans", app_id),
         }
 

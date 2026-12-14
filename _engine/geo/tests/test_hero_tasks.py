@@ -177,9 +177,9 @@ class HeroTaskTests(unittest.TestCase):
         source = hero.app_buttons([
             {
                 "locale": "zh-Hans",
-                "key": "lumiletters",
-                "name": "Lumi Letters",
-                "app_store_id": "6778748533",
+                "key": "lumimath",
+                "name": "Lumi Math",
+                "app_store_id": "6778269699",
                 "app_store_url": None,
                 "cta": "下载",
             },
@@ -196,7 +196,7 @@ class HeroTaskTests(unittest.TestCase):
         ])
         self.assertIn("MARKET_APP_NOT_SOLD", source)
         self.assertNotIn(
-            "https://apps.apple.com/cn/app/id6778748533",
+            "https://apps.apple.com/cn/app/id6778269699",
             source,
         )
         self.assertIn(

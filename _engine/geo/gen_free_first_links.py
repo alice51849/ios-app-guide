@@ -677,9 +677,10 @@ def exempt(rel, name, swap):
     base = os.path.basename(rel)
     stem = base[:-5] if base.endswith(".html") else base
     # 免費門在這一語系沒有可驗證市場 —— 換過去等於把讀者送到一個我們無法證明
-    # 他買得到的商店頁(market_availability 的一手證據:zh-Hans 的 4 支 App
-    # iTunes lookup country=cn resultCount=0,對照組 App 卻查得到)。
-    # 2026-09-17 起 zh-Hans/visuals/index.html 就是這樣被換上 id6778748533,
+    # 他買得到的商店頁(market_availability 的一手證據:UNAVAILABLE_APP_MARKETS
+    # 裡的 App iTunes lookup country=cn resultCount=0,對照組 App 卻查得到)。
+    # 2026-09-17 起 zh-Hans/visuals/index.html 就是這樣被換上 id6778748533
+    # (lumiletters 當時中國區查無;2026-12-13 複查已可售、移出名單,現在照常換門),
     # gen_store_attribution fail-closed(MarketUnavailable),Daily GEO 與
     # new-app catch-up 連鎖停擺。只在「免費門被封鎖、付費門沒被封鎖」時成立:
     # 整個 locale 都沒有市場(bn-BD)時兩邊一樣不可購買,換門與否不影響誠實性,

@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-13",
-  "content_digest": "5d75f224276e751d2ec917a23df1a41e0b5dc9e279ff05ebebf8f0b16ea83ed8",
+  "date_modified": "2026-12-14",
+  "content_digest": "aed75ba9e9876093b66e6e7918278266bf26800fd16566a5bb515be5aa1fb666",
   "locale": "vi",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -162,8 +162,8 @@
         "yếu",
         "thông",
         "cảnh",
-        "tuổi thọ pin",
         "kiểm tra pin",
+        "tuổi thọ pin",
         "độ chai pin"
       ],
       "purchase_model": "free_with_lifetime_unlock",
@@ -328,7 +328,8 @@
         "đau bụng kinh",
         "canh",
         "tính",
-        "đếm"
+        "đếm",
+        "lịch theo dõi kinh"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -548,7 +549,7 @@
         "autumn",
         "snowy",
         "text",
-        "hình nền máy gập"
+        "hình nền màn hình ngoài"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -630,7 +631,8 @@
         "du lịch",
         "đơn giản",
         "nhật ký",
-        "smartwatch"
+        "smartwatch",
+        "chi tiêu du lịch"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -858,6 +860,7 @@
         "số đo",
         "biểu đồ",
         "hẹn giờ",
+        "nhắc uống nước",
         "số đo vòng eo"
       ],
       "purchase_model": "neutral",
@@ -1152,7 +1155,8 @@
         "vào lớp 1",
         "tiền",
         "luyện toán",
-        "đồng hồ"
+        "đồng hồ",
+        "toán cho bé"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1670,7 +1674,8 @@
         "analog",
         "editor",
         "filter",
-        "filter phim"
+        "filter phim",
+        "máy ảnh film"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1936,8 +1941,7 @@
         "kiếm",
         "phân loại",
         "hóa đơn",
-        "vé",
-        "sắp xếp ảnh chụp màn hình"
+        "vé"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

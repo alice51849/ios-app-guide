@@ -104,7 +104,7 @@ class CanonicalAuthorityTests(unittest.TestCase):
         self.assertEqual([], list(directory.glob(".hub.html.*.tmp")))
 
     def test_app_specific_unavailable_hub_has_no_cross_store_cta(self):
-        key = "lumiletters"
+        key = "lumimath"
         locale = "zh-Hans"
         app = gen_hubs.authority_apps()[key]
         with (
@@ -128,7 +128,7 @@ class CanonicalAuthorityTests(unittest.TestCase):
                 key,
                 locale,
                 availability={},
-                page_copy=("Lumi Letters", "中文產品指南與功能說明。"),
+                page_copy=("Lumi Math", "中文產品指南與功能說明。"),
             )
         self.assertNotIn("apps.apple.com", source)
         self.assertIn("MARKET_UNAVAILABLE_OR_UNVERIFIED", source)

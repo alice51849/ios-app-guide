@@ -139,6 +139,13 @@ jobs:
           python3 _engine/geo/public_origin_audit.py \
             --site-root "$GITHUB_WORKSPACE" --repair
           cd _engine/geo
+          # An App that left UNAVAILABLE_APP_MARKETS with recorded recheck
+          # evidence still carries the quarantine artifacts (urn identity,
+          # withdrawn market record, null store URLs, note) on pages written
+          # while it was listed. Every generator below treats those as
+          # conflicts, so reverse exactly those artifacts first. No-op when no
+          # App is reinstated; listed cells are never touched.
+          python3 gen_market_availability.py --pages "$GITHUB_WORKSPACE" --reinstate
           python3 build_pages_i18n.py --cached-live --missing-apps
           # The Finder below reads its catalogue summaries from the en-US and
           # zh-Hant page meta descriptions, and the sealed high-intent copy

@@ -129,7 +129,7 @@ class AppSpecificUnavailableMarketTests(unittest.TestCase):
         )
 
     def test_mixed_locale_removes_only_the_blocked_app_destinations(self):
-        app_id = "6778748533"
+        app_id = "6778269699"
         store_url = f"https://apps.apple.com/cn/app/id{app_id}"
         available_id = "6791658210"
         available_url = (
@@ -191,7 +191,7 @@ class AppSpecificUnavailableMarketTests(unittest.TestCase):
         source = (
             '<html lang="zh-Hans"><script type="application/json">'
             '{"@type":"SoftwareApplication",'
-            '"url":"https://apps.apple.com/cn/app/id6778748533",'
+            '"url":"https://apps.apple.com/cn/app/id6778269699",'
             '"installUrl":"https://apps.apple.com/cn/app/id6791658210"}'
             "</script></html>"
         )

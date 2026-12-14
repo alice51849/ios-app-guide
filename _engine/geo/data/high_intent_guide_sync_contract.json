@@ -1,5 +1,5 @@
 {
-  "contract_digest": "9e2be9d33f32ab61a0bc971775570415567b842c98e5d48d643199e58edcd5fc",
+  "contract_digest": "3aa3f810d8c4745cfe35af274179fb1813b87e3d255449ca2b7ca35c06e2ea4c",
   "copy_mode": "byte_for_byte",
   "files": [
     {
@@ -46,19 +46,19 @@
     },
     {
       "engine_relative_path": "market_availability.py",
-      "sha256": "e4ad7d8db822b2809ea3adb4e9698ded3506931486388cedb7f33cbafd386b0c",
+      "sha256": "64bb810658942ebcbdd27c50fd06ed10e797d28585da2a1a82d8f729b329ee24",
       "source_path": "geo/market_availability.py",
       "target_path": "_engine/geo/market_availability.py"
     },
     {
       "engine_relative_path": "market_surface_policy.py",
-      "sha256": "854cde142438489c30b1bcd01718241c69e0f81d098f638b548b5c12699b7331",
+      "sha256": "e8320a7c017fa81af1668ec73414884074b15b134dcb15e00679d1b7a13905e1",
       "source_path": "geo/market_surface_policy.py",
       "target_path": "_engine/geo/market_surface_policy.py"
     },
     {
       "engine_relative_path": "gen_market_availability.py",
-      "sha256": "d8237392da819a621592bf0c113706b1000aba59f1485fe3f9e670947431619e",
+      "sha256": "7c16892f2d661e5a79f962ffa2789d3f83f4915f78760450b5cd07f82f592524",
       "source_path": "geo/gen_market_availability.py",
       "target_path": "_engine/geo/gen_market_availability.py"
     },

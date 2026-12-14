@@ -164,9 +164,9 @@ class MarketConsumerTests(unittest.TestCase):
         rows = [
             {
                 "locale": "zh-Hans",
-                "app_store_id": "6778748533",
+                "app_store_id": "6778269699",
                 "app_store_url": (
-                    "https://apps.apple.com/cn/app/id6778748533"
+                    "https://apps.apple.com/cn/app/id6778269699"
                 ),
             },
             {
@@ -242,7 +242,7 @@ class MarketConsumerTests(unittest.TestCase):
         pages = Path(os.environ["GEO_PAGES"])
         blocked = gen_llms.build_localized_llms(
             "zh-Hans",
-            ["lumiletters"],
+            ["lumimath"],
             pages,
         )
         available = gen_llms.build_localized_llms(

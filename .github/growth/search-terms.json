@@ -10,15 +10,6 @@
     "term": "промпт ии",
     "weight": 0.1
    },
-   "TH": {
-    "date": "2026-12-11",
-    "locale": "th",
-    "paid": false,
-    "rank": 10,
-    "results": 85,
-    "term": "พรอมต์ ai",
-    "weight": 0.1
-   },
    "TW": {
     "date": "2026-12-12",
     "locale": "zh-Hant",
@@ -49,7 +40,7 @@
     "weight": 0.3
    },
    "JP": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 1,
@@ -78,11 +69,11 @@
     "weight": 0.2
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
-    "rank": 9,
-    "results": 20,
+    "rank": 8,
+    "results": 19,
     "term": "akku kapazität",
     "weight": 0.4
    },
@@ -96,11 +87,11 @@
     "weight": 0.3
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 3,
-    "results": 169,
+    "results": 170,
     "term": "バッテリー 劣化",
     "weight": 0.6
    },
@@ -114,7 +105,7 @@
     "weight": 0.3
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 4,
@@ -130,6 +121,15 @@
     "results": 167,
     "term": "電池檢測",
     "weight": 0.3
+   },
+   "VN": {
+    "date": "2026-12-14",
+    "locale": "vi",
+    "paid": false,
+    "rank": 10,
+    "results": 187,
+    "term": "kiểm tra pin",
+    "weight": 0.08
    }
   },
   "caldaily": {
@@ -154,7 +154,7 @@
     "weight": 0.2
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 3,
@@ -172,12 +172,12 @@
     "weight": 0.3
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
-    "rank": 3,
-    "results": 53,
-    "term": "claude 使用量",
+    "rank": 2,
+    "results": 5,
+    "term": "copilot 使用量",
     "weight": 0.6
    },
    "KR": {
@@ -199,12 +199,12 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
-    "rank": 1,
-    "results": 5,
-    "term": "ติดตามการใช้ ai",
+    "rank": 2,
+    "results": 4,
+    "term": "การใช้งาน claude",
     "weight": 0.1
    },
    "TW": {
@@ -217,7 +217,7 @@
     "weight": 0.3
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 2,
@@ -246,11 +246,11 @@
     "weight": 0.45
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 1,
-    "results": 126,
+    "results": 128,
     "term": "ats lebenslauf",
     "weight": 0.4
    },
@@ -262,6 +262,15 @@
     "results": 66,
     "term": "ats 이력서",
     "weight": 0.3
+   },
+   "TH": {
+    "date": "2026-12-14",
+    "locale": "th",
+    "paid": false,
+    "rank": 7,
+    "results": 190,
+    "term": "เรซูเม่ ats",
+    "weight": 0.1
    },
    "TW": {
     "date": "2026-12-12",
@@ -275,11 +284,11 @@
   },
   "cyca": {
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 8,
-    "results": 136,
+    "results": 138,
     "term": "ติดตามประจำเดือน",
     "weight": 0.1
    }
@@ -315,7 +324,7 @@
     "weight": 0.45
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 7,
@@ -342,12 +351,12 @@
     "weight": 0.45
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 2,
     "results": 6,
-    "term": "有機el 壁紙",
+    "term": "おそろい 壁紙",
     "weight": 0.6
    },
    "KR": {
@@ -369,7 +378,7 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 6,
@@ -396,12 +405,12 @@
     "weight": 1.0
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
-    "rank": 7,
-    "results": 9,
-    "term": "hình nền máy gập",
+    "rank": 8,
+    "results": 32,
+    "term": "hình nền màn hình ngoài",
     "weight": 0.08
    }
   },
@@ -416,11 +425,11 @@
     "weight": 0.2
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 4,
-    "results": 5,
+    "results": 4,
     "term": "wecker arbeitstage",
     "weight": 0.4
    },
@@ -443,10 +452,10 @@
     "weight": 0.45
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
-    "rank": 2,
+    "rank": 3,
     "results": 7,
     "term": "祝日 鳴らない 目覚まし",
     "weight": 0.6
@@ -461,7 +470,7 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 2,
@@ -470,7 +479,7 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 2,
@@ -488,7 +497,7 @@
     "weight": 1.0
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 9,
@@ -528,7 +537,7 @@
     "weight": 0.3
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 6,
@@ -537,7 +546,7 @@
     "weight": 0.1
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 9,
@@ -548,7 +557,7 @@
   },
   "gmoneylite": {
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 6,
@@ -577,24 +586,42 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 2,
     "results": 2,
     "term": "ซื้อของตามอารมณ์",
     "weight": 0.1
+   },
+   "VN": {
+    "date": "2026-12-14",
+    "locale": "vi",
+    "paid": false,
+    "rank": 4,
+    "results": 21,
+    "term": "mua sắm bốc đồng",
+    "weight": 0.08
    }
   },
   "jellyday": {
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
-    "rank": 9,
-    "results": 188,
+    "rank": 8,
+    "results": 191,
     "term": "1日 スケジュール",
     "weight": 0.6
+   },
+   "TH": {
+    "date": "2026-12-14",
+    "locale": "th",
+    "paid": false,
+    "rank": 10,
+    "results": 121,
+    "term": "แพลนเนอร์รายวัน",
+    "weight": 0.1
    }
   },
   "kumo": {
@@ -610,11 +637,11 @@
   },
   "ledmovingtext": {
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
-    "rank": 7,
-    "results": 46,
+    "rank": 9,
+    "results": 47,
     "term": "お迎え ボード",
     "weight": 0.6
    },
@@ -639,10 +666,10 @@
     "weight": 0.2
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
-    "rank": 4,
+    "rank": 5,
     "results": 14,
     "term": "zhuyin lernen",
     "weight": 0.4
@@ -666,7 +693,7 @@
     "weight": 0.45
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 3,
@@ -693,7 +720,7 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 8,
@@ -702,7 +729,7 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "zh-Hant",
     "paid": true,
     "rank": 3,
@@ -722,7 +749,7 @@
   },
   "lumibopomofopro": {
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 9,
@@ -731,7 +758,7 @@
     "weight": 0.4
    },
    "JP": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 3,
@@ -780,10 +807,10 @@
     "weight": 0.45
    },
    "DE": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
-    "rank": 7,
+    "rank": 6,
     "results": 56,
     "term": "Belohnungstafel",
     "weight": 0.4
@@ -800,20 +827,20 @@
   },
   "lumiweather": {
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
-    "rank": 4,
-    "results": 57,
+    "rank": 6,
+    "results": 60,
     "term": "was anziehen wetter",
     "weight": 0.4
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": true,
     "rank": 2,
-    "results": 35,
+    "results": 36,
     "term": "今日何着る？気温",
     "weight": 0.6
    },
@@ -827,7 +854,7 @@
     "weight": 0.3
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 5,
@@ -838,11 +865,11 @@
   },
   "maskmyfile": {
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 7,
-    "results": 52,
+    "results": 55,
     "term": "個人情報 マスク",
     "weight": 0.6
    }
@@ -858,7 +885,7 @@
     "weight": 0.2
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
     "rank": 4,
@@ -894,40 +921,31 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 4,
     "results": 6,
     "term": "เที่ยวสุดท้าย",
     "weight": 0.1
-   },
-   "VN": {
-    "date": "2026-12-11",
-    "locale": "vi",
-    "paid": false,
-    "rank": 10,
-    "results": 12,
-    "term": "lịch tàu mrt",
-    "weight": 0.08
    }
   },
   "mochi": {
    "BR": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "pt-BR",
     "paid": true,
     "rank": 3,
-    "results": 187,
+    "results": 188,
     "term": "lista de tarefas",
     "weight": 0.2
    },
    "CA": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "en",
     "paid": false,
-    "rank": 5,
-    "results": 188,
+    "rank": 4,
+    "results": 185,
     "term": "cute to do list",
     "weight": 0.25
    },
@@ -941,11 +959,11 @@
     "weight": 0.45
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
-    "rank": 5,
-    "results": 174,
+    "rank": 7,
+    "results": 175,
     "term": "かわいいtodoリスト",
     "weight": 0.6
    },
@@ -959,20 +977,20 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
-    "rank": 2,
-    "results": 190,
+    "rank": 3,
+    "results": 191,
     "term": "เช็คลิสต์",
     "weight": 0.1
    },
    "US": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "en",
     "paid": true,
     "rank": 2,
-    "results": 186,
+    "results": 188,
     "term": "cute todo list",
     "weight": 1.0
    }
@@ -997,16 +1015,16 @@
     "weight": 0.1
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
-    "rank": 9,
+    "rank": 5,
     "results": 16,
     "term": "บันทึกครั้งล่าสุด",
     "weight": 0.1
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 6,
@@ -1026,10 +1044,10 @@
     "weight": 0.45
    },
    "DE": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "de",
     "paid": false,
-    "rank": 5,
+    "rank": 7,
     "results": 17,
     "term": "nebenjob einnahmen",
     "weight": 0.4
@@ -1064,7 +1082,7 @@
     "weight": 0.3
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 1,
@@ -1082,7 +1100,7 @@
     "weight": 0.3
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 8,
@@ -1093,11 +1111,11 @@
   },
   "photocream": {
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
-    "rank": 8,
-    "results": 84,
+    "rank": 9,
+    "results": 90,
     "term": "filter phim",
     "weight": 0.08
    }
@@ -1124,18 +1142,18 @@
   },
   "savetag": {
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
-    "rank": 9,
-    "results": 126,
+    "rank": 10,
+    "results": 129,
     "term": "บุ๊กมาร์ก",
     "weight": 0.1
    }
   },
   "scanto": {
    "US": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "en",
     "paid": false,
     "rank": 5,
@@ -1157,7 +1175,7 @@
   },
   "shotinbox": {
    "US": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "en",
     "paid": false,
     "rank": 2,
@@ -1166,7 +1184,7 @@
     "weight": 1.0
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
     "rank": 2,
@@ -1176,6 +1194,15 @@
    }
   },
   "stayclock": {
+   "DE": {
+    "date": "2026-12-14",
+    "locale": "de",
+    "paid": true,
+    "rank": 7,
+    "results": 38,
+    "term": "nachttischuhr",
+    "weight": 0.4
+   },
    "FR": {
     "date": "2026-12-12",
     "locale": "fr",
@@ -1197,7 +1224,7 @@
     "weight": 0.45
    },
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 7,
@@ -1215,13 +1242,24 @@
     "weight": 0.3
    }
   },
+  "tripbeelite": {
+   "JP": {
+    "date": "2026-12-14",
+    "locale": "ja",
+    "paid": false,
+    "rank": 10,
+    "results": 191,
+    "term": "旅程",
+    "weight": 0.6
+   }
+  },
   "tripplanet": {
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 2,
-    "results": 167,
+    "results": 166,
     "term": "こども 旅行 ゲーム",
     "weight": 0.6
    },
@@ -1255,11 +1293,11 @@
     "weight": 0.2
    },
    "JP": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 4,
-    "results": 60,
+    "results": 62,
     "term": "ぼやけた 写真 修正",
     "weight": 0.6
    },
@@ -1273,7 +1311,7 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "en",
     "paid": false,
     "rank": 4,
@@ -1282,9 +1320,20 @@
     "weight": 1.0
    }
   },
+  "wifiaid": {
+   "VN": {
+    "date": "2026-12-14",
+    "locale": "vi",
+    "paid": false,
+    "rank": 10,
+    "results": 23,
+    "term": "chẩn đoán wifi",
+    "weight": 0.08
+   }
+  },
   "wifiaidlite": {
    "JP": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "ja",
     "paid": false,
     "rank": 7,
@@ -1302,18 +1351,18 @@
     "weight": 0.3
    },
    "VN": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "vi",
     "paid": false,
-    "rank": 9,
-    "results": 174,
+    "rank": 5,
+    "results": 176,
     "term": "kiểm tra mạng",
     "weight": 0.08
    }
   },
   "wordmate": {
    "TW": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 10,
@@ -1322,7 +1371,7 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "locale": "en",
     "paid": true,
     "rank": 1,
@@ -1333,11 +1382,11 @@
   },
   "wordmatelite": {
    "TH": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "locale": "th",
     "paid": false,
     "rank": 1,
-    "results": 4,
+    "results": 5,
     "term": "ศัพท์วันละคำ",
     "weight": 0.1
    }
@@ -1363,7 +1412,7 @@
    }
   }
  },
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "fresh_days": 7,
  "schema": "lumi.search-terms/v1",
  "source": "00_GrowthEngine data/rank_watch/history.csv + reports/funnel-latest.json",

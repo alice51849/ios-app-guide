@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-13T21:48:06Z",
+ "generated": "2026-12-14T14:19:20Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 136,
-  "unknown_app": 50,
-  "ok_backfilled_earlier": 201,
-  "ok_store_only": 530,
+  "ok_reply": 137,
+  "unknown_app": 51,
+  "ok_backfilled_earlier": 203,
+  "ok_store_only": 528,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,28 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18070667816791350",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg6dgOSDqiy",
+   "date": "2026-12-14",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Starting my reset now instead of waiting for January. One small checklist for the rest of the year: drink water, a short walk, read before b",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18032896790941607",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg7iBSIIIfO",
+   "date": "2026-12-14",
+   "app": "",
+   "status": "unknown_app",
+   "text": "폴더블폰용 세트 배경화면 앱이에요. 한 세트의 두 장은 같은 오리지널 그림으로 만들었어요. 커버 화면용은 클로즈업, 메인 화면용은 전경 구도예요. 두 장을 저장한 뒤 iPhone은 iOS 배경화면 설정에서, Android는 '배경화면으로 설정'에서 직",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "18490114963117614",
@@ -3047,16 +3069,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYYRaFEOa",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: Sød huskeliste Planlæg dagen blidt To-do-listen, du faktisk kan lide. Hyggelig, sød og så tilfredsstillende at krydse af – gratis, in",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18656171275033981",
-   "at": "2026-12-13T21:45:39Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3340,16 +3357,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYdSkkvV6",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: Sidst Husk hvornår du gjorde det Gør det, tryk – vi husker hvornår. Registrér enhver lejlighedsvis eller tilbagevendende hæ",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18140322700706072",
-   "at": "2026-12-13T21:45:39Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3871,11 +3883,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYSxdEXlN",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: Fjern dine data Skjul data før du deler Skjul private oplysninger på din enhed, før du deler. Hver kopi åbnes og verificeres i",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18139470736787896",
+   "at": "2026-12-14T14:16:46Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4751,11 +4768,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYKjdkrOv",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "G+Money Lite: Rejseudgifter Budget, udgifter & valuta Rejsepenge, gjort enkelt · Gratis: kurser, budget, overblik · 1 rejse · 3 udgifter · É",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18116767262351009",
+   "at": "2026-12-14T14:16:46Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

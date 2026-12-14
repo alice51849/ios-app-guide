@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-14",
- "generated_at": "2026-12-14T05:57:39Z",
+ "generated_at": "2026-12-14T16:04:12Z",
  "items": {
   "bluesky": [
    {
@@ -138,43 +138,86 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/zh-Hant",
+    "key": "sononote/zh-Hant",
     "locale": "zh-Hant",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
-    "hook": "同一個標籤，跨專案一次加總",
-    "name": "MoneyTag: 收入與支出",
-    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
+    "hook": "自動轉文字，再整理乾淨",
+    "name": "Sono Note：錄音轉文字",
+    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
     "tags": [
-     "#收入與支出",
-     "#記帳",
-     "#損益",
-     "#利潤",
-     "#MoneyTag"
+     "#錄音轉文字",
+     "#語音筆記",
+     "#逐字稿",
+     "#語音輸入",
+     "#SonoNote"
     ],
-    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #MoneyTag",
+    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #SonoNote",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
-    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
+    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
-     "記帳",
-     "損益",
-     "利潤",
-     "淨利",
-     "毛利",
-     "營收"
+     "語音筆記",
+     "逐字稿",
+     "語音輸入",
+     "會議記錄",
+     "會議紀錄",
+     "語音備忘錄"
     ],
-    "keyline": "專案 · 標籤 · 報表",
+    "keyline": "語音轉文字・錄音筆記",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "c33a8a82ab5c030b",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "maskmyfile/pl",
+    "locale": "pl",
+    "app": "maskmyfile",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eopk67.mp4",
+    "hook": "Coś pominięto? Dodaj",
+    "name": "Mask My File: Usuń swoje dane",
+    "title": "Coś pominięto? Dodaj | Ukryj dane przed wysłaniem | Mask My File",
+    "tags": [
+     "#UsuńSwojeDane",
+     "#UkryjDanePrzedWysłaniem",
+     "#Prywatność",
+     "#MaskMyFile"
+    ],
+    "caption": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #MaskMyFile",
+    "button": "Pobierz z App Store",
+    "variant": "b",
+    "alt": "Mask My File: Usuń swoje dane — Coś pominięto? Dodaj — Zapisuje nową kopię, oryginał bez zmian — Ukryj dane przed wysłaniem",
+    "store": "https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "review": {
+     "label": "Już korzystasz z tej aplikacji? Oceń ją lub napisz recenzję w App Store",
+     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+    },
+    "keywords": [
+     "prywatność",
+     "zaczernianie",
+     "dokumenty",
+     "paragon",
+     "faktura",
+     "metadane"
+    ],
+    "keyline": "Ukryj dane przed wysłaniem",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "f88a32e9a9deb640",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -337,43 +380,86 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/zh-Hant",
+    "key": "sononote/zh-Hant",
     "locale": "zh-Hant",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
-    "hook": "同一個標籤，跨專案一次加總",
-    "name": "MoneyTag: 收入與支出",
-    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
+    "hook": "自動轉文字，再整理乾淨",
+    "name": "Sono Note：錄音轉文字",
+    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
     "tags": [
-     "#收入與支出",
-     "#記帳",
-     "#損益",
-     "#利潤",
-     "#MoneyTag"
+     "#錄音轉文字",
+     "#語音筆記",
+     "#逐字稿",
+     "#語音輸入",
+     "#SonoNote"
     ],
-    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
-    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
+    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
-     "記帳",
-     "損益",
-     "利潤",
-     "淨利",
-     "毛利",
-     "營收"
+     "語音筆記",
+     "逐字稿",
+     "語音輸入",
+     "會議記錄",
+     "會議紀錄",
+     "語音備忘錄"
     ],
-    "keyline": "專案 · 標籤 · 報表",
+    "keyline": "語音轉文字・錄音筆記",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "c33a8a82ab5c030b",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "maskmyfile/pl",
+    "locale": "pl",
+    "app": "maskmyfile",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eopk67.mp4",
+    "hook": "Coś pominięto? Dodaj",
+    "name": "Mask My File: Usuń swoje dane",
+    "title": "Coś pominięto? Dodaj | Ukryj dane przed wysłaniem | Mask My File",
+    "tags": [
+     "#UsuńSwojeDane",
+     "#UkryjDanePrzedWysłaniem",
+     "#Prywatność",
+     "#MaskMyFile"
+    ],
+    "caption": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #Prywatność #MaskMyFile",
+    "button": "Pobierz z App Store",
+    "variant": "b",
+    "alt": "Mask My File: Usuń swoje dane — Coś pominięto? Dodaj — Zapisuje nową kopię, oryginał bez zmian — Ukryj dane przed wysłaniem",
+    "store": "https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "review": {
+     "label": "Już korzystasz z tej aplikacji? Oceń ją lub napisz recenzję w App Store",
+     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+    },
+    "keywords": [
+     "prywatność",
+     "zaczernianie",
+     "dokumenty",
+     "paragon",
+     "faktura",
+     "metadane"
+    ],
+    "keyline": "Ukryj dane przed wysłaniem",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "f88a32e9a9deb640",
      "real_recording": false,
      "rules": "2026-10-18"
     },
@@ -580,58 +666,118 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/zh-Hant",
+    "key": "sononote/zh-Hant",
     "locale": "zh-Hant",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
-    "hook": "同一個標籤，跨專案一次加總",
-    "name": "MoneyTag: 收入與支出",
-    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
+    "hook": "自動轉文字，再整理乾淨",
+    "name": "Sono Note：錄音轉文字",
+    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
     "tags": [
-     "#收入與支出",
-     "#記帳",
-     "#損益",
-     "#利潤",
-     "#MoneyTag"
+     "#錄音轉文字",
+     "#語音筆記",
+     "#逐字稿",
+     "#語音輸入",
+     "#SonoNote"
     ],
-    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
-    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
+    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
-     "記帳",
-     "損益",
-     "利潤",
-     "淨利",
-     "毛利",
-     "營收"
+     "語音筆記",
+     "逐字稿",
+     "語音輸入",
+     "會議記錄",
+     "會議紀錄",
+     "語音備忘錄"
     ],
-    "keyline": "專案 · 標籤 · 報表",
+    "keyline": "語音轉文字・錄音筆記",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "c33a8a82ab5c030b",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "同一個標籤，跨專案一次加總 | MoneyTag #Shorts",
-     "description": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\n\nMoneyTag: 收入與支出\nApp Store: https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6801956402?action=write-review\n\n記帳 · 損益 · 利潤 · 淨利 · 毛利 · 營收\n\n#Shorts #收入與支出 #MoneyTag",
+     "title": "自動轉文字，再整理乾淨 | Sono Note #Shorts",
+     "description": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\n\nSono Note：錄音轉文字\nApp Store: https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6782139553?action=write-review\n\n語音筆記 · 逐字稿 · 語音輸入 · 會議記錄 · 會議紀錄 · 語音備忘錄\n\n#Shorts #錄音轉文字 #SonoNote",
      "tags": [
-      "記帳",
-      "損益",
-      "利潤",
-      "淨利",
-      "毛利",
-      "營收",
-      "收入與支出",
-      "MoneyTag"
+      "語音筆記",
+      "逐字稿",
+      "語音輸入",
+      "會議記錄",
+      "會議紀錄",
+      "語音備忘錄",
+      "錄音轉文字",
+      "SonoNote",
+      "Sono Note"
+     ]
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "maskmyfile/pl",
+    "locale": "pl",
+    "app": "maskmyfile",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eopk67.mp4",
+    "hook": "Coś pominięto? Dodaj",
+    "name": "Mask My File: Usuń swoje dane",
+    "title": "Coś pominięto? Dodaj | Ukryj dane przed wysłaniem | Mask My File",
+    "tags": [
+     "#UsuńSwojeDane",
+     "#UkryjDanePrzedWysłaniem",
+     "#Prywatność",
+     "#MaskMyFile"
+    ],
+    "caption": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #Prywatność #MaskMyFile",
+    "button": "Pobierz z App Store",
+    "variant": "b",
+    "alt": "Mask My File: Usuń swoje dane — Coś pominięto? Dodaj — Zapisuje nową kopię, oryginał bez zmian — Ukryj dane przed wysłaniem",
+    "store": "https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "review": {
+     "label": "Już korzystasz z tej aplikacji? Oceń ją lub napisz recenzję w App Store",
+     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+    },
+    "keywords": [
+     "prywatność",
+     "zaczernianie",
+     "dokumenty",
+     "paragon",
+     "faktura",
+     "metadane"
+    ],
+    "keyline": "Ukryj dane przed wysłaniem",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "f88a32e9a9deb640",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "youtube": {
+     "title": "Coś pominięto? Dodaj | Mask My File #Shorts",
+     "description": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\n\nMask My File: Usuń swoje dane\nApp Store: https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile\nJuż korzystasz z tej aplikacji? Oceń ją lub napisz recenzję w App Store\nhttps://apps.apple.com/app/id6792850916?action=write-review\n\nprywatność · zaczernianie · dokumenty · paragon · faktura · metadane\n\n#Shorts #UsuńSwojeDane #MaskMyFile",
+     "tags": [
+      "prywatność",
+      "zaczernianie",
+      "dokumenty",
+      "paragon",
+      "faktura",
+      "metadane",
+      "UsuńSwojeDane",
+      "UkryjDanePrzedWysłaniem",
+      "MaskMyFile",
+      "Mask My File"
      ]
     },
     "slot": 15
@@ -784,49 +930,96 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/zh-Hant",
+    "key": "sononote/zh-Hant",
     "locale": "zh-Hant",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
-    "hook": "同一個標籤，跨專案一次加總",
-    "name": "MoneyTag: 收入與支出",
-    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
+    "hook": "自動轉文字，再整理乾淨",
+    "name": "Sono Note：錄音轉文字",
+    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
     "tags": [
-     "#收入與支出",
-     "#記帳",
-     "#損益",
-     "#利潤",
-     "#MoneyTag"
+     "#錄音轉文字",
+     "#語音筆記",
+     "#逐字稿",
+     "#語音輸入",
+     "#SonoNote"
     ],
-    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
-    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
+    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
-     "記帳",
-     "損益",
-     "利潤",
-     "淨利",
-     "毛利",
-     "營收"
+     "語音筆記",
+     "逐字稿",
+     "語音輸入",
+     "會議記錄",
+     "會議紀錄",
+     "語音備忘錄"
     ],
-    "keyline": "專案 · 標籤 · 報表",
+    "keyline": "語音轉文字・錄音筆記",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "c33a8a82ab5c030b",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
-     "link": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8"
+     "description": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
+     "link": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "maskmyfile/pl",
+    "locale": "pl",
+    "app": "maskmyfile",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eopk67.mp4",
+    "hook": "Coś pominięto? Dodaj",
+    "name": "Mask My File: Usuń swoje dane",
+    "title": "Coś pominięto? Dodaj | Ukryj dane przed wysłaniem | Mask My File",
+    "tags": [
+     "#UsuńSwojeDane",
+     "#UkryjDanePrzedWysłaniem",
+     "#Prywatność",
+     "#MaskMyFile"
+    ],
+    "caption": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #Prywatność #MaskMyFile",
+    "button": "Pobierz z App Store",
+    "variant": "b",
+    "alt": "Mask My File: Usuń swoje dane — Coś pominięto? Dodaj — Zapisuje nową kopię, oryginał bez zmian — Ukryj dane przed wysłaniem",
+    "store": "https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "review": {
+     "label": "Już korzystasz z tej aplikacji? Oceń ją lub napisz recenzję w App Store",
+     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+    },
+    "keywords": [
+     "prywatność",
+     "zaczernianie",
+     "dokumenty",
+     "paragon",
+     "faktura",
+     "metadane"
+    ],
+    "keyline": "Ukryj dane przed wysłaniem",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "f88a32e9a9deb640",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #Prywatność #MaskMyFile\n\nPobierz z App Store: https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+     "link": "https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
@@ -1000,48 +1193,94 @@
    },
    {
     "kind": "clip",
-    "key": "moneytag/zh-Hant",
+    "key": "sononote/zh-Hant",
     "locale": "zh-Hant",
-    "app": "moneytag",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jim8zl.mp4",
-    "hook": "同一個標籤，跨專案一次加總",
-    "name": "MoneyTag: 收入與支出",
-    "title": "同一個標籤，跨專案一次加總 | 專案 · 標籤 · 報表 | MoneyTag",
+    "app": "sononote",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s7nccc.mp4",
+    "hook": "自動轉文字，再整理乾淨",
+    "name": "Sono Note：錄音轉文字",
+    "title": "自動轉文字，再整理乾淨 | 語音轉文字・錄音筆記 | Sono Note",
     "tags": [
-     "#收入與支出",
-     "#記帳",
-     "#損益",
-     "#利潤",
-     "#MoneyTag"
+     "#錄音轉文字",
+     "#語音筆記",
+     "#逐字稿",
+     "#語音輸入",
+     "#SonoNote"
     ],
-    "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag",
+    "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "MoneyTag: 收入與支出 — 同一個標籤，跨專案一次加總 — 每個月的淨額，一目了然 — 專案 · 標籤 · 報表",
-    "store": "https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "alt": "Sono Note：錄音轉文字 — 自動轉文字，再整理乾淨 — 摘要和重點，一次給你 — 語音轉文字・錄音筆記",
+    "store": "https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6801956402?action=write-review"
+     "url": "https://apps.apple.com/app/id6782139553?action=write-review"
     },
     "keywords": [
-     "記帳",
-     "損益",
-     "利潤",
-     "淨利",
-     "毛利",
-     "營收"
+     "語音筆記",
+     "逐字稿",
+     "語音輸入",
+     "會議記錄",
+     "會議紀錄",
+     "語音備忘錄"
     ],
-    "keyline": "專案 · 標籤 · 報表",
+    "keyline": "語音轉文字・錄音筆記",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "2f51dc9855d60b64",
+     "board": "c33a8a82ab5c030b",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "同一個標籤，跨專案一次加總\n每個月的淨額，一目了然\n專案 · 標籤 · 報表\nMoneyTag: 收入與支出\n在 App Store 搜尋「專案支出」\nAndroid 版在 Google Play\n\n#收入與支出 #記帳 #損益 #利潤 #MoneyTag\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag"
+     "caption": "自動轉文字，再整理乾淨\n摘要和重點，一次給你\n語音轉文字・錄音筆記\nSono Note：錄音轉文字\n在 App Store 搜尋「Sono Note」\nAndroid 版在 Google Play\n\n#錄音轉文字 #語音筆記 #逐字稿 #語音輸入 #SonoNote\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782139553?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.clearnotevoice&referrer=utm_source%3Dsocial%26utm_campaign%3Dsononote"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "maskmyfile/pl",
+    "locale": "pl",
+    "app": "maskmyfile",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eopk67.mp4",
+    "hook": "Coś pominięto? Dodaj",
+    "name": "Mask My File: Usuń swoje dane",
+    "title": "Coś pominięto? Dodaj | Ukryj dane przed wysłaniem | Mask My File",
+    "tags": [
+     "#UsuńSwojeDane",
+     "#UkryjDanePrzedWysłaniem",
+     "#Prywatność",
+     "#MaskMyFile"
+    ],
+    "caption": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #Prywatność #MaskMyFile",
+    "button": "Pobierz z App Store",
+    "variant": "b",
+    "alt": "Mask My File: Usuń swoje dane — Coś pominięto? Dodaj — Zapisuje nową kopię, oryginał bez zmian — Ukryj dane przed wysłaniem",
+    "store": "https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "review": {
+     "label": "Już korzystasz z tej aplikacji? Oceń ją lub napisz recenzję w App Store",
+     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+    },
+    "keywords": [
+     "prywatność",
+     "zaczernianie",
+     "dokumenty",
+     "paragon",
+     "faktura",
+     "metadane"
+    ],
+    "keyline": "Ukryj dane przed wysłaniem",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "f88a32e9a9deb640",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "tiktok": {
+     "caption": "Coś pominięto? Dodaj\nZapisuje nową kopię, oryginał bez zmian\nUkryj dane przed wysłaniem\nMask My File: Usuń swoje dane\nWyszukaj „Mask My File” w App Store\nTakże w Google Play\n\n#UsuńSwojeDane #UkryjDanePrzedWysłaniem #Prywatność #MaskMyFile\n\nPobierz z App Store: https://apps.apple.com/pl/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile"
     },
     "slot": 15
    }
@@ -1370,7 +1609,7 @@
      "#หางาน",
      "#CVDeskเรซูเม่ATS"
     ],
-    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “CV Desk เรซูเม่ ATS” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่",
+    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “เรซูเม่ ats” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่",
     "button": "ดาวน์โหลดใน App Store",
     "variant": "b",
     "alt": "CV Desk: สร้างเรซูเม่ ATS — แตะคำแนะนำแก้ไข เพิ่มคะแนน — ทุกเทมเพลต รองรับ ATS — ทำเรซูเม่สมัครงาน เทมเพลต PDF",
@@ -8210,7 +8449,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -8381,7 +8620,7 @@
      "#休暇",
      "#TripBeeLite旅程プラン"
     ],
-    "caption": "旅のしおりが、タイムラインに\nリマインダーは、現地時間で\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「TripBee Lite 旅程プラン」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #TripBeeLite旅程プラン",
+    "caption": "旅のしおりが、タイムラインに\nリマインダーは、現地時間で\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「旅程」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #TripBeeLite旅程プラン",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "TripBee Lite：旅程プラン — 旅のしおりが、タイムラインに — リマインダーは、現地時間で — 旅のしおり・日ごとのスケジュール",
@@ -9536,7 +9775,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #UsageNow",
+    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #UsageNow",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "UsageNow：AI使用量トラッカー — リセット時刻が、わかる — UsageNowで、全アカウントの残量 — Claude・Codex・Copilot・Gemini残量",
@@ -14022,7 +14261,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -18484,7 +18723,7 @@
      "#หางาน",
      "#CVDeskเรซูเม่ATS"
     ],
-    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “CV Desk เรซูเม่ ATS” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS",
+    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “เรซูเม่ ats” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS",
     "button": "ดาวน์โหลดใน App Store",
     "variant": "b",
     "alt": "CV Desk: สร้างเรซูเม่ ATS — แตะคำแนะนำแก้ไข เพิ่มคะแนน — ทุกเทมเพลต รองรับ ATS — ทำเรซูเม่สมัครงาน เทมเพลต PDF",
@@ -27823,7 +28062,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -28061,7 +28300,7 @@
      "#休暇",
      "#TripBeeLite旅程プラン"
     ],
-    "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「TripBee Lite 旅程プラン」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン",
+    "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「旅程」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "TripBee Lite：旅程プラン — 旅行の幹事、今回もあなた？ — 旅のしおりが、タイムラインに — 旅のしおり・日ごとのスケジュール",
@@ -29625,7 +29864,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
+    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "UsageNow：AI使用量トラッカー — リセット時刻が、わかる — UsageNowで、全アカウントの残量 — Claude・Codex・Copilot・Gemini残量",
@@ -35747,7 +35986,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -41600,7 +41839,7 @@
      "#หางาน",
      "#CVDeskเรซูเม่ATS"
     ],
-    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “CV Desk เรซูเม่ ATS” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS",
+    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “เรซูเม่ ats” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS",
     "button": "ดาวน์โหลดใน App Store",
     "variant": "b",
     "alt": "CV Desk: สร้างเรซูเม่ ATS — แตะคำแนะนำแก้ไข เพิ่มคะแนน — ทุกเทมเพลต รองรับ ATS — ทำเรซูเม่สมัครงาน เทมเพลต PDF",
@@ -41627,7 +41866,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “CV Desk เรซูเม่ ATS” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS\n\nดาวน์โหลดใน App Store: https://apps.apple.com/th/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+     "description": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “เรซูเม่ ats” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS\n\nดาวน์โหลดใน App Store: https://apps.apple.com/th/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
      "link": "https://apps.apple.com/th/app/id6781337213?pt=118326163&ct=social&mt=8"
     },
     "boost_rank": 3
@@ -49080,7 +49319,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -49107,7 +49346,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock",
+     "description": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock",
      "link": "https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49267,7 +49506,7 @@
      "#休暇",
      "#TripBeeLite旅程プラン"
     ],
-    "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「TripBee Lite 旅程プラン」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン",
+    "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「旅程」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "TripBee Lite：旅程プラン — 旅行の幹事、今回もあなた？ — 旅のしおりが、タイムラインに — 旅のしおり・日ごとのスケジュール",
@@ -49294,7 +49533,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「TripBee Lite 旅程プラン」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
+     "description": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「旅程」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite",
      "link": "https://apps.apple.com/jp/app/id6791299610?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50530,7 +50769,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
+    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "UsageNow：AI使用量トラッカー — リセット時刻が、わかる — UsageNowで、全アカウントの残量 — Claude・Codex・Copilot・Gemini残量",
@@ -50557,7 +50796,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55436,7 +55675,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -55463,7 +55702,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -60188,7 +60427,7 @@
      "#หางาน",
      "#CVDeskเรซูเม่ATS"
     ],
-    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “CV Desk เรซูเม่ ATS” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS",
+    "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “เรซูเม่ ats” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS",
     "button": "ดาวน์โหลดใน App Store",
     "variant": "b",
     "alt": "CV Desk: สร้างเรซูเม่ ATS — แตะคำแนะนำแก้ไข เพิ่มคะแนน — ทุกเทมเพลต รองรับ ATS — ทำเรซูเม่สมัครงาน เทมเพลต PDF",
@@ -60215,7 +60454,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “CV Desk เรซูเม่ ATS” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS\n\nดาวน์โหลดใน App Store: https://apps.apple.com/th/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
+     "caption": "แตะคำแนะนำแก้ไข เพิ่มคะแนน\nทุกเทมเพลต รองรับ ATS\nทำเรซูเม่สมัครงาน เทมเพลต PDF\nCV Desk: สร้างเรซูเม่ ATS\nค้นหา “เรซูเม่ ats” ใน App Store\nมีบน Google Play ด้วย\n\n#สร้างเรซูเม่ATS #ใบสมัครงาน #ตัวอย่างเรซูเม่ #หางาน #CVDeskเรซูเม่ATS\n\nดาวน์โหลดใน App Store: https://apps.apple.com/th/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
     },
     "boost_rank": 3
    },
@@ -67508,7 +67747,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -67535,7 +67774,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock"
+     "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock"
     }
    },
    {
@@ -67691,7 +67930,7 @@
      "#休暇",
      "#TripBeeLite旅程プラン"
     ],
-    "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「TripBee Lite 旅程プラン」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン",
+    "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「旅程」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "TripBee Lite：旅程プラン — 旅行の幹事、今回もあなた？ — 旅のしおりが、タイムラインに — 旅のしおり・日ごとのスケジュール",
@@ -67718,7 +67957,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「TripBee Lite 旅程プラン」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
+     "caption": "旅行の幹事、今回もあなた？\n旅のしおりが、タイムラインに\n旅のしおり・日ごとのスケジュール\nTripBee Lite：旅程プラン\nApp Storeで「旅程」を検索\nAndroidはGoogle Playで\n\n#旅程プラン #旅先 #観光 #休暇 #TripBeeLite旅程プラン\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6791299610?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripbeeLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripbeelite"
     }
    },
    {
@@ -68927,7 +69166,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
+    "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "UsageNow：AI使用量トラッカー — リセット時刻が、わかる — UsageNowで、全アカウントの残量 — Claude・Codex・Copilot・Gemini残量",
@@ -68954,7 +69193,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "リセット時刻が、わかる\nUsageNowで、全アカウントの残量\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -73728,7 +73967,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -73755,7 +73994,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -78176,9 +78415,9 @@
     "zh-Hant": {
      "hour": 12,
      "avg_views": 24.8,
-     "posts": 88,
+     "posts": 89,
      "hours": {
-      "1": 10.1,
+      "1": 11.5,
       "4": 14.0,
       "5": 0.4,
       "7": 0.1,
@@ -78194,15 +78433,15 @@
    "threads": {
     "en": {
      "hour": 15,
-     "avg_views": 17.0,
+     "avg_views": 17.2,
      "posts": 23,
      "hours": {
       "1": 9.3,
       "2": 6.5,
       "8": 12.7,
       "13": 11.0,
-      "15": 17.0,
-      "16": 11.2
+      "15": 17.2,
+      "16": 11.5
      }
     },
     "zh-Hant": {
@@ -78213,12 +78452,12 @@
       "3": 284.0,
       "6": 30.5,
       "13": 82.5,
-      "16": 18.0,
+      "16": 18.7,
       "23": 6.0
      }
     }
    }
   },
-  "updated_at": "2026-12-13T13:10:26Z"
+  "updated_at": "2026-12-14T13:51:16Z"
  }
 }

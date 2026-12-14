@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-13T00:56:10+0800",
+ "source_generated": "2026-12-14T13:02:12+0800",
  "count": 61,
- "content_sha256": "06d89b778d855e5d2524733e75118107641a9bb74bd7e49bf666dc0c2e37bf9d",
+ "content_sha256": "57fc7aa7ca3bb9bf39c35fb15d956ec1322b1e8b193e8631d40000a49591295a",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -410,7 +410,8 @@
      "title": "JellyDay: Visual Daily Planner"
     },
     "zh-TW": {
-     "title": "JellyDay：視覺化日程規劃表"
+     "title": "JellyDay：視覺化日程規劃表",
+     "short_description": "粉彩果凍色塊排日程，現在與下一件一眼看懂"
     }
    }
   },
@@ -448,11 +449,11 @@
    "copy": {
     "en-US": {
      "title": "LED Moving Text: LED Banner",
-     "short_description": "LED scroller & scrolling text app: hold up your phone at concerts and pickups"
+     "short_description": "Type a message, go full screen: a scrolling sign for concerts and pickups"
     },
     "zh-TW": {
      "title": "LED Moving Text：跑馬燈電子看板",
-     "short_description": "手機秒變 LED 跑馬燈與應援燈牌：演唱會、接機舉牌、活動提示都看得清楚"
+     "short_description": "打一句話就變跑馬燈字幕，演唱會應援、接機舉牌都好用"
     }
    }
   },
@@ -658,7 +659,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Weather: What to Wear",
-     "short_description": "What to wear weather app: hourly forecast, jacket and umbrella tips"
+     "short_description": "What to wear today: feels-like, umbrella and UV in one plain answer"
     },
     "zh-TW": {
      "title": "Lumi天氣星球：天氣預報、外出指數與穿搭建議",
@@ -1038,7 +1039,8 @@
      "title": "Stay Clock: Flip Desk Clock"
     },
     "zh-TW": {
-     "title": "Stay Clock：翻頁桌鐘・床頭常亮時鐘"
+     "title": "Stay Clock：翻頁桌鐘・床頭常亮時鐘",
+     "short_description": "充電時常亮的翻頁桌鐘，床頭、書桌都適用，隔著房間也看得清楚"
     }
    }
   },
@@ -1181,11 +1183,11 @@
    "copy": {
     "en-US": {
      "title": "WiFi Aid: Network Diagnostics",
-     "short_description": "WiFi analyzer and DNS test: find the most likely cause of a bad connection"
+     "short_description": "Find out why Wi-Fi is slow: one-tap Wi-Fi, DNS and internet checks"
     },
     "zh-TW": {
      "title": "WiFi Aid：網路診斷",
-     "short_description": "網路很卡？一鍵網路診斷，分開檢測 DNS、TCP、TLS 與延遲，找出最可能的故障原因"
+     "short_description": "一鍵診斷 Wi-Fi、DNS 與網路連線，找出網路變慢的原因"
     }
    }
   },
@@ -1269,7 +1271,7 @@
     },
     "zh-TW": {
      "title": "Zipbox 解壓縮：RAR ZIP 7z",
-     "short_description": "解壓縮前先預覽壓縮檔內容，只取出需要的檔案；支援 13 種格式，也能開啟密碼保護的壓縮檔"
+     "short_description": "開啟有密碼保護的 ZIP、RAR、7z 壓縮檔，先預覽再取出"
     }
    }
   }

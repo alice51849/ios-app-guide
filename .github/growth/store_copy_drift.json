@@ -858,8 +858,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     },
     "es-ES": {
@@ -872,15 +872,15 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     },
     "ko": {
@@ -893,8 +893,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hans": {
@@ -907,8 +907,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.11",
      "same": true
     }
    },
@@ -1270,9 +1270,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -1284,16 +1284,16 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
+     "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
+     "same": true
     },
     "ko": {
      "added": [],
@@ -1305,9 +1305,9 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
+     "same": true
     },
     "zh-Hans": {
      "added": [],
@@ -1319,12 +1319,12 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "2.1.17",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "2.1.18",
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "gmoneylite": {
    "blocked_terms": [],
@@ -2251,21 +2251,21 @@
     "Lumi レター Pro",
     "Lumi 레터 Pro"
    ],
-   "live_updated": "2026-12-07",
-   "live_version": "1.3.13",
+   "live_updated": "2026-12-14",
+   "live_version": "1.3.14",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.3.13",
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.3.13",
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "en-US": {
@@ -2278,29 +2278,29 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.3.13",
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.3.13",
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.3.13",
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-07",
-     "live_version": "1.3.13",
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "pt-BR": {
@@ -2308,6 +2308,13 @@
      "dropped": [],
      "live_updated": "2026-12-07",
      "live_version": "1.3.13",
+     "same": true
+    },
+    "zh-Hans": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.3.14",
      "same": true
     },
     "zh-Hant": {
@@ -3828,21 +3835,21 @@
    "brands": [
     "Sereno"
    ],
-   "live_updated": "2026-11-15",
-   "live_version": "1.1.4",
+   "live_updated": "2026-12-14",
+   "live_version": "1.1.5",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "en-US": {
@@ -3855,29 +3862,29 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "pt-BR": {
@@ -3890,8 +3897,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-15",
-     "live_version": "1.1.4",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "zh-Hant": {
@@ -4166,15 +4173,15 @@
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.4.15",
+     "live_updated": "2026-12-13",
+     "live_version": "1.4.16",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.4.15",
+     "live_updated": "2026-12-13",
+     "live_version": "1.4.16",
      "same": true
     },
     "es-ES": {
@@ -4187,15 +4194,15 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.4.15",
+     "live_updated": "2026-12-13",
+     "live_version": "1.4.16",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.4.15",
+     "live_updated": "2026-12-13",
+     "live_version": "1.4.16",
      "same": true
     },
     "ko": {
@@ -4208,8 +4215,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.4.15",
+     "live_updated": "2026-12-13",
+     "live_version": "1.4.16",
      "same": true
     },
     "zh-Hans": {
@@ -4222,8 +4229,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.4.15",
+     "live_updated": "2026-12-13",
+     "live_version": "1.4.16",
      "same": true
     }
    },
@@ -4410,16 +4417,16 @@
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -4431,21 +4438,184 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": false
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "pt-BR": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "zh-Hans": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "zh-Hant": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.14",
+     "same": true
+    }
+   },
+   "status": "green"
+  },
+  "tripbeecute": {
+   "blocked_terms": [],
+   "brands": [
+    "TripBee Cute Diario di viaggio",
+    "TripBee Cute"
+   ],
+   "live_updated": "2026-12-14",
+   "live_version": "1.0.6",
+   "locales": {
+    "de-DE": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.6",
+     "same": true
+    },
+    "en-GB": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.6",
+     "same": true
+    },
+    "en-US": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.6",
+     "same": true
+    },
+    "es-ES": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.7",
+     "same": true
+    },
+    "fr-FR": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.6",
+     "same": true
+    },
+    "ja": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.6",
+     "same": true
+    },
+    "ko": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-13",
+     "live_version": "1.0.6",
+     "same": true
+    },
+    "pt-BR": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.7",
+     "same": true
+    },
+    "zh-Hans": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.7",
+     "same": true
+    },
+    "zh-Hant": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.7",
+     "same": true
+    }
+   },
+   "status": "green"
+  },
+  "tripbeelite": {
+   "blocked_terms": [],
+   "brands": [
+    "TripBee Lite"
+   ],
+   "live_updated": "2026-12-14",
+   "live_version": "1.0.14",
+   "locales": {
+    "de-DE": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "en-GB": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "en-US": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-05",
+     "live_version": "1.0.13",
+     "same": false
+    },
+    "es-ES": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "fr-FR": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "ja": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.14",
+     "same": true
+    },
+    "ko": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-14",
      "live_version": "1.0.14",
      "same": true
     },
@@ -4459,7 +4629,7 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-13",
+     "live_updated": "2026-12-14",
      "live_version": "1.0.14",
      "same": true
     },
@@ -4472,169 +4642,6 @@
     }
    },
    "status": "red"
-  },
-  "tripbeecute": {
-   "blocked_terms": [],
-   "brands": [
-    "TripBee Cute Diario di viaggio",
-    "TripBee Cute"
-   ],
-   "live_updated": "2026-12-13",
-   "live_version": "1.0.5",
-   "locales": {
-    "de-DE": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-13",
-     "live_version": "1.0.6",
-     "same": true
-    },
-    "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "ko": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "zh-Hans": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.5",
-     "same": true
-    },
-    "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-13",
-     "live_version": "1.0.6",
-     "same": true
-    }
-   },
-   "status": "green"
-  },
-  "tripbeelite": {
-   "blocked_terms": [],
-   "brands": [
-    "TripBee Lite"
-   ],
-   "live_updated": "2026-12-05",
-   "live_version": "1.0.13",
-   "locales": {
-    "de-DE": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "ko": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "zh-Hans": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    },
-    "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.13",
-     "same": true
-    }
-   },
-   "status": "green"
   },
   "tripplanet": {
    "blocked_terms": [],
@@ -5254,11 +5261,11 @@
   "gb"
  ],
  "counts": {
-  "green": 55,
-  "red": 6,
+  "green": 56,
+  "red": 5,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-14T00:00:12Z",
+ "generated_at": "2026-12-14T11:16:11Z",
  "schema": "growth.store-copy-drift/v1"
 }

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T14:19:20Z",
+ "generated": "2026-12-15T12:05:50Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 137,
-  "unknown_app": 51,
-  "ok_backfilled_earlier": 203,
-  "ok_store_only": 528,
+  "ok_reply": 138,
+  "unknown_app": 52,
+  "ok_backfilled_earlier": 205,
+  "ok_store_only": 526,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,28 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18097762058694611",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg9HznlFESQ",
+   "date": "2026-12-15",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "ENEM chegando e meu cronograma de estudos era um caos. Agora cada matéria virou uma lista fofa no iPhone: redação, matemática, revisão de na",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "pt-BR"
+  },
+  {
+   "channel": "threads",
+   "id": "18391125817230606",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg7w8yZgbkQ",
+   "date": "2026-12-14",
+   "app": "",
+   "status": "unknown_app",
+   "text": "تعلم الكتابة والنطق للأطفال. بلا إعلانات، ويعمل دون إنترنت. Lumi الحروف الانجليزية Lite",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "18070667816791350",
@@ -3033,11 +3055,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctX_mKEyQU",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate: Sætninger til livet 47 sprog til hverdagen Drop løse gloser. Lær 8.400 hele sætninger på 47 sprog, lyt med den rette systemstemme",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17871374454671263",
+   "at": "2026-12-15T12:03:17Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3165,11 +3192,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYE4gjCjD",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate Lite: Tal i dag 50 sprog, ægte dialoger Øv naturlige replikker og svar på 50 sprog. Prøv hele rejseemnet på begynderniveau gratis,",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18132917413857516",
+   "at": "2026-12-15T12:03:17Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3883,16 +3915,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYSxdEXlN",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mask My File: Fjern dine data Skjul data før du deler Skjul private oplysninger på din enhed, før du deler. Hver kopi åbnes og verificeres i",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18139470736787896",
-   "at": "2026-12-14T14:16:46Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4768,16 +4795,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYKjdkrOv",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money Lite: Rejseudgifter Budget, udgifter & valuta Rejsepenge, gjort enkelt · Gratis: kurser, budget, overblik · 1 rejse · 3 udgifter · É",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18116767262351009",
-   "at": "2026-12-14T14:16:46Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

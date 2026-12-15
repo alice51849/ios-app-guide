@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T13:51:16Z",
+  "updated_at": "2026-12-15T19:25:11Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 38 posts",
-    "threads": "ok: 5 posts"
+    "instagram": "ok: 37 posts",
+    "threads": "ok: 6 posts"
   },
   "boost": [
     "mochi_suneung",
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 10.0,
+        "median_views": 7.0,
         "keep_slot": 15,
         "daily": 2
       },
@@ -119,11 +119,11 @@
       "ja": {
         "hour": 18,
         "avg_views": 43.4,
-        "posts": 59,
+        "posts": 60,
         "hours": {
           "1": 35.8,
           "4": 26.0,
-          "5": 2.8,
+          "5": 2.5,
           "7": 0.0,
           "9": 28.0,
           "12": 10.5,
@@ -158,7 +158,7 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 89,
+        "posts": 90,
         "hours": {
           "1": 11.5,
           "4": 14.0,
@@ -184,18 +184,18 @@
           "8": 12.7,
           "13": 11.0,
           "15": 17.2,
-          "16": 11.5
+          "16": 11.8
         }
       },
       "zh-Hant": {
         "hour": 3,
         "avg_views": 284.0,
-        "posts": 16,
+        "posts": 17,
         "hours": {
           "3": 284.0,
           "6": 30.5,
           "13": 82.5,
-          "16": 18.7,
+          "16": 19.0,
           "23": 6.0
         }
       }
@@ -279,10 +279,10 @@
       {
         "key": "tripbeelite",
         "posts": 4,
-        "views": 180,
+        "views": 192,
         "engagement": 0,
-        "score": 180,
-        "avg_score": 45.0
+        "score": 192,
+        "avg_score": 48.0
       },
       {
         "key": "duowallpaperstudio",
@@ -343,10 +343,10 @@
       {
         "key": "sononote",
         "posts": 4,
-        "views": 136,
+        "views": 137,
         "engagement": 1,
-        "score": 141,
-        "avg_score": 35.2
+        "score": 142,
+        "avg_score": 35.5
       },
       {
         "key": "shotinbox",
@@ -354,14 +354,6 @@
         "views": 210,
         "engagement": 0,
         "score": 210,
-        "avg_score": 35.0
-      },
-      {
-        "key": "notesstudio100",
-        "posts": 4,
-        "views": 137,
-        "engagement": 1,
-        "score": 140,
         "avg_score": 35.0
       },
       {
@@ -403,6 +395,14 @@
         "engagement": 0,
         "score": 32,
         "avg_score": 32.0
+      },
+      {
+        "key": "notesstudio100",
+        "posts": 5,
+        "views": 144,
+        "engagement": 2,
+        "score": 152,
+        "avg_score": 30.4
       },
       {
         "key": "zipbox",
@@ -447,10 +447,10 @@
       {
         "key": "battai",
         "posts": 7,
-        "views": 162,
+        "views": 163,
         "engagement": 2,
-        "score": 172,
-        "avg_score": 24.6
+        "score": 173,
+        "avg_score": 24.7
       },
       {
         "key": "claudeusagemini_b",
@@ -605,14 +605,6 @@
         "avg_score": 11.5
       },
       {
-        "key": "mochidonestamp",
-        "posts": 10,
-        "views": 113,
-        "engagement": 0,
-        "score": 113,
-        "avg_score": 11.3
-      },
-      {
         "key": "picclear",
         "posts": 3,
         "views": 29,
@@ -627,6 +619,14 @@
         "engagement": 0,
         "score": 43,
         "avg_score": 10.8
+      },
+      {
+        "key": "mochidonestamp",
+        "posts": 11,
+        "views": 113,
+        "engagement": 0,
+        "score": 113,
+        "avg_score": 10.3
       },
       {
         "key": "lumimission",
@@ -733,14 +733,6 @@
         "avg_score": 4.2
       },
       {
-        "key": "kumo",
-        "posts": 4,
-        "views": 17,
-        "engagement": 0,
-        "score": 17,
-        "avg_score": 4.2
-      },
-      {
         "key": "caldaily_b",
         "posts": 1,
         "views": 4,
@@ -755,6 +747,14 @@
         "engagement": 1,
         "score": 11,
         "avg_score": 3.7
+      },
+      {
+        "key": "kumo",
+        "posts": 5,
+        "views": 17,
+        "engagement": 0,
+        "score": 17,
+        "avg_score": 3.4
       },
       {
         "key": "snapport_b",
@@ -896,19 +896,19 @@
       },
       {
         "key": "ja",
-        "posts": 60,
+        "posts": 61,
         "views": 1463,
         "engagement": 3,
         "score": 1474,
-        "avg_score": 24.6
+        "avg_score": 24.2
       },
       {
         "key": "zh-Hant",
-        "posts": 105,
-        "views": 1950,
-        "engagement": 19,
-        "score": 2035,
-        "avg_score": 19.4
+        "posts": 107,
+        "views": 1970,
+        "engagement": 20,
+        "score": 2060,
+        "avg_score": 19.3
       },
       {
         "key": "fr",
@@ -921,9 +921,9 @@
       {
         "key": "en",
         "posts": 115,
-        "views": 1665,
+        "views": 1666,
         "engagement": 18,
-        "score": 1759,
+        "score": 1760,
         "avg_score": 15.3
       },
       {
@@ -1577,6 +1577,16 @@
         "avg_score": 44.0
       },
       {
+        "app": "sononote",
+        "locale": "zh-Hant",
+        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
+        "posts": 1,
+        "views": 37,
+        "engagement": 1,
+        "score": 42,
+        "avg_score": 42.0
+      },
+      {
         "app": "claudeusagemini",
         "locale": "de",
         "hook": "Claude, Codex, Copilot & Gemini",
@@ -1593,16 +1603,6 @@
         "posts": 1,
         "views": 41,
         "engagement": 0,
-        "score": 41,
-        "avg_score": 41.0
-      },
-      {
-        "app": "sononote",
-        "locale": "zh-Hant",
-        "hook": "開會、上課或整理想法時按下錄音,Sono Note 會自動整理出摘要、重點和待辦清單,而不是一大串逐字稿。",
-        "posts": 1,
-        "views": 36,
-        "engagement": 1,
         "score": 41,
         "avg_score": 41.0
       },
@@ -1670,6 +1670,16 @@
         "app": "claudeusagemini_t10",
         "locale": "ja",
         "hook": "Claude・Codex・ Copilot・Geminiをまとめて",
+        "posts": 1,
+        "views": 35,
+        "engagement": 0,
+        "score": 35,
+        "avg_score": 35.0
+      },
+      {
+        "app": "tripbeelite",
+        "locale": "zh-Hant",
+        "hook": "整趟行程，一條時間軸",
         "posts": 1,
         "views": 35,
         "engagement": 0,
@@ -1947,16 +1957,6 @@
         "avg_score": 23.0
       },
       {
-        "app": "tripbeelite",
-        "locale": "zh-Hant",
-        "hook": "整趟行程，一條時間軸",
-        "posts": 1,
-        "views": 23,
-        "engagement": 0,
-        "score": 23,
-        "avg_score": 23.0
-      },
-      {
         "app": "mochi",
         "locale": "zh-Hant",
         "hook": "",
@@ -2037,6 +2037,16 @@
         "avg_score": 21.0
       },
       {
+        "app": "battai",
+        "locale": "en",
+        "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
+        "posts": 1,
+        "views": 16,
+        "engagement": 1,
+        "score": 21,
+        "avg_score": 21.0
+      },
+      {
         "app": "aibriefpack",
         "locale": "zh-Hant",
         "hook": "截圖、PDF、筆記，一次加進來",
@@ -2070,16 +2080,6 @@
         "app": "scanto",
         "locale": "en",
         "hook": "The form is due today and the only scanner is at the office.",
-        "posts": 1,
-        "views": 15,
-        "engagement": 1,
-        "score": 20,
-        "avg_score": 20.0
-      },
-      {
-        "app": "battai",
-        "locale": "en",
-        "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
         "posts": 1,
         "views": 15,
         "engagement": 1,
@@ -2460,6 +2460,16 @@
         "app": "stayclock",
         "locale": "en",
         "hook": "Always-on time and calendar.",
+        "posts": 1,
+        "views": 7,
+        "engagement": 1,
+        "score": 12,
+        "avg_score": 12.0
+      },
+      {
+        "app": "notesstudio100",
+        "locale": "zh-Hant",
+        "hook": "手寫筆記本、PDF標註、錄音與複習。",
         "posts": 1,
         "views": 7,
         "engagement": 1,
@@ -3750,7 +3760,7 @@
         "app": "mochidonestamp",
         "locale": "ja",
         "hook": "",
-        "posts": 1,
+        "posts": 2,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4345,16 +4355,26 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
+      },
+      {
+        "app": "kumo",
+        "locale": "zh-Hant",
+        "hook": "體重上上下下？雲朵照樣長大",
+        "posts": 1,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
       }
     ],
     "variants": [
       {
         "key": "b",
         "posts": 112,
-        "views": 3332,
+        "views": 3344,
         "engagement": 10,
-        "score": 3373,
-        "avg_score": 30.1
+        "score": 3385,
+        "avg_score": 30.2
       },
       {
         "key": "c",
@@ -4366,11 +4386,11 @@
       },
       {
         "key": "a",
-        "posts": 89,
+        "posts": 90,
         "views": 1296,
         "engagement": 4,
         "score": 1308,
-        "avg_score": 14.7
+        "avg_score": 14.5
       }
     ]
   },
@@ -11115,12 +11135,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 36,
+        "views": 37,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 41
+      "score": 42
     },
     {
       "channel": "instagram",
@@ -11951,12 +11971,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 15,
+        "views": 16,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 20
+      "score": 21
     },
     {
       "channel": "instagram",
@@ -12054,14 +12074,75 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 23,
-        "reach": 19,
+        "views": 35,
+        "reach": 31,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 23
+      "score": 35
+    },
+    {
+      "channel": "instagram",
+      "id": "17995884039071517",
+      "link": "https://www.instagram.com/reel/Dg82woZBuPe/",
+      "posted_at": "2026-12-15T01:32:37",
+      "app": "kumo",
+      "locale": "zh-Hant",
+      "hook": "體重上上下下？雲朵照樣長大",
+      "clip": "kumo/zh-Hant",
+      "kind": "clip",
+      "variant": "a",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18130019872929406",
+      "link": "https://www.instagram.com/p/Dg9ROO9gFv_/",
+      "posted_at": "2026-12-15T05:23:43",
+      "app": "mochidonestamp",
+      "locale": "ja",
+      "hook": "",
+      "clip": "utility/chore/mochidonestamp/range_hood/ja",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "threads",
+      "id": "18037268627916973",
+      "link": "https://www.threads.com/@hourstag.app/post/Dg-XAK4AZe0",
+      "posted_at": "2026-12-15T15:38:49",
+      "app": "notesstudio100",
+      "locale": "zh-Hant",
+      "hook": "手寫筆記本、PDF標註、錄音與複習。",
+      "clip": null,
+      "kind": "image",
+      "variant": null,
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 12
     }
   ]
 }

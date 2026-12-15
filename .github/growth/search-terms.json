@@ -11,10 +11,10 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
-    "rank": 6,
+    "rank": 9,
     "results": 37,
     "term": "提示詞管理",
     "weight": 0.3
@@ -31,21 +31,21 @@
     "weight": 0.45
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 10,
-    "results": 59,
-    "term": "toeic écoute",
+    "results": 40,
+    "term": "toeic lecture",
     "weight": 0.3
    },
    "JP": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "ja",
     "paid": false,
-    "rank": 1,
-    "results": 2,
-    "term": "toeic 990 コーチ",
+    "rank": 10,
+    "results": 16,
+    "term": "toeic 弱点",
     "weight": 0.6
    },
    "RU": {
@@ -60,11 +60,11 @@
   },
   "battai": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
     "rank": 3,
-    "results": 148,
+    "results": 153,
     "term": "saúde da bateria",
     "weight": 0.2
    },
@@ -78,7 +78,7 @@
     "weight": 0.4
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 9,
@@ -96,7 +96,7 @@
     "weight": 0.6
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 8,
@@ -114,11 +114,11 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 4,
-    "results": 167,
+    "results": 168,
     "term": "電池檢測",
     "weight": 0.3
    },
@@ -134,7 +134,7 @@
   },
   "caldaily": {
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 10,
@@ -145,7 +145,7 @@
   },
   "claudeusagemini": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
     "rank": 2,
@@ -163,11 +163,11 @@
     "weight": 0.4
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 3,
-    "results": 8,
+    "results": 9,
     "term": "suivi utilisation ia",
     "weight": 0.3
    },
@@ -181,7 +181,7 @@
     "weight": 0.6
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 2,
@@ -208,11 +208,11 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": true,
     "rank": 2,
-    "results": 17,
+    "results": 18,
     "term": "claude 額度",
     "weight": 0.3
    },
@@ -228,11 +228,11 @@
   },
   "cvdesk": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
     "rank": 1,
-    "results": 126,
+    "results": 127,
     "term": "currículo ats",
     "weight": 0.2
    },
@@ -255,11 +255,11 @@
     "weight": 0.4
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 2,
-    "results": 66,
+    "results": 68,
     "term": "ats 이력서",
     "weight": 0.3
    },
@@ -273,7 +273,7 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 5,
@@ -306,10 +306,10 @@
   },
   "duowallpaperstudio": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
-    "rank": 2,
+    "rank": 3,
     "results": 4,
     "term": "papel de parede combinando",
     "weight": 0.2
@@ -333,7 +333,7 @@
     "weight": 0.4
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 6,
@@ -360,12 +360,12 @@
     "weight": 0.6
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 2,
-    "results": 3,
-    "term": "아몰레드 배경화면",
+    "results": 49,
+    "term": "폴더블폰 바탕화면",
     "weight": 0.3
    },
    "RU": {
@@ -387,18 +387,18 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 2,
-    "results": 5,
+    "results": 6,
     "term": "純黑 桌布",
     "weight": 0.3
    },
    "US": {
     "date": "2026-12-13",
     "locale": "en",
-    "paid": false,
+    "paid": true,
     "rank": 2,
     "results": 165,
     "term": "foldable wallpaper",
@@ -416,12 +416,12 @@
   },
   "easyam": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
-    "rank": 2,
-    "results": 24,
-    "term": "despertador feriados",
+    "rank": 8,
+    "results": 15,
+    "term": "despertador dia útil",
     "weight": 0.2
    },
    "DE": {
@@ -434,11 +434,11 @@
     "weight": 0.4
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
-    "rank": 2,
-    "results": 15,
+    "rank": 1,
+    "results": 14,
     "term": "réveil jours fériés",
     "weight": 0.3
    },
@@ -479,11 +479,11 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 2,
-    "results": 27,
+    "results": 28,
     "term": "國定假日 鬧鐘",
     "weight": 0.3
    },
@@ -508,7 +508,7 @@
   },
   "foldparty": {
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 5,
@@ -517,7 +517,7 @@
     "weight": 0.3
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 4,
@@ -528,7 +528,7 @@
   },
   "gbago": {
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 6,
@@ -568,7 +568,7 @@
   },
   "hourstaglite": {
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 6,
@@ -626,11 +626,11 @@
   },
   "kumo": {
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
-    "rank": 9,
-    "results": 194,
+    "rank": 5,
+    "results": 195,
     "term": "減重 日誌",
     "weight": 0.3
    }
@@ -646,10 +646,10 @@
     "weight": 0.6
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
-    "rank": 8,
+    "rank": 9,
     "results": 190,
     "term": "跑馬燈",
     "weight": 0.3
@@ -657,7 +657,7 @@
   },
   "lumibopomofo": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
     "rank": 3,
@@ -675,10 +675,10 @@
     "weight": 0.4
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
-    "rank": 4,
+    "rank": 5,
     "results": 7,
     "term": "apprendre zhuyin",
     "weight": 0.3
@@ -702,7 +702,7 @@
     "weight": 0.6
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 8,
@@ -729,12 +729,12 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": true,
-    "rank": 3,
-    "results": 190,
-    "term": "注音 學習",
+    "rank": 4,
+    "results": 60,
+    "term": "學注音符號",
     "weight": 0.3
    },
    "US": {
@@ -758,7 +758,7 @@
     "weight": 0.4
    },
    "JP": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "ja",
     "paid": false,
     "rank": 3,
@@ -767,7 +767,7 @@
     "weight": 0.6
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 1,
@@ -783,15 +783,24 @@
     "results": 8,
     "term": "чжуинь",
     "weight": 0.1
+   },
+   "TW": {
+    "date": "2026-12-15",
+    "locale": "zh-Hant",
+    "paid": false,
+    "rank": 10,
+    "results": 98,
+    "term": "幼兒 注音",
+    "weight": 0.3
    }
   },
   "lumiletterspro": {
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
-    "rank": 10,
-    "results": 120,
+    "rank": 8,
+    "results": 121,
     "term": "兒童 自然發音",
     "weight": 0.3
    }
@@ -807,11 +816,11 @@
     "weight": 0.45
    },
    "DE": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "de",
     "paid": false,
     "rank": 6,
-    "results": 56,
+    "results": 55,
     "term": "Belohnungstafel",
     "weight": 0.4
    },
@@ -845,12 +854,12 @@
     "weight": 0.6
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": true,
     "rank": 2,
-    "results": 164,
-    "term": "體感溫度",
+    "results": 25,
+    "term": "降雨機率與紫外線",
     "weight": 0.3
    },
    "VN": {
@@ -876,11 +885,11 @@
   },
   "metrotimehelper": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
-    "rank": 3,
-    "results": 3,
+    "rank": 4,
+    "results": 4,
     "term": "horário mrt",
     "weight": 0.2
    },
@@ -894,7 +903,7 @@
     "weight": 0.4
    },
    "FR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "fr",
     "paid": false,
     "rank": 3,
@@ -903,10 +912,10 @@
     "weight": 0.3
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
-    "rank": 5,
+    "rank": 4,
     "results": 12,
     "term": "mrt 시간표",
     "weight": 0.3
@@ -932,20 +941,20 @@
   },
   "mochi": {
    "BR": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": true,
-    "rank": 3,
+    "rank": 4,
     "results": 188,
     "term": "lista de tarefas",
     "weight": 0.2
    },
    "CA": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "en",
     "paid": false,
     "rank": 4,
-    "results": 185,
+    "results": 187,
     "term": "cute to do list",
     "weight": 0.25
    },
@@ -986,21 +995,21 @@
     "weight": 0.1
    },
    "US": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "en",
     "paid": true,
     "rank": 2,
-    "results": 188,
+    "results": 187,
     "term": "cute todo list",
     "weight": 1.0
    }
   },
   "mochidonestamp": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
-    "rank": 4,
+    "rank": 3,
     "results": 27,
     "term": "registro última vez",
     "weight": 0.2
@@ -1053,7 +1062,7 @@
     "weight": 0.4
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 2,
@@ -1073,10 +1082,10 @@
     "weight": 0.45
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
-    "rank": 4,
+    "rank": 6,
     "results": 53,
     "term": "발표 자료",
     "weight": 0.3
@@ -1091,11 +1100,11 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 1,
-    "results": 100,
+    "results": 105,
     "term": "一頁 摘要",
     "weight": 0.3
    },
@@ -1131,11 +1140,11 @@
     "weight": 0.45
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
-    "rank": 6,
-    "results": 20,
+    "rank": 9,
+    "results": 22,
     "term": "qr code 連結 檢查",
     "weight": 0.3
    }
@@ -1153,18 +1162,18 @@
   },
   "scanto": {
    "US": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "en",
     "paid": false,
     "rank": 5,
-    "results": 188,
+    "results": 190,
     "term": "Offline PDF & OCR",
     "weight": 1.0
    }
   },
   "sereno": {
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 8,
@@ -1175,7 +1184,7 @@
   },
   "shotinbox": {
    "US": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "en",
     "paid": false,
     "rank": 2,
@@ -1197,20 +1206,11 @@
    "DE": {
     "date": "2026-12-14",
     "locale": "de",
-    "paid": true,
+    "paid": false,
     "rank": 7,
     "results": 38,
     "term": "nachttischuhr",
     "weight": 0.4
-   },
-   "FR": {
-    "date": "2026-12-12",
-    "locale": "fr",
-    "paid": true,
-    "rank": 7,
-    "results": 136,
-    "term": "horloge de chevet",
-    "weight": 0.3
    }
   },
   "tripbeecute": {
@@ -1233,22 +1233,22 @@
     "weight": 0.1
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": true,
-    "rank": 2,
-    "results": 18,
+    "rank": 3,
+    "results": 19,
     "term": "和朋友 排行程",
     "weight": 0.3
    }
   },
   "tripbeelite": {
    "JP": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "ja",
     "paid": false,
     "rank": 10,
-    "results": 191,
+    "results": 187,
     "term": "旅程",
     "weight": 0.6
    }
@@ -1264,11 +1264,11 @@
     "weight": 0.6
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
-    "rank": 5,
-    "results": 40,
+    "rank": 3,
+    "results": 42,
     "term": "小孩 旅行",
     "weight": 0.3
    },
@@ -1284,7 +1284,7 @@
   },
   "unblurry": {
    "BR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "pt-BR",
     "paid": false,
     "rank": 4,
@@ -1301,21 +1301,12 @@
     "term": "ぼやけた 写真 修正",
     "weight": 0.6
    },
-   "KR": {
-    "date": "2026-12-12",
-    "locale": "ko",
-    "paid": false,
-    "rank": 10,
-    "results": 34,
-    "term": "흐린 사진 복구",
-    "weight": 0.3
-   },
    "US": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "en",
     "paid": false,
     "rank": 4,
-    "results": 177,
+    "results": 180,
     "term": "Unblur & HD",
     "weight": 1.0
    }
@@ -1333,16 +1324,16 @@
   },
   "wifiaidlite": {
    "JP": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "ja",
     "paid": false,
-    "rank": 7,
+    "rank": 8,
     "results": 13,
     "term": "wifi つながらない",
     "weight": 0.6
    },
    "KR": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "ko",
     "paid": false,
     "rank": 1,
@@ -1362,7 +1353,7 @@
   },
   "wordmate": {
    "TW": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 10,
@@ -1371,10 +1362,10 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "locale": "en",
     "paid": true,
-    "rank": 1,
+    "rank": 2,
     "results": 176,
     "term": "44 languages",
     "weight": 1.0
@@ -1402,17 +1393,17 @@
     "weight": 0.45
    },
    "TW": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "locale": "zh-Hant",
     "paid": false,
     "rank": 8,
-    "results": 17,
+    "results": 18,
     "term": "密碼保護 zip",
     "weight": 0.3
    }
   }
  },
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "fresh_days": 7,
  "schema": "lumi.search-terms/v1",
  "source": "00_GrowthEngine data/rank_watch/history.csv + reports/funnel-latest.json",

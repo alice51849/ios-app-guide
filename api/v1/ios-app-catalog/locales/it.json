@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-14",
-  "content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
+  "date_modified": "2026-12-15",
+  "content_digest": "7179e3b0b60f7a291bac36ba4c270fae0f59917eadbbfc71ca312745dbe6f05b",
   "locale": "it",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -537,7 +537,7 @@
       "key": "gmoney",
       "app_store_id": "6755782939",
       "name": "G+Money: Spese e budget",
-      "summary": "Ottimizzata per iPhone Duo. Realizzata con l’SDK più recente, l’app riempie tutto lo schermo interno e adatta il layout automaticamente, sia da chiuso che da aperto.",
+      "summary": "Spendi in un’altra valuta in viaggio? Registra ogni spesa nella valuta locale e vedila subito nella tua valuta, con il totale aggiornato di tutto il viaggio. Tieni ogni viaggio separato con il suo subtotale, imposta un limite giornaliero per vedere quanto ti resta oggi e registra anche le spese di tutti i giorni a casa. 50 valute integrate: i tassi si aggiornano quando sei online e, senza segnale, la conversione continua con l’ultimo tasso salvato o con quello che imposti tu.",
       "category": "finance",
       "search_terms": [
         "gestione",
@@ -616,7 +616,7 @@
       "key": "gbago",
       "app_store_id": "6804564400",
       "name": "GBAGo: Salvataggi visivi",
-      "summary": "Ottimizzata per iPhone Duo. Realizzata con l’SDK più recente, l’app riempie tutto lo schermo interno e adatta il layout automaticamente, sia da chiuso che da aperto.",
+      "summary": "GBAGo è un emulatore di giochi per iPhone e iPad. Importa i tuoi file .gba, .gbc e .gb (o un .zip che ne contenga uno) dall'app File e gioca a 60 fps con i controlli touch su schermo o un controller. Gli slot di salvataggio visivi e gli snapshot automatici ogni 2 minuti proteggono i tuoi progressi. Usa solo file di tua legittima proprietà: GBAGo non include né fornisce alcun gioco.",
       "category": "utility",
       "search_terms": [
         "emulatore",
@@ -1713,7 +1713,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: Scanner PDF e OCR",
-      "summary": "Ottimizzata per iPhone Duo. Realizzata con l’SDK più recente, l’app riempie tutto lo schermo interno e adatta il layout automaticamente, sia da chiuso che da aperto.",
+      "summary": "Scansiona contratti, ricevute e documenti d’identità in PDF nitidi, poi ritrova qualsiasi file digitando una sola parola del contenuto. Il riconoscimento del testo (OCR) sul dispositivo legge ogni scansione e la ordina automaticamente in Ricevute, ID, Carte e Contratti: basta cercare per nome file. Funziona tutto offline: niente caricamenti, nessun account, anche in modalità aereo. Blocca l’app con Face ID ed esporta PDF protetti da password.",
       "category": "productivity",
       "search_terms": [
         "scansione",
@@ -2109,7 +2109,7 @@
       "key": "tripbeelite",
       "app_store_id": "6791299610",
       "name": "TripBee Lite: Piano viaggio",
-      "summary": "Ottimizzata per iPhone Duo. Realizzata con l’SDK più recente, l’app riempie tutto lo schermo interno e adatta il layout automaticamente, sia da chiuso che da aperto.",
+      "summary": "Organizza ogni giorno della vacanza su un’unica sequenza: volo del mattino, trasferimenti, visite, check-in in hotel e cena, in ordine, con il tempo libero tra una tappa e l’altra calcolato per te.",
       "category": "travel",
       "search_terms": [
         "vacanze",

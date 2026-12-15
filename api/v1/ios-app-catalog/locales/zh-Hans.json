@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-14",
-  "content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
+  "date_modified": "2026-12-15",
+  "content_digest": "7179e3b0b60f7a291bac36ba4c270fae0f59917eadbbfc71ca312745dbe6f05b",
   "locale": "zh-Hans",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -758,7 +758,7 @@
       "key": "gmoney",
       "app_store_id": "6755782939",
       "name": "G+Money：日常记账·预算·汇率",
-      "summary": "已针对 iPhone Duo 优化。本应用使用最新开发工具包构建，铺满整块内屏，无论折叠还是展开都会自动调整布局。",
+      "summary": "出国花外币，直接用当地货币记一笔，立刻换算成本国货币，整趟旅程花了多少一眼就知道。 每趟旅程分开记、各自小计；设好每日上限，随时看今天还能花多少。平时的日常开销也能一起记。 内置 50 种货币换算：联网时自动更新汇率，没有信号也能用最近一次的汇率或自定义汇率继续换算。",
       "category": "finance",
       "search_terms": [
         "账本",
@@ -860,7 +860,7 @@
       "key": "gbago",
       "app_store_id": "6804564400",
       "name": "GBAGo: 可视化存档",
-      "summary": "已针对 iPhone Duo 优化。本应用使用最新开发工具包构建，铺满整块内屏，无论折叠还是展开都会自动调整布局。",
+      "summary": "GBAGo 是一款适用于 iPhone 和 iPad 的游戏模拟器。从“文件”App 导入你自己的 .gba、.gbc 和 .gb 游戏文件（或包含其中之一的 .zip），即可使用屏幕触控按键或游戏手柄以 60 fps 畅玩。带预览图的存档位和每 2 分钟一次的自动快照，让你的进度安全无忧。请使用你合法拥有的文件：GBAGo 不包含也不提供任何游戏。",
       "category": "utility",
       "search_terms": [
         "gba",
@@ -2432,7 +2432,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: 离线PDF扫描",
-      "summary": "已针对 iPhone Duo 优化。本应用使用最新开发工具包构建，铺满整块内屏，无论折叠还是展开都会自动调整布局。",
+      "summary": "把合同、收据、证件扫描成清晰 PDF，之后输入一个词，就能找到正文里有这个词的那一份。 每次扫描都会在设备上自动识别文字（OCR），并归类为收据、证件、名片、合同，不用记文件名，也不用一页页翻。 全部离线完成：不上传、不用账号，开飞行模式也照样能用；还能用 Face ID 锁住应用，一次解锁后可导出带密码的 PDF。",
       "category": "productivity",
       "search_terms": [
         "扫描仪",
@@ -2982,7 +2982,7 @@
       "key": "tripbeelite",
       "app_store_id": "6791299610",
       "name": "TripBee Lite：旅行规划",
-      "summary": "已针对 iPhone Duo 优化。本应用使用最新开发工具包构建，铺满整块内屏，无论折叠还是展开都会自动调整布局。",
+      "summary": "自由行的每一天排成一条时间线：早上的航班、交通、景点到晚上的酒店与晚餐按时间排好，行程之间的空档自动算给你看。",
       "category": "travel",
       "search_terms": [
         "出行",

@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-14",
-  "content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
+  "date_modified": "2026-12-15",
+  "content_digest": "7179e3b0b60f7a291bac36ba4c270fae0f59917eadbbfc71ca312745dbe6f05b",
   "locale": "ro",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -546,7 +546,7 @@
       "key": "gmoney",
       "app_store_id": "6755782939",
       "name": "G+Money: Cheltuieli și buget",
-      "summary": "Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple tot ecranul interior și își ajustează automat aspectul, fie că dispozitivul e pliat, fie deschis.",
+      "summary": "Cheltuiești în altă monedă în călătorie? Notează fiecare cheltuială în moneda locală și vezi-o imediat în moneda ta, cu totalul întregii călătorii mereu la zi. Ține fiecare călătorie separat, cu propriul subtotal, setează o limită zilnică pentru a vedea cât ți-a mai rămas azi și notează și cheltuielile de zi cu zi de acasă. 50 de valute incluse: cursurile se actualizează când ești online, iar fără semnal conversia continuă cu ultimul curs salvat sau cu cel setat de tine. Filtrele, totalurile și exportul în text sau CSV îți păstrează evidența clară.",
       "category": "finance",
       "search_terms": [
         "urmărire",
@@ -624,7 +624,7 @@
       "key": "gbago",
       "app_store_id": "6804564400",
       "name": "GBAGo: Salvări vizuale",
-      "summary": "Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple tot ecranul interior și își ajustează automat aspectul, fie că dispozitivul e pliat, fie deschis.",
+      "summary": "GBAGo este un emulator de jocuri pentru iPhone și iPad. Importă propriile fișiere .gba, .gbc și .gb (sau o arhivă .zip care conține unul) din aplicația Fișiere și joacă la 60 fps cu comenzi tactile pe ecran sau un controller. Sloturile de salvare vizuale și instantaneele automate la fiecare 2 minute îți protejează progresul. Folosește doar fișiere deținute legal: GBAGo nu include și nu oferă niciun joc.",
       "category": "utility",
       "search_terms": [
         "emulator",
@@ -1726,7 +1726,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: PDF și OCR",
-      "summary": "Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple tot ecranul interior și își ajustează automat aspectul, fie că dispozitivul e pliat, fie deschis.",
+      "summary": "Scanează contracte, bonuri și acte de identitate în PDF-uri clare – apoi găsește oricare dintre ele tastând un singur cuvânt din conținut. Recunoașterea textului (OCR) pe dispozitiv citește fiecare scanare și o sortează automat în bonuri, acte, carduri și contracte, așa că nu mai cauți după numele fișierului. Totul funcționează offline: nimic nu se încarcă, fără cont, la fel și în modul Avion. Blochează aplicația cu Face ID; achiziția unică adaugă PDF-uri protejate cu parolă.",
       "category": "productivity",
       "search_terms": [
         "scanare",
@@ -2125,7 +2125,7 @@
       "key": "tripbeelite",
       "app_store_id": "6791299610",
       "name": "TripBee Lite: Plan călătorie",
-      "summary": "Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple tot ecranul interior și își ajustează automat aspectul, fie că dispozitivul e pliat, fie deschis.",
+      "summary": "Organizează fiecare zi de vacanță pe o singură cronologie: zborul de dimineață, transferurile, obiectivele turistice, check-in-ul la hotel și cina, în ordine, cu timpul liber dintre opriri calculat automat.",
       "category": "travel",
       "search_terms": [
         "concediu",

@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-14",
-  "content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
+  "date_modified": "2026-12-15",
+  "content_digest": "7179e3b0b60f7a291bac36ba4c270fae0f59917eadbbfc71ca312745dbe6f05b",
   "locale": "sv",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -540,7 +540,7 @@
       "key": "gmoney",
       "app_store_id": "6755782939",
       "name": "G+Money: Utgifter och budget",
-      "summary": "Optimerad för iPhone Duo. Appen är byggd med den senaste SDK:n, fyller hela den inre skärmen och anpassar layouten automatiskt, både hopfälld och utfälld.",
+      "summary": "Handlar du i en annan valuta på resan? Registrera varje utgift i lokal valuta och se den direkt i din egen valuta, med en löpande summa för hela resan. Håll varje resa för sig med egen delsumma, sätt en daglig gräns för att se vad som finns kvar i dag och registrera även vardagsutgifterna hemma. 50 valutor inbyggda: kurserna uppdateras när du är online, och utan täckning fortsätter omvandlingen med den senast sparade kursen eller din egen.",
       "category": "finance",
       "search_terms": [
         "utgiftskoll",
@@ -619,7 +619,7 @@
       "key": "gbago",
       "app_store_id": "6804564400",
       "name": "GBAGo: Visuella sparlägen",
-      "summary": "Optimerad för iPhone Duo. Appen är byggd med den senaste SDK:n, fyller hela den inre skärmen och anpassar layouten automatiskt, både hopfälld och utfälld.",
+      "summary": "GBAGo är en emulator för spel på iPhone och iPad. Importera dina egna .gba-, .gbc- och .gb-filer (eller en .zip med en av dem) från appen Filer och spela i 60 fps med pekkontroller på skärmen eller en handkontroll. Visuella sparplatser och automatiska ögonblicksbilder varannan minut skyddar dina framsteg. Använd bara filer du äger lagligt: GBAGo innehåller och tillhandahåller inga spel.",
       "category": "utility",
       "search_terms": [
         "emulator",
@@ -1727,7 +1727,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: PDF och OCR",
-      "summary": "Optimerad för iPhone Duo. Appen är byggd med den senaste SDK:n, fyller hela den inre skärmen och anpassar layouten automatiskt, både hopfälld och utfälld.",
+      "summary": "Skanna avtal, kvitton och ID-handlingar till skarpa PDF:er – och hitta vilket dokument som helst senare genom att skriva ett ord ur innehållet. Textigenkänning (OCR) på enheten läser varje skanning och sorterar den automatiskt i kvitton, ID, kort och avtal, så att du aldrig behöver leta efter filnamn igen. Allt fungerar offline: inget laddas upp, inget konto, och det fungerar likadant i flygplansläge. Lås appen med Face ID; engångsköpet lägger till lösenordsskyddade PDF:er.",
       "category": "productivity",
       "search_terms": [
         "skanna",
@@ -2133,7 +2133,7 @@
       "key": "tripbeelite",
       "app_store_id": "6791299610",
       "name": "TripBee Lite: Reseplan",
-      "summary": "Optimerad för iPhone Duo. Appen är byggd med den senaste SDK:n, fyller hela den inre skärmen och anpassar layouten automatiskt, både hopfälld och utfälld.",
+      "summary": "Planera varje semesterdag på en tidslinje: morgonflyget, transfer, sevärdheter, incheckning på hotellet och middag i rätt ordning, med tiden mellan stoppen uträknad åt dig.",
       "category": "travel",
       "search_terms": [
         "resa",

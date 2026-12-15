@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-14",
-  "content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
+  "date_modified": "2026-12-15",
+  "content_digest": "7179e3b0b60f7a291bac36ba4c270fae0f59917eadbbfc71ca312745dbe6f05b",
   "locale": "hu",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -536,7 +536,7 @@
       "key": "gmoney",
       "app_store_id": "6755782939",
       "name": "G+Money: Kiadások és büdzsé",
-      "summary": "Optimalizálva az iPhone Duo készülékhez. A legújabb SDK-val készült alkalmazás kitölti a teljes belső kijelzőt, és automatikusan igazítja az elrendezést, akár össze van hajtva a készülék, akár ki van nyitva.",
+      "summary": "Külföldön fizetsz más pénznemben? Rögzíts minden kiadást a helyi pénznemben, és azonnal lásd a sajátodban, az egész út folyamatos összesítésével. Minden utat külön vezethetsz saját részösszeggel; állíts napi keretet, hogy lásd, mennyi maradt mára, és rögzítsd az otthoni, hétköznapi kiadásokat is. 50 beépített pénznem: online az árfolyamok automatikusan frissülnek, térerő nélkül pedig a legutóbb mentett vagy a saját árfolyamoddal számol tovább. Szűrők, összesítések és szöveges vagy CSV export tartják átláthatóan a nyilvántartást.",
       "category": "finance",
       "search_terms": [
         "kiadás",
@@ -615,7 +615,7 @@
       "key": "gbago",
       "app_store_id": "6804564400",
       "name": "GBAGo: Vizuális mentések",
-      "summary": "Optimalizálva az iPhone Duo készülékhez. A legújabb SDK-val készült alkalmazás kitölti a teljes belső kijelzőt, és automatikusan igazítja az elrendezést, akár össze van hajtva a készülék, akár ki van nyitva.",
+      "summary": "A GBAGo egy játékemulátor iPhone-ra és iPadre. Importáld a .gba, .gbc és .gb játékfájljaidat (vagy egy ilyet tartalmazó .zip-et) a Fájlok appból, és játssz 60 fps-sel érintéses vezérléssel vagy kontrollerrel. A vizuális mentési helyek és a 2 percenkénti automatikus pillanatképek megóvják a haladásodat. Csak legálisan birtokolt saját fájlokat használj: a GBAGo nem tartalmaz és nem biztosít játékokat.",
       "category": "utility",
       "search_terms": [
         "emulátor",
@@ -1709,7 +1709,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: PDF és OCR",
-      "summary": "Optimalizálva az iPhone Duo készülékhez. A legújabb SDK-val készült alkalmazás kitölti a teljes belső kijelzőt, és automatikusan igazítja az elrendezést, akár össze van hajtva a készülék, akár ki van nyitva.",
+      "summary": "Szkennelj szerződéseket, nyugtákat és igazolványokat éles PDF-be – később pedig bármelyiket megtalálod, ha beírsz egyetlen szót a tartalmából. Az eszközön futó szövegfelismerés (OCR) minden szkennelést elolvas, és automatikusan nyugták, igazolványok, kártyák és szerződések közé sorolja, így nem kell fájlnév alapján keresgélned. Minden offline működik: semmi nem töltődik fel, nincs fiók, repülőgép üzemmódban is ugyanígy megy. Zárold le az appot Face ID-val; az egyszeri vásárlás jelszóval védett PDF-eket is ad.",
       "category": "productivity",
       "search_terms": [
         "szkennelés",
@@ -2104,7 +2104,7 @@
       "key": "tripbeelite",
       "app_store_id": "6791299610",
       "name": "TripBee Lite: Útiterv",
-      "summary": "Optimalizálva az iPhone Duo készülékhez. A legújabb SDK-val készült alkalmazás kitölti a teljes belső kijelzőt, és automatikusan igazítja az elrendezést, akár össze van hajtva a készülék, akár ki van nyitva.",
+      "summary": "Tervezd meg a nyaralás minden napját egyetlen idővonalon: reggeli járat, transzferek, látnivalók, szállodai bejelentkezés és vacsora sorrendben, a megállók közötti szabad időt pedig az app számolja ki.",
       "category": "travel",
       "search_terms": [
         "szabadság",

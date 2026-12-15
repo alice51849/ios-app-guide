@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-14",
-  "content_digest": "405b9a19e43e149b31267fde88179e1e9025221c0da00c58021b1958891bae65",
+  "date_modified": "2026-12-15",
+  "content_digest": "7179e3b0b60f7a291bac36ba4c270fae0f59917eadbbfc71ca312745dbe6f05b",
   "locale": "fi",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -529,7 +529,7 @@
       "key": "gmoney",
       "app_store_id": "6755782939",
       "name": "G+Money: Menot ja budjetti",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Maksatko ulkomailla? Kirjaa jokainen meno paikallisessa valuutassa ja näe se heti omassa valuutassasi – koko matkan juokseva summa näkyy aina. Pidä jokainen matka erikseen omine välisummineen, aseta päiväraja ja näe, paljonko tänään on vielä jäljellä. Kirjaa myös arjen menot kotona. 50 valuuttaa valmiina: kurssit päivittyvät, kun olet verkossa, ja ilman yhteyttä muunnos jatkuu viimeksi tallennetulla tai omalla kurssillasi.",
       "category": "finance",
       "search_terms": [
         "talous",
@@ -610,7 +610,7 @@
       "key": "gbago",
       "app_store_id": "6804564400",
       "name": "GBAGo: Kuvalliset tallenteet",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "GBAGo on peliemulaattori iPhonelle ja iPadille. Tuo omat .gba-, .gbc- ja .gb-pelitiedostosi (tai .zip, jossa on yksi niistä) Tiedostot-sovelluksesta ja pelaa 60 fps:n nopeudella kosketusohjaimilla tai peliohjaimella. Visuaaliset tallennuspaikat ja automaattiset tilannekuvat 2 minuutin välein pitävät edistymisesi turvassa. Käytä vain laillisesti omistamiasi tiedostoja: GBAGo ei sisällä eikä tarjoa pelejä.",
       "category": "utility",
       "search_terms": [
         "emulaattori",
@@ -1679,7 +1679,7 @@
       "key": "scanto",
       "app_store_id": "6779977651",
       "name": "ScanTo Pro: PDF ja OCR",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Skannaa sopimukset, kuitit ja henkilöllisyystodistukset teräviksi PDF-tiedostoiksi – ja löydä mikä tahansa niistä myöhemmin kirjoittamalla yksi sana sen sisällöstä. Laitteella toimiva tekstintunnistus (OCR) lukee jokaisen skannauksen ja lajittelee sen automaattisesti kuitteihin, henkilöpapereihin, kortteihin ja sopimuksiin, joten tiedostonimiä ei tarvitse muistaa. Kaikki toimii offline-tilassa: mitään ei ladata pilveen, tiliä ei tarvita ja sama toimii lentokonetilassa. Lukitse appi Face ID:llä; kertaosto tuo mukaan salasanasuojatut PDF:t.",
       "category": "productivity",
       "search_terms": [
         "skannaa",
@@ -2072,7 +2072,7 @@
       "key": "tripbeelite",
       "app_store_id": "6791299610",
       "name": "TripBee Lite: Matkasuunnitelma",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Suunnittele jokainen lomapäivä yhdelle aikajanalle: aamun lento, siirtymät, nähtävyydet, hotellin sisäänkirjautuminen ja illallinen järjestyksessä, ja kohteiden väliset tauot lasketaan puolestasi.",
       "category": "travel",
       "search_terms": [
         "loma",

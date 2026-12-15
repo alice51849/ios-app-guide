@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-14T13:02:12+0800",
+ "source_generated": "2026-12-15T13:16:54+0800",
  "count": 61,
- "content_sha256": "57fc7aa7ca3bb9bf39c35fb15d956ec1322b1e8b193e8631d40000a49591295a",
+ "content_sha256": "aded67e9ddce973d9df7549db24368a3ca33df4cb5a80ff33fde2b3ab521416e",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -303,7 +303,7 @@
    "copy": {
     "en-US": {
      "title": "GBAGo Emulator: Visual Saves",
-     "short_description": "Retro game emulator with visual save states, Auto Snapshots and a Recovery Map"
+     "short_description": "Retro emulator with save states: visual slots, Auto Snapshots, Recovery Map"
     },
     "zh-TW": {
      "title": "GBAGo 掌機模擬器：視覺存檔",
@@ -324,7 +324,7 @@
    "copy": {
     "en-US": {
      "title": "G+Money Travel Expense Tracker",
-     "short_description": "Travel expense tracker & currency converter with trip budgets, works offline"
+     "short_description": "Trip expenses in 50 currencies: multi-currency expense tracker, works offline"
     },
     "zh-TW": {
      "title": "G+Money：旅遊記帳・匯率換算",
@@ -345,7 +345,7 @@
    "copy": {
     "en-US": {
      "title": "G+Money Lite: Travel Expenses",
-     "short_description": "Travel budget & expense tracker with automatic currency conversion, even offline"
+     "short_description": "Daily budget & trip spending tracker: log travel money in your home currency"
     },
     "zh-TW": {
      "title": "G+Money Lite：旅遊記帳・匯率",
@@ -470,7 +470,7 @@
    "copy": {
     "en-US": {
      "title": "LockHour Pro: App Blocker",
-     "short_description": "App blocker for studying & focus app: lock distracting apps, cut screen time"
+     "short_description": "Study lock & app lock timer: block distracting apps, auto-unlock when done"
     },
     "zh-TW": {
      "title": "LockHour Pro：專注鎖 App 戒手機",
@@ -533,7 +533,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Letters Lite: ABC Kids",
-     "short_description": "ABC kids alphabet game: trace letter A, letter sounds & phonics, preschool, 3-7"
+     "short_description": "Trace letters: uppercase & lowercase ABC tracing with letter sounds, ages 3-7"
     },
     "zh-TW": {
      "title": "Lumi 字母星球 Lite：兒童英文ABC遊戲・自然發音",
@@ -554,7 +554,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Letters Pro: ABC Phonics",
-     "short_description": "Phonics for kids 3–6: hear letter sounds, trace the ABCs and practice reading"
+     "short_description": "Letter sounds & phonics tracing for kids 3-6: hear, find, trace, read"
     },
     "zh-TW": {
      "title": "Lumi 字母星球 Pro：ABC啟蒙・英文自然發音",
@@ -575,7 +575,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Math Planet: Kids Math",
-     "short_description": "Math games for kids: read-aloud counting, adding, times tables & logic puzzles"
+     "short_description": "Number bonds & times tables for kids: read-aloud math games in a space world"
     },
     "zh-TW": {
      "title": "Lumi數學星球：探索版・九九乘法",
@@ -596,7 +596,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Math Pro: Kids Numbers",
-     "short_description": "Math for kids 5–8: 40+ logic, pattern & story-problem types with voice guidance"
+     "short_description": "Math word problems & logic puzzles for kids 5-8: 40+ types, voice guidance"
     },
     "zh-TW": {
      "title": "Lumi 數學星球：兒童數學・心算練習",
@@ -638,7 +638,7 @@
    "copy": {
     "en-US": {
      "title": "Lumi Mission Planet Pro",
-     "short_description": "Visual schedule for kids 3–7: teeth brushing, meals and bedtime as missions"
+     "short_description": "Kids routine & sticker chart: visual schedule for teeth, meals and bedtime"
     },
     "zh-TW": {
      "title": "Lumi 任務星球 Pro：好習慣養成遊戲",
@@ -890,7 +890,7 @@
    "copy": {
     "en-US": {
      "title": "SaveTag: AI Link Saver",
-     "short_description": "Link saver and bookmark manager: auto-tagged saves to watch and read later"
+     "short_description": "Save links, read later & watch later: share a link and it's tagged for you"
     },
     "zh-TW": {
      "title": "SaveTag：AI 連結收藏與書籤",
@@ -932,7 +932,7 @@
    "copy": {
     "en-US": {
      "title": "Sereno: White Noise for Sleep",
-     "short_description": "Sleep sounds, brown noise & rain sounds that never loop, for sleep and focus"
+     "short_description": "Fan sounds, brown noise & rain sounds for sleep and focus: mix your own"
     },
     "zh-TW": {
      "title": "Sereno: 睡眠音效・白噪音",
@@ -953,7 +953,7 @@
    "copy": {
     "en-US": {
      "title": "ShotInbox AI: Sort Screenshots",
-     "short_description": "Screenshot organizer: on-device OCR search, auto categories, clear old shots"
+     "short_description": "Screenshot organizer & search: find any word, auto categories, clear old shots"
     },
     "zh-TW": {
      "title": "ShotInbox AI：截圖整理與文字搜尋",
@@ -1016,7 +1016,7 @@
    "copy": {
     "en-US": {
      "title": "Sono Note: Voice to Text Notes",
-     "short_description": "Voice recorder that transcribes lectures: speech to text, summary and key points"
+     "short_description": "Lecture recorder & voice notes: speech to text, summary and key points"
     },
     "zh-TW": {
      "title": "Sono Note：語音轉文字筆記",
@@ -1078,7 +1078,7 @@
    "copy": {
     "en-US": {
      "title": "TripBee Pro: Trip Organizer",
-     "short_description": "Trip planner & travel itinerary: day-by-day plans, family packing lists"
+     "short_description": "Family trip planner & itinerary: day-by-day plans and a packing list for all"
     },
     "zh-TW": {
      "title": "TripBee Pro：旅遊行程規劃・行程整理管家",
@@ -1225,7 +1225,7 @@
    "copy": {
     "en-US": {
      "title": "Wordmate: Vocabulary Builder",
-     "short_description": "Vocabulary builder app with flashcards and pronunciation. 44 languages included"
+     "short_description": "Travel vocabulary builder: flashcards and pronunciation in 44 languages"
     },
     "zh-TW": {
      "title": "Wordmate：44 種語言背單字・單字卡",
@@ -1246,7 +1246,7 @@
    "copy": {
     "en-US": {
      "title": "Wordmate Lite: Vocabulary",
-     "short_description": "Offline vocabulary app: learn languages like Spanish or French, five words a day"
+     "short_description": "Travel words & daily vocabulary: 5 words a day, Spanish, French & more, offline"
     },
     "zh-TW": {
      "title": "Wordmate Lite 背單字：每天五個單字",
@@ -1267,7 +1267,7 @@
    "copy": {
     "en-US": {
      "title": "Zipbox: Unzip RAR, ZIP & 7z",
-     "short_description": "Unzip, RAR extractor & 7z file extractor: preview, take what you need"
+     "short_description": "RAR opener, unzip & 7z file extractor: preview first, take what you need"
     },
     "zh-TW": {
      "title": "Zipbox 解壓縮：RAR ZIP 7z",

@@ -1,8 +1,8 @@
 {
   "schema": "lumi.live-app-roster/v1",
   "version": 1,
-  "revision": 19,
-  "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
+  "revision": 20,
+  "roster_digest": "b1f9f559921d4f751ce7fdda7d8249d65a5b5cb536b29bc3450158a62249f2a6",
   "apps": {
     "aibriefpack": {
       "app_id": "6791658210",
@@ -83,6 +83,10 @@
     "jellyday": {
       "app_id": "6835673714",
       "name": "JellyDay"
+    },
+    "keymochi": {
+      "app_id": "6840740260",
+      "name": "Keymochi"
     },
     "kumo": {
       "app_id": "6830824515",

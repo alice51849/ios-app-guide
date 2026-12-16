@@ -2,11 +2,11 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2026-12-16",
-  "content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
+  "content_digest": "acfb285439f8807beff8d44cbedd83c064739ebe4e436058906c607c6def3d20",
   "locale": "or-IN",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
-  "record_count": 61,
+  "record_count": 62,
   "apps": [
     {
       "key": "notesstudio100",
@@ -823,6 +823,42 @@
         "formatted_price": "ମାଗଣା",
         "storefront_url": "https://apps.apple.com/in/app/id6835673714"
       }
+    },
+    {
+      "key": "keymochi",
+      "app_store_id": "6840740260",
+      "name": "Keymochi: ସ୍ପ୍ଲିଟ୍ କିବୋର୍ଡ",
+      "summary": "ଆପଣଙ୍କ ଭାଷା ପାଇଁ ବି ଗୋଟିଏ ମନଲୋଭା କିବୋର୍ଡ ଦରକାର। Keymochiରେ ଓଡ଼ିଆ ଇନସ୍କ୍ରିପ୍ଟ (InScript) ଲେଆଉଟ୍‌ରେ ଟାଇପ୍ କରନ୍ତୁ, ଆଉ ସେହି କିବୋର୍ଡକୁ 200ଟି ମୌଳିକ ଥିମ୍ ଓ 20ଟି ମନଲୋଭା କି-ଧ୍ୱନିରେ ସଜାନ୍ତୁ। iPhone ଓ iPad ଦୁଇଟିରେ ଚାଲେ। ମୋଟ 40ରୁ ଅଧିକ ଭାଷା, ପ୍ରତ୍ୟେକ ନିଜ ମୂଳ ଲେଆଉଟ୍‌ରେ।",
+      "category": "utility",
+      "search_terms": [
+        "odia",
+        "oriya",
+        "keyboard",
+        "kawaii",
+        "bangla",
+        "ସୁନ୍ଦର",
+        "ୱାଲପେପର",
+        "ଟାଇପରାଇଟର",
+        "ମେକାନିକାଲ",
+        "ପେଷ୍ଟେଲ",
+        "ଡାର୍କ",
+        "ଇଂରାଜୀ",
+        "ହିନ୍ଦୀ"
+      ],
+      "purchase_model": "free_with_lifetime_unlock",
+      "one_time_option": true,
+      "capabilities": {
+        "offline": false,
+        "no_account": false,
+        "no_ads": false,
+        "no_tracking": false,
+        "private_or_on_device": false,
+        "widget": false,
+        "apple_watch": false
+      },
+      "app_store_url": "https://apps.apple.com/in/app/id6840740260?pt=118326163&ct=geo_pick&mt=8",
+      "guide_url": "https://open.cait518.cc/ios-app-guide/or-IN/keymochi.html",
+      "verified_live": true
     },
     {
       "key": "kumo",

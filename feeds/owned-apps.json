@@ -1,5 +1,5 @@
 {
-  "app_count": 61,
+  "app_count": 62,
   "apps": {
     "aibriefpack": {
       "app_id": "6791658210",
@@ -80,6 +80,10 @@
     "jellyday": {
       "app_id": "6835673714",
       "name": "JellyDay"
+    },
+    "keymochi": {
+      "app_id": "6840740260",
+      "name": "Keymochi"
     },
     "kumo": {
       "app_id": "6830824515",
@@ -250,7 +254,7 @@
   "feed_count": 150,
   "feeds": {
     "ar-SA": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -260,7 +264,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ar-SA/feed.xml",
-          "sha256": "42b1f7440914424d8badbb9f9506884871565815dfbedba0e7b12065bbdb6ddf",
+          "sha256": "a412e729a08673129d89c7a9b1b5325cbc0d7943cd3101415b7a9a9e956aeee2",
           "url": "https://open.cait518.cc/ios-app-guide/ar-SA/feed.xml"
         },
         "json_feed": {
@@ -270,7 +274,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ar-SA/feed.json",
-          "sha256": "bbc588b3f362822b00aac7c5667e349af0f429eb77ee744cb758cfb871eac700",
+          "sha256": "4cf00656f07ff17807a00b52fbe36229f3a6425f176fcf9869ff390c917ea755",
           "url": "https://open.cait518.cc/ios-app-guide/ar-SA/feed.json"
         },
         "rss": {
@@ -281,16 +285,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ar-SA/rss.xml",
-          "sha256": "9d22ce8e9d93c75b763cc501009bf0a1aafea8ad0a302545af5bdb8a0a8bfeee",
+          "sha256": "1549395b0acdc12223af506839bb3f354c91f3581d6d3dfa44928dd507635510",
           "url": "https://open.cait518.cc/ios-app-guide/ar-SA/rss.xml"
         }
       },
       "language": "ar-SA",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "bn-BD": {
-      "date_modified": "2026-12-16T14:39:49Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -300,7 +304,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "ba9915629388cf6728f1c6f3340e7f7b3360ed2fb34a5274ac72070ba04927d8",
+          "sha256": "52b9c99b78efe3854bc635faf4915a6b03b41f1c9d04f759b6f34af59dbccc1a",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -310,7 +314,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "25eabbdac12c3bdd983ab2e0335329121b72474a5be753c48db0c262cd8d52ad",
+          "sha256": "be12a5c1a0c06024afb0b8b440b96673d1b61a00a48f765409fb3b1592a5e860",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -321,16 +325,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "6a4459d651cfc43d31079e9cc369e5ffff205a23dc0d6818545d08cecf586968",
+          "sha256": "78210ea229a0e0399264015bd4b381c3b7db18c451ecd710b32f904c7eefb754",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
       "language": "bn-BD",
       "notification_eligible": false,
-      "record_count": 61
+      "record_count": 62
     },
     "ca": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -340,7 +344,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ca/feed.xml",
-          "sha256": "d19c28230dd1ed588ff36df309179ed9d471cce6a2b256a5da4e9ce5bd9dff28",
+          "sha256": "cfec4d56fb2cf53ab7e8598c36bf5fe54624b2f29bd3a0c16c3a7fe60dc74b7e",
           "url": "https://open.cait518.cc/ios-app-guide/ca/feed.xml"
         },
         "json_feed": {
@@ -350,7 +354,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ca/feed.json",
-          "sha256": "89a48cca3d28d00993da8f37b9d22dcedf6155dbd1f26484d78912c774fbf9b4",
+          "sha256": "954c9150d468fed9bad65471665f06e78269f5e083ea04ec4fd76acc85196359",
           "url": "https://open.cait518.cc/ios-app-guide/ca/feed.json"
         },
         "rss": {
@@ -361,16 +365,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ca/rss.xml",
-          "sha256": "fe870021e4c00eefa5838a2d09f9a10f0bae96fe45c0424c1324c6825554ec62",
+          "sha256": "7250b594a76b6432ee75f3ab766d927f7b8853926bf9e8289da11c90b1119ce1",
           "url": "https://open.cait518.cc/ios-app-guide/ca/rss.xml"
         }
       },
       "language": "ca",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "cs": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -380,7 +384,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "cs/feed.xml",
-          "sha256": "f7e009eac729cd9bf62f6f46d16953808bd13908a87012cb2b9f79104826234c",
+          "sha256": "bdf24ccad72637a4969574fe39fdd193683c6545a4a8262a7d35c3bd0c345cba",
           "url": "https://open.cait518.cc/ios-app-guide/cs/feed.xml"
         },
         "json_feed": {
@@ -390,7 +394,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "cs/feed.json",
-          "sha256": "a388a86d8e779228168e04a3580a76b37b169b901608d0573fab9feeb0022668",
+          "sha256": "768e49f5f158bf32c3e582523281c22ca291b25960623108a8dde1d9265bdf5d",
           "url": "https://open.cait518.cc/ios-app-guide/cs/feed.json"
         },
         "rss": {
@@ -401,16 +405,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "cs/rss.xml",
-          "sha256": "6b5f7d2313aca1d1ad93ef78b1846d58c25358ea024b5754a5634956f962eacb",
+          "sha256": "c5a574883969cc9d29565c71c48d8304aecf4216bb18cc29b8fb12754bbcaffe",
           "url": "https://open.cait518.cc/ios-app-guide/cs/rss.xml"
         }
       },
       "language": "cs",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "da": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -420,7 +424,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "da/feed.xml",
-          "sha256": "8594cad503449169253dab10f063c4b2567da9e6709e21c031933db469ca3981",
+          "sha256": "e02668abbd145be9f14310475cea00b7cea971009e7ff7bfeff9414835d399d5",
           "url": "https://open.cait518.cc/ios-app-guide/da/feed.xml"
         },
         "json_feed": {
@@ -430,7 +434,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "da/feed.json",
-          "sha256": "3a80c45566c1901403c98a746418ba5ad6b66ce473a170a1682fbfc10ea20069",
+          "sha256": "aa95b7c9d9e98edcf79ca0449ed3d1e5bdb057a35f7784587f9a7405b137fd53",
           "url": "https://open.cait518.cc/ios-app-guide/da/feed.json"
         },
         "rss": {
@@ -441,16 +445,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "da/rss.xml",
-          "sha256": "76d9dd6daec1ec5de4fc98bcf8b8d90daf95b0b2453e7ac7b9c19df77cac8831",
+          "sha256": "b52f2a5836f5810a1ea4c62efc84a4ca49adb045235c381edba462085c050734",
           "url": "https://open.cait518.cc/ios-app-guide/da/rss.xml"
         }
       },
       "language": "da",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "de-DE": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -460,7 +464,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "de-DE/feed.xml",
-          "sha256": "58b1a02c6237d2e6a540850d533c60d8e8d1666b3d58cd51ec2f959095308d02",
+          "sha256": "8796242ebda7b73f55c64b2b5fc992c665a0ee6a496e4da34757ec53900bdadd",
           "url": "https://open.cait518.cc/ios-app-guide/de-DE/feed.xml"
         },
         "json_feed": {
@@ -470,7 +474,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "de-DE/feed.json",
-          "sha256": "6a70e6002b4344268251e1f3afbb3d7e18cdb92a59b20477b42ec1ac8fc17dab",
+          "sha256": "16e05f2ea6d6416755bffcf206ff9a12608a20d6b469bb667e768c1b2b3f4db2",
           "url": "https://open.cait518.cc/ios-app-guide/de-DE/feed.json"
         },
         "rss": {
@@ -481,16 +485,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "de-DE/rss.xml",
-          "sha256": "b33a7e59c2fdb770f8339565d3b7d1cf9eec0878375ae0778d4d252844fd0dba",
+          "sha256": "f9073a5f22f19a50afc0ca0bebb0f4b97924c5cd7ade4eb162826916c3e9209b",
           "url": "https://open.cait518.cc/ios-app-guide/de-DE/rss.xml"
         }
       },
       "language": "de-DE",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "el": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -500,7 +504,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "el/feed.xml",
-          "sha256": "a8fe7d825ecce0eefb35cabc40529caac3ec59e4b25cdcfaf682117c4b65f1fb",
+          "sha256": "fae3b344ce7c26eeb08967eba99e0d4ec8172021068ab54ca9dc82853aa603c3",
           "url": "https://open.cait518.cc/ios-app-guide/el/feed.xml"
         },
         "json_feed": {
@@ -510,7 +514,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "el/feed.json",
-          "sha256": "f827311de3d8968a7ba2071b3885d635a612aa38233689b4493887167024e419",
+          "sha256": "ace90874b1d2014c6b0edb883eade0738dfbe99e9bdbfa1071be8c72f7fac131",
           "url": "https://open.cait518.cc/ios-app-guide/el/feed.json"
         },
         "rss": {
@@ -521,16 +525,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "el/rss.xml",
-          "sha256": "dba74b4a87a47aee94890f901f7efea1db7af136ae74b05be627833d225fcbfd",
+          "sha256": "1245218acb0a7b00fed4274628e6a7e1332e7596f6edbe72d6ee853c07bc0cc5",
           "url": "https://open.cait518.cc/ios-app-guide/el/rss.xml"
         }
       },
       "language": "el",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "en-AU": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -540,7 +544,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "en-AU/feed.xml",
-          "sha256": "b99ab996519a07bbe4f58d81e49622eb1a6309ca4f29ef4e249160bb59f2ef14",
+          "sha256": "c44ee4430bfd0e28445161481f1154228271218544c6dd08cabbff4c7b6bcccd",
           "url": "https://open.cait518.cc/ios-app-guide/en-AU/feed.xml"
         },
         "json_feed": {
@@ -550,7 +554,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "en-AU/feed.json",
-          "sha256": "8a642fa79244df6415e6985b66b8e08c060d9dd3c494e4a581b30bc94efb1a75",
+          "sha256": "b6eb15d019c0802331d8bf38719e2a171b6efddda2183ea7b6ce37ce5124bbb2",
           "url": "https://open.cait518.cc/ios-app-guide/en-AU/feed.json"
         },
         "rss": {
@@ -561,16 +565,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "en-AU/rss.xml",
-          "sha256": "2469d70155a20e5c90546baf487786a530606b264578fff2090c801211d98bcd",
+          "sha256": "cdd6a28939c7263a9d79403a78ca86d987e7b6e3ed4231f214e308fd9df5e98b",
           "url": "https://open.cait518.cc/ios-app-guide/en-AU/rss.xml"
         }
       },
       "language": "en-AU",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "en-CA": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -580,7 +584,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "en-CA/feed.xml",
-          "sha256": "d2e28cd64e36ad2a3d72da4b09466ea1ae5d89c1b5d1da6f5eddf1a57db35302",
+          "sha256": "f3347504fb4f528f1cd90aa3da507f1481534253189ef82706eee5912fbd3613",
           "url": "https://open.cait518.cc/ios-app-guide/en-CA/feed.xml"
         },
         "json_feed": {
@@ -590,7 +594,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "en-CA/feed.json",
-          "sha256": "f7808ed2bab19da415f95c3f221c3a1d91ebcf89b74824aa6604eb215e52ce60",
+          "sha256": "ae5ba910a7144661b884769ccb4ac2f35c0a8288d6b0e79c953d62f88c3fbf2d",
           "url": "https://open.cait518.cc/ios-app-guide/en-CA/feed.json"
         },
         "rss": {
@@ -601,16 +605,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "en-CA/rss.xml",
-          "sha256": "83df95b7cd898656e70f0654edcc92a2c5c63b7cc19b1cf0ee2388db42e503d5",
+          "sha256": "de165628d2df6fccfc96415f330458eacb0dc63ee38acbb8bd61a828e0d7f3a7",
           "url": "https://open.cait518.cc/ios-app-guide/en-CA/rss.xml"
         }
       },
       "language": "en-CA",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "en-GB": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -620,7 +624,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "en-GB/feed.xml",
-          "sha256": "f52885c7f893a3e4941f69eea25cdbfd0e37acc34040ef08f7596c45394f94d4",
+          "sha256": "970de0a445faad732cd792f6f47bb6ed2be94defd62700ddff3204675719f5af",
           "url": "https://open.cait518.cc/ios-app-guide/en-GB/feed.xml"
         },
         "json_feed": {
@@ -630,7 +634,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "en-GB/feed.json",
-          "sha256": "611751f2ba5df04650a1794bf707f6fab4b93ce5630ae1ef1d15a1ac0aa71fca",
+          "sha256": "fbf2dba920cd64da66fabe9c6dc2c621dceaa623625ca691c96d30099ec86780",
           "url": "https://open.cait518.cc/ios-app-guide/en-GB/feed.json"
         },
         "rss": {
@@ -641,16 +645,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "en-GB/rss.xml",
-          "sha256": "9f853aa70c16dfd6a5208929bb4bf84a720485b621fb842b1af83dfad3927c20",
+          "sha256": "d91620af3d986174d631a5238a52295804c1afe2267887b9b9cca25460fe26cc",
           "url": "https://open.cait518.cc/ios-app-guide/en-GB/rss.xml"
         }
       },
       "language": "en-GB",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "en-US": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -660,7 +664,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "en-US/feed.xml",
-          "sha256": "9dac2665670c2488f2606ffeb73f9a2d60a7354b7ac59e4ede25eb3507261dd1",
+          "sha256": "cab763afc1292319c7845dc1f37d860ef59c20f18792364c4c986590c3250c67",
           "url": "https://open.cait518.cc/ios-app-guide/en-US/feed.xml"
         },
         "json_feed": {
@@ -670,7 +674,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "en-US/feed.json",
-          "sha256": "5d3f308b1fe892c02740d75a066cf9c51bb4984f7573305d46cbcce83bb7bf96",
+          "sha256": "3427c75dd09f86ea99486eb1eb4246dc0e0b57853f2a4245af0bfd76d07ff2ee",
           "url": "https://open.cait518.cc/ios-app-guide/en-US/feed.json"
         },
         "rss": {
@@ -681,16 +685,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "en-US/rss.xml",
-          "sha256": "31abfed60471c09b2e35063fe4d228368c3251bc96307d2ab43b0d6c0b6de5a0",
+          "sha256": "51f4f20ae3be93d4ce16cbb35177b51880acee8f28fa75c0a4fe601fb2dc810c",
           "url": "https://open.cait518.cc/ios-app-guide/en-US/rss.xml"
         }
       },
       "language": "en-US",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "es-ES": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -700,7 +704,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "es-ES/feed.xml",
-          "sha256": "ff0e640e9178a536a7e5864608eedf2db07894f41dcfce1a01dd9216f5671f5e",
+          "sha256": "5d5dbfd1092177b7243507054d9cf8652034c4159411915174cc20932389217c",
           "url": "https://open.cait518.cc/ios-app-guide/es-ES/feed.xml"
         },
         "json_feed": {
@@ -710,7 +714,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "es-ES/feed.json",
-          "sha256": "c4455f008272f03bf0f295b58f1a8817c321c33d130c6843039a532222c51349",
+          "sha256": "dc00e15eba71af663a34b021e95403c457973218b9d6974e5587fe9852b43c53",
           "url": "https://open.cait518.cc/ios-app-guide/es-ES/feed.json"
         },
         "rss": {
@@ -721,16 +725,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "es-ES/rss.xml",
-          "sha256": "c189d7fafcd9aa1fa0d5c828988ea5162f9b561690f3dcbf28527c1d69c5540a",
+          "sha256": "b01bc661ecb4c837b5eca820cda9e112c71c528a0c1d7662cb98cc46d9def193",
           "url": "https://open.cait518.cc/ios-app-guide/es-ES/rss.xml"
         }
       },
       "language": "es-ES",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "es-MX": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -740,7 +744,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "es-MX/feed.xml",
-          "sha256": "a17088080c5381be83a42dfadd9c0deb85d7b3d32a7f05e14fed0f2d66822cc8",
+          "sha256": "c0d0c43d932843c7da175e1551ba83ccdca8aadc13a8cafd0298f233b8c508dd",
           "url": "https://open.cait518.cc/ios-app-guide/es-MX/feed.xml"
         },
         "json_feed": {
@@ -750,7 +754,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "es-MX/feed.json",
-          "sha256": "fd5c6ce5784d0725caec91571539a61a069e7c9465363c5d794e48cb9e6486f9",
+          "sha256": "879942eef032bf469eebf99c1a4b1de5872b78289c99ff4845f147a1ded95b31",
           "url": "https://open.cait518.cc/ios-app-guide/es-MX/feed.json"
         },
         "rss": {
@@ -761,16 +765,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "es-MX/rss.xml",
-          "sha256": "23e58cecc2f6fdd1c9efef62dac8227608bbfdec54411e987781f7ddb9938c8c",
+          "sha256": "90ce2eb9e754679339378ae551530b35a51824152589e74cc303686309b9689f",
           "url": "https://open.cait518.cc/ios-app-guide/es-MX/rss.xml"
         }
       },
       "language": "es-MX",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "fi": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -780,7 +784,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "fi/feed.xml",
-          "sha256": "16e5b490b1e94fa6d3ddf4c39c5d89f9cd01e518c6c440c48e4710cde04b40c8",
+          "sha256": "bfe8a208c7160e9e8808772fb1ab28841cb41874d8c0afdde099a48b5b573466",
           "url": "https://open.cait518.cc/ios-app-guide/fi/feed.xml"
         },
         "json_feed": {
@@ -790,7 +794,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "fi/feed.json",
-          "sha256": "467d00bbd003a54c17d5fc3d718d27289dc6cc6775b4e7a48773f748bff1f542",
+          "sha256": "0bf7ae03df6632ab35500441f0707d2ff3c8d366c6f3691ec157d9e50e9c0cab",
           "url": "https://open.cait518.cc/ios-app-guide/fi/feed.json"
         },
         "rss": {
@@ -801,16 +805,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "fi/rss.xml",
-          "sha256": "f1e9336169bbefb333a9a3f2cf3a8804bf233fca6d41ecdf55b0c7bb037d42c9",
+          "sha256": "a9939a88001fb667b249c2d93b5c0116aaa22347607d710e7f06dc72c84cb800",
           "url": "https://open.cait518.cc/ios-app-guide/fi/rss.xml"
         }
       },
       "language": "fi",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "fr-CA": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -820,7 +824,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "fr-CA/feed.xml",
-          "sha256": "5f130bd65f9b602ac7f3cf482761bc0e4164fea43690da3abc370d89db11b45f",
+          "sha256": "9a5dd948092c74d734bd34df474ad7a6cad14bce11a2d5e5dc68ac4e566616ce",
           "url": "https://open.cait518.cc/ios-app-guide/fr-CA/feed.xml"
         },
         "json_feed": {
@@ -830,7 +834,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "fr-CA/feed.json",
-          "sha256": "a54f4d9f9fce74322bf407c55dcaa865ad2880480e2239ba884661846b3e55eb",
+          "sha256": "0d91fdf019157795662fe2b745421a46d6b1ff351a6696d48c83fe8cfaea1c36",
           "url": "https://open.cait518.cc/ios-app-guide/fr-CA/feed.json"
         },
         "rss": {
@@ -841,16 +845,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "fr-CA/rss.xml",
-          "sha256": "dc3f6813ab64fb01e7f70c18c75e20745ffc61fbfb18f1dcb7afec11044fc259",
+          "sha256": "ac110245879fed22c06f439c1a25c49cda7b9b36b836dfd6849e73e47a3c85e8",
           "url": "https://open.cait518.cc/ios-app-guide/fr-CA/rss.xml"
         }
       },
       "language": "fr-CA",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "fr-FR": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -860,7 +864,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "fr-FR/feed.xml",
-          "sha256": "8757c33fab0a7b9d48002a05d402b5ec6830cb5135a8e46a37072a14ab21e7d6",
+          "sha256": "fd6c9addefe4bbd55b0fe4b4630b0b0fd484fcd241c0bbf49fe668ffa0c570d3",
           "url": "https://open.cait518.cc/ios-app-guide/fr-FR/feed.xml"
         },
         "json_feed": {
@@ -870,7 +874,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "fr-FR/feed.json",
-          "sha256": "07b8f4dbdf2516fc3f94e74859e1d1173653a1b7a842c5fec958613c774b8e69",
+          "sha256": "eae888b260bb53360e8891baba654bfd6af675f29566dd050da9c21f184e16ff",
           "url": "https://open.cait518.cc/ios-app-guide/fr-FR/feed.json"
         },
         "rss": {
@@ -881,16 +885,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "fr-FR/rss.xml",
-          "sha256": "81f1a7bec26f20d580f4773161926f2c9de13124903dfbb6e9189e205b2e15d1",
+          "sha256": "eb1fd4cb0abf8ed986f8769e186301124196e1c38d51e48273ab79468c0a39f2",
           "url": "https://open.cait518.cc/ios-app-guide/fr-FR/rss.xml"
         }
       },
       "language": "fr-FR",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "gu-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -900,7 +904,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "gu-IN/feed.xml",
-          "sha256": "84a4cf449b947c7cd3d0eb048dc73d8afb08df61d8929ab2c8806f962f7bd243",
+          "sha256": "ea36b1353b5c52045ebdcba2808a390a502511c8f2fe2f57ffa67b8c0bc7eaca",
           "url": "https://open.cait518.cc/ios-app-guide/gu-IN/feed.xml"
         },
         "json_feed": {
@@ -910,7 +914,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "gu-IN/feed.json",
-          "sha256": "1eb5f027dc4c4333d4314c121c798fd4c7a0c75a0a51e50d6c0c339753b9ef44",
+          "sha256": "911cd1281c3273fa0950d8a49a0d4021591f40d912b4fb999dac26190478866b",
           "url": "https://open.cait518.cc/ios-app-guide/gu-IN/feed.json"
         },
         "rss": {
@@ -921,16 +925,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "gu-IN/rss.xml",
-          "sha256": "21f7a649339cfe11e815e24b84698fe5d0f0522a50b29fd9e95aaad41f4695c5",
+          "sha256": "b6f8ec72a804b9673d80b2acd71b475991d858d37ea21b070f3414a659d471a1",
           "url": "https://open.cait518.cc/ios-app-guide/gu-IN/rss.xml"
         }
       },
       "language": "gu-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "he": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -940,7 +944,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "he/feed.xml",
-          "sha256": "f3e0345deaff5bb1cd207adafae4669ab0d00adbdc5628f5441c6edf91c78faa",
+          "sha256": "2ca3bf93aaa8f8095262448af7437d0a626445f157cc46e2aac7dab562144482",
           "url": "https://open.cait518.cc/ios-app-guide/he/feed.xml"
         },
         "json_feed": {
@@ -950,7 +954,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "he/feed.json",
-          "sha256": "9037964c5de199ca5ffa6c2cd743ff00d4d0b2c6c64f1419b39ea8e3134399fe",
+          "sha256": "c35ba20f91af5d87f61f2140558271ec41f1a98ed6aa42b5f8b9d641ce67eea0",
           "url": "https://open.cait518.cc/ios-app-guide/he/feed.json"
         },
         "rss": {
@@ -961,16 +965,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "he/rss.xml",
-          "sha256": "effc6d94c4bdf9cbeb4dc0f09ccc3be7f9ff467b881fce986c41cefcf30a6c1f",
+          "sha256": "65767d2562b4a95fe65495e038d99662fe8b933b24c2866fa4bc491e27a2eba0",
           "url": "https://open.cait518.cc/ios-app-guide/he/rss.xml"
         }
       },
       "language": "he",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "hi": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -980,7 +984,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "hi/feed.xml",
-          "sha256": "1d2825016afd7f112dfeb492956e9b0a8a8fec6bee3e7e62ccb42f6dc1c8f187",
+          "sha256": "3dbc06e41808d48d413c35ec68983607238e5631d781612980ccadd00d208c64",
           "url": "https://open.cait518.cc/ios-app-guide/hi/feed.xml"
         },
         "json_feed": {
@@ -990,7 +994,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "hi/feed.json",
-          "sha256": "4464685d35881fef4ac257053b414155c0bd96c512b99ec7efdab5203cc03268",
+          "sha256": "54830c4c5c35083f86c1b713cc7099d4a847221621c0590684b3f87f0e1699f3",
           "url": "https://open.cait518.cc/ios-app-guide/hi/feed.json"
         },
         "rss": {
@@ -1001,16 +1005,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "hi/rss.xml",
-          "sha256": "19739bb7e379abbd6d1c5e83ce4d7a8fbc9c5428a09eb2c8be0faea40d9aee72",
+          "sha256": "5fd1816b02aaf7bbfbbeec0bd073297c5e84290df026e20f56d9dd667e0c660e",
           "url": "https://open.cait518.cc/ios-app-guide/hi/rss.xml"
         }
       },
       "language": "hi",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "hr": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1020,7 +1024,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "hr/feed.xml",
-          "sha256": "0d4e6a5d68e2ec83eadbc99579189a2b5b677be288cfb97404786f613a1464e1",
+          "sha256": "a12727feff71b923e7f9116061da6e072ac1b0e348cee51dcf33995a25fe8430",
           "url": "https://open.cait518.cc/ios-app-guide/hr/feed.xml"
         },
         "json_feed": {
@@ -1030,7 +1034,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "hr/feed.json",
-          "sha256": "d3bd919996c1e7ec9fd81badd31337ca544dff069a8d1b8b73d5a6079b417f4c",
+          "sha256": "36c8f359cbd7e6dd237a0cba53e1527463c1594b43693b7551ef220d086ac202",
           "url": "https://open.cait518.cc/ios-app-guide/hr/feed.json"
         },
         "rss": {
@@ -1041,16 +1045,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "hr/rss.xml",
-          "sha256": "36eccb32680cd4447eebfe7444eb22a8e9554c7eb74188dadcecdb8cc2580064",
+          "sha256": "c86b543ecbd56c388b4836aedfdcf62d4f1824c40564a02c82947e4cce4f9962",
           "url": "https://open.cait518.cc/ios-app-guide/hr/rss.xml"
         }
       },
       "language": "hr",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "hu": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1060,7 +1064,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "hu/feed.xml",
-          "sha256": "7915326e96bc478d760b70677eba91e7f54da1b515c2f773f0c6d82f25de51f0",
+          "sha256": "1ea195578cd34c3a828d1e496014fe169d07c93c41889466826d85186983e812",
           "url": "https://open.cait518.cc/ios-app-guide/hu/feed.xml"
         },
         "json_feed": {
@@ -1070,7 +1074,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "hu/feed.json",
-          "sha256": "b40d7adba6df051c28980ef2a11e55b5a0297c8801bf231578d0006014bc521f",
+          "sha256": "81c6d97d0526b7b9d045e03b0bc0c57e204c1c86108adfba689d99ada6320c09",
           "url": "https://open.cait518.cc/ios-app-guide/hu/feed.json"
         },
         "rss": {
@@ -1081,16 +1085,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "hu/rss.xml",
-          "sha256": "52d6d07e99a0f5c14d309240e423a6c382ef32e5d07213e79da0f3db236c6e02",
+          "sha256": "788b0be88c076b17d0ac0aa0db34f5ad88881d98ee4089c32ba6878446cd609d",
           "url": "https://open.cait518.cc/ios-app-guide/hu/rss.xml"
         }
       },
       "language": "hu",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "id": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1100,7 +1104,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "id/feed.xml",
-          "sha256": "409a95c23bf3f16145d76cd54315364d19ea870bed745c9059cff66d04dcac58",
+          "sha256": "7b375385b4659336e1685f25dff47aa234f8aa2b94bb6cfd6e78937be993ecb2",
           "url": "https://open.cait518.cc/ios-app-guide/id/feed.xml"
         },
         "json_feed": {
@@ -1110,7 +1114,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "id/feed.json",
-          "sha256": "dc8aad1fe012bded0ecf68419766c430f7d135d301ca80076798e7b487112713",
+          "sha256": "bb2f8cf60db069e1b67ef847c1672ed0ae7235855ccf6172840fbce350f22f23",
           "url": "https://open.cait518.cc/ios-app-guide/id/feed.json"
         },
         "rss": {
@@ -1121,16 +1125,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "id/rss.xml",
-          "sha256": "38e172cf122dfb6dd287e0c6ca53a17c64c1648ed43976bc9452376b508e6c4f",
+          "sha256": "3edd40d47b1339f42e2744b9615ad00a9edf9218f76652ee7a266c4f97a9ca73",
           "url": "https://open.cait518.cc/ios-app-guide/id/rss.xml"
         }
       },
       "language": "id",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "it": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1140,7 +1144,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "it/feed.xml",
-          "sha256": "480c8d4434ce5cc534d3e4bf496c99a9852b02cd0dce0954eb14fa52bab631a2",
+          "sha256": "2a631d88b44784eac306c65d2d0be5ffbafccd65f1da3ec8cbccc0f7670fdab9",
           "url": "https://open.cait518.cc/ios-app-guide/it/feed.xml"
         },
         "json_feed": {
@@ -1150,7 +1154,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "it/feed.json",
-          "sha256": "614554192432d9234edd5338015950009a952f0806b22b3e65efce04aba5fcab",
+          "sha256": "8bc4181269840834d17bb2b7d460f49d917cf5bce2d1ecdba96473ffc2f9ce5b",
           "url": "https://open.cait518.cc/ios-app-guide/it/feed.json"
         },
         "rss": {
@@ -1161,16 +1165,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "it/rss.xml",
-          "sha256": "c54b2901f0b972eb38956d73803f840ebce53c584a047cf934552b7f01361d1e",
+          "sha256": "1b57712856dc5b5ac8f789ed1cc533d3ab3c8053b20c88473ea09e6fb002707c",
           "url": "https://open.cait518.cc/ios-app-guide/it/rss.xml"
         }
       },
       "language": "it",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ja": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1180,7 +1184,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ja/feed.xml",
-          "sha256": "24e07f6321a25fd3970ee54a410e130e2259400decfc481267ee317fe023d3b9",
+          "sha256": "7ff5cdb589f4d788e68aa3f102e16bb730d7d6bea2aa5beb49a10febc5454c82",
           "url": "https://open.cait518.cc/ios-app-guide/ja/feed.xml"
         },
         "json_feed": {
@@ -1190,7 +1194,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ja/feed.json",
-          "sha256": "a0fe59f42c3dba6f8fc74e58162ee65d129d51151f06bb6b004fa23b3a1bde94",
+          "sha256": "c8edece4f44f3c934cb14347cfab71850e41ca679a5dbf18028cdbaaf6a0e9ca",
           "url": "https://open.cait518.cc/ios-app-guide/ja/feed.json"
         },
         "rss": {
@@ -1201,16 +1205,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ja/rss.xml",
-          "sha256": "1ac73166bd7c8059663918d3b2918aadc4481df6ee068d274fa762e61a727394",
+          "sha256": "d98f12f0b4f18050b1263c76b245731d7c8517e7a793a17b1214d0b253cd1353",
           "url": "https://open.cait518.cc/ios-app-guide/ja/rss.xml"
         }
       },
       "language": "ja",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "kn-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1220,7 +1224,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "kn-IN/feed.xml",
-          "sha256": "7a7be70e46e0a9ca21656ada150d6bd344bf6c62b4050fd0bb8d2b704be4a442",
+          "sha256": "95d71c18723349697af30a14004094e6ebe45fb2633f55d457f4bda0962f5e75",
           "url": "https://open.cait518.cc/ios-app-guide/kn-IN/feed.xml"
         },
         "json_feed": {
@@ -1230,7 +1234,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "kn-IN/feed.json",
-          "sha256": "309c9eb26bdfd29d123f93aa172f406db7457fa27f6265a00f95142cdf79a104",
+          "sha256": "01dabfb08990b0e29e888449d33f40ab82438c718bb0e706fa46441048ab790d",
           "url": "https://open.cait518.cc/ios-app-guide/kn-IN/feed.json"
         },
         "rss": {
@@ -1241,16 +1245,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "kn-IN/rss.xml",
-          "sha256": "b4d509de646d6f588d16c6006e9ae3faab65e88e62c1d6b7458df7da6ac33d03",
+          "sha256": "d888d02510cf3d08362f5856de68f0b496ec153d5bba9342388030edcc86e310",
           "url": "https://open.cait518.cc/ios-app-guide/kn-IN/rss.xml"
         }
       },
       "language": "kn-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ko": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1260,7 +1264,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ko/feed.xml",
-          "sha256": "a16bf225b6ac51b41610503392e8f99ee6123f75c560cdd7541ff49b9e62d500",
+          "sha256": "5c9ed72fe3e62a44193eace57cf0267af70b2e6216317d2038ba3f11664c135e",
           "url": "https://open.cait518.cc/ios-app-guide/ko/feed.xml"
         },
         "json_feed": {
@@ -1270,7 +1274,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ko/feed.json",
-          "sha256": "ac251634202b20745e4f678fb5de86763ae45c59da961fa2acbf6517a4330698",
+          "sha256": "19b29220d6b6878756b7c5a19d5ab86fc8662f77ab5b0052abb23f2536694467",
           "url": "https://open.cait518.cc/ios-app-guide/ko/feed.json"
         },
         "rss": {
@@ -1281,16 +1285,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ko/rss.xml",
-          "sha256": "25b69731299daacc7f58d02be3da2c4c91de6a02519baa0e2b480bee87d8fbd4",
+          "sha256": "d724811cf90c864f3206714bd272066e9bbadfd0528695af632e055a5aa1b854",
           "url": "https://open.cait518.cc/ios-app-guide/ko/rss.xml"
         }
       },
       "language": "ko",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ml-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1300,7 +1304,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ml-IN/feed.xml",
-          "sha256": "a38e7b10205729a4d836c5fc8aabfd59da8f70c4b1ce12f75597ebb0bbe391a6",
+          "sha256": "ce299ad50e2a4bb8186205b21c3040d10bdbced7f8c564379c485ef3631fb584",
           "url": "https://open.cait518.cc/ios-app-guide/ml-IN/feed.xml"
         },
         "json_feed": {
@@ -1310,7 +1314,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ml-IN/feed.json",
-          "sha256": "cd7b20db74da7e9be49a79a699b28d3987503c8862840e654be571421eda85f4",
+          "sha256": "a4a5cee07072b39bba2bd19315ba3203ca9b8df933f5653dfdadc08f2d489d63",
           "url": "https://open.cait518.cc/ios-app-guide/ml-IN/feed.json"
         },
         "rss": {
@@ -1321,16 +1325,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ml-IN/rss.xml",
-          "sha256": "378f1f0dae20ba2e5b7f24b6cf174f9a22e082942c056c7061455bd26f6f8fde",
+          "sha256": "0b0814d29bb4bc618587b88e6618d152ce50da8458ddc1fe64668aaf423fe37b",
           "url": "https://open.cait518.cc/ios-app-guide/ml-IN/rss.xml"
         }
       },
       "language": "ml-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "mr-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1340,7 +1344,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "mr-IN/feed.xml",
-          "sha256": "ee7aec976637b1c9cbceb690136553c8ed3b5cf9b3c8742fdec389d0c52e35d4",
+          "sha256": "07e691d6b9533a9929d499379edcb9ace9928cb2e90c0448acb74972103d2fe5",
           "url": "https://open.cait518.cc/ios-app-guide/mr-IN/feed.xml"
         },
         "json_feed": {
@@ -1350,7 +1354,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "mr-IN/feed.json",
-          "sha256": "ac7326690441cb28d2ad41566e26a48f34ceddf4c3362cf8bcad059e72ae31b0",
+          "sha256": "3461edcb6b4967e74f62d88ede0ee23dbd435f2d0d5a03a9c1de9725a6bf330b",
           "url": "https://open.cait518.cc/ios-app-guide/mr-IN/feed.json"
         },
         "rss": {
@@ -1361,16 +1365,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "mr-IN/rss.xml",
-          "sha256": "2777b65a8022589024c97fba386350960a7eebb69d892951e9b9251cb61595c7",
+          "sha256": "f51a15ad97a6048bc24c88044a3dcb1659cccd5262126c7332a4bae5bc7fbe85",
           "url": "https://open.cait518.cc/ios-app-guide/mr-IN/rss.xml"
         }
       },
       "language": "mr-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ms": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1380,7 +1384,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ms/feed.xml",
-          "sha256": "904e233dad2cc8eacfa7c9d4d68284566baec060c40a31e52a4b6222c6e1cae5",
+          "sha256": "d9f16308b19f71bd27ec0ad0d01d1a51ae247ced6e97824326d94cbac9953212",
           "url": "https://open.cait518.cc/ios-app-guide/ms/feed.xml"
         },
         "json_feed": {
@@ -1390,7 +1394,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ms/feed.json",
-          "sha256": "72a07f2cbb13f2a7755ce607038fa42a3d8192d824b24a8aaade4bed4a9c0af7",
+          "sha256": "71b729eabc07b00b196178142f93d32e1dc0a2899c00762d42f5c6e308b93dee",
           "url": "https://open.cait518.cc/ios-app-guide/ms/feed.json"
         },
         "rss": {
@@ -1401,16 +1405,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ms/rss.xml",
-          "sha256": "c78aca638c570a7ba64cd984a358323bd24084576fdded61fff9e70b937943ac",
+          "sha256": "0c09344711f45b49365e2b82cf1023139efa96e6d0f326e45eac18c9fbb0f5f8",
           "url": "https://open.cait518.cc/ios-app-guide/ms/rss.xml"
         }
       },
       "language": "ms",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "nl-NL": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1420,7 +1424,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "nl-NL/feed.xml",
-          "sha256": "52e665b902bef3b10a19961f5685b66ae9d08f84e657aa841f1f9f3dc8feb42d",
+          "sha256": "213342bc94bc33f7d96dca650e5a305027c451d030675e735509bf3be0c42068",
           "url": "https://open.cait518.cc/ios-app-guide/nl-NL/feed.xml"
         },
         "json_feed": {
@@ -1430,7 +1434,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "nl-NL/feed.json",
-          "sha256": "b9fad086481e528051de00c745cce9b4eef482e46f7be6c3f8817e0caa0ab19f",
+          "sha256": "00cd818f052e8644682175fbfcf15044a700023a7a5fffdfb5ec04b466ca79ad",
           "url": "https://open.cait518.cc/ios-app-guide/nl-NL/feed.json"
         },
         "rss": {
@@ -1441,16 +1445,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "nl-NL/rss.xml",
-          "sha256": "625f5604bae5344f3ec8862fc1d49454733b46496f8057050ad5ce9f00e2376f",
+          "sha256": "715b9e916b35d31d7370a2dcb8cb8c9df56d23aad38d245e3d76a1da815647e4",
           "url": "https://open.cait518.cc/ios-app-guide/nl-NL/rss.xml"
         }
       },
       "language": "nl-NL",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "no": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1460,7 +1464,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "no/feed.xml",
-          "sha256": "2b6e4e25b912fac67b97ffc7930a402d895f18949f9a4e497543851219a35c5b",
+          "sha256": "fe2415efbeaea78f861b0d10db0facc9a30166f4ae5e59e994985c1e04b65b62",
           "url": "https://open.cait518.cc/ios-app-guide/no/feed.xml"
         },
         "json_feed": {
@@ -1470,7 +1474,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "no/feed.json",
-          "sha256": "e9d468c4dba63774714affa2fdee315a66c100446c00dc26af59d249bf11f2f8",
+          "sha256": "a469217e93f728d727550c580f14f40a0827c607011c175df9955c1f3fc99d60",
           "url": "https://open.cait518.cc/ios-app-guide/no/feed.json"
         },
         "rss": {
@@ -1481,16 +1485,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "no/rss.xml",
-          "sha256": "a092aceeaa18d41b25ae05e75508bac428e99f2b8f5ef1627395d5d2cf9f9d80",
+          "sha256": "eeabc11b5259539d7d1b012a88295dd08ca5cdf0244addbf1fce3e6cbdd51364",
           "url": "https://open.cait518.cc/ios-app-guide/no/rss.xml"
         }
       },
       "language": "no",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "or-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1500,7 +1504,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "or-IN/feed.xml",
-          "sha256": "79c8aecfcb43563de7f92bd3e0c496b54e2b0928f50a0b130d6e539bef9bfdce",
+          "sha256": "ded7e85fbee6c70ac7bd0e401d0fec5e34d2a3af4283ea3438cc51abe6d2657b",
           "url": "https://open.cait518.cc/ios-app-guide/or-IN/feed.xml"
         },
         "json_feed": {
@@ -1510,7 +1514,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "or-IN/feed.json",
-          "sha256": "fff7cd701b365d435823683c91aa209ab662634a3f7b260d93a22b43d63f1e4f",
+          "sha256": "3f32d65444744c586f59007da0f06d9094d85ce300631f037b9eeaa5adeb27cc",
           "url": "https://open.cait518.cc/ios-app-guide/or-IN/feed.json"
         },
         "rss": {
@@ -1521,16 +1525,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "or-IN/rss.xml",
-          "sha256": "4dd8d869c351bdd24479249b1d48b1cc0ae3d7085917d700ccb1dfffb4b43112",
+          "sha256": "2d8a494bb04b06f38e5fe24475d73c75bccc43094744c0f9b99b9ff09f6ac89c",
           "url": "https://open.cait518.cc/ios-app-guide/or-IN/rss.xml"
         }
       },
       "language": "or-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "pa-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1540,7 +1544,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "pa-IN/feed.xml",
-          "sha256": "5aa6023f3a7b0f85d45957f8536b19c43be9e98e38fef1fdc557e0d7288d4809",
+          "sha256": "015d688a4f3621f24b7efcb5ad97e1959388d1f59624de9b8a2ebe4648ab8365",
           "url": "https://open.cait518.cc/ios-app-guide/pa-IN/feed.xml"
         },
         "json_feed": {
@@ -1550,7 +1554,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "pa-IN/feed.json",
-          "sha256": "80d4186f1ee36dc97d3f494964d59fc9c3f5082a280913a38f9c4c6e9228ff82",
+          "sha256": "1c2b77b393b88fe83852ec5d8ac11ac24dae550efd436af3524be2a19068bc5e",
           "url": "https://open.cait518.cc/ios-app-guide/pa-IN/feed.json"
         },
         "rss": {
@@ -1561,16 +1565,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "pa-IN/rss.xml",
-          "sha256": "a3295b6908d498c582938f3dde8682da18deded054d2da56c6ffa730ff36dc28",
+          "sha256": "ad9bf4b19568ac3619e9c90ea425844d6f94121daa9429d871a8ff7e9f3a235b",
           "url": "https://open.cait518.cc/ios-app-guide/pa-IN/rss.xml"
         }
       },
       "language": "pa-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "pl": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1580,7 +1584,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "pl/feed.xml",
-          "sha256": "7d871f7cb84f5ccc110d210ceb09f3a99394022ec2a804a07705eeaede42e3f6",
+          "sha256": "1808f76cb798cfafb7184c8e6530d97c38e951b91cd3bd385d2345a06b80913b",
           "url": "https://open.cait518.cc/ios-app-guide/pl/feed.xml"
         },
         "json_feed": {
@@ -1590,7 +1594,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "pl/feed.json",
-          "sha256": "bcf6317bbe933787f031bfe2febcfc86be58fa26fb0d0ae03c6d7a18c9fc071d",
+          "sha256": "951466df8ed2c6f95125a908b04356a014196844b879fcf928327fd50ada9ac3",
           "url": "https://open.cait518.cc/ios-app-guide/pl/feed.json"
         },
         "rss": {
@@ -1601,16 +1605,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "pl/rss.xml",
-          "sha256": "a35f12c599992766b964e09f99a1baa8d1c620be883b58de9b52ed658488ca36",
+          "sha256": "562377ae42a38caff9f9eeb3db399d37f969b450326a0dfa9f435d0ed797e9e7",
           "url": "https://open.cait518.cc/ios-app-guide/pl/rss.xml"
         }
       },
       "language": "pl",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "pt-BR": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1620,7 +1624,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "pt-BR/feed.xml",
-          "sha256": "6f76cd684a2e08ab787cae1950f913add24f4ba7836de4ce78566b36a2076f0d",
+          "sha256": "3ef392237fad56ff92425204f139294f6a8c051f10a1bf5d12776167bbbf76d9",
           "url": "https://open.cait518.cc/ios-app-guide/pt-BR/feed.xml"
         },
         "json_feed": {
@@ -1630,7 +1634,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "pt-BR/feed.json",
-          "sha256": "087fffddf1ccb2ae964f0775bb9a3620e666b654270e88f48afa5b23a92f8327",
+          "sha256": "0fd428f3c9bfcbb46d535086772ed560193aa110d02eb854fa54ed5840f954bf",
           "url": "https://open.cait518.cc/ios-app-guide/pt-BR/feed.json"
         },
         "rss": {
@@ -1641,16 +1645,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "pt-BR/rss.xml",
-          "sha256": "fb8cbaebd76b6ee57f5335b13152cb0497a4ee752992c6444425955a1357d648",
+          "sha256": "37781e60e3cb0d46b1fc45325ff38f17be02bc0533193dbebc08bdf026b7b861",
           "url": "https://open.cait518.cc/ios-app-guide/pt-BR/rss.xml"
         }
       },
       "language": "pt-BR",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "pt-PT": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1660,7 +1664,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "pt-PT/feed.xml",
-          "sha256": "b5939fe586a7623d01cd8e617d83744a78c010ed915a45966d6b25353d5ac40a",
+          "sha256": "ed5f63fd51101d154278aa61345ba6f43eba870c6e7f93cbdf0145a91921ca75",
           "url": "https://open.cait518.cc/ios-app-guide/pt-PT/feed.xml"
         },
         "json_feed": {
@@ -1670,7 +1674,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "pt-PT/feed.json",
-          "sha256": "43b72643a5d197cd85e4b361dd6e98a3584af0e10234e39b393e904ae51bd90d",
+          "sha256": "8673f8c1aa991000fad743208cf8c5865099e526e8787c0f28b15b907ba9aaf4",
           "url": "https://open.cait518.cc/ios-app-guide/pt-PT/feed.json"
         },
         "rss": {
@@ -1681,16 +1685,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "pt-PT/rss.xml",
-          "sha256": "b95eba4833cac2ce9c522c4ff90e0778b7953a4df7f53d78a6076beeea2be712",
+          "sha256": "111808b8e544b50d231751e8c1209d21a192eaad065e4b6161fcee0948406202",
           "url": "https://open.cait518.cc/ios-app-guide/pt-PT/rss.xml"
         }
       },
       "language": "pt-PT",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ro": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1700,7 +1704,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ro/feed.xml",
-          "sha256": "b6c42286552dcbf8a94c7d22485ac4a4dda95db20c404d42208204e624030fdf",
+          "sha256": "9d8abdc424f01ee62e140ea007ad2a9478973bd36bfbe3aac2dbb019d6aab318",
           "url": "https://open.cait518.cc/ios-app-guide/ro/feed.xml"
         },
         "json_feed": {
@@ -1710,7 +1714,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ro/feed.json",
-          "sha256": "9e145f193f8509e2f048630c72a52a423e043e8e00a3cb61a73be2b2b90a2875",
+          "sha256": "7b83b52ed362a594c5a39c12dcff61336c9307192d753bd3d2aab237f389a4e4",
           "url": "https://open.cait518.cc/ios-app-guide/ro/feed.json"
         },
         "rss": {
@@ -1721,16 +1725,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ro/rss.xml",
-          "sha256": "c99c2afcbeab10f9c523d66c91c087547cd662a836d492ff22f8ef36dc12ee51",
+          "sha256": "a00845be9ad141a22d7ed7992561b28cf85e155e2051b1a61dce465d195aac97",
           "url": "https://open.cait518.cc/ios-app-guide/ro/rss.xml"
         }
       },
       "language": "ro",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ru": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1740,7 +1744,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ru/feed.xml",
-          "sha256": "1bca614491e7dc905fd0adeb23f7a6037c0628b75584db4ab9aca68ec481dc1b",
+          "sha256": "898e5f443cdd87b1c5b8e239028c5cb0bdd9e4c87b31671fdc6ed65d8d8c7467",
           "url": "https://open.cait518.cc/ios-app-guide/ru/feed.xml"
         },
         "json_feed": {
@@ -1750,7 +1754,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ru/feed.json",
-          "sha256": "6735b60ca52af96cc7059528c6536f721e41a553cc5edbec1342bdbc71dfc5e2",
+          "sha256": "680134c5778efc499886f6e576990bb1c15900f9a9191172975d99fc516cb9b7",
           "url": "https://open.cait518.cc/ios-app-guide/ru/feed.json"
         },
         "rss": {
@@ -1761,16 +1765,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ru/rss.xml",
-          "sha256": "b9c56a7a73d191c3bec444945a00b65cef6898632b66b2a27b852b6e8f03da81",
+          "sha256": "3f05b47b2b3f114ec244548ca95e35d2ed6398d0f07bdb1c27f6e92217d9fac8",
           "url": "https://open.cait518.cc/ios-app-guide/ru/rss.xml"
         }
       },
       "language": "ru",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "sk": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1780,7 +1784,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "sk/feed.xml",
-          "sha256": "2814801bbb1aa2164bf5271bdc5dac8c6a7471de6affb9a10a62ea0005711717",
+          "sha256": "a81fe8d56d75738ca74b9347be075c5fd9c6bcc8e9c4d1a22576a4ad495ce711",
           "url": "https://open.cait518.cc/ios-app-guide/sk/feed.xml"
         },
         "json_feed": {
@@ -1790,7 +1794,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "sk/feed.json",
-          "sha256": "502ea5563c67ab0187ef31390fb05d55264cffa2986f7f6d5d012da8500d15d1",
+          "sha256": "af833061f2580f5fa29b51f431e9a548702a00c392233312f79686073b3889bd",
           "url": "https://open.cait518.cc/ios-app-guide/sk/feed.json"
         },
         "rss": {
@@ -1801,16 +1805,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "sk/rss.xml",
-          "sha256": "296cbad738893e17a39a14667ede5ec3ea7f4b6d026ec70102a0108a86c51e96",
+          "sha256": "e38d6ba6a8388683995f06e2d1075fec4090af273a95afcbad36c3de8922c9d7",
           "url": "https://open.cait518.cc/ios-app-guide/sk/rss.xml"
         }
       },
       "language": "sk",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "sl-SI": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1820,7 +1824,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "sl-SI/feed.xml",
-          "sha256": "0fcb4592683e7f93dcd48353fa06dec18e71a9e6d49ce8463508cb9927f9a5a1",
+          "sha256": "8ce65b55c894e600e911eecf6cd63c918569efd4f57a6294428544b976d9f394",
           "url": "https://open.cait518.cc/ios-app-guide/sl-SI/feed.xml"
         },
         "json_feed": {
@@ -1830,7 +1834,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "sl-SI/feed.json",
-          "sha256": "7058b78a85c81759416093c4a4eb052d47001def7c1405cb2d86dda17c27590c",
+          "sha256": "92360b7222a1635eb6b676a8185c0c394cf1b29977b6f054a45cbacc29c552c4",
           "url": "https://open.cait518.cc/ios-app-guide/sl-SI/feed.json"
         },
         "rss": {
@@ -1841,16 +1845,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "sl-SI/rss.xml",
-          "sha256": "8d1f817dfe38a7871ddc92841e703218b9970b358da04b1c5109f2cc3cd252a5",
+          "sha256": "4c37639ecd4303ed7908487dc70f42bf43a3886db2377f3154e132260ded435f",
           "url": "https://open.cait518.cc/ios-app-guide/sl-SI/rss.xml"
         }
       },
       "language": "sl-SI",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "sv": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1860,7 +1864,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "sv/feed.xml",
-          "sha256": "6790568cf6603b13dc14e414111cfe855aeaeceb98c98a54bd6340fa0f59c7a3",
+          "sha256": "57127b47070df6caebfe7efe0cf4749461316cfdb47cdfdee7f196bdd2f49a8c",
           "url": "https://open.cait518.cc/ios-app-guide/sv/feed.xml"
         },
         "json_feed": {
@@ -1870,7 +1874,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "sv/feed.json",
-          "sha256": "8615409d904ab2ca878039aa551da9b644d5cb6b4b0cd6eec57d60fa3b3abc82",
+          "sha256": "071837c0a57b945e1243c4fbdd5f6c3715d4aff5b606b41038bfff8aacf2c1fd",
           "url": "https://open.cait518.cc/ios-app-guide/sv/feed.json"
         },
         "rss": {
@@ -1881,16 +1885,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "sv/rss.xml",
-          "sha256": "1de0645ec2f15301106db2ad4c63719995e83c4c8d9ab589bc3f73b7e2960b14",
+          "sha256": "12edc868a7e7e42219079b8d5698f95efa395c6d5c8267154c5e37401a62758f",
           "url": "https://open.cait518.cc/ios-app-guide/sv/rss.xml"
         }
       },
       "language": "sv",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ta-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1900,7 +1904,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ta-IN/feed.xml",
-          "sha256": "401ca7e612ea3fcfa5c8cacdad1d977c8c88eff91b50c8511b8da4ee16464b25",
+          "sha256": "cf2408fe5d760f3ab619b6bcbeb9a295a2544a29bfb8e71626c83c7b03952d45",
           "url": "https://open.cait518.cc/ios-app-guide/ta-IN/feed.xml"
         },
         "json_feed": {
@@ -1910,7 +1914,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ta-IN/feed.json",
-          "sha256": "60835ad2e98f43136629490a76bab9b15c57e32ca36b10bfe68ce29100ac7d6a",
+          "sha256": "43c1da02434b46d6880171b77b2fcfec6f1d800a1712890488f9d65555736b12",
           "url": "https://open.cait518.cc/ios-app-guide/ta-IN/feed.json"
         },
         "rss": {
@@ -1921,16 +1925,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ta-IN/rss.xml",
-          "sha256": "c3cd8a9f0b157c3f5b25d62e2e275e5628dba0035b5d781c446994f42c626bdc",
+          "sha256": "cabb05cb0959b387ec3b0a0d23dd8a8b2bf24f80276e81258ed40d2a6786defa",
           "url": "https://open.cait518.cc/ios-app-guide/ta-IN/rss.xml"
         }
       },
       "language": "ta-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "te-IN": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1940,7 +1944,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "te-IN/feed.xml",
-          "sha256": "c9e496c7fa5052e6c85971b8789e0e09ce20581b2e9ee941de44e9434888e7e1",
+          "sha256": "06446440abfb4c6e86796b96738c50229114938fd1e903e195bdd4d91063a807",
           "url": "https://open.cait518.cc/ios-app-guide/te-IN/feed.xml"
         },
         "json_feed": {
@@ -1950,7 +1954,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "te-IN/feed.json",
-          "sha256": "c0aa0f01a58ee17716b9c7ce3eec190ccab24835a486dd2f29f630ba98d3d81a",
+          "sha256": "6cd3b3b19195d56d040fff75c4f44119a5e76eb8c22869c8f3aef5df45cfba81",
           "url": "https://open.cait518.cc/ios-app-guide/te-IN/feed.json"
         },
         "rss": {
@@ -1961,16 +1965,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "te-IN/rss.xml",
-          "sha256": "849b58c62ff17f6a6ce3cd1bb13ed9c4a2150154b00559f187386184429ab2a7",
+          "sha256": "9a6068bfc1aac224f54222a2007864314aa93b3fbee9d11fec34b08843687b5a",
           "url": "https://open.cait518.cc/ios-app-guide/te-IN/rss.xml"
         }
       },
       "language": "te-IN",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "th": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -1980,7 +1984,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "th/feed.xml",
-          "sha256": "8ddce0a23954fa6a234f4856ea2606f171c20eecbc92b42e3a4d0ac79a8241f7",
+          "sha256": "9b25c6796379287bb2017f71f27b5a2f2ccb68f131b57cdaa05be49deca26df8",
           "url": "https://open.cait518.cc/ios-app-guide/th/feed.xml"
         },
         "json_feed": {
@@ -1990,7 +1994,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "th/feed.json",
-          "sha256": "70f8406b4a90ced80170a15daf3061ea6944a1f9346575fd3032644915af262a",
+          "sha256": "d4fba6d3545069ea0ceab445fef92b9a9060956a21070df52fd704c4ed0fc0c6",
           "url": "https://open.cait518.cc/ios-app-guide/th/feed.json"
         },
         "rss": {
@@ -2001,16 +2005,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "th/rss.xml",
-          "sha256": "a8d1598f354c9fa7b9a67ecd955b5625dba92af31880c0a3bfc62c3f36f1d86e",
+          "sha256": "94f2bcb5dd223b661b68f19c3efafb02edd498c29dc8ffe5843c9382057e7651",
           "url": "https://open.cait518.cc/ios-app-guide/th/rss.xml"
         }
       },
       "language": "th",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "tr": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2020,7 +2024,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "tr/feed.xml",
-          "sha256": "1a64d98a9635415bad7bf73205f60f4a5cf11c92a8f348bd05b8fea8086cd06b",
+          "sha256": "252dd7f4007df3de17b1b509609b611931c9ec0ef2224be5b80e6211929bc709",
           "url": "https://open.cait518.cc/ios-app-guide/tr/feed.xml"
         },
         "json_feed": {
@@ -2030,7 +2034,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "tr/feed.json",
-          "sha256": "d003ddf8c36f2724c9b73e94604271cf03da58871dbaaf1a3e48eb97440bbe64",
+          "sha256": "89996572ffd7ca5b298647d64db432f41f3e09237362ca28569406e96b9f9cb5",
           "url": "https://open.cait518.cc/ios-app-guide/tr/feed.json"
         },
         "rss": {
@@ -2041,16 +2045,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "tr/rss.xml",
-          "sha256": "0dff90f590a3b4a8b0a1daf912b291395d7389f9876629d2d07cb487574f4ae0",
+          "sha256": "4431614edf4113ce5d52fcb1d4a5ff0e778aa5075ee10b3861e818357d9fcb8a",
           "url": "https://open.cait518.cc/ios-app-guide/tr/rss.xml"
         }
       },
       "language": "tr",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "uk": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2060,7 +2064,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "uk/feed.xml",
-          "sha256": "0316848ad1d40d690a99e7b405fe9b6c2ef47100a5559764b40c57cf539060c6",
+          "sha256": "672ce7623ef266b8edde086fe945b024e503fe7445e3540949ebaea4fb6cfe3c",
           "url": "https://open.cait518.cc/ios-app-guide/uk/feed.xml"
         },
         "json_feed": {
@@ -2070,7 +2074,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "uk/feed.json",
-          "sha256": "6da505d42d36ece8e700e8a3a5f875ccd999e59d4bc2da6313d02c8a761f56cb",
+          "sha256": "f2455c1b99b58ebf46d1fdfd35799967249b6225203958552be5ac19ffbdf7b8",
           "url": "https://open.cait518.cc/ios-app-guide/uk/feed.json"
         },
         "rss": {
@@ -2081,16 +2085,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "uk/rss.xml",
-          "sha256": "e5a887a0a99ec03b9c0e63778ed5bb3cc610c7c287751b64bd455bbfcbea7fa8",
+          "sha256": "841f12c7663a301932ec00592f6ae10b8b0bcea4abd2fad24e403a4a870949c5",
           "url": "https://open.cait518.cc/ios-app-guide/uk/rss.xml"
         }
       },
       "language": "uk",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "ur-PK": {
-      "date_modified": "2026-12-15T09:10:42Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2100,7 +2104,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "ur-PK/feed.xml",
-          "sha256": "2c1e43274d4f66c1afbd8ac7fbcb961ca2f4ea7260135e34f56346cbda980452",
+          "sha256": "80eecf0ad446a353a3d6b79c8526f43dce2d082ccd3ac09cc03be2a8088a19f7",
           "url": "https://open.cait518.cc/ios-app-guide/ur-PK/feed.xml"
         },
         "json_feed": {
@@ -2110,7 +2114,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "ur-PK/feed.json",
-          "sha256": "140cf7eb7ef8b5f1b939387c8f3215e8633aa4d4b5772755fcab5842343955ae",
+          "sha256": "13a0ce72bf8fef1e284834e653befbd82e824f21a338639ca69f16652fc3a11b",
           "url": "https://open.cait518.cc/ios-app-guide/ur-PK/feed.json"
         },
         "rss": {
@@ -2121,16 +2125,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "ur-PK/rss.xml",
-          "sha256": "9f794da01895eeec8b69e3d66370fe00a9fe197e1d39edda06171dd141861a88",
+          "sha256": "d46e77fd10a3aaf6c647bdb137ff0cbc33f0e01eb295c89acd8e03d93e9729a7",
           "url": "https://open.cait518.cc/ios-app-guide/ur-PK/rss.xml"
         }
       },
       "language": "ur-PK",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "vi": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2140,7 +2144,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "vi/feed.xml",
-          "sha256": "5dcea47f458398c88a3e6b1d7415914c7036ae5bde8e108c0bac3f947b9429d5",
+          "sha256": "13d51488e80dd9b710bcf031398644dc9a35236c0fafc9ef14d483c9c41a6b84",
           "url": "https://open.cait518.cc/ios-app-guide/vi/feed.xml"
         },
         "json_feed": {
@@ -2150,7 +2154,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "vi/feed.json",
-          "sha256": "a0506fc1f868492f0708d50234c27228d74677b433dc913824dc0bddfeae37d6",
+          "sha256": "526fe0596242df824ebbc665a42478f516435b5b3a81161dac461e0144d64530",
           "url": "https://open.cait518.cc/ios-app-guide/vi/feed.json"
         },
         "rss": {
@@ -2161,16 +2165,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "vi/rss.xml",
-          "sha256": "3979af3393017faca768e9f15bc999144f52ad45d93cbf19a47cd828af7d3c63",
+          "sha256": "80c5039399626244b43031016424ab317e8ee00f15c18e046332c87b6333ca3d",
           "url": "https://open.cait518.cc/ios-app-guide/vi/rss.xml"
         }
       },
       "language": "vi",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "zh-Hans": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2180,7 +2184,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "zh-Hans/feed.xml",
-          "sha256": "c9cc185bb5b140e22ec07b3851fcf154923abfb22176be259e46097b61d918b9",
+          "sha256": "43baad431ddc3687cf6878510e5e3ee7f81f86fd3a64d2937d171cf18bb9ac03",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/feed.xml"
         },
         "json_feed": {
@@ -2190,7 +2194,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "zh-Hans/feed.json",
-          "sha256": "807504580ec1b7f663d6e0e2de43e953c5ac417044ef0805f254919dcc8645d7",
+          "sha256": "07fc89e09776390ab79bd6606313ba3bd5d44a3f0ab7ebba6e0ee6c68b7f6ced",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/feed.json"
         },
         "rss": {
@@ -2201,16 +2205,16 @@
           ],
           "content_type": "application/rss+xml",
           "path": "zh-Hans/rss.xml",
-          "sha256": "6740cc9af9da0eec492aac8fcd78b4e8f47f17e9270caf03afbc7307089523f7",
+          "sha256": "9a02813fbb4f78738abc0ae34c0f6a20b575ec365dabf8a57778dd192e51ef2f",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hans/rss.xml"
         }
       },
       "language": "zh-Hans",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     },
     "zh-Hant": {
-      "date_modified": "2026-12-15T20:20:41Z",
+      "date_modified": "2026-12-16T21:22:13Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -2220,7 +2224,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "zh-Hant/feed.xml",
-          "sha256": "ab1f988f3ec53dc4982dd38676ca0f536d77ab955c3ad803786e39054552ce1d",
+          "sha256": "660819c5d70714c7f0ee889d59ad620372ce5102c650eaea80a3499011d02e6f",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hant/feed.xml"
         },
         "json_feed": {
@@ -2230,7 +2234,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "zh-Hant/feed.json",
-          "sha256": "135e9cb32c7c9e4db4856e5cd678d1d59e2594e396b0975b51b4a67116f06410",
+          "sha256": "07322d1b765d4f1ef1a5a8d6011fbe71bfeab60c567326026afb80f55b735f17",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hant/feed.json"
         },
         "rss": {
@@ -2241,30 +2245,30 @@
           ],
           "content_type": "application/rss+xml",
           "path": "zh-Hant/rss.xml",
-          "sha256": "817d47e553fd2836ebc89d5e92e9e5b16c070ed9847b006bfc95f7868cea0356",
+          "sha256": "eb15960f114f75879140c3c4085b0846359fb328bbb935cf56892e5a3aae355f",
           "url": "https://open.cait518.cc/ios-app-guide/zh-Hant/rss.xml"
         }
       },
       "language": "zh-Hant",
       "notification_eligible": true,
-      "record_count": 61
+      "record_count": 62
     }
   },
-  "generation_digest": "781c7278c61322f1b7fa5be7c14fece9b22c45fd4144546c6d6e6c80db00a65c",
+  "generation_digest": "aedac756c4757d60504e871de367bd4ca64b4d0a641ddb6407eb0aed0a3ce015",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
-    "free_with_lifetime_unlock": 45,
+    "free_with_lifetime_unlock": 46,
     "neutral": 1,
     "paid_upfront": 15
   },
-  "record_count": 3050,
+  "record_count": 3100,
   "schema": "lumi.owned-app-feeds/v2",
   "site": "https://open.cait518.cc/ios-app-guide",
-  "sitemap_sha256": "6fe7f966e88fcb2aab90533f03a355329653b52d52e45abbf43991d02a32e389",
+  "sitemap_sha256": "797e2fd84e796c748fd82587d64df498d7b2024eac115ec731b973b7a2ea8b2b",
   "source": {
-    "catalog_content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
-    "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
+    "catalog_content_digest": "acfb285439f8807beff8d44cbedd83c064739ebe4e436058906c607c6def3d20",
+    "roster_digest": "b1f9f559921d4f751ce7fdda7d8249d65a5b5cb536b29bc3450158a62249f2a6",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",
       "app_store_storefronts.py": "d92e06809677ae7357a5205b61491acbbf4523e3b863d8c6c515d7c387e7cff2",
@@ -2275,7 +2279,7 @@
       "gen_publisher_disclosures.py": "0e5c124806e6d8e2e419561e63d82c9a1d8afb99eb8912fa5ca49ba4c8a90677",
       "gen_sitemap_lastmod.py": "628008d7fabc1a0207b2aba3b6fbdd923a8dfc36579cc62df5512acee4d1b053",
       "indexnow_submit.py": "7093732431554588484d89c90679931d340cb29dcc8ea5e87c8d76aa9fbd54ef",
-      "live_app_manifest.json": "cb7fab8755daf44210b3b96d42bedfa4406a5a9b1c64aedf39685f452372bd39",
+      "live_app_manifest.json": "37575885b1d7d2c19436ec4b2113813b937a292c86ddd1ec9d61ff974c12ec40",
       "locale_storefronts.json": "1b9d27a304b0b2031fbdbb26e816e0bc416d0a8df8d9cf5a1593d72fdaaab5de",
       "market_availability.py": "64bb810658942ebcbdd27c50fd06ed10e797d28585da2a1a82d8f729b329ee24",
       "notification_policy.json": "25ca6e5de0c561b369589892426bbbc396d0a54ddf7f24a3def9b3a21852bd0c",

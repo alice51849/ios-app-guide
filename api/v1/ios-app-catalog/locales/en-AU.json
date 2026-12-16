@@ -2,11 +2,11 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2026-12-16",
-  "content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
+  "content_digest": "acfb285439f8807beff8d44cbedd83c064739ebe4e436058906c607c6def3d20",
   "locale": "en-AU",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
-  "record_count": 61,
+  "record_count": 62,
   "apps": [
     {
       "key": "notesstudio100",
@@ -806,6 +806,43 @@
         "formatted_price": "Free",
         "storefront_url": "https://apps.apple.com/au/app/id6835673714"
       }
+    },
+    {
+      "key": "keymochi",
+      "app_store_id": "6840740260",
+      "name": "Keymochi: Foldable Keyboard",
+      "summary": "Your language deserves a cute keyboard too. Keymochi lets you type in more than 40 languages, from Greek and Vietnamese to Arabic and Punjabi, each on its own native layout, and colour every one of them with 200 original themes, plus 20 cute key sounds. It works on iPhone and iPad.",
+      "category": "utility",
+      "search_terms": [
+        "cute",
+        "girly",
+        "custom",
+        "hindi",
+        "persian",
+        "greek",
+        "vietnamese",
+        "korean",
+        "thai",
+        "neon",
+        "retro",
+        "mechanical",
+        "floral",
+        "one-handed"
+      ],
+      "purchase_model": "free_with_lifetime_unlock",
+      "one_time_option": true,
+      "capabilities": {
+        "offline": false,
+        "no_account": false,
+        "no_ads": false,
+        "no_tracking": false,
+        "private_or_on_device": false,
+        "widget": false,
+        "apple_watch": false
+      },
+      "app_store_url": "https://apps.apple.com/au/app/id6840740260?pt=118326163&ct=geo_pick&mt=8",
+      "guide_url": "https://open.cait518.cc/ios-app-guide/en-AU/keymochi.html",
+      "verified_live": true
     },
     {
       "key": "kumo",

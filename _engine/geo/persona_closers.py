@@ -163,6 +163,9 @@ SITUATIONS: dict[str, str] = {
     # JellyDay: visual timeline planner with a step-by-step routine countdown,
     # closest to the focus tools (Lock Hour, Mochi) rather than a utility.
     "jellyday": "focus",
+    # Keymochi: a theme keyboard for typing in your own language; a cosmetic
+    # and personal-expression tool, so the neutral creative shapes fit.
+    "keymochi": "creative",
 }
 DEFAULT_SITUATION = "utility"
 

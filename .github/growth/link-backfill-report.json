@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T06:01:53Z",
+ "generated": "2026-12-16T17:22:51Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 140,
+  "ok_reply": 142,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 207,
-  "ok_store_only": 524,
+  "ok_backfilled_earlier": 209,
+  "ok_store_only": 522,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -24,6 +24,30 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18104149706674738",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhArmhZEUSk",
+   "date": "2026-12-16",
+   "app": "duowallpaperstudio",
+   "status": "ok_reply",
+   "text": "A wallpaper that looks right on the cover screen usually looks off once the phone is open. Foldable Wallpaper Studio makes wallpapers in pai",
+   "why": "brand",
+   "ios_id": "6824946559",
+   "locale": "en"
+  },
+  {
+   "channel": "threads",
+   "id": "18087015959391719",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhBA_dWHzzw",
+   "date": "2026-12-16",
+   "app": "photocream",
+   "status": "ok_reply",
+   "text": "イルミネーションやツリーの写真、フィルムみたいな色合いで残してみない？ ルックを盗む:お気に入りの写真を1枚選ぶと、PhotoCream Proが端末内でその色を分析し、自分の写真に適用できる調整可能なフィルムカラーに変換します。 PhotoCream Pro：フィルム風フィルタ",
+   "why": "brand",
+   "ios_id": "6781808054",
+   "locale": "ja"
   },
   {
    "channel": "threads",
@@ -2781,11 +2805,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXnW5Fekg",
    "date": "2026-08-31",
    "app": "aibriefpack",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "AI Brief: Filer til AI-prompt Filer til klar kontekst Saml skærmbilleder, dokumenter og noter. Behold fakta. Gennemgå private oplysninger. K",
    "why": "url+brand",
    "ios_id": "6791658210",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18357600976282396",
+   "at": "2026-12-16T17:20:15Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3067,16 +3096,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXsTaDSJl",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Aim990 - TOEIC Træner Boost dit TOEIC score! Forbered dig effektivt til TOEIC med Aim990! Ingen abonnement, ingen annoncer, ingen problemer.",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18191882257371874",
-   "at": "2026-12-16T05:59:28Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3204,16 +3228,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctX5suASZB",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "CalDaily: lommeregner & temaer Widget, værktøjer, historik Hvert resultat kan få et navn og en type, så du finder det igen. Otte værktøjer, ",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18205857220389895",
-   "at": "2026-12-16T05:59:28Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4307,11 +4326,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXiYtDCjO",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Wordmate Lite: slovíčka denně Jedna minuta, pět nových slov Jedna minuta denně, kterou opravdu zvládnete. Pět slovíček, výslovnost a vidět, ",
    "why": "url+brand",
    "ios_id": "6797601720",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17942581311127882",
+   "at": "2026-12-16T17:20:15Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

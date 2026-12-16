@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-15",
-  "content_digest": "f68c650e5fa139f5adbbfc2d97f03800e965fe45de35f73e3a54917a1ead1c90",
+  "date_modified": "2026-12-16",
+  "content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
   "locale": "zh-Hant",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -99,8 +99,7 @@
         "工作效率",
         "掃描",
         "提示詞管理",
-        "ai 提示詞",
-        "pdf 總結"
+        "ai 提示詞"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -157,9 +156,7 @@
         "求職",
         "畢業門檻",
         "上班族",
-        "模考",
-        "多益",
-        "英文檢定"
+        "模考"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -917,7 +914,8 @@
         "遊戲機",
         "手掣",
         "加速",
-        "濾鏡"
+        "濾鏡",
+        "gbc 模擬器"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1387,7 +1385,8 @@
         "啟蒙",
         "字形",
         "描寫",
-        "幼兒"
+        "幼兒",
+        "幼兒 注音"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1806,8 +1805,8 @@
         "即時",
         "逐時",
         "一週",
-        "天氣 穿搭",
         "穿搭 天氣",
+        "天氣",
         "帶傘嗎"
       ],
       "purchase_model": "free_with_lifetime_unlock",
@@ -2042,7 +2041,8 @@
         "任務",
         "主題",
         "整理",
-        "行事曆"
+        "行事曆",
+        "可愛 行事曆"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2626,8 +2626,7 @@
         "截圖清理",
         "螢幕截圖",
         "連結",
-        "相簿清理",
-        "截圖 整理"
+        "相簿清理"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2942,8 +2941,7 @@
         "搭車",
         "週末",
         "海島",
-        "動物園",
-        "小孩 旅行"
+        "動物園"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3178,7 +3176,8 @@
         "低光源修復",
         "人臉增強",
         "手震模糊",
-        "文件清晰"
+        "文件清晰",
+        "照片 變清晰"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

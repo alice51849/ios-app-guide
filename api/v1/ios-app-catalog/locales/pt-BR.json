@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-15",
-  "content_digest": "f68c650e5fa139f5adbbfc2d97f03800e965fe45de35f73e3a54917a1ead1c90",
+  "date_modified": "2026-12-16",
+  "content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
   "locale": "pt-BR",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -637,9 +637,7 @@
         "acelerar",
         "state",
         "rápido",
-        "backup",
-        "emulador gbc",
-        "console portátil"
+        "backup"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -923,7 +921,7 @@
         "fonética",
         "sílaba",
         "símbolos",
-        "escrita",
+        "jogos",
         "pré-escola",
         "sons"
       ],
@@ -1380,7 +1378,10 @@
         "viagem",
         "roteiro",
         "alarme",
-        "MRT"
+        "MRT",
+        "horário mrt",
+        "último trem",
+        "viagem taiwan"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1505,7 +1506,6 @@
         "vendas",
         "aluguel",
         "clientes",
-        "receitas e despesas",
         "despesas do projeto"
       ],
       "purchase_model": "free_with_lifetime_unlock",

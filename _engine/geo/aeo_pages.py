@@ -662,6 +662,30 @@ CURATED_FALLBACK = {
             ["timepage: calendar planner", 0],
         ],
     },
+    "keymochi": {
+        "key": "keymochi",
+        "gap_queries": [
+            "cute keyboard app that types in my own language on iphone",
+            "aesthetic keyboard themes for korean arabic or hindi typing",
+            "keyboard with cute themes that also types japanese flick and zhuyin",
+            "keyboard theme app with no ads and no account",
+            "keyboard that splits into two halves on a foldable phone",
+            "keyboard themes with a one time purchase and no subscription",
+        ],
+        # Keymochi (62_Keymochi, ASC 6840740260) is on Google Play since
+        # 2026-12-09 and passed App Store review 2026-12-16; listed ahead so
+        # the roster check passes the day the iOS page goes live. Competitor
+        # titles read off the US iTunes Search API (country=us,
+        # entity=software) for "aesthetic keyboard themes" (Custom Keyboard
+        # Themes & Fonts #2, Color Keyboard - Themes, Fonts #3) and "keyboard
+        # themes fonts" (Sprezz #1) on 2026-12-16. rank 0 means the position
+        # was not measured, exactly as for the other curated fallbacks.
+        "top_competitors": [
+            ["custom keyboard themes & fonts", 0],
+            ["color keyboard - themes, fonts", 0],
+            ["sprezz - custom keyboard themes and fonts", 0],
+        ],
+    },
     "zipbox": {
         "key": "zipbox",
         "gap_queries": [

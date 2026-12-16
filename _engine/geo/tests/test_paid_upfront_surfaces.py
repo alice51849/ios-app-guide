@@ -294,9 +294,11 @@ class PaidUpfrontSurfaces(unittest.TestCase):
             self.assertNotIn("apps.apple.com", before)
         # Lumi Bopomofo Pro left the unknown set on 2026-11-05 once the China
         # storefront verifiably listed it (see test_short_zero_surface_contract).
+        # Lumi Letters Pro left it on 2026-12-16 the same way (iTunes Lookup
+        # country=cn returns it; storefront snapshot 2a67a88 lists it for cn).
         for key, locale in (
             ("lumibopomofo", "zh-Hans"),
-            ("lumiletterspro", "zh-Hans"), ("zipbox", "fr-FR"),
+            ("zipbox", "fr-FR"),
         ):
             self.assertNotIn(APPSTORE[key], self.availability.get(stores.LOCALE_STOREFRONTS[locale], ()))
             self.assertFalse(market.is_unavailable(locale, APPSTORE[key]))

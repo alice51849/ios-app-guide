@@ -59,9 +59,14 @@ ROLES = {
 # 2026-11-05: Lumi Bopomofo Pro is now verified live in the China storefront
 # (iTunes Lookup country=cn returns it, storefront state lists it), so it left
 # the unknown set; the other three stay unknown.
+# 2026-12-16: Lumi Letters Pro (6778491147) is now verified live in the China
+# storefront (iTunes Lookup id=6778491147&country=cn returned resultCount=1 on
+# 3 of 3 reads, "Lumi Letters Pro: ABC Phonics"; the guide's storefront
+# snapshot 2a67a88 of 2026-12-15 lists it for cn), so it left the unknown set
+# the same way; the other two stay unknown.
 UNKNOWN = {
     ("lumibopomofo", "zh-Hans"),
-    ("lumiletterspro", "zh-Hans"), ("zipbox", "fr-FR"),
+    ("zipbox", "fr-FR"),
 }
 PAGES = Path(os.environ.get("GEO_PAGES", attribution.PAGES))
 

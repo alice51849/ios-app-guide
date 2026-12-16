@@ -2,7 +2,7 @@
 title: "أفضل تطبيق قائمة مهام بسيط على آيفون بدون اشتراك"
 lang: "ar-SA"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/mochi/decision/l/ar-SA/index.html"
-modified: "2026-12-15"
+modified: "2026-12-16"
 app_store_id: "6785004775"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -18,7 +18,7 @@ publisher: "Lumi Studio"
 - عنصر واجهة
 - Apple Watch
 - App Store · مجاني
-- ★ 5.0/5 · 2
+- ★ 5.0/5 · 3
 
 [احصل على Mochi من متجر التطبيقات ←](https://apps.apple.com/sa/app/id6785004775?pt=118326163&ct=geo_pick&mt=8)
 

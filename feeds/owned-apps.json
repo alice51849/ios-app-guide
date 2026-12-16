@@ -290,7 +290,7 @@
       "record_count": 61
     },
     "bn-BD": {
-      "date_modified": "2026-12-15T10:33:46Z",
+      "date_modified": "2026-12-16T03:48:37Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -300,7 +300,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "25aae79b27cb74033388b08baa8b7af2e360b119ebfac432bc33a17165b069fb",
+          "sha256": "8036c29a63f7db5191485a3d1c7943710421ad56d1438421aefdace59da4c2cc",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -310,7 +310,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "30e37243739386f3cca2b6cf09a6994b6c1c58ff7dc790cad6cee9c29d9f8528",
+          "sha256": "0b087a4b8546ef75abe89c1cb3a4bf49f89cec844fea3e621f71fd501c59fc2d",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -321,7 +321,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "b7d595c90c4de4c7f7fe1fa1d1768cbd240476b1ce6636726f8093366ed9cf1d",
+          "sha256": "0197c6ece8b50194cfd3391a36f8a6f07856eb6e9f8745c6a228839919a7135f",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2250,7 +2250,7 @@
       "record_count": 61
     }
   },
-  "generation_digest": "3b652d51150951844a018ca797105e8340c276bfc72670dc2e8c9d48c6f42b78",
+  "generation_digest": "12a50a366cb6edd2c54e394b07bca3a5b37c663d9de260097ead0f5b73279e2d",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2261,9 +2261,9 @@
   "record_count": 3050,
   "schema": "lumi.owned-app-feeds/v2",
   "site": "https://open.cait518.cc/ios-app-guide",
-  "sitemap_sha256": "18ee0acae93c0287ff39634ebd1bf4fc9956ea59faa793507ce2c9eb3e9319a5",
+  "sitemap_sha256": "6fe7f966e88fcb2aab90533f03a355329653b52d52e45abbf43991d02a32e389",
   "source": {
-    "catalog_content_digest": "f68c650e5fa139f5adbbfc2d97f03800e965fe45de35f73e3a54917a1ead1c90",
+    "catalog_content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
     "roster_digest": "aa1e3c3c92c5ec244328409295cff82cdb544a430c9b5717484afe3d02b5487a",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",

@@ -2,11 +2,11 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2026-12-16",
-  "content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
+  "content_digest": "acfb285439f8807beff8d44cbedd83c064739ebe4e436058906c607c6def3d20",
   "locale": "ta-IN",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
-  "record_count": 61,
+  "record_count": 62,
   "apps": [
     {
       "key": "notesstudio100",
@@ -788,6 +788,42 @@
         "formatted_price": "இலவசம்",
         "storefront_url": "https://apps.apple.com/in/app/id6835673714"
       }
+    },
+    {
+      "key": "keymochi",
+      "app_store_id": "6840740260",
+      "name": "Keymochi: ஸ்பிளிட் கீபோர்டு",
+      "summary": "உங்கள் மொழிக்கும் ஒரு அழகான கீபோர்டு வேண்டும். Keymochi-யில் தமிழ் 99 (Tamil 99) அமைப்பில் தமிழைத் தட்டச்சு செய்யுங்கள், அதே கீபோர்டை 200 சொந்த தீம்களாலும் 20 அழகான விசை ஒலிகளாலும் அலங்கரியுங்கள். iPhone, iPad இரண்டிலும் பயன்படுத்தலாம். மொத்தம் 40-க்கும் மேற்பட்ட மொழிகள், ஒவ்வொன்றும் அதன் சொந்த அமைப்பில்.",
+      "category": "utility",
+      "search_terms": [
+        "tamil",
+        "keyboard",
+        "typewriter",
+        "அழகு",
+        "வால்பேப்பர்",
+        "மெக்கானிக்கல்",
+        "பேஸ்டல்",
+        "டார்க்",
+        "நியான்",
+        "ஆங்கிலம்",
+        "ஒரு",
+        "கை",
+        "sound"
+      ],
+      "purchase_model": "free_with_lifetime_unlock",
+      "one_time_option": true,
+      "capabilities": {
+        "offline": false,
+        "no_account": false,
+        "no_ads": false,
+        "no_tracking": false,
+        "private_or_on_device": false,
+        "widget": false,
+        "apple_watch": false
+      },
+      "app_store_url": "https://apps.apple.com/in/app/id6840740260?pt=118326163&ct=geo_pick&mt=8",
+      "guide_url": "https://open.cait518.cc/ios-app-guide/ta-IN/keymochi.html",
+      "verified_live": true
     },
     {
       "key": "kumo",

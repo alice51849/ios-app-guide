@@ -2,11 +2,11 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2026-12-16",
-  "content_digest": "e74e776cb6c375a62b04d8b7c0f8d76ed930bfb5d0dbb5ef3d4df9a5d83abcc0",
+  "content_digest": "acfb285439f8807beff8d44cbedd83c064739ebe4e436058906c607c6def3d20",
   "locale": "ml-IN",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
-  "record_count": 61,
+  "record_count": 62,
   "apps": [
     {
       "key": "notesstudio100",
@@ -783,6 +783,40 @@
         "formatted_price": "സൗജന്യം",
         "storefront_url": "https://apps.apple.com/in/app/id6835673714"
       }
+    },
+    {
+      "key": "keymochi",
+      "app_store_id": "6840740260",
+      "name": "Keymochi: സ്പ്ലിറ്റ് കീബോർഡ്",
+      "summary": "നിങ്ങളുടെ ഭാഷയ്ക്കും ഒരു ക്യൂട്ട് കീബോർഡ് വേണം. Keymochi-യിൽ മലയാളം ഇൻസ്ക്രിപ്റ്റ് (InScript) ലേഔട്ടിൽ ടൈപ്പ് ചെയ്യൂ, അതേ കീബോർഡ് 200 സ്വന്തം തീമുകളും 20 ക്യൂട്ട് കീ ശബ്ദങ്ങളും കൊണ്ട് അണിയിച്ചൊരുക്കൂ. iPhone-ലും iPad-ലും ഉപയോഗിക്കാം. ആകെ 40-ലധികം ഭാഷകൾ, ഓരോന്നും അതിന്റെ തനത് ലേഔട്ടിൽ.",
+      "category": "utility",
+      "search_terms": [
+        "malayalam",
+        "keyboard",
+        "black",
+        "ഭംഗി",
+        "വാൾപേപ്പർ",
+        "ടൈപ്പ്റൈറ്റർ",
+        "മെക്കാനിക്കൽ",
+        "പേസ്റ്റൽ",
+        "ഡാർക്ക്",
+        "നിയോൺ",
+        "ഇംഗ്ലീഷ്"
+      ],
+      "purchase_model": "free_with_lifetime_unlock",
+      "one_time_option": true,
+      "capabilities": {
+        "offline": false,
+        "no_account": false,
+        "no_ads": false,
+        "no_tracking": false,
+        "private_or_on_device": false,
+        "widget": false,
+        "apple_watch": false
+      },
+      "app_store_url": "https://apps.apple.com/in/app/id6840740260?pt=118326163&ct=geo_pick&mt=8",
+      "guide_url": "https://open.cait518.cc/ios-app-guide/ml-IN/keymochi.html",
+      "verified_live": true
     },
     {
       "key": "kumo",

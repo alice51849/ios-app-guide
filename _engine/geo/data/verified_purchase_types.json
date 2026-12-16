@@ -111,6 +111,12 @@
    "play_type": "one_time_unlock",
    "type": "one_time_unlock"
   },
+  "keymochi": {
+   "evidence": "Google Play 線上 en-US 描述原句「A one-time in-app purchase unlocks the other 192 themes, the other 18 key sounds and wallpapers without the watermark. You can restore your purchase anytime.」、全文無訂閱字樣（雲端讀回 com.alice51849.Keymochi，2026-12-16）；iOS 為免費下載＋非消耗型買斷品項 com.alice51849.keymochi.lifetime（apps/62_Keymochi/CONTRACT.md），iOS 上架後本機 ASC 唯讀複核（app 6840740260）",
+   "play_evidence": "Play 線上描述寫明一次性內購、無訂閱字樣（2026-12-16 讀回）；Play API 商品未查（雲端無金鑰）",
+   "play_type": "one_time_unlock",
+   "type": "one_time_unlock"
+  },
   "kumo": {
    "evidence": "en-US 商店描述原句「Kumo Full is available as a monthly or yearly auto-renewing subscription, or as a one-time in-app purchase.」（ops/aso/kumo/final_50locales.json，ASC 1.0.0 逐字讀回 0 不符；2026-11-12）；有自動續訂，不可寫買斷字樣",
    "type": "subscription"

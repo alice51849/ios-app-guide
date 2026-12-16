@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-15T13:16:54+0800",
- "count": 61,
- "content_sha256": "aded67e9ddce973d9df7549db24368a3ca33df4cb5a80ff33fde2b3ab521416e",
+ "source_generated": "2026-12-17T05:24:48+0800",
+ "count": 62,
+ "content_sha256": "934e8bf9e8c96bbc1a7f38978437cd409aab30a2ac946b16c93f0f9c653493b7",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -412,6 +412,27 @@
     "zh-TW": {
      "title": "JellyDay：視覺化日程規劃表",
      "short_description": "粉彩果凍色塊排日程，現在與下一件一眼看懂"
+    }
+   }
+  },
+  "keymochi": {
+   "ios_app_id": "6840740260",
+   "ios_name": "Keymochi",
+   "android_folder": "62_Keymochi",
+   "package": "com.alice51849.Keymochi",
+   "play_url": "https://play.google.com/store/apps/details?id=com.alice51849.Keymochi",
+   "paid": false,
+   "first_seen": "2026-12-09T12:36:27+0800",
+   "launch_wave": "new",
+   "match": "store_title_exact",
+   "copy": {
+    "en-US": {
+     "title": "Keymochi: Foldable Keyboard",
+     "short_description": "Cute keyboard for 40+ languages: 200 themes, key sounds and foldable layouts"
+    },
+    "zh-TW": {
+     "title": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款",
+     "short_description": "注音倉頡速成都能打，40多國語言・200款可愛鍵盤主題・按鍵音效・摺疊手機排版"
     }
    }
   },
@@ -1276,12 +1297,6 @@
    }
   }
  },
- "unmapped": [
-  {
-   "folder": "62_Keymochi",
-   "package": "com.alice51849.Keymochi",
-   "reason": "no_unique_ios_match"
-  }
- ],
+ "unmapped": [],
  "baseline_first_seen": "2026-10-11T14:26:56+0800"
 }

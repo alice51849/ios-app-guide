@@ -163,12 +163,7 @@
    "status": "green"
   },
   "battai": {
-   "blocked_terms": [
-    "design capacity",
-    "nominal charge capacity",
-    "サイクル",
-    "公称充電容量"
-   ],
+   "blocked_terms": [],
    "brands": [
     "BattAI"
    ],
@@ -211,26 +206,18 @@
      "same": true
     },
     "ja": {
-     "added": [
-      "80%まで下がる時期を季節や範囲で表示。日付を一日単位で言い切ることはしません。データが足りないときは推測せず、もう一度読み込むよう案内します。"
-     ],
-     "dropped": [
-      "80%まで下がる時期を季節や範囲で表示。正確そうな日付はつくりません。データが足りないときは推測せず、もう一度読み込むよう案内します。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-11",
      "live_version": "2.0.7",
-     "same": false
+     "same": true
     },
     "ko": {
-     "added": [
-      "80%까지 떨어질 시기를 계절이나 범위로 보여 줘요. 날짜를 하루 단위로 단정하지 않아요. 데이터가 부족하면 추측하지 않고 한 번 더 읽어 달라고 안내해요."
-     ],
-     "dropped": [
-      "80%까지 떨어질 시기를 계절이나 범위로 보여 줘요. 그럴듯한 정확한 날짜는 만들지 않아요. 데이터가 부족하면 추측하지 않고 한 번 더 읽어 달라고 안내해요."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-11",
      "live_version": "2.0.7",
-     "same": false
+     "same": true
     },
     "pt-BR": {
      "added": [],
@@ -254,7 +241,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "caldaily": {
    "blocked_terms": [],
@@ -1660,77 +1647,77 @@
     "Kumo 体重记录・减重打卡・轻断食计时器",
     "Kumo"
    ],
-   "live_updated": "2026-12-09",
-   "live_version": "1.0.3",
+   "live_updated": "2026-12-16",
+   "live_version": "1.0.4",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-09",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.4",
      "same": true
     }
    },
@@ -1918,110 +1905,70 @@
    "live_version": "1.0.25",
    "locales": {
     "de-DE": {
-     "added": [
-      "Die tägliche Wiederholung holt Zeichen zurück, die noch nicht sitzen. Keine Werbung, keine Anmeldung. Die Gratisversion enthält das erste Zeichen; mit einem einmaligen In-App-Kauf alle 37 Zeichen und alle Level freischalten."
-     ],
-     "dropped": [
-      "Die tägliche Wiederholung holt Zeichen zurück, die noch nicht sitzen. Keine Werbung, keine Anmeldung. Das erste Zeichen ausprobieren, dann mit einem einmaligen In-App-Kauf alle 37 Zeichen und alle Level freischalten."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "en-GB": {
-     "added": [
-      "Today's Review brings back the symbols your child hasn't mastered yet. No ads, no sign-up. The free version includes the first symbol; unlock all 37 symbols and every level with a one-time in-app purchase."
-     ],
-     "dropped": [
-      "Today's Review brings back the symbols your child hasn't mastered yet. No ads, no sign-up. Try the first symbol, then unlock all 37 symbols and every level with a one-time in-app purchase."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "en-US": {
-     "added": [
-      "Today's Review brings back the symbols your child hasn't mastered yet. No ads, no sign-up. The free version includes the first symbol; unlock all 37 symbols and every level with a one-time in-app purchase."
-     ],
-     "dropped": [
-      "Today's Review brings back the symbols your child hasn't mastered yet. No ads, no sign-up. Try the first symbol, then unlock all 37 symbols and every level with a one-time in-app purchase."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "es-ES": {
-     "added": [
-      "Un repaso diario recupera los símbolos que aún no domina. Sin anuncios y sin registro. La versión gratuita incluye el primer símbolo; desbloquea los 37 símbolos y todos los niveles con una única compra dentro de la app."
-     ],
-     "dropped": [
-      "Un repaso diario recupera los símbolos que aún no domina. Sin anuncios y sin registro. Prueba el primer símbolo y desbloquea después los 37 símbolos y todos los niveles con una única compra dentro de la app."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "fr-FR": {
-     "added": [
-      "Une révision quotidienne fait revenir les symboles pas encore maîtrisés. Sans publicité, sans inscription. La version gratuite comprend le premier symbole ; débloquez les 37 symboles et tous les niveaux avec un achat intégré unique."
-     ],
-     "dropped": [
-      "Une révision quotidienne fait revenir les symboles pas encore maîtrisés. Sans publicité, sans inscription. Essayez le premier symbole, puis débloquez les 37 symboles et tous les niveaux avec un achat intégré unique."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "ja": {
-     "added": [
-      "毎日の復習で、まだ覚えていない記号をもう一度練習。広告なし・登録不要。無料版では最初の記号で遊べます。1回のApp内課金で37の記号とすべてのステージを解放できます。"
-     ],
-     "dropped": [
-      "毎日の復習で、まだ覚えていない記号をもう一度練習。広告なし・登録不要。最初の記号を試してから、1回のApp内課金で37の記号とすべてのステージを解放できます。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "ko": {
-     "added": [
-      "매일 복습에서 아직 익숙하지 않은 기호를 다시 연습해요. 광고 없음, 가입 불필요. 무료 버전에서는 첫 번째 기호를 이용할 수 있고, 한 번의 앱 내 구입으로 37개 기호와 모든 단계를 잠금 해제할 수 있어요."
-     ],
-     "dropped": [
-      "매일 복습에서 아직 익숙하지 않은 기호를 다시 연습해요. 광고 없음, 가입 불필요. 첫 번째 기호를 체험해 보고, 한 번의 앱 내 구입으로 37개 기호와 모든 단계를 잠금 해제하세요."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "pt-BR": {
-     "added": [
-      "A revisão diária traz de volta os símbolos que a criança ainda não domina. Sem anúncios e sem cadastro. A versão gratuita inclui o primeiro símbolo; desbloqueie os 37 símbolos e todas as fases com uma única compra no app."
-     ],
-     "dropped": [
-      "A revisão diária traz de volta os símbolos que a criança ainda não domina. Sem anúncios e sem cadastro. Experimente o primeiro símbolo e depois desbloqueie os 37 símbolos e todas as fases com uma única compra no app."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "「今日複習」每天挑出還不熟的注音再練一次。無廣告、不用註冊;免費版開放第一個注音,一次購買即可解鎖全部 37 個注音與所有關卡。",
-      "免費版與一次購買",
-      "新春節慶關卡也免費開放。"
-     ],
-     "dropped": [
-      "「今日複習」每天挑出還不熟的注音再練一次。無廣告、不用註冊;先試玩第一個注音,喜歡再一次購買解鎖全部 37 個注音與所有關卡。",
-      "免費下載,先玩再說",
-      "免費版即可體驗核心玩法,讓孩子先試試看、喜歡再決定。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-05",
      "live_version": "1.0.25",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "lumibopomofopro": {
    "blocked_terms": [],
@@ -2102,10 +2049,7 @@
    "status": "green"
   },
   "lumiletters": {
-   "blocked_terms": [
-    "不用購買就能完整體驗",
-    "不用购买就能完整体验"
-   ],
+   "blocked_terms": [],
    "brands": [
     "Lumi الحروف الانجليزية Lite",
     "Lumi ABC เด็ก Lite",
@@ -2130,114 +2074,70 @@
      "same": true
     },
     "en-GB": {
-     "added": [
-      "The free version includes the letter A and the first planet; everything else can be unlocked."
-     ],
-     "dropped": [
-      "Start with the letter A and the first planet, then unlock the rest only if your family loves it."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "en-US": {
-     "added": [
-      "The free version includes the letter A and the first planet; unlock all 26 letters and 14 planets with one purchase."
-     ],
-     "dropped": [
-      "Start with the letter A and the first planet, then unlock all 26 letters and 14 planets in one purchase if your family loves it."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "es-ES": {
-     "added": [
-      "La versión gratuita incluye la letra A y el primer planeta; el resto se puede desbloquear."
-     ],
-     "dropped": [
-      "Empieza por la letra A y el primer planeta, y desbloquea el resto solo si a tu familia le gusta."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "fr-FR": {
-     "added": [
-      "La version gratuite comprend la lettre A et la première planète ; la suite peut être débloquée."
-     ],
-     "dropped": [
-      "Commencez par la lettre A et la première planète, puis débloquez la suite seulement si votre enfant accroche."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "ja": {
-     "added": [
-      "無料版では「A」と最初の星で遊べます。続きは一回の購入でまとめて解放できます。"
-     ],
-     "dropped": [
-      "まずは「A」と最初の星だけ試して、気に入ったら続きを解放してください。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "ko": {
-     "added": [
-      "무료 버전에서는 알파벳 A와 첫 번째 행성을 이용할 수 있어요. 나머지는 한 번 구매로 모두 열 수 있어요.",
-      "오늘은 무료로 열려 있는 글자 A부터 함께 시작하세요. “한 판만 더!”라는 목소리가 들리면, 그때 글자 우주 전체를 열어 주세요."
-     ],
-     "dropped": [
-      "알파벳 A와 첫 번째 행성부터 먼저 체험해 보고, 마음에 들면 나머지를 해제하세요.",
-      "오늘은 글자 A부터 함께 놀아 보세요. “한 판만 더!”라는 목소리가 들리면, 그때 글자 우주 전체를 열어 주세요."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "pt-BR": {
-     "added": [
-      "A versão gratuita inclui a letra A e o primeiro planeta; o resto pode ser liberado."
-     ],
-     "dropped": [
-      "Comece pela letra A e pelo primeiro planeta e libere o resto só se a sua família gostar."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "zh-Hans": {
-     "added": [
-      "免费版开放字母 A 和第一颗星球,一次购买即可解锁全部 26 个字母与 14 颗星球。",
-      "免费版开放的内容"
-     ],
-     "dropped": [
-      "先试玩字母 A 和第一颗星球,喜欢再一次解锁全部 26 个字母与 14 颗星球。",
-      "不用购买就能完整体验"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "免費版開放字母 A 和第一顆星球,一次購買即可解鎖全部 26 個字母與 14 顆星球。",
-      "免費版開放的內容",
-      "先讓孩子從免費開放的字母 A 玩起。當你聽見孩子主動說還要再玩一關,再一次解鎖整個字母宇宙。"
-     ],
-     "dropped": [
-      "先試玩字母 A 和第一顆星球,喜歡再一次解鎖全部 26 個字母與 14 顆星球。",
-      "不用購買就能完整體驗",
-      "先讓孩子試玩看看。當你聽見孩子主動說還要再玩一關,再一次解鎖整個字母宇宙。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-12",
      "live_version": "1.1.15",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "lumiletterspro": {
    "blocked_terms": [],
@@ -2807,77 +2707,77 @@
    "brands": [
     "Mask My File"
    ],
-   "live_updated": "2026-12-08",
-   "live_version": "1.0.13",
+   "live_updated": "2026-12-15",
+   "live_version": "1.0.14",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     }
    },
@@ -2923,77 +2823,77 @@
     "Тайбэй",
     "捷运时间助手"
    ],
-   "live_updated": "2026-12-08",
-   "live_version": "1.1.2",
+   "live_updated": "2026-12-15",
+   "live_version": "1.1.3",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.1.2",
+     "live_updated": "2026-12-15",
+     "live_version": "1.1.3",
      "same": true
     }
    },
@@ -3166,77 +3066,77 @@
    "brands": [
     "MoneyTag"
    ],
-   "live_updated": "2026-12-06",
-   "live_version": "1.1.9",
+   "live_updated": "2026-12-16",
+   "live_version": "1.1.10",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.1.9",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     }
    },
@@ -3353,26 +3253,18 @@
      "same": true
     },
     "es-ES": {
-     "added": [
-      "Con la versión gratuita creas tu primera diapositiva. Pro de por vida es una compra única, sin suscripción."
-     ],
-     "dropped": [
-      "Pruébalo gratis. Lifetime Pro es una compra única, sin suscripción."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-07",
      "live_version": "1.0.13",
-     "same": false
+     "same": true
     },
     "fr-FR": {
-     "added": [
-      "La version gratuite vous permet de créer votre première diapo. Pro à vie est un achat unique, sans abonnement."
-     ],
-     "dropped": [
-      "Essayez gratuitement. Lifetime Pro est un achat unique, sans abonnement."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-07",
      "live_version": "1.0.13",
-     "same": false
+     "same": true
     },
     "ja": {
      "added": [],
@@ -3382,15 +3274,11 @@
      "same": true
     },
     "ko": {
-     "added": [
-      "무료 버전으로 첫 슬라이드를 만들 수 있습니다. 평생 Pro는 한 번만 결제하는 상품이며 구독이 아닙니다."
-     ],
-     "dropped": [
-      "무료로 먼저 써 보세요. Lifetime Pro는 한 번만 결제하는 평생 이용 상품이며 구독이 아닙니다."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-07",
      "live_version": "1.0.13",
-     "same": false
+     "same": true
     },
     "pt-BR": {
      "added": [],
@@ -3400,29 +3288,21 @@
      "same": true
     },
     "zh-Hans": {
-     "added": [
-      "免费版可以先做一张,觉得顺手再决定要不要解锁。永久专业版是一次性购买,不是订阅,没有月费,也没有任何续费。"
-     ],
-     "dropped": [
-      "可以先免费做一张试试,觉得顺手再决定要不要解锁。Lifetime Pro 是一次性购买,不是订阅,没有月费,也没有任何续费。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-07",
      "live_version": "1.0.13",
-     "same": false
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "免費版可以先做一張,覺得順手再決定要不要解鎖。永久專業版是一次性購買,不是訂閱,沒有月費,也沒有任何續約費用。"
-     ],
-     "dropped": [
-      "可以先免費做一張試試,覺得順手再決定要不要解鎖。Lifetime Pro 是一次性購買,不是訂閱,沒有月費,也沒有任何續約費用。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-07",
      "live_version": "1.0.13",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "photocream": {
    "blocked_terms": [],
@@ -4761,158 +4641,198 @@
    "brands": [
     "Unblurry Pro"
    ],
-   "live_updated": "2026-11-30",
-   "live_version": "1.0.21",
+   "live_updated": "2026-12-15",
+   "live_version": "1.0.22",
    "locales": {
     "de-DE": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "Verbessere und speichere jeden Tag kostenlos Fotos. Schalte Unblurry Pro einmalig frei und entferne Wasserzeichen, exportiere in voller Originalauflösung, nutze KI-Superauflösung, 4× Hochskalierung, Porträt- & Wiederherstellen-Modi, unbegrenzte tägliche Speicherungen und alle Premium-Themes — für immer deins, mit einem Kauf, ohne Abo."
+     ],
+     "dropped": [
+      "Verbessere und speichere jeden Tag kostenlos Fotos. Schalte Unblurry Pro einmalig frei und entferne Wasserzeichen, exportiere in voller Originalauflösung, nutze 4× Hochskalierung, Porträt- & Wiederherstellen-Modi, unbegrenzte tägliche Speicherungen und alle Premium-Themes — für immer deins, mit einem Kauf, ohne Abo."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "Your photos stay private because processing happens locally on your device. No subscription, no ads, no tracking. Pay once to unlock Unblurry Pro, remove watermarks, export at full original resolution, and get AI Super Resolution, 4× upscaling plus the Portrait & Restore mode."
+     ],
+     "dropped": [
+      "Your photos stay private because processing happens locally on your device. No subscription, no ads, no tracking. Pay once to unlock Unblurry Pro, remove watermarks, export at full original resolution, and get 4× upscaling plus the Portrait & Restore mode."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "Enhance and save for free every day. Unlock Unblurry Pro a single time to remove watermarks, export at full original resolution, get AI Super Resolution, 4× upscaling, Portrait & Restore modes, unlimited daily saves and all premium themes — yours forever, one purchase, no subscription."
+     ],
+     "dropped": [
+      "Enhance and save for free every day. Unlock Unblurry Pro a single time to remove watermarks, export at full original resolution, get 4× upscaling, Portrait & Restore modes, unlimited daily saves and all premium themes — yours forever, one purchase, no subscription."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "es-ES": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "Mejora y guarda fotos gratis cada día. Desbloquea Unblurry Pro una sola vez para eliminar marcas de agua, exportar a la resolución original completa, obtener Superresolución IA, escalado 4×, modos Retrato y restauración, guardados diarios ilimitados y todos los temas premium: tuyos para siempre, con una única compra y sin suscripción."
+     ],
+     "dropped": [
+      "Mejora y guarda fotos gratis cada día. Desbloquea Unblurry Pro una sola vez para eliminar marcas de agua, exportar a la resolución original completa, obtener escalado 4×, modos Retrato y restauración, guardados diarios ilimitados y todos los temas premium: tuyos para siempre, con una única compra y sin suscripción."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "Améliorez et enregistrez des photos gratuitement chaque jour. Débloquez Unblurry Pro une seule fois pour supprimer les filigranes, exporter en pleine résolution d’origine, obtenir la Super-résolution IA, l’agrandissement 4×, les modes Portrait et restauration, les enregistrements quotidiens illimités et tous les thèmes premium — à vous pour toujours, avec un achat unique, sans abonnement."
+     ],
+     "dropped": [
+      "Améliorez et enregistrez des photos gratuitement chaque jour. Débloquez Unblurry Pro une seule fois pour supprimer les filigranes, exporter en pleine résolution d’origine, obtenir l’agrandissement 4×, les modes Portrait et restauration, les enregistrements quotidiens illimités et tous les thèmes premium — à vous pour toujours, avec un achat unique, sans abonnement."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "ja": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "毎日無料で写真を補正して保存できます。Unblurry Pro を一度購入すれば、ウォーターマークなし、元のフル解像度での書き出し、AI 超解像、4× アップスケール、ポートレート&復元モード、毎日の無制限保存、そしてすべてのプレミアムテーマが解放されます。買い切りで、ずっと使えて、サブスクは不要です。"
+     ],
+     "dropped": [
+      "毎日無料で写真を補正して保存できます。Unblurry Pro を一度購入すれば、ウォーターマークなし、元のフル解像度での書き出し、4× アップスケール、ポートレート&復元モード、毎日の無制限保存、そしてすべてのプレミアムテーマが解放されます。買い切りで、ずっと使えて、サブスクは不要です。"
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "ko": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "매일 무료로 사진을 향상하고 저장하세요. Unblurry Pro를 한 번만 잠금 해제하면 워터마크 제거, 원본 전체 해상도 내보내기, AI 초해상도, 4× 업스케일, 인물 & 복원 모드, 일일 무제한 저장, 모든 프리미엄 테마를 영구적으로 사용할 수 있습니다. 한 번의 구매, 영구 소장, 구독은 없습니다."
+     ],
+     "dropped": [
+      "매일 무료로 사진을 향상하고 저장하세요. Unblurry Pro를 한 번만 잠금 해제하면 워터마크 제거, 원본 전체 해상도 내보내기, 4× 업스케일, 인물 & 복원 모드, 일일 무제한 저장, 모든 프리미엄 테마를 영구적으로 사용할 수 있습니다. 한 번의 구매, 영구 소장, 구독은 없습니다."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "Melhore e salve fotos grátis todos os dias. Desbloqueie o Unblurry Pro uma única vez para remover marcas-d'água, exportar na resolução original completa, usar Super-resolução com IA, ampliação 4×, modos Retrato e restauração, salvamentos diários ilimitados e todos os temas premium — seu para sempre, em uma compra única, sem assinatura."
+     ],
+     "dropped": [
+      "Melhore e salve fotos grátis todos os dias. Desbloqueie o Unblurry Pro uma única vez para remover marcas-d'água, exportar na resolução original completa, usar ampliação 4×, modos Retrato e restauração, salvamentos diários ilimitados e todos os temas premium — seu para sempre, em uma compra única, sem assinatura."
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "zh-Hans": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "每天都能免费增强并保存照片。一次解锁 Unblurry Pro,即可去除水印、以完整原始分辨率导出、获得 AI 超分辨率、4× 放大、人像与修复模式、每日无限保存,以及所有高级主题 — 一次购买,永久拥有,没有订阅。"
+     ],
+     "dropped": [
+      "每天都能免费增强并保存照片。一次解锁 Unblurry Pro,即可去除水印、以完整原始分辨率导出、获得 4× 放大、人像与修复模式、每日无限保存,以及所有高级主题 — 一次购买,永久拥有,没有订阅。"
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     },
     "zh-Hant": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-30",
-     "live_version": "1.0.21",
-     "same": true
+     "added": [
+      "每天都能免費強化並儲存照片。一次解鎖 Unblurry Pro,即可移除浮水印、以完整原始解析度匯出、使用 AI 超解析、4× 放大、人像與修復模式、享有每日不限次儲存,以及所有進階主題 — 一次購買,永久擁有,沒有訂閱。"
+     ],
+     "dropped": [
+      "每天都能免費強化並儲存照片。一次解鎖 Unblurry Pro,即可移除浮水印、以完整原始解析度匯出、使用 4× 放大、人像與修復模式、享有每日不限次儲存,以及所有進階主題 — 一次購買,永久擁有,沒有訂閱。"
+     ],
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.22",
+     "same": false
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "wifiaid": {
    "blocked_terms": [],
    "brands": [
     "WiFi Aid"
    ],
-   "live_updated": "2026-12-06",
-   "live_version": "1.0.17",
+   "live_updated": "2026-12-16",
+   "live_version": "1.0.18",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.17",
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
      "same": true
     }
    },
@@ -5004,77 +4924,77 @@
    "brands": [
     "Wordmate"
    ],
-   "live_updated": "2026-11-29",
-   "live_version": "1.0.13",
+   "live_updated": "2026-12-15",
+   "live_version": "1.0.14",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-29",
-     "live_version": "1.0.13",
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
      "same": true
     }
    },
@@ -5261,11 +5181,11 @@
   "gb"
  ],
  "counts": {
-  "green": 57,
-  "red": 4,
+  "green": 60,
+  "red": 1,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-15T17:10:07Z",
+ "generated_at": "2026-12-16T19:41:21Z",
  "schema": "growth.store-copy-drift/v1"
 }

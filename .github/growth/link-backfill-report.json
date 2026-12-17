@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T12:05:50Z",
+ "generated": "2026-12-17T00:13:33Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 138,
+  "ok_reply": 142,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 205,
-  "ok_store_only": 526,
+  "ok_backfilled_earlier": 211,
+  "ok_store_only": 520,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,42 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18128610742919547",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg_nEEhFDWb",
+   "date": "2026-12-16",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Holiday travel packing used to mean remembering the charger at the airport. Now there's a cute packing checklist on my phone: chargers, meds",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18104149706674738",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhArmhZEUSk",
+   "date": "2026-12-16",
+   "app": "duowallpaperstudio",
+   "status": "ok_reply",
+   "text": "A wallpaper that looks right on the cover screen usually looks off once the phone is open. Foldable Wallpaper Studio makes wallpapers in pai",
+   "why": "brand",
+   "ios_id": "6824946559",
+   "locale": "en"
+  },
+  {
+   "channel": "threads",
+   "id": "18087015959391719",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhBA_dWHzzw",
+   "date": "2026-12-16",
+   "app": "photocream",
+   "status": "ok_reply",
+   "text": "イルミネーションやツリーの写真、フィルムみたいな色合いで残してみない？ ルックを盗む:お気に入りの写真を1枚選ぶと、PhotoCream Proが端末内でその色を分析し、自分の写真に適用できる調整可能なフィルムカラーに変換します。 PhotoCream Pro：フィルム風フィルタ",
+   "why": "brand",
+   "ios_id": "6781808054",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18097762058694611",
@@ -24,6 +60,18 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "pt-BR"
+  },
+  {
+   "channel": "threads",
+   "id": "18037268627916973",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dg-XAK4AZe0",
+   "date": "2026-12-15",
+   "app": "notesstudio100",
+   "status": "ok_reply",
+   "text": "手寫筆記本、PDF標註、錄音與複習。 像在紙上一樣手寫筆記:鋼筆、鉛筆、毛筆、水彩等 29 種筆刷,手寫的字之後還能直接搜尋。 100 Notes Studio: Pen & Paper",
+   "why": "brand",
+   "ios_id": "6798813048",
+   "locale": "zh-Hant"
   },
   {
    "channel": "threads",
@@ -2757,7 +2805,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXnW5Fekg",
    "date": "2026-08-31",
    "app": "aibriefpack",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "AI Brief: Filer til AI-prompt Filer til klar kontekst Saml skærmbilleder, dokumenter og noter. Behold fakta. Gennemgå private oplysninger. K",
    "why": "url+brand",
    "ios_id": "6791658210",
@@ -3043,7 +3091,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXsTaDSJl",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "Aim990 - TOEIC Træner Boost dit TOEIC score! Forbered dig effektivt til TOEIC med Aim990! Ingen abonnement, ingen annoncer, ingen problemer.",
    "why": "url+brand",
    "ios_id": "6784974530",
@@ -3055,16 +3103,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctX_mKEyQU",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate: Sætninger til livet 47 sprog til hverdagen Drop løse gloser. Lær 8.400 hele sætninger på 47 sprog, lyt med den rette systemstemme",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17871374454671263",
-   "at": "2026-12-15T12:03:17Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3180,7 +3223,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctX5suASZB",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "CalDaily: lommeregner & temaer Widget, værktøjer, historik Hvert resultat kan få et navn og en type, så du finder det igen. Otte værktøjer, ",
    "why": "url+brand",
    "ios_id": "6794178671",
@@ -3192,16 +3235,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctYE4gjCjD",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate Lite: Tal i dag 50 sprog, ægte dialoger Øv naturlige replikker og svar på 50 sprog. Prøv hele rejseemnet på begynderniveau gratis,",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18132917413857516",
-   "at": "2026-12-15T12:03:17Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4283,7 +4321,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXiYtDCjO",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate Lite: slovíčka denně Jedna minuta, pět nových slov Jedna minuta denně, kterou opravdu zvládnete. Pět slovíček, výslovnost a vidět, ",
    "why": "url+brand",
    "ios_id": "6797601720",
@@ -4307,11 +4345,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXXktE_Yd",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid Lite Diagnostika sítě s důkazy Najděte skutečný problém. Každý nástroj má jedno bezplatné plné použití. Volitelné doživotní odemknu",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18133154551909044",
+   "at": "2026-12-17T00:10:59Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4915,11 +4958,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXcwGj21T",
    "date": "2026-08-31",
    "app": "wordmate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Wordmate: Slovní zásoba 44 jazyků vlastním tempem Jedním nákupem při stažení získáte celý Wordmate: 44 jazyků, všechny úrovně, interaktivní ",
    "why": "url+brand",
    "ios_id": "6789917808",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17879912889594684",
+   "at": "2026-12-17T00:10:59Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

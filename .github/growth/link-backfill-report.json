@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T00:13:33Z",
+ "generated": "2026-12-17T13:17:09Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 142,
+  "ok_reply": 143,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 211,
-  "ok_store_only": 520,
+  "ok_backfilled_earlier": 213,
+  "ok_store_only": 518,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17939190801144766",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhCR4qXlbT3",
+   "date": "2026-12-17",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Not waiting for Monday, or January, to restart anymore. One cute list on my Home Screen: move a little, save a little, sleep earlier, call m",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18128610742919547",
@@ -4345,16 +4357,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXXktE_Yd",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid Lite Diagnostika sítě s důkazy Najděte skutečný problém. Každý nástroj má jedno bezplatné plné použití. Volitelné doživotní odemknu",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18133154551909044",
-   "at": "2026-12-17T00:10:59Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4958,16 +4965,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXcwGj21T",
    "date": "2026-08-31",
    "app": "wordmate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate: Slovní zásoba 44 jazyků vlastním tempem Jedním nákupem při stažení získáte celý Wordmate: 44 jazyků, všechny úrovně, interaktivní ",
    "why": "url+brand",
    "ios_id": "6789917808",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17879912889594684",
-   "at": "2026-12-17T00:10:59Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5143,11 +5145,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXSjFDcLA",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid: Najděte chyby sítě Diagnostika sítě s důkazy Najděte nejpravděpodobnější příčinu pomocí nezávislých testů tras, DNS, TCP, TLS, ode",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17880336324637097",
+   "at": "2026-12-17T13:14:34Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5227,11 +5234,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXNEejAFB",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Trip Planet: Cesty Rodinné cestovatelské dobrodru Otočte 'už jsme tam?' do zábavy. Offline cestovní mise, pomoc s balením a odměny, dík",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17901237432615926",
+   "at": "2026-12-17T13:14:34Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

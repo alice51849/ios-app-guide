@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-16",
-  "content_digest": "acfb285439f8807beff8d44cbedd83c064739ebe4e436058906c607c6def3d20",
+  "date_modified": "2026-12-17",
+  "content_digest": "769da8352207766f1d23786720dc67cb100b7a259fcfa1a7c7af232f01f59b1f",
   "locale": "he",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -890,7 +890,13 @@
       },
       "app_store_url": "https://apps.apple.com/il/app/id6840740260?pt=118326163&ct=geo_pick&mt=8",
       "guide_url": "https://open.cait518.cc/ios-app-guide/he/keymochi.html",
-      "verified_live": true
+      "verified_live": true,
+      "storefront_facts": {
+        "price": "0",
+        "currency": "ILS",
+        "formatted_price": "בחינם",
+        "storefront_url": "https://apps.apple.com/il/app/id6840740260"
+      }
     },
     {
       "key": "kumo",

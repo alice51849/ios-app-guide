@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T11:40:55Z",
+  "updated_at": "2026-12-17T05:38:57Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 36 posts",
-    "threads": "ok: 6 posts"
+    "threads": "ok: 7 posts"
   },
   "boost": [
     "mochi_suneung",
@@ -48,12 +48,12 @@
     "locales": {
       "de": "b",
       "en": "b",
-      "ja": "c",
+      "ja": "b",
       "ko": "c",
       "pt-BR": "b",
       "zh-Hant": "b"
     },
-    "global": "c"
+    "global": "b"
   },
   "allocation": {
     "threshold": 20.0,
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 4.0,
+        "median_views": 3.5,
         "keep_slot": 15,
         "daily": 2
       },
@@ -94,7 +94,7 @@
       "en": {
         "hour": 9,
         "avg_views": 55.5,
-        "posts": 92,
+        "posts": 93,
         "hours": {
           "0": 24.2,
           "5": 0.0,
@@ -119,9 +119,9 @@
       "ja": {
         "hour": 18,
         "avg_views": 43.4,
-        "posts": 61,
+        "posts": 62,
         "hours": {
-          "1": 35.8,
+          "1": 33.2,
           "4": 26.0,
           "5": 2.3,
           "7": 0.0,
@@ -184,7 +184,7 @@
           "8": 12.7,
           "13": 11.0,
           "15": 17.5,
-          "16": 12.0
+          "16": 12.2
         }
       },
       "zh-Hant": {
@@ -222,11 +222,11 @@
       },
       {
         "key": "cvdesk",
-        "posts": 4,
+        "posts": 5,
         "views": 425,
         "engagement": 3,
         "score": 438,
-        "avg_score": 109.5
+        "avg_score": 87.6
       },
       {
         "key": "gmoneylite",
@@ -325,14 +325,6 @@
         "avg_score": 37.7
       },
       {
-        "key": "photocream",
-        "posts": 3,
-        "views": 110,
-        "engagement": 0,
-        "score": 110,
-        "avg_score": 36.7
-      },
-      {
         "key": "lumibopomofo_c",
         "posts": 5,
         "views": 183,
@@ -389,20 +381,20 @@
         "avg_score": 32.8
       },
       {
+        "key": "notesstudio100",
+        "posts": 5,
+        "views": 152,
+        "engagement": 2,
+        "score": 160,
+        "avg_score": 32.0
+      },
+      {
         "key": "metrotimehelper",
         "posts": 1,
         "views": 32,
         "engagement": 0,
         "score": 32,
         "avg_score": 32.0
-      },
-      {
-        "key": "notesstudio100",
-        "posts": 5,
-        "views": 150,
-        "engagement": 2,
-        "score": 158,
-        "avg_score": 31.6
       },
       {
         "key": "zipbox",
@@ -419,6 +411,14 @@
         "engagement": 0,
         "score": 120,
         "avg_score": 30.0
+      },
+      {
+        "key": "photocream",
+        "posts": 4,
+        "views": 114,
+        "engagement": 1,
+        "score": 119,
+        "avg_score": 29.8
       },
       {
         "key": "dailymate",
@@ -623,10 +623,10 @@
       {
         "key": "scanto",
         "posts": 3,
-        "views": 21,
+        "views": 23,
         "engagement": 1,
-        "score": 26,
-        "avg_score": 8.7
+        "score": 28,
+        "avg_score": 9.3
       },
       {
         "key": "lumimission",
@@ -798,11 +798,11 @@
       },
       {
         "key": "wordmatelite",
-        "posts": 7,
+        "posts": 8,
         "views": 8,
         "engagement": 0,
         "score": 8,
-        "avg_score": 1.1
+        "avg_score": 1.0
       },
       {
         "key": "snapportlite",
@@ -896,19 +896,19 @@
       },
       {
         "key": "ja",
-        "posts": 62,
-        "views": 1463,
-        "engagement": 3,
-        "score": 1474,
-        "avg_score": 23.8
+        "posts": 64,
+        "views": 1467,
+        "engagement": 4,
+        "score": 1483,
+        "avg_score": 23.2
       },
       {
         "key": "zh-Hant",
         "posts": 108,
-        "views": 1976,
+        "views": 1979,
         "engagement": 20,
-        "score": 2066,
-        "avg_score": 19.1
+        "score": 2069,
+        "avg_score": 19.2
       },
       {
         "key": "fr",
@@ -920,11 +920,11 @@
       },
       {
         "key": "en",
-        "posts": 115,
-        "views": 1668,
+        "posts": 116,
+        "views": 1669,
         "engagement": 18,
-        "score": 1762,
-        "avg_score": 15.3
+        "score": 1763,
+        "avg_score": 15.2
       },
       {
         "key": "de",
@@ -1987,6 +1987,16 @@
         "avg_score": 22.0
       },
       {
+        "app": "scanto",
+        "locale": "en",
+        "hook": "The form is due today and the only scanner is at the office.",
+        "posts": 1,
+        "views": 17,
+        "engagement": 1,
+        "score": 22,
+        "avg_score": 22.0
+      },
+      {
         "app": "lumibopomofo_t10",
         "locale": "zh-Hant",
         "hook": "37 個注音小夥伴 等你收集",
@@ -2037,16 +2047,6 @@
         "avg_score": 21.0
       },
       {
-        "app": "scanto",
-        "locale": "en",
-        "hook": "The form is due today and the only scanner is at the office.",
-        "posts": 1,
-        "views": 16,
-        "engagement": 1,
-        "score": 21,
-        "avg_score": 21.0
-      },
-      {
         "app": "battai",
         "locale": "en",
         "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
@@ -2080,6 +2080,16 @@
         "app": "countdaysnow",
         "locale": "en",
         "hook": "Plan backwards from the dates that matter.",
+        "posts": 1,
+        "views": 15,
+        "engagement": 1,
+        "score": 20,
+        "avg_score": 20.0
+      },
+      {
+        "app": "notesstudio100",
+        "locale": "zh-Hant",
+        "hook": "手寫筆記本、PDF標註、錄音與複習。",
         "posts": 1,
         "views": 15,
         "engagement": 1,
@@ -2142,16 +2152,6 @@
         "hook": "計算機，也可以這麼美",
         "posts": 1,
         "views": 15,
-        "engagement": 1,
-        "score": 18,
-        "avg_score": 18.0
-      },
-      {
-        "app": "notesstudio100",
-        "locale": "zh-Hant",
-        "hook": "手寫筆記本、PDF標註、錄音與複習。",
-        "posts": 1,
-        "views": 13,
         "engagement": 1,
         "score": 18,
         "avg_score": 18.0
@@ -2663,6 +2663,16 @@
         "posts": 1,
         "views": 9,
         "engagement": 0,
+        "score": 9,
+        "avg_score": 9.0
+      },
+      {
+        "app": "photocream",
+        "locale": "ja",
+        "hook": "イルミネーションやツリーの写真、フィルムみたいな色合いで残してみない？",
+        "posts": 1,
+        "views": 4,
+        "engagement": 1,
         "score": 9,
         "avg_score": 9.0
       },
@@ -3487,6 +3497,16 @@
         "avg_score": 1.0
       },
       {
+        "app": "scanto",
+        "locale": "zh-Hant",
+        "hook": "幾秒就掃成 PDF",
+        "posts": 1,
+        "views": 1,
+        "engagement": 0,
+        "score": 1,
+        "avg_score": 1.0
+      },
+      {
         "app": "lumiweather",
         "locale": "en",
         "hook": "Need sunscreen today?",
@@ -3790,7 +3810,7 @@
         "app": "wordmatelite",
         "locale": "en",
         "hook": "",
-        "posts": 1,
+        "posts": 2,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4367,9 +4387,9 @@
         "avg_score": 0.0
       },
       {
-        "app": "scanto",
-        "locale": "zh-Hant",
-        "hook": "幾秒就掃成 PDF",
+        "app": "cvdesk",
+        "locale": "ja",
+        "hook": "PDFもWordも書き出し",
         "posts": 1,
         "views": 0,
         "engagement": 0,
@@ -4379,20 +4399,20 @@
     ],
     "variants": [
       {
+        "key": "b",
+        "posts": 113,
+        "views": 3345,
+        "engagement": 10,
+        "score": 3386,
+        "avg_score": 30.0
+      },
+      {
         "key": "c",
-        "posts": 73,
+        "posts": 74,
         "views": 2165,
         "engagement": 6,
         "score": 2196,
-        "avg_score": 30.1
-      },
-      {
-        "key": "b",
-        "posts": 113,
-        "views": 3344,
-        "engagement": 10,
-        "score": 3385,
-        "avg_score": 30.0
+        "avg_score": 29.7
       },
       {
         "key": "a",
@@ -11878,12 +11898,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 16,
+        "views": 17,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 21
+      "score": 22
     },
     {
       "channel": "instagram",
@@ -12147,12 +12167,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 13,
+        "views": 15,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 18
+      "score": 20
     },
     {
       "channel": "instagram",
@@ -12166,14 +12186,14 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 0,
-        "reach": 0,
+        "views": 1,
+        "reach": 1,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 0
+      "score": 1
     },
     {
       "channel": "instagram",
@@ -12184,6 +12204,67 @@
       "locale": "ja",
       "hook": "",
       "clip": "utility/checklist/mochi/grocery-run/ja",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "threads",
+      "id": "18087015959391719",
+      "link": "https://www.threads.com/@hourstag.app/post/DhBA_dWHzzw",
+      "posted_at": "2026-12-16T16:23:46",
+      "app": "photocream",
+      "locale": "ja",
+      "hook": "イルミネーションやツリーの写真、フィルムみたいな色合いで残してみない？",
+      "clip": null,
+      "kind": "image",
+      "variant": null,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 9
+    },
+    {
+      "channel": "instagram",
+      "id": "18420217270092526",
+      "link": "https://www.instagram.com/reel/DhCA7PsAJ6f/",
+      "posted_at": "2026-12-17T01:37:39",
+      "app": "cvdesk",
+      "locale": "ja",
+      "hook": "PDFもWordも書き出し",
+      "clip": "cvdesk/ja",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 0,
+        "reach": 1,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18089140754724544",
+      "link": "https://www.instagram.com/p/DhCbqKFnLxH/",
+      "posted_at": "2026-12-17T05:31:04",
+      "app": "wordmatelite",
+      "locale": "en",
+      "hook": "",
+      "clip": "utility/word/wordmatelite/quarterly/en",
       "kind": "utility",
       "variant": null,
       "metrics": {

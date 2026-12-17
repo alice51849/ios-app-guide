@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:54:00Z",
+  "updated_at": "2026-12-17T06:23:56Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
     "mochi/en": {
@@ -149,7 +149,7 @@
           "benefit": "タップで完了"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "mochi/ko": {
       "app": "mochi",
@@ -346,7 +346,7 @@
           "benefit": "Touche pour cocher"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "countdaysnow/en": {
       "app": "countdaysnow",
@@ -496,7 +496,7 @@
           "benefit": "あれから何日かも、ひと目で"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "countdaysnow/ko": {
       "app": "countdaysnow",
@@ -696,7 +696,7 @@
           "benefit": "ぼやけた1枚を、選んで"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry/ko": {
       "app": "unblurry",
@@ -796,7 +796,7 @@
           "benefit": "Vælg et sløret foto"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry/nl": {
       "app": "unblurry",
@@ -845,7 +845,7 @@
           "benefit": "Kies een wazige foto"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry/nb": {
       "app": "unblurry",
@@ -895,7 +895,7 @@
           "benefit": "Velg et uskarpt bilde"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry/pt-BR": {
       "app": "unblurry",
@@ -1093,7 +1093,7 @@
           "benefit": "タップすると、相棒が大よろこび"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimission/ko": {
       "app": "lumimission",
@@ -1192,7 +1192,7 @@
           "benefit": "Τα παιδιά πατούν, ο φίλος επευφημεί"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimission/ar": {
       "app": "lumimission",
@@ -1242,356 +1242,7 @@
           "benefit": "الطفل يضغط، والصديق يهتف"
         }
       ],
-      "hook_best": "c"
-    },
-    "snapportlite/en": {
-      "app": "snapportlite",
-      "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9yb8ie.mp4",
-      "store_url": "https://apps.apple.com/us/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "Passport photo? Make it at home",
-      "name": "Snapport Lite: Take ID Photos",
-      "search": "Snapport Lite",
-      "tags": [
-        "#IDPhotoSizes",
-        "#Crop",
-        "#Portraits",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "headshot",
-        "white",
-        "print",
-        "china",
-        "inch",
-        "picture"
-      ],
-      "keyline": "Crop Portraits to Exact Size",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Passport photo? Make it at home",
-          "benefit": "35 photo sizes built in"
-        },
-        {
-          "id": "b",
-          "lead": "35 photo sizes built in",
-          "benefit": "Swap in a clean background"
-        },
-        {
-          "id": "c",
-          "lead": "Your photos stay on your iPhone",
-          "benefit": "35 photo sizes built in"
-        }
-      ],
       "hook_best": "b"
-    },
-    "snapportlite/zh-Hant": {
-      "app": "snapportlite",
-      "locale": "zh-Hant",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/44n1z0.mp4",
-      "store_url": "https://apps.apple.com/tw/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "要拍證件照？ 在家自己拍",
-      "name": "Snapport Lite：在家拍證件照",
-      "search": "Snapport Lite",
-      "tags": [
-        "#證件照尺寸",
-        "#護照照片",
-        "#簽證照片",
-        "#背景移除",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "護照照片",
-        "簽證照片",
-        "背景移除",
-        "相片沖印",
-        "像素",
-        "解析度"
-      ],
-      "keyline": "人像照裁成指定尺寸",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "要拍證件照？在家自己拍",
-          "benefit": "內建 35 種，尺寸範本"
-        },
-        {
-          "id": "b",
-          "lead": "內建 35 種，尺寸範本",
-          "benefit": "背景換成，乾淨純色"
-        },
-        {
-          "id": "c",
-          "lead": "照片只留在，你的 iPhone",
-          "benefit": "內建 35 種，尺寸範本"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "snapportlite/ja": {
-      "app": "snapportlite",
-      "locale": "ja",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a2n6lj.mp4",
-      "store_url": "https://apps.apple.com/jp/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "証明写真、 おうちで撮ろう",
-      "name": "Snapport Lite：自宅で証明写真",
-      "search": "Snapport Lite",
-      "tags": [
-        "#証明写真サイズ",
-        "#就活写真",
-        "#加工",
-        "#パスポート用写真",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "就活写真",
-        "加工",
-        "パスポート用写真",
-        "履歴書",
-        "背景白",
-        "背景色"
-      ],
-      "keyline": "履歴書・各種申請のサイズに対応",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "証明写真、おうちで撮ろう",
-          "benefit": "35種類の、サイズを内蔵"
-        },
-        {
-          "id": "b",
-          "lead": "35種類の、サイズを内蔵",
-          "benefit": "背景も、すっきり無地に"
-        },
-        {
-          "id": "c",
-          "lead": "写真はiPhoneに保存、アップロードなし",
-          "benefit": "35種類の、サイズを内蔵"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite/ko": {
-      "app": "snapportlite",
-      "locale": "ko",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/ydar8u.mp4",
-      "store_url": "https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "증명사진, 집에서 찍자",
-      "name": "Snapport Lite：집에서 증명사진",
-      "search": "Snapport Lite",
-      "tags": [
-        "#증명사진사이즈",
-        "#반명함",
-        "#여권용사진",
-        "#취업사진",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "반명함",
-        "여권용사진",
-        "취업사진",
-        "프로필",
-        "배경지우기",
-        "흰배경"
-      ],
-      "keyline": "반명함·이력서용 크기 맞춤",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "증명사진, 집에서 찍자",
-          "benefit": "35가지 규격 기본 내장"
-        },
-        {
-          "id": "b",
-          "lead": "35가지 규격 기본 내장",
-          "benefit": "배경은 깔끔하게"
-        },
-        {
-          "id": "c",
-          "lead": "사진은 iPhone에만 저장",
-          "benefit": "35가지 규격 기본 내장"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite/id": {
-      "app": "snapportlite",
-      "locale": "id",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6nhusa.mp4",
-      "store_url": "https://apps.apple.com/id/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "Pas foto? Bikin di rumah aja",
-      "name": "Snapport Lite: Ambil pasfoto",
-      "search": "Snapport Lite",
-      "tags": [
-        "#UkuranPasfoto",
-        "#PotretPresisiSesuaiUkuran",
-        "#PasFoto",
-        "#BackgroundMerah",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "pas foto",
-        "background merah",
-        "background biru",
-        "ganti background",
-        "latar putih",
-        "cetak"
-      ],
-      "keyline": "Potret presisi sesuai ukuran",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Pas foto? Bikin di rumah aja",
-          "benefit": "35 ukuran foto siap pakai"
-        },
-        {
-          "id": "b",
-          "lead": "35 ukuran foto siap pakai",
-          "benefit": "Ganti latar jadi polos"
-        },
-        {
-          "id": "c",
-          "lead": "Fotomu tetap di iPhone",
-          "benefit": "35 ukuran foto siap pakai"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite/vi": {
-      "app": "snapportlite",
-      "locale": "vi",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/m2b0ai.mp4",
-      "store_url": "https://apps.apple.com/vn/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "Chụp ảnh thẻ ngay tại nhà",
-      "name": "Snapport Lite: Ảnh thẻ tại nhà",
-      "search": "Snapport Lite",
-      "tags": [
-        "#Ảnhthẻ4x6",
-        "#chụpảnhthẻ",
-        "#ảnhhộchiếu",
-        "#nềntrắng",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "chụp ảnh thẻ",
-        "ảnh hộ chiếu",
-        "nền trắng",
-        "chỉnh ảnh",
-        "tách nền",
-        "in ảnh"
-      ],
-      "keyline": "Cắt chân dung đúng kích cỡ",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Chụp ảnh thẻ ngay tại nhà",
-          "benefit": "35 mẫu kích thước có sẵn"
-        },
-        {
-          "id": "b",
-          "lead": "35 mẫu kích thước có sẵn",
-          "benefit": "Đổi phông nền trắng hoặc xanh"
-        },
-        {
-          "id": "c",
-          "lead": "Ảnh chỉ nằm trên iPhone của bạn",
-          "benefit": "35 mẫu kích thước có sẵn"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite/cs": {
-      "app": "snapportlite",
-      "locale": "cs",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/gi3g71.mp4",
-      "store_url": "https://apps.apple.com/cz/app/id6792856304?pt=118326163&ct=h7_snapportlite&mt=8",
-      "hook": "Fotka na pas? Vyfoťte se doma",
-      "name": "Snapport Lite: Foto na doklady",
-      "search": "Snapport Lite",
-      "tags": [
-        "#FotoNaDoklady",
-        "#PortrétyVPřesnémRozměru",
-        "#VelikostFotky",
-        "#BíléPozadí",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "průkazovka",
-        "oříznutí",
-        "velikost fotky",
-        "bílé pozadí",
-        "odstranit pozadí",
-        "tisk"
-      ],
-      "keyline": "Foto na doklady",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ef3e5309a8ca7ad1",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Fotka na pas? Vyfoťte se doma",
-          "benefit": "35 hotových rozměrů"
-        },
-        {
-          "id": "b",
-          "lead": "35 hotových rozměrů",
-          "benefit": "Změňte pozadí na jednobarevné"
-        },
-        {
-          "id": "c",
-          "lead": "Fotky zůstávají ve vašem iPhonu",
-          "benefit": "35 hotových rozměrů"
-        }
-      ],
-      "hook_best": "c"
     },
     "gmoneylite/en": {
       "app": "gmoneylite",
@@ -1740,7 +1391,7 @@
           "benefit": "現地通貨で記録、自国通貨に即換算"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "gmoneylite/ko": {
       "app": "gmoneylite",
@@ -1940,7 +1591,7 @@
           "benefit": "ワンタップで、アプリをロック"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lockhour/ko": {
       "app": "lockhour",
@@ -2244,7 +1895,7 @@
           "benefit": "Nghe rồi chọn ký hiệu đúng"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "aim990/en": {
       "app": "aim990",
@@ -2393,7 +2044,7 @@
           "benefit": "弱点に合わせた 30日プラン"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "aim990/ko": {
       "app": "aim990",
@@ -2493,7 +2144,7 @@
           "benefit": "Lộ trình 30 ngày theo điểm yếu"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "aim990/id": {
       "app": "aim990",
@@ -2542,7 +2193,7 @@
           "benefit": "Rencana 30 hari sesuai titik lemahmu"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "battai/en": {
       "app": "battai",
@@ -2894,7 +2545,7 @@
           "benefit": "テーマは 100種類"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "caldaily/ko": {
       "app": "caldaily",
@@ -3094,7 +2745,7 @@
           "benefit": "改善案をタップして、スコアアップ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "cvdesk/ko": {
       "app": "cvdesk",
@@ -3193,7 +2844,7 @@
           "benefit": "Ketuk perbaikan, naikkan skormu"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "cvdesk/th": {
       "app": "cvdesk",
@@ -3243,7 +2894,7 @@
           "benefit": "แตะคำแนะนำแก้ไข เพิ่มคะแนน"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "cyca/en": {
       "app": "cyca",
@@ -3392,7 +3043,7 @@
           "benefit": "アカウント不要、端末の中だけ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "cyca/ko": {
       "app": "cyca",
@@ -3491,7 +3142,7 @@
           "benefit": "Tanpa akun, data tetap di HP-mu"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "cyca/vi": {
       "app": "cyca",
@@ -3541,7 +3192,7 @@
           "benefit": "Không cần tài khoản, chỉ lưu trên máy bạn"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dailymatelite/en": {
       "app": "dailymatelite",
@@ -3690,7 +3341,7 @@
           "benefit": "14の生活テーマ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dailymatelite/ko": {
       "app": "dailymatelite",
@@ -3789,7 +3440,7 @@
           "benefit": "14 topik sehari-hari"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dailymatelite/vi": {
       "app": "dailymatelite",
@@ -3839,7 +3490,7 @@
           "benefit": "14 chủ đề đời thường"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dbhalo/en": {
       "app": "dbhalo",
@@ -3988,7 +3639,7 @@
           "benefit": "夜中の衝撃音も、時刻とdBで記録"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dbhalo/ko": {
       "app": "dbhalo",
@@ -4187,7 +3838,7 @@
           "benefit": "書き順どおりに、なぞり書き"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumiletters/ko": {
       "app": "lumiletters",
@@ -4286,7 +3937,7 @@
           "benefit": "تتبّع كل خط"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimath/en": {
       "app": "lumimath",
@@ -4435,7 +4086,7 @@
           "benefit": "字が読めなくても、遊べる"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimath/ko": {
       "app": "lumimath",
@@ -4634,7 +4285,7 @@
           "benefit": "着る物も持ち物も、ひと目でわかる"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumiweather/ko": {
       "app": "lumiweather",
@@ -4733,7 +4384,7 @@
           "benefit": "Langsung tahu pakai baju apa"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "maskmyfile/en": {
       "app": "maskmyfile",
@@ -4883,7 +4534,7 @@
           "benefit": "見落としは、手動で追加"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "maskmyfile/ko": {
       "app": "maskmyfile",
@@ -4983,7 +4634,7 @@
           "benefit": "Ξεχάσατε κάτι; Προσθέστε το"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "maskmyfile/cs": {
       "app": "maskmyfile",
@@ -5033,7 +4684,7 @@
           "benefit": "Něco chybí? Přidejte to"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "maskmyfile/pl": {
       "app": "maskmyfile",
@@ -5082,7 +4733,7 @@
           "benefit": "Coś pominięto? Dodaj"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "mochidonestamp/en": {
       "app": "mochidonestamp",
@@ -5231,7 +4882,7 @@
           "benefit": "済んだら、ワンタップ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "mochidonestamp/ko": {
       "app": "mochidonestamp",
@@ -5430,7 +5081,7 @@
           "benefit": "タグひとつで、全プロジェクトを集計"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "moneytag/ko": {
       "app": "moneytag",
@@ -5530,7 +5181,7 @@
           "benefit": "Một nhãn cộng dồn qua mọi dự án"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "moneytag/cs": {
       "app": "moneytag",
@@ -5579,7 +5230,7 @@
           "benefit": "Jeden štítek sečte vše napříč projekty"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "notesstudio100/en": {
       "app": "notesstudio100",
@@ -5728,7 +5379,7 @@
           "benefit": "ノートごとに、違うデザイン"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "notesstudio100/ko": {
       "app": "notesstudio100",
@@ -5827,7 +5478,7 @@
           "benefit": "У каждой тетради свой облик"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "notesstudio100/ar": {
       "app": "notesstudio100",
@@ -5876,7 +5527,7 @@
           "benefit": "لكل دفتر مظهره الخاص"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "onepageppt/en": {
       "app": "onepageppt",
@@ -6025,7 +5676,7 @@
           "benefit": "メモもPDFも、スクショも"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "onepageppt/ko": {
       "app": "onepageppt",
@@ -6274,7 +5925,7 @@
           "benefit": "フィルム加工が 100種以上"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "photocream/ko": {
       "app": "photocream",
@@ -6374,7 +6025,7 @@
           "benefit": "100+ 款胶片滤镜"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "photocream/cs": {
       "app": "photocream",
@@ -6423,7 +6074,7 @@
           "benefit": "100+ filmových filtrů"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "picclear/en": {
       "app": "picclear",
@@ -6770,7 +6421,7 @@
           "benefit": "保存した瞬間、自動でタグ付け"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "savetag/ko": {
       "app": "savetag",
@@ -6869,7 +6520,7 @@
           "benefit": "تُصنَّف تلقائيًا لحظة الحفظ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "savetag/cs": {
       "app": "savetag",
@@ -6918,7 +6569,7 @@
           "benefit": "Hned po uložení roztříděno"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "scanto/en": {
       "app": "scanto",
@@ -7068,7 +6719,7 @@
           "benefit": "数秒でPDFに"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "scanto/ko": {
       "app": "scanto",
@@ -7217,7 +6868,7 @@
           "benefit": "Jadi PDF dalam hitungan detik"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "sereno/en": {
       "app": "sereno",
@@ -7366,7 +7017,7 @@
           "benefit": "数十種類の、サウンド"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "sereno/ko": {
       "app": "sereno",
@@ -7565,7 +7216,7 @@
           "benefit": "スクショ内の文字で、検索できる"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "shotinbox/ko": {
       "app": "shotinbox",
@@ -7912,7 +7563,7 @@
           "benefit": "大きな時刻と、月間カレンダー"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "stayclock/ko": {
       "app": "stayclock",
@@ -8061,7 +7712,7 @@
           "benefit": "وقت كبير مع تقويم شهري"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripbeelite/en": {
       "app": "tripbeelite",
@@ -8194,7 +7845,8 @@
           "lead": "旅のしおりが、タイムラインに",
           "benefit": "リマインダーは、現地時間で"
         }
-      ]
+      ],
+      "hook_best": "b"
     },
     "tripbeelite/ko": {
       "app": "tripbeelite",
@@ -8388,7 +8040,7 @@
           "benefit": "移動日のミッションも、ワンタップで"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripplanet/ko": {
       "app": "tripplanet",
@@ -8487,7 +8139,7 @@
           "benefit": "Mise na den letu jedním klepnutím"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wifiaidlite/en": {
       "app": "wifiaidlite",
@@ -8636,7 +8288,7 @@
           "benefit": "Wi-Fi？DNS？それとも回線？"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wifiaidlite/ko": {
       "app": "wifiaidlite",
@@ -8735,7 +8387,7 @@
           "benefit": "WiFi, DNS, atau internet?"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wordmatelite/en": {
       "app": "wordmatelite",
@@ -8884,7 +8536,7 @@
           "benefit": "1分で完了"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wordmatelite/ko": {
       "app": "wordmatelite",
@@ -8983,7 +8635,7 @@
           "benefit": "Selesai dalam 1 menit"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wordmatelite/vi": {
       "app": "wordmatelite",
@@ -9033,7 +8685,7 @@
           "benefit": "Xong trong 1 phút"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "zipbox/en": {
       "app": "zipbox",
@@ -9182,7 +8834,7 @@
           "benefit": "中身を見て、それだけ取り出す"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "zipbox/ko": {
       "app": "zipbox",
@@ -9381,7 +9033,7 @@
           "benefit": "スクショもPDFもメモも、まとめて追加"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "aibriefpack/ko": {
       "app": "aibriefpack",
@@ -9581,7 +9233,7 @@
           "benefit": "スタートして、伏せるだけ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "studydown/ko": {
       "app": "studydown",
@@ -9770,7 +9422,7 @@
           "benefit": "UsageNowで、全アカウントの残量"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "claudeusagemini_b/de": {
       "app": "claudeusagemini_b",
@@ -9874,7 +9526,7 @@
           "benefit": "UsageNow muestra todas tus cuentas"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "claudeusagemini_b/fr": {
       "app": "claudeusagemini_b",
@@ -9926,7 +9578,7 @@
           "benefit": "UsageNow affiche tous vos comptes"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "countdaysnow_b/en": {
       "app": "countdaysnow_b",
@@ -10081,7 +9733,7 @@
           "benefit": "大切な日を、ウィジェットに"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "countdaysnow_b/ko": {
       "app": "countdaysnow_b",
@@ -10288,7 +9940,7 @@
           "benefit": "勉強も仕事も買い物も、ぜんぶ管理"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "mochi_b/ko": {
       "app": "mochi_b",
@@ -10493,7 +10145,7 @@
           "benefit": "Études, travail, courses au même endroit"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimission_b/en": {
       "app": "lumimission_b",
@@ -10648,7 +10300,7 @@
           "benefit": "おかたづけを、ミッションに"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimission_b/ko": {
       "app": "lumimission_b",
@@ -10751,7 +10403,7 @@
           "benefit": "Η τακτοποίηση γίνεται αποστολή"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimission_b/ar": {
       "app": "lumimission_b",
@@ -10803,370 +10455,7 @@
           "benefit": "حوّل الترتيب إلى مهمة"
         }
       ],
-      "hook_best": "c"
-    },
-    "snapportlite_b/en": {
-      "app": "snapportlite_b",
-      "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/gqji55.mp4",
-      "store_url": "https://apps.apple.com/us/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "Photo in an exact size?",
-      "name": "Snapport Lite: Take ID Photos",
-      "search": "Snapport Lite",
-      "tags": [
-        "#Photo",
-        "#Headshot",
-        "#China",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "headshot",
-        "white",
-        "print",
-        "china",
-        "inch",
-        "picture"
-      ],
-      "keyline": "Crop Portraits to Exact Size",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Photo in an exact size?",
-          "benefit": "28 countries and regions"
-        },
-        {
-          "id": "b",
-          "lead": "28 countries and regions",
-          "benefit": "Pinch, drag, rotate to fine-tune the crop"
-        },
-        {
-          "id": "c",
-          "lead": "Works offline",
-          "benefit": "28 countries and regions"
-        }
-      ],
       "hook_best": "b"
-    },
-    "snapportlite_b/zh-Hant": {
-      "app": "snapportlite_b",
-      "locale": "zh-Hant",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tbtc7v.mp4",
-      "store_url": "https://apps.apple.com/tw/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "需要特定尺寸 的照片嗎？",
-      "name": "Snapport Lite：在家拍證件照",
-      "search": "Snapport Lite",
-      "tags": [
-        "#相片沖印",
-        "#像素",
-        "#解析度",
-        "#自拍",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "護照照片",
-        "簽證照片",
-        "背景移除",
-        "相片沖印",
-        "像素",
-        "解析度"
-      ],
-      "keyline": "人像照裁成指定尺寸",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "需要特定尺寸，的照片嗎？",
-          "benefit": "涵蓋 28 個，國家與地區"
-        },
-        {
-          "id": "b",
-          "lead": "涵蓋 28 個，國家與地區",
-          "benefit": "縮放、拖曳、旋轉，微調裁切"
-        },
-        {
-          "id": "c",
-          "lead": "離線也能用",
-          "benefit": "涵蓋 28 個，國家與地區"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "snapportlite_b/ja": {
-      "app": "snapportlite_b",
-      "locale": "ja",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kkli8a.mp4",
-      "store_url": "https://apps.apple.com/jp/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "決まったサイズの 写真が必要？",
-      "name": "Snapport Lite：自宅で証明写真",
-      "search": "Snapport Lite",
-      "tags": [
-        "#履歴書",
-        "#背景白",
-        "#背景色",
-        "#切り抜き",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "就活写真",
-        "加工",
-        "パスポート用写真",
-        "履歴書",
-        "背景白",
-        "背景色"
-      ],
-      "keyline": "履歴書・各種申請のサイズに対応",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "決まったサイズの、写真が必要？",
-          "benefit": "28の国と地域に、対応"
-        },
-        {
-          "id": "b",
-          "lead": "28の国と地域に、対応",
-          "benefit": "ピンチ・移動・回転で、微調整"
-        },
-        {
-          "id": "c",
-          "lead": "オフラインで使える",
-          "benefit": "28の国と地域に、対応"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite_b/ko": {
-      "app": "snapportlite_b",
-      "locale": "ko",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/vwthc3.mp4",
-      "store_url": "https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "정해진 크기의 사진이 필요해요?",
-      "name": "Snapport Lite：집에서 증명사진",
-      "search": "Snapport Lite",
-      "tags": [
-        "#프로필",
-        "#배경지우기",
-        "#흰배경",
-        "#배경색",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "반명함",
-        "여권용사진",
-        "취업사진",
-        "프로필",
-        "배경지우기",
-        "흰배경"
-      ],
-      "keyline": "반명함·이력서용 크기 맞춤",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "정해진 크기의 사진이 필요해요?",
-          "benefit": "28개 국가·지역 규격 지원"
-        },
-        {
-          "id": "b",
-          "lead": "28개 국가·지역 규격 지원",
-          "benefit": "핀치·드래그·회전으로 세밀하게 조정"
-        },
-        {
-          "id": "c",
-          "lead": "오프라인에서도 작동",
-          "benefit": "28개 국가·지역 규격 지원"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite_b/id": {
-      "app": "snapportlite_b",
-      "locale": "id",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/cwt4n6.mp4",
-      "store_url": "https://apps.apple.com/id/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "Butuh foto ukuran tertentu?",
-      "name": "Snapport Lite: Ambil pasfoto",
-      "search": "Snapport Lite",
-      "tags": [
-        "#BackgroundBiru",
-        "#GantiBackground",
-        "#LatarPutih",
-        "#PotretPresisiSesuaiUkuran",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "pas foto",
-        "background merah",
-        "background biru",
-        "ganti background",
-        "latar putih",
-        "cetak"
-      ],
-      "keyline": "Potret presisi sesuai ukuran",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Butuh foto ukuran tertentu?",
-          "benefit": "Untuk 28 negara dan wilayah"
-        },
-        {
-          "id": "b",
-          "lead": "Untuk 28 negara dan wilayah",
-          "benefit": "Cubit, seret, putar, potongan sempurna"
-        },
-        {
-          "id": "c",
-          "lead": "Berfungsi offline",
-          "benefit": "Untuk 28 negara dan wilayah"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite_b/vi": {
-      "app": "snapportlite_b",
-      "locale": "vi",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jcqwqg.mp4",
-      "store_url": "https://apps.apple.com/vn/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "Cần ảnh đúng kích thước?",
-      "name": "Snapport Lite: Ảnh thẻ tại nhà",
-      "search": "Snapport Lite",
-      "tags": [
-        "#chỉnhảnh",
-        "#táchnền",
-        "#inảnh",
-        "#cỡảnh",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "chụp ảnh thẻ",
-        "ảnh hộ chiếu",
-        "nền trắng",
-        "chỉnh ảnh",
-        "tách nền",
-        "in ảnh"
-      ],
-      "keyline": "Cắt chân dung đúng kích cỡ",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Cần ảnh đúng kích thước?",
-          "benefit": "Cho 28 quốc gia và khu vực"
-        },
-        {
-          "id": "b",
-          "lead": "Cho 28 quốc gia và khu vực",
-          "benefit": "Chụm, kéo, xoay để tinh chỉnh khung cắt"
-        },
-        {
-          "id": "c",
-          "lead": "Hoạt động ngoại tuyến",
-          "benefit": "Cho 28 quốc gia và khu vực"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapportlite_b/cs": {
-      "app": "snapportlite_b",
-      "locale": "cs",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jeyd7c.mp4",
-      "store_url": "https://apps.apple.com/cz/app/id6792856304?pt=118326163&ct=h7_snapportlite_b&mt=8",
-      "hook": "Přesný rozměr fotky?",
-      "name": "Snapport Lite: Foto na doklady",
-      "search": "Snapport Lite",
-      "tags": [
-        "#OdstranitPozadí",
-        "#PortrétyVPřesnémRozměru",
-        "#VelikostFotky",
-        "#BíléPozadí",
-        "#SnapportLite"
-      ],
-      "keywords": [
-        "průkazovka",
-        "oříznutí",
-        "velikost fotky",
-        "bílé pozadí",
-        "odstranit pozadí",
-        "tisk"
-      ],
-      "keyline": "Foto na doklady",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "ca8589d8487df8b8",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "base": "snapportlite",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Přesný rozměr fotky?",
-          "benefit": "Pro 28 zemí a regionů"
-        },
-        {
-          "id": "b",
-          "lead": "Pro 28 zemí a regionů",
-          "benefit": "Sevřete, táhněte, otočte: doladíte výřez"
-        },
-        {
-          "id": "c",
-          "lead": "Funguje offline",
-          "benefit": "Pro 28 zemí a regionů"
-        }
-      ],
-      "hook_best": "c"
     },
     "unblurry_b/en": {
       "app": "unblurry_b",
@@ -11322,7 +10611,7 @@
           "benefit": "シャープで、手ブレを救済"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry_b/ko": {
       "app": "unblurry_b",
@@ -11426,7 +10715,7 @@
           "benefit": "Gør billeder skarpere"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry_b/nl": {
       "app": "unblurry_b",
@@ -11477,7 +10766,7 @@
           "benefit": "Slimme modi verscherpen"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry_b/nb": {
       "app": "unblurry_b",
@@ -11529,7 +10818,7 @@
           "benefit": "Smarte moduser skjerper"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "unblurry_b/pt-BR": {
       "app": "unblurry_b",
@@ -11735,7 +11024,7 @@
           "benefit": "最新レートを、約6時間ごとに取得"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "gmoneylite_b/ko": {
       "app": "gmoneylite_b",
@@ -11942,7 +11231,7 @@
           "benefit": "場面ごとの、集中モード"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lockhour_b/ko": {
       "app": "lockhour_b",
@@ -12149,7 +11438,7 @@
           "benefit": "正しい記号で、フレンドにごはん"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumibopomofo_b/ko": {
       "app": "lumibopomofo_b",
@@ -12253,7 +11542,7 @@
           "benefit": "Chọn đúng ký hiệu"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "ledmovingtext/en": {
       "app": "ledmovingtext",
@@ -12405,7 +11694,7 @@
           "benefit": "遠くからでも、はっきり見える"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "ledmovingtext/ko": {
       "app": "ledmovingtext",
@@ -12557,7 +11846,7 @@
           "benefit": "อยู่ไกลแค่ไหน ก็มองเห็นชัด"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dailymate/en": {
       "app": "dailymate",
@@ -12706,7 +11995,7 @@
           "benefit": "どのテーマも 3レベル"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "dailymate/ko": {
       "app": "dailymate",
@@ -13004,7 +12293,7 @@
           "benefit": "Lihat ke mana uangmu, per kategori"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "hourstag/en": {
       "app": "hourstag",
@@ -13153,7 +12442,7 @@
           "benefit": "必要？欲しい？それとも衝動？"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "hourstag/ko": {
       "app": "hourstag",
@@ -13352,7 +12641,7 @@
           "benefit": "音を聞いて、正しい魚を釣ろう"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumibopomofopro/ko": {
       "app": "lumibopomofopro",
@@ -13551,7 +12840,7 @@
           "benefit": "画面でなぞって、プリントでも練習"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumiletterspro/ko": {
       "app": "lumiletterspro",
@@ -13750,7 +13039,7 @@
           "benefit": "レベルに合わせた20問、解答つき"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimathpro/ko": {
       "app": "lumimathpro",
@@ -13949,7 +13238,7 @@
           "benefit": "できたら1タップ、相棒が大よろこび"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumimissionpro/ko": {
       "app": "lumimissionpro",
@@ -13997,363 +13286,6 @@
           "id": "c",
           "lead": "보호자는 전체 기록까지 확인",
           "benefit": "한 번 탭하면 친구가 환호해요"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapport/en": {
-      "app": "snapport",
-      "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/qt2s3v.mp4",
-      "store_url": "https://apps.apple.com/us/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "Passport photo? Take it at home",
-      "name": "Snapport: Passport & ID Photos",
-      "search": "Snapport",
-      "tags": [
-        "#PassportIDPhotos",
-        "#2x235x45Sizes",
-        "#PrintSheet",
-        "#GreenCardPhoto",
-        "#Snapport"
-      ],
-      "keywords": [
-        "biometric",
-        "green card photo",
-        "student",
-        "badge photo",
-        "layout",
-        "resume"
-      ],
-      "keyline": "2x2 35x45 Sizes, Print Sheet",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Passport photo? Take it at home",
-          "benefit": "Guides for head, eyes and chin"
-        },
-        {
-          "id": "b",
-          "lead": "Guides for head, eyes and chin",
-          "benefit": "Background: white, gray, blue or red"
-        },
-        {
-          "id": "c",
-          "lead": "All on your iPhone, never uploaded",
-          "benefit": "Guides for head, eyes and chin"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "snapport/zh-Hant": {
-      "app": "snapport",
-      "locale": "zh-Hant",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/23otjv.mp4",
-      "store_url": "https://apps.apple.com/tw/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "護照照片 在家就能拍",
-      "name": "Snapport: 護照證件照",
-      "search": "Snapport",
-      "tags": [
-        "#護照證件照",
-        "#護照照片",
-        "#簽證照片",
-        "#身分證照片",
-        "#Snapport"
-      ],
-      "keywords": [
-        "護照照片",
-        "簽證照片",
-        "身分證照片",
-        "身份證照片",
-        "履歷照",
-        "學生證照片"
-      ],
-      "keyline": "大頭照排版・台胞證白底照片",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "護照照片，在家就能拍",
-          "benefit": "頭頂、眼線、下巴，對齊線"
-        },
-        {
-          "id": "b",
-          "lead": "頭頂、眼線、下巴，對齊線",
-          "benefit": "背景換成白色，灰、藍、紅也行"
-        },
-        {
-          "id": "c",
-          "lead": "全程在 iPhone 處理，不上傳",
-          "benefit": "頭頂、眼線、下巴，對齊線"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "snapport/ja": {
-      "app": "snapport",
-      "locale": "ja",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/l3uurz.mp4",
-      "store_url": "https://apps.apple.com/jp/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "パスポート写真、 自宅で撮れる",
-      "name": "Snapport: パスポート証明写真",
-      "search": "Snapport",
-      "tags": [
-        "#パスポート証明写真",
-        "#パスポート写真",
-        "#ビザ写真",
-        "#履歴書写真",
-        "#Snapport"
-      ],
-      "keywords": [
-        "パスポート写真",
-        "ビザ写真",
-        "履歴書写真",
-        "マイナンバー写真",
-        "免許証写真",
-        "写真作成"
-      ],
-      "keyline": "学生証・社員証の写真も自宅で撮影",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "パスポート写真、自宅で撮れる",
-          "benefit": "頭頂・目線・あごの、ガイドに合わせる"
-        },
-        {
-          "id": "b",
-          "lead": "頭頂・目線・あごの、ガイドに合わせる",
-          "benefit": "背景を白に、グレー・青・赤も"
-        },
-        {
-          "id": "c",
-          "lead": "すべてiPhone上で処理、アップロードなし",
-          "benefit": "頭頂・目線・あごの、ガイドに合わせる"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapport/ko": {
-      "app": "snapport",
-      "locale": "ko",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/51amhr.mp4",
-      "store_url": "https://apps.apple.com/kr/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "여권 사진, 집에서 찍어요",
-      "name": "Snapport: 여권·신분증 사진",
-      "search": "Snapport",
-      "tags": [
-        "#여권신분증사진",
-        "#여권사진",
-        "#비자사진",
-        "#신분증사진",
-        "#Snapport"
-      ],
-      "keywords": [
-        "여권사진",
-        "비자사진",
-        "신분증사진",
-        "민증사진",
-        "이력서사진",
-        "흰색배경"
-      ],
-      "keyline": "사원증·학생증 규격 사진",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "여권 사진, 집에서 찍어요",
-          "benefit": "머리 위, 눈높이, 턱 가이드에 맞춰요"
-        },
-        {
-          "id": "b",
-          "lead": "머리 위, 눈높이, 턱 가이드에 맞춰요",
-          "benefit": "배경을 흰색으로 회색·파랑·빨강도"
-        },
-        {
-          "id": "c",
-          "lead": "모두 아이폰 안에서 업로드 없음",
-          "benefit": "머리 위, 눈높이, 턱 가이드에 맞춰요"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapport/de": {
-      "app": "snapport",
-      "locale": "de",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tcyow5.mp4",
-      "store_url": "https://apps.apple.com/de/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "Visumfoto? Mach es zu Hause",
-      "name": "Snapport: Pass- & Ausweisfoto",
-      "search": "Snapport",
-      "tags": [
-        "#PassAusweisfoto",
-        "#35x45Passbild",
-        "#BiometrischesPassbild",
-        "#VisumFoto",
-        "#Snapport"
-      ],
-      "keywords": [
-        "biometrisches passbild",
-        "passfoto",
-        "visum foto",
-        "ausweisfoto",
-        "bewerbungsfoto",
-        "lebenslauf foto"
-      ],
-      "keyline": "35x45 Passbild, Druckbogen",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Visumfoto? Mach es zu Hause",
-          "benefit": "Linien für Kopf, Augen und Kinn"
-        },
-        {
-          "id": "b",
-          "lead": "Linien für Kopf, Augen und Kinn",
-          "benefit": "Hintergrund: Weiß, Grau, Blau oder Rot"
-        },
-        {
-          "id": "c",
-          "lead": "Alles auf dem iPhone, nie hochgeladen",
-          "benefit": "Linien für Kopf, Augen und Kinn"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "snapport/es": {
-      "app": "snapport",
-      "locale": "es",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/dmsjhy.mp4",
-      "store_url": "https://apps.apple.com/es/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "¿Pasaporte? Foto en casa",
-      "name": "Snapport: Foto Carnet DNI",
-      "search": "Snapport",
-      "tags": [
-        "#FotoCarnetDNI",
-        "#HojaParaImprimir",
-        "#FotoVisa",
-        "#FotoIdentidad",
-        "#Snapport"
-      ],
-      "keywords": [
-        "foto visa",
-        "foto identidad",
-        "foto biométrica",
-        "foto documentos",
-        "foto cv",
-        "foto estudiante"
-      ],
-      "keyline": "35x45 y hoja para imprimir",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "¿Pasaporte? Foto en casa",
-          "benefit": "Guías de cabeza, ojos y mentón"
-        },
-        {
-          "id": "b",
-          "lead": "Guías de cabeza, ojos y mentón",
-          "benefit": "Fondo blanco, gris, azul o rojo"
-        },
-        {
-          "id": "c",
-          "lead": "Todo en tu iPhone, sin subir nada",
-          "benefit": "Guías de cabeza, ojos y mentón"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapport/fr": {
-      "app": "snapport",
-      "locale": "fr",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7hotxe.mp4",
-      "store_url": "https://apps.apple.com/fr/app/id6780575828?pt=118326163&ct=h7_snapport&mt=8",
-      "hook": "Photo d'identité ? À la maison",
-      "name": "Snapport : Photo d'identité",
-      "search": "Snapport",
-      "tags": [
-        "#PhotoDidentité",
-        "#PlancheÀImprimer",
-        "#PhotoVisa",
-        "#PhotoOfficielle",
-        "#Snapport"
-      ],
-      "keywords": [
-        "photo visa",
-        "photo officielle",
-        "photo biométrique",
-        "photo permis",
-        "photo cv",
-        "photo étudiant"
-      ],
-      "keyline": "35x45, planche à imprimer",
-      "duration": 13.5,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "fcd71a4437c5bd8c",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Photo d'identité ? À la maison",
-          "benefit": "Repères tête, yeux et menton"
-        },
-        {
-          "id": "b",
-          "lead": "Repères tête, yeux et menton",
-          "benefit": "Fond blanc, gris, bleu ou rouge"
-        },
-        {
-          "id": "c",
-          "lead": "Tout sur l'iPhone, rien n'est envoyé",
-          "benefit": "Repères tête, yeux et menton"
         }
       ],
       "hook_best": "c"
@@ -14490,7 +13422,8 @@
           "lead": "Appleマップを、ワンタップで",
           "benefit": "オフラインでも、旅の計画ができる"
         }
-      ]
+      ],
+      "hook_best": "b"
     },
     "tripbee/ko": {
       "app": "tripbee",
@@ -14683,7 +13616,7 @@
           "benefit": "ワンタップで診断"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wifiaid/ko": {
       "app": "wifiaid",
@@ -14882,7 +13815,7 @@
           "benefit": "Apple Watchでも"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "wordmate/ko": {
       "app": "wordmate",
@@ -15184,7 +14117,7 @@
           "benefit": "Claude, Codex, Copilot y Gemini"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "claudeusagemini/fr": {
       "app": "claudeusagemini",
@@ -15234,7 +14167,7 @@
           "benefit": "Claude, Codex, Copilot et Gemini"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "hourstaglite/en": {
       "app": "hourstaglite",
@@ -15386,7 +14319,7 @@
           "benefit": "必要？欲しい？それとも衝動？"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "hourstaglite/ko": {
       "app": "hourstaglite",
@@ -15539,7 +14472,7 @@
           "benefit": "Besoin, envie ou impulsion ?"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "hourstaglite_b/en": {
       "app": "hourstaglite_b",
@@ -15644,7 +14577,7 @@
           "benefit": "HoursTag Liteで、衝動買いを時間に換算"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "hourstaglite_b/de": {
       "app": "hourstaglite_b",
@@ -15749,7 +14682,7 @@
           "benefit": "HoursTag Lite affiche vos achats en heures"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "ledmovingtext_b/th": {
       "app": "ledmovingtext_b",
@@ -15802,7 +14735,7 @@
           "benefit": "LED Moving Text มีป้ายสำเร็จรูปพร้อมใช้"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "ledmovingtext_b/de": {
       "app": "ledmovingtext_b",
@@ -15907,219 +14840,7 @@
           "benefit": "LED Moving Textなら、テンプレートですぐ"
         }
       ],
-      "hook_best": "c"
-    },
-    "snapport_b/de": {
-      "app": "snapport_b",
-      "locale": "de",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f87sl4.mp4",
-      "store_url": "https://apps.apple.com/de/app/id6780575828?pt=118326163&ct=h7_snapport_b&mt=8",
-      "hook": "Visumfoto bis morgen?",
-      "name": "Snapport: Pass- & Ausweisfoto",
-      "search": "Snapport",
-      "tags": [
-        "#Bewerbungsfoto",
-        "#LebenslaufFoto",
-        "#35x45Passbild",
-        "#BiometrischesPassbild",
-        "#Snapport"
-      ],
-      "keywords": [
-        "biometrisches passbild",
-        "passfoto",
-        "visum foto",
-        "ausweisfoto",
-        "bewerbungsfoto",
-        "lebenslauf foto"
-      ],
-      "keyline": "35x45 Passbild, Druckbogen",
-      "duration": 12.0,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "641b81215133709f",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "base": "snapport",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Visumfoto bis morgen?",
-          "benefit": "Snapport: Formate nach Land"
-        },
-        {
-          "id": "b",
-          "lead": "Snapport: Formate nach Land",
-          "benefit": "Hintergrund weiß mit einem Tipp"
-        },
-        {
-          "id": "c",
-          "lead": "Foto fertig",
-          "benefit": "Snapport: Formate nach Land"
-        }
-      ],
       "hook_best": "b"
-    },
-    "snapport_b/en": {
-      "app": "snapport_b",
-      "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/ioym0h.mp4",
-      "store_url": "https://apps.apple.com/us/app/id6780575828?pt=118326163&ct=h7_snapport_b&mt=8",
-      "hook": "Visa photo due tomorrow?",
-      "name": "Snapport: Passport & ID Photos",
-      "search": "Snapport",
-      "tags": [
-        "#BadgePhoto",
-        "#WhiteBackground",
-        "#2x235x45Sizes",
-        "#PrintSheet",
-        "#Snapport"
-      ],
-      "keywords": [
-        "biometric",
-        "green card photo",
-        "student",
-        "badge photo",
-        "layout",
-        "resume"
-      ],
-      "keyline": "2x2 35x45 Sizes, Print Sheet",
-      "duration": 12.0,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "641b81215133709f",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "base": "snapport",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Visa photo due tomorrow?",
-          "benefit": "Snapport has size templates by country"
-        },
-        {
-          "id": "b",
-          "lead": "Snapport has size templates by country",
-          "benefit": "Background to white in one tap"
-        },
-        {
-          "id": "c",
-          "lead": "Photo ready",
-          "benefit": "Snapport has size templates by country"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "snapport_b/es": {
-      "app": "snapport_b",
-      "locale": "es",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/hvuaq9.mp4",
-      "store_url": "https://apps.apple.com/es/app/id6780575828?pt=118326163&ct=h7_snapport_b&mt=8",
-      "hook": "¿Foto de visa para mañana?",
-      "name": "Snapport: Foto Carnet DNI",
-      "search": "Snapport",
-      "tags": [
-        "#FotoBiométrica",
-        "#FotoDocumentos",
-        "#FotoCv",
-        "#FotoEstudiante",
-        "#Snapport"
-      ],
-      "keywords": [
-        "foto visa",
-        "foto identidad",
-        "foto biométrica",
-        "foto documentos",
-        "foto cv",
-        "foto estudiante"
-      ],
-      "keyline": "35x45 y hoja para imprimir",
-      "duration": 12.0,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "641b81215133709f",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "base": "snapport",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "¿Foto de visa para mañana?",
-          "benefit": "Snapport: medidas por país"
-        },
-        {
-          "id": "b",
-          "lead": "Snapport: medidas por país",
-          "benefit": "Fondo blanco con un toque"
-        },
-        {
-          "id": "c",
-          "lead": "Foto lista",
-          "benefit": "Snapport: medidas por país"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "snapport_b/fr": {
-      "app": "snapport_b",
-      "locale": "fr",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/xdwypo.mp4",
-      "store_url": "https://apps.apple.com/fr/app/id6780575828?pt=118326163&ct=h7_snapport_b&mt=8",
-      "hook": "Photo de visa pour demain ?",
-      "name": "Snapport : Photo d'identité",
-      "search": "Snapport",
-      "tags": [
-        "#PhotoBiométrique",
-        "#PhotoPermis",
-        "#PhotoCv",
-        "#PhotoÉtudiant",
-        "#Snapport"
-      ],
-      "keywords": [
-        "photo visa",
-        "photo officielle",
-        "photo biométrique",
-        "photo permis",
-        "photo cv",
-        "photo étudiant"
-      ],
-      "keyline": "35x45, planche à imprimer",
-      "duration": 12.0,
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "641b81215133709f",
-        "real_recording": true,
-        "rules": "2026-10-18"
-      },
-      "base": "snapport",
-      "variant": "b",
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Photo de visa pour demain ?",
-          "benefit": "Snapport : formats par pays"
-        },
-        {
-          "id": "b",
-          "lead": "Snapport : formats par pays",
-          "benefit": "Fond blanc en un geste"
-        },
-        {
-          "id": "c",
-          "lead": "Photo prête",
-          "benefit": "Snapport : formats par pays"
-        }
-      ],
-      "hook_best": "c"
     },
     "aim990_t10/fr": {
       "app": "aim990_t10",
@@ -16170,7 +14891,7 @@
           "benefit": "Un plan sur 30 jours autour de vos faiblesses"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "aim990_t10b/vi": {
       "app": "aim990_t10b",
@@ -16222,7 +14943,7 @@
           "benefit": "Lộ trình 30 ngày theo điểm yếu"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "battai_t10/ko": {
       "app": "battai_t10",
@@ -16381,7 +15102,7 @@
           "benefit": "Claude・Codex・ Copilot・Geminiをまとめて"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "cvdesk_t10/en": {
       "app": "cvdesk_t10",
@@ -16478,7 +15199,7 @@
           "benefit": "Bez účtu. Zostáva v telefóne"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumibopomofo_t10/zh-Hant": {
       "app": "lumibopomofo_t10",
@@ -16583,7 +15304,7 @@
           "benefit": "音を聞いて、正しい魚を釣ろう"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumiletters_t10/zh-Hant": {
       "app": "lumiletters_t10",
@@ -16789,7 +15510,7 @@
           "benefit": "大きな時刻と、月間カレンダー"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripbee_t10/id": {
       "app": "tripbee_t10",
@@ -16835,7 +15556,8 @@
           "lead": "Buka di Maps satu ketukan",
           "benefit": "Rencanakan trip, bahkan offline"
         }
-      ]
+      ],
+      "hook_best": "b"
     },
     "tripbee_t10b/zh-Hant": {
       "app": "tripbee_t10b",
@@ -16985,7 +15707,7 @@
           "benefit": "ぼやけた1枚を、選んで"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "easyam/en": {
       "app": "easyam",
@@ -17135,7 +15857,7 @@
           "benefit": "祝日は、自動でスキップ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "easyam/ko": {
       "app": "easyam",
@@ -17433,7 +16155,7 @@
           "benefit": "セーブは4スロット、最大12まで・サムネイル付き"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "gbago/ko": {
       "app": "gbago",
@@ -17730,7 +16452,7 @@
           "benefit": "かわいい猫の、ミニゲーム200種"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "foldparty/ko": {
       "app": "foldparty",
@@ -17879,7 +16601,7 @@
           "benefit": "200 minijuegos de gatos adorables"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripbeecute/en": {
       "app": "tripbeecute",
@@ -18028,7 +16750,7 @@
           "benefit": "かわいい1冊に、旅のすべてを1ページで"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripbeecute/ko": {
       "app": "tripbeecute",
@@ -18176,7 +16898,7 @@
           "benefit": "Un librito bonito: todo el viaje en una página"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "kumo/en": {
       "app": "kumo",
@@ -18325,7 +17047,7 @@
           "benefit": "体重の記録は 1日10秒"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "kumo/ko": {
       "app": "kumo",
@@ -18473,7 +17195,7 @@
           "benefit": "Anota tu peso en 10 segundos"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "metrotimehelper/en": {
       "app": "metrotimehelper",
@@ -18622,7 +17344,7 @@
           "benefit": "乗車と乗り換えを、区間ごとのタイムライン"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "metrotimehelper/ko": {
       "app": "metrotimehelper",
@@ -18925,7 +17647,7 @@
           "benefit": "所以每一组都，为两块屏构图"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "duowallpaperstudio_f/en": {
       "app": "duowallpaperstudio_f",
@@ -19028,7 +17750,7 @@
           "benefit": "読み込むのは、選んだ写真だけ"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "duowallpaperstudio_f/de": {
       "app": "duowallpaperstudio_f",
@@ -19132,7 +17854,7 @@
           "benefit": "你的照片，只留在你的设备上"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "mochi_widget/en": {
       "app": "mochi_widget",
@@ -19389,7 +18111,7 @@
           "benefit": "チップも割り勘も、まとめて"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "caldaily_b/ko": {
       "app": "caldaily_b",
@@ -19596,7 +18318,7 @@
           "benefit": "タップして、声調の違いを聞く"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "lumibopomofo_c/ko": {
       "app": "lumibopomofo_c",
@@ -19700,7 +18422,7 @@
           "benefit": "Chạm để nghe thanh điệu đổi"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripplanet_b/en": {
       "app": "tripplanet_b",
@@ -19855,7 +18577,7 @@
           "benefit": "ミッション達成で、ごほうびGET"
         }
       ],
-      "hook_best": "c"
+      "hook_best": "b"
     },
     "tripplanet_b/ko": {
       "app": "tripplanet_b",
@@ -19958,7 +18680,304 @@
           "benefit": "Mise splněna? Sbírejte odměny"
         }
       ],
+      "hook_best": "b"
+    },
+    "keymochi/en": {
+      "app": "keymochi",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8f94aa45a7.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6840740260?pt=118326163&ct=h7_keymochi&mt=8",
+      "hook": "Your language, cute keys",
+      "name": "Keymochi: Foldable Keyboard",
+      "search": "Keymochi keyboard",
+      "tags": [
+        "#FoldableKeyboard",
+        "#Cute",
+        "#Themes",
+        "#KeymochiKeyboard"
+      ],
+      "keywords": [
+        "multilingual",
+        "aesthetic",
+        "kawaii",
+        "pastel",
+        "keycap",
+        "typewriter"
+      ],
+      "keyline": "Cute Themes for 40+ Languages",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "01a04d4aa018a072",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Your language, cute keys",
+          "benefit": "Switch languages with one key"
+        },
+        {
+          "id": "b",
+          "lead": "Switch languages with one key",
+          "benefit": "Pick from 200 jelly, cream, glass"
+        },
+        {
+          "id": "c",
+          "lead": "One-hand mode either side",
+          "benefit": "Switch languages with one key"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "keymochi/zh-Hant": {
+      "app": "keymochi",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/d7f1509118.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=h7_keymochi&mt=8",
+      "hook": "你的語言，也有可愛鍵盤",
+      "name": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款",
+      "search": "Keymochi 鍵盤",
+      "tags": [
+        "#注音鍵盤",
+        "#倉頡輸入法",
+        "#速成輸入法",
+        "#輸入法",
+        "#Keymochi鍵盤"
+      ],
+      "keywords": [
+        "注音鍵盤",
+        "倉頡輸入法",
+        "速成輸入法",
+        "輸入法",
+        "皮膚",
+        "美化"
+      ],
+      "keyline": "注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "01a04d4aa018a072",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "你的語言，也有可愛鍵盤",
+          "benefit": "一個鍵，切換語言"
+        },
+        {
+          "id": "b",
+          "lead": "一個鍵，切換語言",
+          "benefit": "可選 200 款主題，果凍・奶霜・玻璃"
+        },
+        {
+          "id": "c",
+          "lead": "單手模式，左右手都好按",
+          "benefit": "一個鍵，切換語言"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "keymochi/ja": {
+      "app": "keymochi",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9398f497e7.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6840740260?pt=118326163&ct=h7_keymochi&mt=8",
+      "hook": "あなたの言語にもかわいいキーボード",
+      "name": "Keymochi 折りたたみキーボード・着せ替え",
+      "search": "Keymochi キーボード",
+      "tags": [
+        "#おしゃれ",
+        "#可愛い",
+        "#背景",
+        "#スキン",
+        "#Keymochiキーボード"
+      ],
+      "keywords": [
+        "おしゃれ",
+        "可愛い",
+        "背景",
+        "スキン",
+        "パステル",
+        "ネオン"
+      ],
+      "keyline": "かわいいテーマ200種とキー音・日本語も韓国語も40言語以上",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "01a04d4aa018a072",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "あなたの言語にも、かわいいキーボード",
+          "benefit": "ワンキーで、言語を切り替え"
+        },
+        {
+          "id": "b",
+          "lead": "ワンキーで、言語を切り替え",
+          "benefit": "200種から選べる、ジェリー・クリーム・ガラス"
+        },
+        {
+          "id": "c",
+          "lead": "片手モード、左右どちらでも",
+          "benefit": "ワンキーで、言語を切り替え"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "keymochi/ko": {
+      "app": "keymochi",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/e608e551d6.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=h7_keymochi&mt=8",
+      "hook": "내 언어에도 귀여운 키보드",
+      "name": "Keymochi: 폴더블 키보드 꾸미기 테마",
+      "search": "Keymochi 키보드",
+      "tags": [
+        "#폴더블키보드꾸미기테마",
+        "#예쁜",
+        "#파스텔",
+        "#모찌",
+        "#Keymochi키보드"
+      ],
+      "keywords": [
+        "예쁜",
+        "파스텔",
+        "모찌",
+        "말랑",
+        "젤리",
+        "글래스"
+      ],
+      "keyline": "귀여운 감성 200종·키소리·한글 등 40여 개 언어",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "01a04d4aa018a072",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "내 언어에도 귀여운 키보드",
+          "benefit": "키 하나로 언어 전환"
+        },
+        {
+          "id": "b",
+          "lead": "키 하나로 언어 전환",
+          "benefit": "200종 중에서 고르기 젤리·크림·글라스"
+        },
+        {
+          "id": "c",
+          "lead": "한 손 모드 왼쪽·오른쪽 자유롭게",
+          "benefit": "키 하나로 언어 전환"
+        }
+      ],
       "hook_best": "c"
+    },
+    "keymochi/de": {
+      "app": "keymochi",
+      "locale": "de",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/32f423d6ea.mp4",
+      "store_url": "https://apps.apple.com/de/app/id6840740260?pt=118326163&ct=h7_keymochi&mt=8",
+      "hook": "Deine Sprache verdient süße Tasten",
+      "name": "Keymochi: Geteilte Tastatur",
+      "search": "Keymochi Tastatur",
+      "tags": [
+        "#GeteilteTastatur",
+        "#Mehrsprachig",
+        "#Süße",
+        "#KeymochiTastatur"
+      ],
+      "keywords": [
+        "hintergrund",
+        "mehrsprachig",
+        "ästhetisch",
+        "kawaii",
+        "falthandy",
+        "einhändig"
+      ],
+      "keyline": "Süße Themes für 40+ Sprachen",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "01a04d4aa018a072",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Deine Sprache verdient süße Tasten",
+          "benefit": "Sprache wechseln mit einer Taste"
+        },
+        {
+          "id": "b",
+          "lead": "Sprache wechseln mit einer Taste",
+          "benefit": "200 Themes zur Wahl: Gelee, Creme, Glas"
+        },
+        {
+          "id": "c",
+          "lead": "Einhandmodus links oder rechts",
+          "benefit": "Sprache wechseln mit einer Taste"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "keymochi/es": {
+      "app": "keymochi",
+      "locale": "es",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f825572299.mp4",
+      "store_url": "https://apps.apple.com/es/app/id6840740260?pt=118326163&ct=h7_keymochi&mt=8",
+      "hook": "Tu idioma merece un teclado bonito",
+      "name": "Keymochi: teclado dividido",
+      "search": "Keymochi teclado",
+      "tags": [
+        "#TecladoDividido",
+        "#TemasBonitos",
+        "#40Idiomas",
+        "#KeymochiTeclado"
+      ],
+      "keywords": [
+        "plegable",
+        "móvil",
+        "mano",
+        "kawaii",
+        "cuqui",
+        "estético"
+      ],
+      "keyline": "Temas bonitos en 40+ idiomas",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "01a04d4aa018a072",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Tu idioma merece un teclado bonito",
+          "benefit": "Cambia de idioma con una tecla"
+        },
+        {
+          "id": "b",
+          "lead": "Cambia de idioma con una tecla",
+          "benefit": "200 temas a elegir: gelatina, crema, cristal"
+        },
+        {
+          "id": "c",
+          "lead": "Modo una mano a izquierda o derecha",
+          "benefit": "Cambia de idioma con una tecla"
+        }
+      ],
+      "hook_best": "b"
     }
   },
   "seo": {
@@ -20200,6 +19219,153 @@
           "#바코드",
           "#스캐너",
           "#QRCodeHalo"
+        ]
+      }
+    },
+    "snapport": {
+      "en": {
+        "keywords": [
+          "biometric",
+          "green card photo",
+          "student",
+          "badge photo",
+          "layout",
+          "resume"
+        ],
+        "keyline": "Passport & ID Photos",
+        "tags": [
+          "#PassportIDPhotos",
+          "#2x235x45Sizes",
+          "#PrintSheet",
+          "#GreenCardPhoto",
+          "#Snapport"
+        ]
+      },
+      "zh-Hant": {
+        "keywords": [
+          "護照照片",
+          "簽證照片",
+          "身分證照片",
+          "身份證照片",
+          "履歷照",
+          "學生證照片"
+        ],
+        "keyline": "護照證件照",
+        "tags": [
+          "#護照證件照",
+          "#護照照片",
+          "#簽證照片",
+          "#身分證照片",
+          "#Snapport"
+        ]
+      },
+      "ja": {
+        "keywords": [
+          "パスポート写真",
+          "ビザ写真",
+          "履歴書写真",
+          "マイナンバー写真",
+          "免許証写真",
+          "写真作成"
+        ],
+        "keyline": "パスポート証明写真",
+        "tags": [
+          "#パスポート証明写真",
+          "#パスポート写真",
+          "#ビザ写真",
+          "#履歴書写真",
+          "#Snapport"
+        ]
+      },
+      "ko": {
+        "keywords": [
+          "여권사진",
+          "비자사진",
+          "신분증사진",
+          "민증사진",
+          "이력서사진",
+          "흰색배경"
+        ],
+        "keyline": "여권·신분증 사진",
+        "tags": [
+          "#여권신분증사진",
+          "#여권사진",
+          "#비자사진",
+          "#신분증사진",
+          "#Snapport"
+        ]
+      }
+    },
+    "snapportlite": {
+      "en": {
+        "keywords": [
+          "headshot",
+          "white",
+          "print",
+          "china",
+          "inch",
+          "picture"
+        ],
+        "keyline": "ID Photo Sizes",
+        "tags": [
+          "#IDPhotoSizes",
+          "#Crop",
+          "#Portraits",
+          "#SnapportLite"
+        ]
+      },
+      "zh-Hant": {
+        "keywords": [
+          "護照照片",
+          "簽證照片",
+          "背景移除",
+          "相片沖印",
+          "像素",
+          "解析度"
+        ],
+        "keyline": "證件照尺寸",
+        "tags": [
+          "#證件照尺寸",
+          "#護照照片",
+          "#簽證照片",
+          "#背景移除",
+          "#SnapportLite"
+        ]
+      },
+      "ja": {
+        "keywords": [
+          "就活写真",
+          "加工",
+          "パスポート用写真",
+          "履歴書",
+          "背景白",
+          "背景色"
+        ],
+        "keyline": "履歴書・各種申請のサイズに対応",
+        "tags": [
+          "#証明写真サイズ",
+          "#就活写真",
+          "#加工",
+          "#パスポート用写真",
+          "#SnapportLite"
+        ]
+      },
+      "ko": {
+        "keywords": [
+          "반명함",
+          "여권용사진",
+          "취업사진",
+          "프로필",
+          "배경지우기",
+          "흰배경"
+        ],
+        "keyline": "반명함·이력서용 크기 맞춤",
+        "tags": [
+          "#증명사진사이즈",
+          "#반명함",
+          "#여권용사진",
+          "#취업사진",
+          "#SnapportLite"
         ]
       }
     },
@@ -24882,38 +24048,62 @@
     },
     {
       "date": "2026-12-17",
-      "slot": 9,
+      "slot": 8,
       "channel": "telegram",
-      "clip": "caldaily/zh-Hant",
+      "clip": "tripplanet_b/ja",
       "floor": true
     },
     {
       "date": "2026-12-17",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumiweather/en",
-      "floor": true
-    },
-    {
-      "date": "2026-12-18",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "moneytag/ja",
-      "floor": true
-    },
-    {
-      "date": "2026-12-18",
-      "slot": 1,
+      "slot": 9,
       "channel": "telegram",
       "clip": "ledmovingtext/ko",
       "floor": true
     },
     {
+      "date": "2026-12-17",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "keymochi/en"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "keymochi/en"
+    },
+    {
+      "date": "2026-12-17",
+      "slot": 18,
+      "channel": "telegram",
+      "clip": "metrotimehelper/en"
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "cvdesk/ko",
+      "floor": true
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "lumimission/zh-Hant",
+      "floor": true
+    },
+    {
       "date": "2026-12-18",
       "slot": 1,
       "channel": "threads",
-      "clip": "sereno/zh-Hant",
+      "clip": "scanto/zh-Hant",
       "floor": true
+    },
+    {
+      "date": "2026-12-18",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "unblurry_b/nb"
     },
     {
       "date": "2026-12-18",
@@ -24926,101 +24116,114 @@
       "date": "2026-12-18",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripbee_t10b/zh-Hant",
+      "clip": "countdaysnow_b/zh-Hant",
       "floor": true
     },
     {
       "date": "2026-12-19",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimath/ja",
-      "floor": true
+      "clip": "keymochi/zh-Hant"
     },
     {
       "date": "2026-12-19",
       "slot": 1,
       "channel": "telegram",
-      "clip": "gmoneylite_b/zh-Hant"
+      "clip": "keymochi/zh-Hant"
     },
     {
       "date": "2026-12-19",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_b/zh-Hant"
+      "clip": "keymochi/zh-Hant"
     },
     {
       "date": "2026-12-19",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "snapport_b/de"
-    },
-    {
-      "date": "2026-12-19",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "onepageppt/en"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "savetag/zh-Hant",
-      "floor": true
-    },
-    {
-      "date": "2026-12-20",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "battai/ko"
-    },
-    {
-      "date": "2026-12-20",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "snapportlite_b/zh-Hant"
-    },
-    {
-      "date": "2026-12-20",
       "slot": 9,
       "channel": "telegram",
       "clip": "lumibopomofopro_t10/ja"
     },
     {
+      "date": "2026-12-19",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumiweather/en",
+      "floor": true
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "tripbeecute/zh-Hant",
+      "floor": true
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "gmoneylite_b/zh-Hant"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumibopomofo_b/zh-Hant"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "notesstudio100/ja",
+      "floor": true
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "aim990_t10b/vi"
+    },
+    {
       "date": "2026-12-20",
       "slot": 15,
       "channel": "telegram",
-      "clip": "lumimission_b/ar",
-      "floor": true
+      "clip": "stayclock/de"
     },
     {
       "date": "2026-12-20",
       "slot": 15,
       "channel": "threads",
-      "clip": "unblurry_b/en"
+      "clip": "tripbee_t10b/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-21",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ja"
+      "clip": "keymochi/ja"
     },
     {
       "date": "2026-12-21",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/ja"
+      "clip": "keymochi/ja"
     },
     {
       "date": "2026-12-21",
       "slot": 1,
       "channel": "threads",
-      "clip": "gbago/zh-Hant"
+      "clip": "onepageppt/zh-Hant"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "unblurry/da"
     },
     {
       "date": "2026-12-21",
       "slot": 9,
       "channel": "telegram",
-      "clip": "aim990_t10b/vi"
+      "clip": "metrotimehelper/de"
     },
     {
       "date": "2026-12-21",
@@ -25032,26 +24235,20 @@
       "date": "2026-12-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant",
+      "clip": "moneytag/ja",
       "floor": true
     },
     {
       "date": "2026-12-22",
       "slot": 1,
       "channel": "telegram",
-      "clip": "snapport/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
       "date": "2026-12-22",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_c/zh-Hant"
-    },
-    {
-      "date": "2026-12-22",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "metrotimehelper/de"
+      "clip": "gbago/zh-Hant"
     },
     {
       "date": "2026-12-22",
@@ -25063,97 +24260,97 @@
       "date": "2026-12-22",
       "slot": 15,
       "channel": "threads",
-      "clip": "dbhalo/en"
+      "clip": "unblurry_b/en"
     },
     {
       "date": "2026-12-23",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock_t10/ja"
+      "clip": "keymochi/ko"
     },
     {
       "date": "2026-12-23",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "keymochi/ko"
     },
     {
       "date": "2026-12-23",
       "slot": 1,
       "channel": "threads",
-      "clip": "onepageppt/zh-Hant"
-    },
-    {
-      "date": "2026-12-23",
-      "slot": 8,
-      "channel": "telegram",
-      "clip": "battai/en"
+      "clip": "lumibopomofo_c/zh-Hant"
     },
     {
       "date": "2026-12-23",
       "slot": 9,
       "channel": "telegram",
-      "clip": "metrotimehelper/en"
+      "clip": "battai/ko"
     },
     {
       "date": "2026-12-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "unblurry/en"
+      "clip": "dbhalo/en"
     },
     {
       "date": "2026-12-24",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "battai_t10/ko"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_b/ja"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "battai_t10b/zh-Hant"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "onepageppt/en"
+    },
+    {
+      "date": "2026-12-25",
       "slot": 1,
       "channel": "instagram",
       "clip": "unblurry/ja"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry_b/zh-Hant"
+      "clip": "stayclock/ja"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "slot": 1,
       "channel": "threads",
       "clip": "unblurry/zh-Hant"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "slot": 15,
-      "channel": "threads",
-      "clip": "snapport/en"
-    },
-    {
-      "date": "2026-12-25",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "battai/zh-Hant"
-    },
-    {
-      "date": "2026-12-25",
-      "slot": 1,
       "channel": "telegram",
-      "clip": "stayclock/ja"
-    },
-    {
-      "date": "2026-12-25",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumibopomofo_t10/zh-Hant"
+      "clip": "keymochi/de"
     },
     {
       "date": "2026-12-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk/en"
+      "clip": "unblurry/en"
     },
     {
       "date": "2026-12-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock/ja"
+      "clip": "stayclock_t10/ja"
     },
     {
       "date": "2026-12-26",
@@ -25165,43 +24362,49 @@
       "date": "2026-12-26",
       "slot": 1,
       "channel": "threads",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "lumibopomofo_t10/zh-Hant"
     },
     {
       "date": "2026-12-26",
       "slot": 15,
       "channel": "threads",
+      "clip": "cvdesk/en"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "battai/zh-Hant"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/ja"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "battai/zh-Hant"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "keymochi/es"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 15,
+      "channel": "threads",
       "clip": "gmoneylite/en"
     },
     {
-      "date": "2026-12-27",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry_b/zh-Hant"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry/zh-Hant"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "unblurry_b/zh-Hant"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "snapport_b/en"
-    },
-    {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2026-12-28",
@@ -25213,19 +24416,19 @@
       "date": "2026-12-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "stayclock/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2026-12-28",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofo_b/en"
+      "clip": "lumibopomofopro/en"
     },
     {
       "date": "2026-12-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock/ko"
+      "clip": "stayclock/ja"
     },
     {
       "date": "2026-12-29",
@@ -25237,25 +24440,25 @@
       "date": "2026-12-29",
       "slot": 1,
       "channel": "threads",
-      "clip": "battai/zh-Hant"
+      "clip": "stayclock/zh-Hant"
     },
     {
       "date": "2026-12-29",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk_t10/en"
+      "clip": "lumibopomofo_b/en"
     },
     {
       "date": "2026-12-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/zh-Hant"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2026-12-30",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry_b/ko"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2026-12-30",
@@ -25267,13 +24470,13 @@
       "date": "2026-12-30",
       "slot": 15,
       "channel": "threads",
-      "clip": "gmoneylite_b/en"
+      "clip": "cvdesk_t10/en"
     },
     {
       "date": "2026-12-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai/ko"
+      "clip": "unblurry/zh-Hant"
     },
     {
       "date": "2026-12-31",
@@ -25291,43 +24494,43 @@
       "date": "2026-12-31",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofo_c/en"
+      "clip": "gmoneylite_b/en"
     },
     {
       "date": "2027-01-01",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumiweather/ko"
+      "clip": "stayclock/ko"
     },
     {
       "date": "2027-01-01",
       "slot": 1,
       "channel": "telegram",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "caldaily/zh-Hant"
     },
     {
       "date": "2027-01-01",
       "slot": 1,
       "channel": "threads",
-      "clip": "snapport/zh-Hant"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
       "date": "2027-01-01",
       "slot": 15,
       "channel": "threads",
-      "clip": "snapportlite/en"
+      "clip": "lumibopomofo_c/en"
     },
     {
       "date": "2027-01-02",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ko"
+      "clip": "battai/ko"
     },
     {
       "date": "2027-01-02",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/ko"
+      "clip": "unblurry/zh-Hant"
     },
     {
       "date": "2027-01-02",
@@ -25339,13 +24542,13 @@
       "date": "2027-01-02",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofopro/en"
+      "clip": "ledmovingtext/en"
     },
     {
       "date": "2027-01-03",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "unblurry_b/ko"
     },
     {
       "date": "2027-01-03",
@@ -25357,169 +24560,169 @@
       "date": "2027-01-03",
       "slot": 1,
       "channel": "threads",
-      "clip": "scanto/zh-Hant"
+      "clip": "gmoneylite_b/zh-Hant"
     },
     {
       "date": "2027-01-03",
       "slot": 15,
       "channel": "threads",
-      "clip": "ledmovingtext/en"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext_b/ja"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "lumimission/zh-Hant"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "gmoneylite_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "snapportlite_b/en"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry/ko"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry_t10b/ja"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumibopomofopro/zh-Hant"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 15,
-      "channel": "threads",
       "clip": "aim990/en"
     },
     {
-      "date": "2027-01-06",
+      "date": "2027-01-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "lumiweather/ko"
     },
     {
-      "date": "2027-01-06",
+      "date": "2027-01-04",
       "slot": 1,
-      "channel": "threads",
-      "clip": "lockhour/zh-Hant"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": 15,
       "channel": "threads",
       "clip": "gbago/en"
     },
     {
-      "date": "2027-01-07",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext/zh-Hant"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "lumimission_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-07",
+      "date": "2027-01-04",
       "slot": 15,
       "channel": "threads",
-      "clip": "sereno/en"
+      "clip": "lockhour/en"
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_t10b/ja"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-05",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_b/ko"
+    },
+    {
+      "date": "2027-01-05",
       "slot": 1,
       "channel": "threads",
-      "clip": "aim990/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
-      "date": "2027-01-08",
-      "slot": 8,
-      "channel": "telegram",
-      "clip": "unblurry/da"
-    },
-    {
-      "date": "2027-01-08",
+      "date": "2027-01-05",
       "slot": 15,
       "channel": "threads",
       "clip": "shotinbox/en"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko"
+      "clip": "unblurry/ko"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-06",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "lumimission_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-06",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour_b/zh-Hant"
+      "clip": "aim990/zh-Hant"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-06",
       "slot": 15,
       "channel": "threads",
       "clip": "aibriefpack/en"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "snapportlite_b/zh-Hant"
+      "clip": "ledmovingtext_b/ja"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-07",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lockhour_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-07",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimissionpro/en"
+    },
+    {
+      "date": "2027-01-08",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumibopomofopro_t10/ja"
+    },
+    {
+      "date": "2027-01-08",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/ko"
+    },
+    {
+      "date": "2027-01-08",
       "slot": 1,
       "channel": "threads",
       "clip": "hourstaglite/zh-Hant"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-08",
       "slot": 15,
       "channel": "threads",
       "clip": "sereno_brown/en"
     },
     {
+      "date": "2027-01-09",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry_t10b/ja"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "aibriefpack/zh-Hant"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "hourstag/en"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "ledmovingtext/zh-Hant"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lockhour/zh-Hant"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "photocream/en"
+    },
+    {
       "date": "2027-01-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "countdaysnow_b/zh-Hant"
+      "clip": "gbago/ko"
+    },
+    {
+      "date": "2027-01-11",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_t10b/ja"
     },
     {
       "date": "2027-01-11",
@@ -25529,63 +24732,57 @@
     },
     {
       "date": "2027-01-11",
-      "slot": 8,
-      "channel": "telegram",
-      "clip": "unblurry_b/nb"
-    },
-    {
-      "date": "2027-01-11",
       "slot": 15,
       "channel": "threads",
-      "clip": "hourstag/en"
+      "clip": "sereno/en"
     },
     {
       "date": "2027-01-12",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "savetag/zh-Hant"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "hourstag/zh-Hant"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "dailymatelite/en"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "countdaysnow_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lockhour_b/en"
+    },
+    {
+      "date": "2027-01-14",
       "slot": 1,
       "channel": "instagram",
       "clip": "aim990_t10b/vi"
     },
     {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "aibriefpack/zh-Hant"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lockhour/en"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lockhour_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "snapportlite/zh-Hant"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "photocream/en"
-    },
-    {
-      "date": "2027-01-14",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "sereno/zh-Hant"
-    },
-    {
       "date": "2027-01-14",
       "slot": 1,
       "channel": "threads",
-      "clip": "hourstag/zh-Hant"
+      "clip": "lumiletterspro/zh-Hant"
     },
     {
       "date": "2027-01-14",
@@ -25597,13 +24794,13 @@
       "date": "2027-01-14",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimissionpro/en"
+      "clip": "sereno_storm/en"
     },
     {
       "date": "2027-01-15",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
       "date": "2027-01-15",
@@ -25615,106 +24812,97 @@
       "date": "2027-01-15",
       "slot": 15,
       "channel": "threads",
-      "clip": "lockhour_b/en"
-    },
-    {
-      "date": "2027-01-16",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lockhour/zh-Hant"
-    },
-    {
-      "date": "2027-01-16",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "photocream/zh-Hant"
-    },
-    {
-      "date": "2027-01-16",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "sereno_storm/en"
-    },
-    {
-      "date": "2027-01-17",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "photocream/zh-Hant"
-    },
-    {
-      "date": "2027-01-17",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumiletterspro/zh-Hant"
-    },
-    {
-      "date": "2027-01-17",
-      "slot": 15,
-      "channel": "threads",
       "clip": "metrotimehelper/en"
     },
     {
-      "date": "2027-01-18",
+      "date": "2027-01-16",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
-      "date": "2027-01-18",
+      "date": "2027-01-16",
       "slot": 1,
       "channel": "threads",
       "clip": "lumiletters_t10/zh-Hant"
     },
     {
+      "date": "2027-01-16",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "caldaily/en"
+    },
+    {
+      "date": "2027-01-17",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/zh-Hant"
+    },
+    {
+      "date": "2027-01-17",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "tripplanet/zh-Hant"
+    },
+    {
+      "date": "2027-01-17",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumiletterspro/en"
+    },
+    {
       "date": "2027-01-18",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "dailymatelite/en"
-    },
-    {
-      "date": "2027-01-19",
       "slot": 1,
       "channel": "instagram",
-      "clip": "gmoneylite/zh-Hant",
-      "variant_repost": true
+      "clip": "lockhour/zh-Hant"
     },
     {
-      "date": "2027-01-19",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "caldaily/zh-Hant"
-    },
-    {
-      "date": "2027-01-19",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "tripplanet/en"
-    },
-    {
-      "date": "2027-01-20",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "snapport/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-20",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "snapportlite/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-20",
+      "date": "2027-01-18",
       "slot": 1,
       "channel": "threads",
       "clip": "metrotimehelper/zh-Hant"
     },
     {
+      "date": "2027-01-18",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "notesstudio100/en"
+    },
+    {
+      "date": "2027-01-19",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-19",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumiletters/zh-Hant"
+    },
+    {
+      "date": "2027-01-19",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "caldaily_b/en"
+    },
+    {
+      "date": "2027-01-20",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "maskmyfile/zh-Hant"
+    },
+    {
+      "date": "2027-01-20",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "tripplanet_b/zh-Hant"
+    },
+    {
       "date": "2027-01-20",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumiletterspro/en"
+      "clip": "mochidonestamp/en"
     },
     {
       "date": "2027-01-21",
@@ -25727,32 +24915,32 @@
       "date": "2027-01-21",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletters/zh-Hant"
+      "clip": "kumo/zh-Hant"
     },
     {
       "date": "2027-01-21",
       "slot": 15,
       "channel": "threads",
-      "clip": "notesstudio100/en"
+      "clip": "maskmyfile/en"
     },
     {
       "date": "2027-01-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "snapportlite/ja",
+      "clip": "unblurry_b/ja",
       "variant_repost": true
     },
     {
       "date": "2027-01-22",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "caldaily/zh-Hant"
     },
     {
       "date": "2027-01-22",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripplanet_b/en"
+      "clip": "lumimission/en"
     },
     {
       "date": "2027-01-23",
@@ -25765,13 +24953,13 @@
       "date": "2027-01-23",
       "slot": 1,
       "channel": "threads",
-      "clip": "kumo/zh-Hant"
+      "clip": "notesstudio100/zh-Hant"
     },
     {
       "date": "2027-01-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "mochidonestamp/en"
+      "clip": "tripplanet/en"
     },
     {
       "date": "2027-01-24",
@@ -25784,32 +24972,32 @@
       "date": "2027-01-24",
       "slot": 1,
       "channel": "threads",
-      "clip": "notesstudio100/zh-Hant"
+      "clip": "mochidonestamp/zh-Hant"
     },
     {
       "date": "2027-01-24",
       "slot": 15,
       "channel": "threads",
-      "clip": "maskmyfile/en"
+      "clip": "maskmyfile/zh-Hant"
     },
     {
       "date": "2027-01-25",
       "slot": 1,
       "channel": "instagram",
-      "clip": "gbago/ko",
+      "clip": "lumimath/ja",
       "variant_repost": true
     },
     {
       "date": "2027-01-25",
       "slot": 1,
       "channel": "threads",
-      "clip": "tripplanet/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
       "date": "2027-01-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "caldaily/en"
+      "clip": "lumimission_b/en"
     },
     {
       "date": "2027-01-26",
@@ -25822,13 +25010,7 @@
       "date": "2027-01-26",
       "slot": 1,
       "channel": "threads",
-      "clip": "mochidonestamp/zh-Hant"
-    },
-    {
-      "date": "2027-01-26",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumimission/en"
+      "clip": "tripplanet_b/en"
     },
     {
       "date": "2027-01-27",
@@ -25836,12 +25018,6 @@
       "channel": "instagram",
       "clip": "dailymatelite/ja",
       "variant_repost": true
-    },
-    {
-      "date": "2027-01-27",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "maskmyfile/zh-Hant"
     },
     {
       "date": "2027-01-28",
@@ -25861,13 +25037,7 @@
       "date": "2027-01-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "tripplanet_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-28",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "caldaily_b/en"
+      "clip": "lumimission/zh-Hant"
     },
     {
       "date": "2027-01-29",
@@ -25875,12 +25045,6 @@
       "channel": "instagram",
       "clip": "kumo/ko",
       "variant_repost": true
-    },
-    {
-      "date": "2027-01-29",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission_b/zh-Hant"
     },
     {
       "date": "2027-01-30",
@@ -25893,61 +25057,55 @@
       "date": "2027-01-30",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry_b/ja",
+      "clip": "battai_t10b/zh-Hant",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-01-30",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "battai/en",
       "variant_repost": true
     },
     {
       "date": "2027-01-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "gmoneylite/ja",
+      "clip": "gmoneylite/zh-Hant",
       "variant_repost": true
+    },
+    {
+      "date": "2027-01-31",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "tripplanet/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-01-31",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/zh-Hant"
     },
     {
       "date": "2027-02-01",
       "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission/zh-Hant"
-    },
-    {
-      "date": "2027-02-02",
-      "slot": 1,
-      "channel": "telegram",
+      "channel": "instagram",
       "clip": "gmoneylite/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-03",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "snapportlite/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-03",
+      "date": "2027-02-02",
       "slot": 1,
       "channel": "telegram",
       "clip": "lumibopomofopro/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-02-04",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission_b/en"
-    },
-    {
-      "date": "2027-02-05",
+      "date": "2027-02-03",
       "slot": 1,
       "channel": "telegram",
-      "clip": "snapport/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-06",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "notesstudio100/ja",
+      "clip": "gmoneylite/ja",
       "variant_repost": true
     },
     {
@@ -25972,108 +25130,80 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-17",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "tripplanet/ko",
-      "variant_repost": true
-    },
-    {
       "date": "2027-02-20",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lumibopomofopro/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-21",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-21",
       "slot": 1,
       "channel": "telegram",
       "clip": "lumimission/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-23",
+      "date": "2027-02-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/ko",
+      "clip": "lumibopomofopro/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "savetag/ja",
+      "clip": "ledmovingtext/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-25",
       "slot": 1,
       "channel": "instagram",
+      "clip": "tripbeecute/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-26",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "savetag/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-27",
+      "slot": 1,
+      "channel": "instagram",
       "clip": "countdaysnow/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-28",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "sereno/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-01",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-02",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/ja",
+      "clip": "sereno/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-03",
       "slot": 1,
       "channel": "instagram",
-      "clip": "photocream/ko",
+      "clip": "aim990/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/ja",
+      "clip": "lockhour/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "cvdesk/ko",
+      "clip": "photocream/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "snapport/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-06",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "snapportlite/vi",
+      "clip": "maskmyfile/ja",
       "variant_repost": true
     },
     {
@@ -26124,10 +25254,31 @@
       "channel": "instagram",
       "clip": "lumimission_b/ja",
       "variant_repost": true
+    },
+    {
+      "date": "2027-03-16",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "scanto/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-16",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "ledmovingtext/th",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-16",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "notesstudio100/ko",
+      "variant_repost": true
     }
   ],
   "bluesky_floor": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "days": 7,
     "apps": [
       "wordmate",
@@ -26139,14 +25290,18 @@
       "wifiaidlite",
       "tripbeelite",
       "picclear",
+      "savetag",
       "studydown",
       "sononote",
       "qrcodehalo",
+      "lumimath",
+      "sereno",
       "shotinbox",
       "aibriefpack",
       "hourstaglite",
       "lumimissionpro",
       "hourstag",
+      "photocream",
       "dailymatelite",
       "lumiletterspro",
       "lumiletters",

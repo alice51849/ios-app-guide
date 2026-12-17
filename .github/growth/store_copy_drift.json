@@ -1638,6 +1638,90 @@
    },
    "status": "green"
   },
+  "keymochi": {
+   "blocked_terms": [],
+   "brands": [
+    "Keymochi 摺疊手機鍵盤-可愛鍵盤主題200款",
+    "Keymochi 折叠屏键盘·可爱键盘主题200款",
+    "Keymochi 折りたたみキーボード・着せ替え",
+    "Keymochi"
+   ],
+   "live_updated": "2026-12-16",
+   "live_version": "1.0",
+   "locales": {
+    "de-DE": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "en-GB": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "en-US": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "es-ES": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "fr-FR": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "ja": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "ko": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "pt-BR": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "zh-Hans": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    },
+    "zh-Hant": {
+     "added": [],
+     "dropped": [],
+     "live_updated": "2026-12-16",
+     "live_version": "1.0",
+     "same": true
+    }
+   },
+   "status": "green"
+  },
   "kumo": {
    "blocked_terms": [],
    "brands": [
@@ -3093,15 +3177,15 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.1.10",
+     "live_updated": "2026-12-06",
+     "live_version": "1.1.9",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.1.10",
+     "live_updated": "2026-12-06",
+     "live_version": "1.1.9",
      "same": true
     },
     "ja": {
@@ -3121,8 +3205,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.1.10",
+     "live_updated": "2026-12-06",
+     "live_version": "1.1.9",
      "same": true
     },
     "zh-Hans": {
@@ -3135,8 +3219,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.1.10",
+     "live_updated": "2026-12-06",
+     "live_version": "1.1.9",
      "same": true
     }
    },
@@ -5181,11 +5265,11 @@
   "gb"
  ],
  "counts": {
-  "green": 60,
+  "green": 61,
   "red": 1,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-16T19:41:21Z",
+ "generated_at": "2026-12-17T03:45:36Z",
  "schema": "growth.store-copy-drift/v1"
 }

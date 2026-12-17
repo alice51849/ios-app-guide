@@ -82,7 +82,14 @@ class OwnedFeedTests(FeedFixture):
         # 免費開始改 45；證據收據 reports/test_health/reviews/
         # jellyday_itunes_purchase_readback_2026-11-23.md（成長引擎）。寫死數字是絆線：
         # 名冊再多一款就要重新讀回、改這裡並附收據。
-        expected_models = {"paid_upfront": 15, "free_with_lifetime_unlock": 45}
+        # Keymochi（免費下載＋一次性內購、無訂閱）2026-12-17 iTunes Lookup GB 讀回與 Play
+        # 12-16 讀回後免費開始改 46；收據 reports/test_health/reviews/
+        # keymochi_itunes_purchase_readback_2026-12-17.md（成長引擎）。
+        # 名冊沒有 keymochi 的副本維持 45（反方 2.7 12-17：不讓別份副本誤判）。
+        expected_models = {
+            "paid_upfront": 15,
+            "free_with_lifetime_unlock": 46 if "keymochi" in canonical_manifest()["apps"] else 45,
+        }
         # Kumo（自動續訂＋一次性買斷並存）上架後登錄為 neutral，只有 1 款。
         if "kumo" in canonical_manifest()["apps"]:
             expected_models["neutral"] = 1

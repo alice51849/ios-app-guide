@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-17T05:24:48+0800",
+ "source_generated": "2026-12-17T13:13:18+0800",
  "count": 62,
- "content_sha256": "934e8bf9e8c96bbc1a7f38978437cd409aab30a2ac946b16c93f0f9c653493b7",
+ "content_sha256": "138411b3e70797a21b42cd4d0de18fe2823da69a1911a304c1c9316f20789b13",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -424,7 +424,7 @@
    "paid": false,
    "first_seen": "2026-12-09T12:36:27+0800",
    "launch_wave": "new",
-   "match": "store_title_exact",
+   "match": "bundle_id_exact",
    "copy": {
     "en-US": {
      "title": "Keymochi: Foldable Keyboard",

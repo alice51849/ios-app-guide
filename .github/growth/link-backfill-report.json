@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T13:17:09Z",
+ "generated": "2026-12-17T19:49:38Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 143,
+  "ok_reply": 145,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 213,
-  "ok_store_only": 518,
+  "ok_backfilled_earlier": 215,
+  "ok_store_only": 516,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18369428749247197",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhDlLjvn-rQ",
+   "date": "2026-12-17",
+   "app": "mochidonestamp",
+   "status": "ok_reply",
+   "text": "多久没做?保养记录, 家务提醒。 事情做完点一下,Mochi DoneStamp 就记下准确时间,随时看到距离上次已经几天。 Mochi DoneStamp：上次何时",
+   "why": "brand",
+   "ios_id": "6790800323",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "17959141155317875",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhDRsKsm_Qx",
+   "date": "2026-12-17",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/18 週五）穿什麼？ 台北 19–28°C 台中 18–26°C 高雄 21–28°C 以台北來說，舒服：短袖或薄長袖，進冷氣房帶一件薄外套。 日夜溫差 9 度，早上出門多帶一件。 台北明天可能下雨，記得帶傘。 #明天穿什麼 #天氣 預報：MET Norway，僅供參",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
   {
    "channel": "threads",
    "id": "17939190801144766",
@@ -3379,11 +3403,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXHvYkWaS",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee Lite: Plán cesty Jedna cesta, krásně uspořádaná Věnujte plnou pozornost příští cestě. TripBee Lite je klidný a propracovaný plánovač",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18128527751286218",
+   "at": "2026-12-17T19:46:52Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4679,11 +4708,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXCStACpG",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee: Plánovač cest Itinerář a seznam věcí Plánuj chytře, sbal se nalehko a cestuj šťastněji. Jednorázový nákup, bez předplatného a rekla",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17974050234196835",
+   "at": "2026-12-17T19:46:52Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5145,16 +5179,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXSjFDcLA",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid: Najděte chyby sítě Diagnostika sítě s důkazy Najděte nejpravděpodobnější příčinu pomocí nezávislých testů tras, DNS, TCP, TLS, ode",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17880336324637097",
-   "at": "2026-12-17T13:14:34Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5234,16 +5263,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXNEejAFB",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Trip Planet: Cesty Rodinné cestovatelské dobrodru Otočte 'už jsme tam?' do zábavy. Offline cestovní mise, pomoc s balením a odměny, dík",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17901237432615926",
-   "at": "2026-12-17T13:14:34Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

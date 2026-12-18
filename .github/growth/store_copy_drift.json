@@ -187,8 +187,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "2.0.8",
+     "live_updated": "2026-12-11",
+     "live_version": "2.0.7",
      "same": true
     },
     "es-ES": {
@@ -229,8 +229,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "2.0.8",
+     "live_updated": "2026-12-11",
+     "live_version": "2.0.7",
      "same": true
     },
     "zh-Hant": {
@@ -1318,22 +1318,22 @@
    "brands": [
     "G+Money Lite"
    ],
-   "live_updated": "2026-12-06",
-   "live_version": "1.0.10",
+   "live_updated": "2026-12-18",
+   "live_version": "1.0.11",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "en-US": {
      "added": [],
@@ -1345,37 +1345,37 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
@@ -1387,12 +1387,12 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
+     "same": false
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "hourstag": {
    "blocked_terms": [],
@@ -1596,8 +1596,8 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.3",
+     "live_updated": "2026-12-08",
+     "live_version": "1.0.2",
      "same": true
     },
     "ja": {
@@ -3089,8 +3089,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.27",
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.26",
      "same": true
     },
     "es-ES": {
@@ -3131,8 +3131,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.27",
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.26",
      "same": true
     },
     "zh-Hant": {
@@ -3170,13 +3170,11 @@
      "same": false
     },
     "en-US": {
-     "added": [
-      "Know what your side project actually earns. MoneyTag keeps a project's income and expenses in one ledger and shows the net result at a glance, on iPhone, iPad and Apple Watch."
-     ],
+     "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.1.11",
-     "same": false
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -3216,8 +3214,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.1.11",
+     "live_updated": "2026-12-16",
+     "live_version": "1.1.10",
      "same": true
     },
     "zh-Hant": {
@@ -3237,21 +3235,21 @@
    "brands": [
     "100 Notes Studio"
    ],
-   "live_updated": "2026-12-15",
-   "live_version": "1.0.14",
+   "live_updated": "2026-12-18",
+   "live_version": "1.0.15",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "en-US": {
@@ -3264,36 +3262,36 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "zh-Hans": {
@@ -3306,8 +3304,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     }
    },
@@ -3419,9 +3417,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.20",
-     "same": true
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -3461,9 +3459,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.20",
-     "same": true
+     "live_updated": "2026-11-28",
+     "live_version": "1.0.19",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
@@ -3473,7 +3471,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "picclear": {
    "blocked_terms": [],
@@ -3825,8 +3823,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-18",
-     "live_version": "1.1.6",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "es-ES": {
@@ -3867,8 +3865,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-18",
-     "live_version": "1.1.6",
+     "live_updated": "2026-12-14",
+     "live_version": "1.1.5",
      "same": true
     },
     "zh-Hant": {
@@ -3886,21 +3884,21 @@
    "brands": [
     "ShotInbox AI"
    ],
-   "live_updated": "2026-12-12",
-   "live_version": "1.0.10",
+   "live_updated": "2026-12-18",
+   "live_version": "1.0.11",
    "locales": {
     "de-DE": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-US": {
@@ -3913,36 +3911,36 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hans": {
@@ -3955,8 +3953,8 @@
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     }
    },
@@ -4490,8 +4488,8 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.8",
+     "live_updated": "2026-12-14",
+     "live_version": "1.0.7",
      "same": true
     },
     "ja": {
@@ -4731,8 +4729,8 @@
    "brands": [
     "Unblurry Pro"
    ],
-   "live_updated": "2026-12-15",
-   "live_version": "1.0.22",
+   "live_updated": "2026-12-18",
+   "live_version": "1.0.23",
    "locales": {
     "de-DE": {
      "added": [
@@ -4741,8 +4739,8 @@
      "dropped": [
       "Verbessere und speichere jeden Tag kostenlos Fotos. Schalte Unblurry Pro einmalig frei und entferne Wasserzeichen, exportiere in voller Originalauflösung, nutze 4× Hochskalierung, Porträt- & Wiederherstellen-Modi, unbegrenzte tägliche Speicherungen und alle Premium-Themes — für immer deins, mit einem Kauf, ohne Abo."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "en-GB": {
@@ -4752,8 +4750,8 @@
      "dropped": [
       "Your photos stay private because processing happens locally on your device. No subscription, no ads, no tracking. Pay once to unlock Unblurry Pro, remove watermarks, export at full original resolution, and get 4× upscaling plus the Portrait & Restore mode."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "en-US": {
@@ -4774,8 +4772,8 @@
      "dropped": [
       "Mejora y guarda fotos gratis cada día. Desbloquea Unblurry Pro una sola vez para eliminar marcas de agua, exportar a la resolución original completa, obtener escalado 4×, modos Retrato y restauración, guardados diarios ilimitados y todos los temas premium: tuyos para siempre, con una única compra y sin suscripción."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "fr-FR": {
@@ -4785,8 +4783,8 @@
      "dropped": [
       "Améliorez et enregistrez des photos gratuitement chaque jour. Débloquez Unblurry Pro une seule fois pour supprimer les filigranes, exporter en pleine résolution d’origine, obtenir l’agrandissement 4×, les modes Portrait et restauration, les enregistrements quotidiens illimités et tous les thèmes premium — à vous pour toujours, avec un achat unique, sans abonnement."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "ja": {
@@ -4796,8 +4794,8 @@
      "dropped": [
       "毎日無料で写真を補正して保存できます。Unblurry Pro を一度購入すれば、ウォーターマークなし、元のフル解像度での書き出し、4× アップスケール、ポートレート&復元モード、毎日の無制限保存、そしてすべてのプレミアムテーマが解放されます。買い切りで、ずっと使えて、サブスクは不要です。"
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "ko": {
@@ -4807,8 +4805,8 @@
      "dropped": [
       "매일 무료로 사진을 향상하고 저장하세요. Unblurry Pro를 한 번만 잠금 해제하면 워터마크 제거, 원본 전체 해상도 내보내기, 4× 업스케일, 인물 & 복원 모드, 일일 무제한 저장, 모든 프리미엄 테마를 영구적으로 사용할 수 있습니다. 한 번의 구매, 영구 소장, 구독은 없습니다."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "pt-BR": {
@@ -4818,8 +4816,8 @@
      "dropped": [
       "Melhore e salve fotos grátis todos os dias. Desbloqueie o Unblurry Pro uma única vez para remover marcas-d'água, exportar na resolução original completa, usar ampliação 4×, modos Retrato e restauração, salvamentos diários ilimitados e todos os temas premium — seu para sempre, em uma compra única, sem assinatura."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "zh-Hans": {
@@ -4840,8 +4838,8 @@
      "dropped": [
       "每天都能免費強化並儲存照片。一次解鎖 Unblurry Pro,即可移除浮水印、以完整原始解析度匯出、使用 4× 放大、人像與修復模式、享有每日不限次儲存,以及所有進階主題 — 一次購買,永久擁有,沒有訂閱。"
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     }
    },
@@ -4872,9 +4870,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.19",
-     "same": true
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -4914,9 +4912,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.19",
-     "same": true
+     "live_updated": "2026-12-16",
+     "live_version": "1.0.18",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
@@ -4926,7 +4924,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "wifiaidlite": {
    "blocked_terms": [],
@@ -5034,9 +5032,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.15",
-     "same": true
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -5076,9 +5074,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-17",
-     "live_version": "1.0.15",
-     "same": true
+     "live_updated": "2026-12-15",
+     "live_version": "1.0.14",
+     "same": false
     },
     "zh-Hant": {
      "added": [],
@@ -5088,7 +5086,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "wordmatelite": {
    "blocked_terms": [],
@@ -5271,11 +5269,11 @@
   "gb"
  ],
  "counts": {
-  "green": 60,
-  "red": 2,
+  "green": 56,
+  "red": 6,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-18T02:58:40Z",
+ "generated_at": "2026-12-18T15:14:30Z",
  "schema": "growth.store-copy-drift/v1"
 }

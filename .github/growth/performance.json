@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:38:57Z",
+  "updated_at": "2026-12-18T05:02:38Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 36 posts",
@@ -9,8 +9,8 @@
     "mochi_suneung",
     "mochi_widget",
     "cvdesk",
-    "gmoneylite",
-    "wifiaidlite"
+    "wifiaidlite",
+    "gmoneylite"
   ],
   "demote": [
     "wordmate",
@@ -61,8 +61,8 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 3.5,
-        "keep_slot": 15,
+        "median_views": 2.5,
+        "keep_slot": 1,
         "daily": 2
       },
       "threads": {
@@ -121,7 +121,7 @@
         "avg_views": 43.4,
         "posts": 62,
         "hours": {
-          "1": 33.2,
+          "1": 33.4,
           "4": 26.0,
           "5": 2.3,
           "7": 0.0,
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 91,
+        "posts": 92,
         "hours": {
-          "1": 10.9,
+          "1": 10.4,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -184,7 +184,7 @@
           "8": 12.7,
           "13": 11.0,
           "15": 17.5,
-          "16": 12.2
+          "16": 12.8
         }
       },
       "zh-Hant": {
@@ -223,18 +223,10 @@
       {
         "key": "cvdesk",
         "posts": 5,
-        "views": 425,
+        "views": 427,
         "engagement": 3,
-        "score": 438,
-        "avg_score": 87.6
-      },
-      {
-        "key": "gmoneylite",
-        "posts": 3,
-        "views": 220,
-        "engagement": 1,
-        "score": 225,
-        "avg_score": 75.0
+        "score": 440,
+        "avg_score": 88.0
       },
       {
         "key": "wifiaidlite",
@@ -243,6 +235,14 @@
         "engagement": 1,
         "score": 509,
         "avg_score": 72.7
+      },
+      {
+        "key": "gmoneylite",
+        "posts": 4,
+        "views": 221,
+        "engagement": 1,
+        "score": 226,
+        "avg_score": 56.5
       },
       {
         "key": "gmoney",
@@ -397,6 +397,14 @@
         "avg_score": 32.0
       },
       {
+        "key": "photocream",
+        "posts": 4,
+        "views": 117,
+        "engagement": 1,
+        "score": 122,
+        "avg_score": 30.5
+      },
+      {
         "key": "zipbox",
         "posts": 7,
         "views": 207,
@@ -411,14 +419,6 @@
         "engagement": 0,
         "score": 120,
         "avg_score": 30.0
-      },
-      {
-        "key": "photocream",
-        "posts": 4,
-        "views": 114,
-        "engagement": 1,
-        "score": 119,
-        "avg_score": 29.8
       },
       {
         "key": "dailymate",
@@ -447,10 +447,10 @@
       {
         "key": "battai",
         "posts": 7,
-        "views": 163,
+        "views": 164,
         "engagement": 2,
-        "score": 173,
-        "avg_score": 24.7
+        "score": 174,
+        "avg_score": 24.9
       },
       {
         "key": "claudeusagemini_b",
@@ -623,10 +623,10 @@
       {
         "key": "scanto",
         "posts": 3,
-        "views": 23,
+        "views": 24,
         "engagement": 1,
-        "score": 28,
-        "avg_score": 9.3
+        "score": 29,
+        "avg_score": 9.7
       },
       {
         "key": "lumimission",
@@ -897,18 +897,18 @@
       {
         "key": "ja",
         "posts": 64,
-        "views": 1467,
+        "views": 1472,
         "engagement": 4,
-        "score": 1483,
+        "score": 1488,
         "avg_score": 23.2
       },
       {
         "key": "zh-Hant",
-        "posts": 108,
-        "views": 1979,
+        "posts": 109,
+        "views": 1980,
         "engagement": 20,
-        "score": 2069,
-        "avg_score": 19.2
+        "score": 2070,
+        "avg_score": 19.0
       },
       {
         "key": "fr",
@@ -921,9 +921,9 @@
       {
         "key": "en",
         "posts": 116,
-        "views": 1669,
+        "views": 1671,
         "engagement": 18,
-        "score": 1763,
+        "score": 1765,
         "avg_score": 15.2
       },
       {
@@ -1957,6 +1957,16 @@
         "avg_score": 23.0
       },
       {
+        "app": "scanto",
+        "locale": "en",
+        "hook": "The form is due today and the only scanner is at the office.",
+        "posts": 1,
+        "views": 18,
+        "engagement": 1,
+        "score": 23,
+        "avg_score": 23.0
+      },
+      {
         "app": "mochi",
         "locale": "zh-Hant",
         "hook": "",
@@ -1987,9 +1997,9 @@
         "avg_score": 22.0
       },
       {
-        "app": "scanto",
+        "app": "battai",
         "locale": "en",
-        "hook": "The form is due today and the only scanner is at the office.",
+        "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
         "posts": 1,
         "views": 17,
         "engagement": 1,
@@ -2042,16 +2052,6 @@
         "hook": "스마트폰 시간을 ABC 시간으로",
         "posts": 1,
         "views": 18,
-        "engagement": 1,
-        "score": 21,
-        "avg_score": 21.0
-      },
-      {
-        "app": "battai",
-        "locale": "en",
-        "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
-        "posts": 1,
-        "views": 16,
         "engagement": 1,
         "score": 21,
         "avg_score": 21.0
@@ -2477,6 +2477,16 @@
         "avg_score": 12.0
       },
       {
+        "app": "photocream",
+        "locale": "ja",
+        "hook": "イルミネーションやツリーの写真、フィルムみたいな色合いで残してみない？",
+        "posts": 1,
+        "views": 7,
+        "engagement": 1,
+        "score": 12,
+        "avg_score": 12.0
+      },
+      {
         "app": "lockhour",
         "locale": "en",
         "hook": "One tap locks your apps",
@@ -2663,16 +2673,6 @@
         "posts": 1,
         "views": 9,
         "engagement": 0,
-        "score": 9,
-        "avg_score": 9.0
-      },
-      {
-        "app": "photocream",
-        "locale": "ja",
-        "hook": "イルミネーションやツリーの写真、フィルムみたいな色合いで残してみない？",
-        "posts": 1,
-        "views": 4,
-        "engagement": 1,
         "score": 9,
         "avg_score": 9.0
       },
@@ -3117,6 +3117,16 @@
         "avg_score": 4.0
       },
       {
+        "app": "snapport",
+        "locale": "en",
+        "hook": "",
+        "posts": 1,
+        "views": 4,
+        "engagement": 0,
+        "score": 4,
+        "avg_score": 4.0
+      },
+      {
         "app": "caldaily_b",
         "locale": "zh-Hant",
         "hook": "不開 App 也能算",
@@ -3317,16 +3327,6 @@
         "avg_score": 2.5
       },
       {
-        "app": "snapport",
-        "locale": "en",
-        "hook": "Passport photo? Take it at home",
-        "posts": 2,
-        "views": 4,
-        "engagement": 0,
-        "score": 4,
-        "avg_score": 2.0
-      },
-      {
         "app": "duowallpaperstudio",
         "locale": "zh-Hant",
         "hook": "換色 再加一行字",
@@ -3427,6 +3427,16 @@
         "avg_score": 2.0
       },
       {
+        "app": "cvdesk",
+        "locale": "ja",
+        "hook": "PDFもWordも書き出し",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
+      },
+      {
         "app": "lumibopomofo",
         "locale": "zh-Hant",
         "hook": "注音 原來這麼好玩！",
@@ -3500,6 +3510,16 @@
         "app": "scanto",
         "locale": "zh-Hant",
         "hook": "幾秒就掃成 PDF",
+        "posts": 1,
+        "views": 1,
+        "engagement": 0,
+        "score": 1,
+        "avg_score": 1.0
+      },
+      {
+        "app": "gmoneylite",
+        "locale": "zh-Hant",
+        "hook": "出國玩到一半，預算就爆了？",
         "posts": 1,
         "views": 1,
         "engagement": 0,
@@ -3811,6 +3831,16 @@
         "locale": "en",
         "hook": "",
         "posts": 2,
+        "views": 0,
+        "engagement": 0,
+        "score": 0,
+        "avg_score": 0.0
+      },
+      {
+        "app": "snapport",
+        "locale": "en",
+        "hook": "Passport photo? Take it at home",
+        "posts": 1,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4385,16 +4415,6 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
-      },
-      {
-        "app": "cvdesk",
-        "locale": "ja",
-        "hook": "PDFもWordも書き出し",
-        "posts": 1,
-        "views": 0,
-        "engagement": 0,
-        "score": 0,
-        "avg_score": 0.0
       }
     ],
     "variants": [
@@ -4409,18 +4429,18 @@
       {
         "key": "c",
         "posts": 74,
-        "views": 2165,
+        "views": 2167,
         "engagement": 6,
-        "score": 2196,
+        "score": 2198,
         "avg_score": 29.7
       },
       {
         "key": "a",
-        "posts": 90,
-        "views": 1296,
+        "posts": 91,
+        "views": 1297,
         "engagement": 4,
-        "score": 1308,
-        "avg_score": 14.5
+        "score": 1309,
+        "avg_score": 14.4
       }
     ]
   },
@@ -11725,7 +11745,7 @@
       "posted_at": "2026-12-06T22:34:31",
       "app": "snapport",
       "locale": "en",
-      "hook": "Passport photo? Take it at home",
+      "hook": "",
       "clip": "snapport/en",
       "kind": "clip",
       "variant": "a",
@@ -11898,12 +11918,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 22
+      "score": 23
     },
     {
       "channel": "instagram",
@@ -12001,12 +12021,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 16,
+        "views": 17,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 21
+      "score": 22
     },
     {
       "channel": "instagram",
@@ -12228,12 +12248,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 4,
+        "views": 7,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 9
+      "score": 12
     },
     {
       "channel": "instagram",
@@ -12247,14 +12267,14 @@
       "kind": "clip",
       "variant": "c",
       "metrics": {
-        "views": 0,
-        "reach": 1,
+        "views": 2,
+        "reach": 4,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 0
+      "score": 2
     },
     {
       "channel": "instagram",
@@ -12276,6 +12296,27 @@
         "replies": 0
       },
       "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "17930814915204027",
+      "link": "https://www.instagram.com/reel/DhElXF9BT7-/",
+      "posted_at": "2026-12-18T01:34:34",
+      "app": "gmoneylite",
+      "locale": "zh-Hant",
+      "hook": "出國玩到一半，預算就爆了？",
+      "clip": "gmoneylite/zh-Hant",
+      "kind": "clip",
+      "variant": "a",
+      "metrics": {
+        "views": 1,
+        "reach": 1,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 1
     }
   ]
 }

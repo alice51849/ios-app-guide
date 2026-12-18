@@ -22409,6 +22409,14 @@ class GeneratorTests(unittest.TestCase):
         # Expected only once the registry this copy runs against has it.
         if "jellyday" in APPS:
             free_with_unlock.add("jellyday")
+        # Keymochi: free download (iTunes Lookup GB 2026-12-17: price 0, released
+        # 2026-12-16) whose description says "Some features are unlocked with a
+        # one-time in-app purchase" with no subscription wording; Play listing
+        # read back 2026-12-16 says the same (verified_purchase_types.json).
+        # Receipt reports/test_health/reviews/keymochi_itunes_purchase_readback_2026-12-17.md.
+        # Expected only once the registry this copy runs against has it.
+        if "keymochi" in APPS:
+            free_with_unlock.add("keymochi")
         # Meow Party (foldparty): USD 5.99 paid download; ASC shows 0 in-app
         # purchases and 0 subscription groups (read-only check 2026-11-06).
         # Expected only once the registry this copy runs against has it.

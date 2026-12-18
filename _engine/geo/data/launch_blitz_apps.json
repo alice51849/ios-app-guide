@@ -2,6 +2,15 @@
   "說明": "新款上架爆推名單（排程 launch_blitz 每天兩波）。上架滿 14 天停每日兩波、回每週輪替；L14 判讀完從名單移出，判讀延誤時最晚滿 28 天移出（由負責部門移出）；新款上線當天加入。",
   "apps": [
     {
+      "key": "keymochi",
+      "名稱": "Keymochi",
+      "bundleId": "com.alice51849.Keymochi",
+      "上架": "2026-12-16",
+      "上架說明": "業主 12-16 台北晚間告知 iOS 過審；Play 頁 12-16 讀回 200；iOS 公開頁（itunes lookup）12-16 23:5x 尚 0 筆，iOS 頁 200 才放 iOS 連結（6.2）；14 天到 2026-12-30",
+      "負責部門": "小組 A（07 千萬作戰小組，ops/company/ten_million_squads.json）",
+      "主攻": "由接線工作階段依既有 ASO 檔（ops/handoff/sessions/2026-11-30_local_keymochi_aso.md）定主攻國與詞"
+    },
+    {
       "key": "jellyday",
       "名稱": "JellyDay: Visual Daily Planner",
       "上架": "2026-11-21",

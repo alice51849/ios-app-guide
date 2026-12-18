@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T19:49:38Z",
+ "generated": "2026-12-18T00:42:48Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 145,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 215,
-  "ok_store_only": 516,
+  "ok_backfilled_earlier": 217,
+  "ok_store_only": 514,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3151,11 +3151,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctW2WhEsPr",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sereno: Zvuky pro spánek Bílý šum pro klid a soustředěn Kupte jednou, spěte navždy. Míchejte desítky živých zvuků do více než 1000 unikátníc",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17961441012328355",
+   "at": "2026-12-18T00:40:15Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3403,16 +3408,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXHvYkWaS",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee Lite: Plán cesty Jedna cesta, krásně uspořádaná Věnujte plnou pozornost příští cestě. TripBee Lite je klidný a propracovaný plánovač",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18128527751286218",
-   "at": "2026-12-17T19:46:52Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4114,11 +4114,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctW9ErDphH",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport Lite: Foto na doklady Vytvořte ID fotografie doma Vytvářejte pasové, vízové a dokumentové fotografie s vedením velikosti, nástroji ",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18123882995050168",
+   "at": "2026-12-18T00:40:15Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4708,16 +4713,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctXCStACpG",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee: Plánovač cest Itinerář a seznam věcí Plánuj chytře, sbal se nalehko a cestuj šťastněji. Jednorázový nákup, bez předplatného a rekla",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17974050234196835",
-   "at": "2026-12-17T19:46:52Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

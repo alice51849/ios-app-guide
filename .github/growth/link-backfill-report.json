@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T00:42:48Z",
+ "generated": "2026-12-18T17:47:38Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 145,
+  "ok_reply": 147,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 217,
-  "ok_store_only": 514,
+  "ok_backfilled_earlier": 219,
+  "ok_store_only": 512,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18116248784126098",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhE9fiRGyZi",
+   "date": "2026-12-18",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Midterms now, finals next, and \"study everything\" was my whole plan. Now each class gets its own cute checklist: chapter notes, practice pro",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "17873605386662508",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhGIwZlH-dk",
+   "date": "2026-12-18",
+   "app": "dailymatelite",
+   "status": "ok_reply",
+   "text": "年末年始の海外旅行、現地でひとことでも話せたらもっと楽しい。 旅行英会話をはじめ、50言語からどれでも選んで学べます。英語、韓国語、中国語、スペイン語、フランス語など、いつでも切り替え可能。進捗とお気に入りは言語ごとに保存されます。 DailyMate Lite：ひとこと練習",
+   "why": "brand",
+   "ios_id": "6794725568",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18369428749247197",
@@ -3151,16 +3175,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctW2WhEsPr",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Sereno: Zvuky pro spánek Bílý šum pro klid a soustředěn Kupte jednou, spěte navždy. Míchejte desítky živých zvuků do více než 1000 unikátníc",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17961441012328355",
-   "at": "2026-12-18T00:40:15Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3612,11 +3631,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWwIrgIxe",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "OnePage PPT: AI snímek Poznámky v hotovou prezentaci Vložte poznámky, snímek obrazovky nebo PDF. Získáte jeden vyladěný snímek 16:9 se skute",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18121622273594005",
+   "at": "2026-12-18T17:45:08Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4114,16 +4138,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctW9ErDphH",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport Lite: Foto na doklady Vytvořte ID fotografie doma Vytvářejte pasové, vízové a dokumentové fotografie s vedením velikosti, nástroji ",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18123882995050168",
-   "at": "2026-12-18T00:40:15Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5453,11 +5472,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWqYoiki9",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "100 Notes Studio: Pen & Paper Rukopis, poznámky a PDF Pište a kreslete 29 výraznými nástroji, anotujte PDF, prohlížejte 100 stylů a učte se ",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18227529142350519",
+   "at": "2026-12-18T17:45:08Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

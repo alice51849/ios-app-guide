@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T17:47:38Z",
+ "generated": "2026-12-18T22:07:00Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 147,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 219,
-  "ok_store_only": 512,
+  "ok_backfilled_earlier": 221,
+  "ok_store_only": 510,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3631,16 +3631,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWwIrgIxe",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "OnePage PPT: AI snímek Poznámky v hotovou prezentaci Vložte poznámky, snímek obrazovky nebo PDF. Získáte jeden vyladěný snímek 16:9 se skute",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18121622273594005",
-   "at": "2026-12-18T17:45:08Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4078,11 +4073,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWkXwjHnD",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "MoneyTag: Příjmy a výdaje Projekty · Štítky · Přehled Práce na volné noze, stánek, byt k pronájmu, třídní fond – každý svou knihu a jeden št",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18074910890505762",
+   "at": "2026-12-18T22:04:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5126,11 +5126,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWfSYlH2h",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi DoneStamp: Naposledy Pamatuje si, kdy to bylo Udělejte to, klepněte — my si zapamatujeme kdy. Zaznamenejte každou občasnou či opakovan",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18123391862046994",
+   "at": "2026-12-18T22:04:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5472,16 +5477,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWqYoiki9",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper Rukopis, poznámky a PDF Pište a kreslete 29 výraznými nástroji, anotujte PDF, prohlížejte 100 stylů a učte se ",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18227529142350519",
-   "at": "2026-12-18T17:45:08Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

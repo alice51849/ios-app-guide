@@ -54,7 +54,7 @@ from external_app_locales import (  # noqa: E402
     EXTERNAL_APP_LOCALE_OVERRIDES,
 )
 from external_app_identity import external_identity  # noqa: E402
-from gen_feed import feed_discovery_links  # noqa: E402
+from gen_feed import FEED_LINK_RE, feed_discovery_links  # noqa: E402
 from official_locales import (  # noqa: E402
     OFFICIAL_LOCALES,
     require_official_locale_coverage,
@@ -2216,6 +2216,95 @@ def carry_over_link_hub_blocks(path, content):
     return content[:cut] + blocks + content[cut:]
 
 
+# 根首頁由下游注入器（不是本產生器）管理的標記：sync_standard_site 的
+# Standard.site 探索連結、gen_linkset 的 linkset、gen_feed 的 Atom／RSS／JSON Feed，
+# 以及 result_image_index 的 result-image-links 導覽區塊。
+ROOT_MANAGED_HEAD_LINK_TAG_RE = re.compile(r"<link\b[^>]*>", re.I | re.S)
+ROOT_MANAGED_REL_RE = re.compile(
+    r"\brel\s*=\s*(?:\"([^\"]*)\"|'([^']*)')", re.I
+)
+ROOT_MANAGED_TYPE_RE = re.compile(
+    r"\btype\s*=\s*(?:\"([^\"]*)\"|'([^']*)')", re.I
+)
+ROOT_MANAGED_RELATIONS = frozenset(
+    {"site.standard.publication", "site.standard.document", "linkset"}
+)
+ROOT_MANAGED_FEED_TYPES = frozenset(
+    {"application/atom+xml", "application/rss+xml", "application/feed+json"}
+)
+ROOT_RESULT_IMAGE_BLOCK_RE = re.compile(
+    r"<!-- result-image-links:start -->.*?<!-- result-image-links:end -->\n?",
+    re.S,
+)
+
+
+def _attribute_value(pattern, tag):
+    match = pattern.search(tag)
+    if not match:
+        return ""
+    return (match.group(1) if match.group(1) is not None else match.group(2)).strip()
+
+
+def _is_root_managed_head_link(tag):
+    relations = set(_attribute_value(ROOT_MANAGED_REL_RE, tag).lower().split())
+    if relations & ROOT_MANAGED_RELATIONS:
+        return True
+    # 訂閱源只帶 gen_feed 會自己移除重插的那三個網址，避免殘留成重複。
+    return (
+        "alternate" in relations
+        and _attribute_value(ROOT_MANAGED_TYPE_RE, tag).lower()
+        in ROOT_MANAGED_FEED_TYPES
+        and FEED_LINK_RE.fullmatch(tag) is not None
+    )
+
+
+def carry_over_root_managed_markup(path, content):
+    """整份重寫根首頁時，把下游注入器管理的 head 連結與結果圖區塊原樣帶過來。
+
+    2026-12-16 ae421c2：新款 catch-up 鏡像用 `build_pages_i18n.py --missing-apps`
+    物化逐語系頁時整份重寫了根首頁，之後沒有再跑 gen_feed／gen_linkset／
+    sync_standard_site／result_image_index 就推上指南站，根首頁的
+    site.standard.publication、linkset、三個訂閱源連結與 result-image-links
+    全部消失（standard_site.yml 的探索驗證從此判紅）。語系首頁的模板本身就帶
+    訂閱源，所以只有根首頁掉。
+
+    跟 carry_over_link_hub_blocks 同一個道理：帶過舊值，就不存在「已重寫、還沒
+    補回」的空窗；各注入器之後照常用最新內容整塊覆蓋（先移除再插入），冪等。
+    """
+    try:
+        with open(path, "r", encoding="utf-8") as fh:
+            old = fh.read()
+    except OSError:
+        return content
+    head_end = old.find("</head>")
+    head_links = []
+    if head_end != -1:
+        for tag in ROOT_MANAGED_HEAD_LINK_TAG_RE.findall(old[:head_end]):
+            if _is_root_managed_head_link(tag) and tag not in content:
+                head_links.append(tag)
+    if head_links and "</head>" in content:
+        cut = content.index("</head>")
+        content = (
+            content[:cut].rstrip("\n")
+            + "\n"
+            + "\n".join(dict.fromkeys(head_links))
+            + "\n"
+            + content[cut:]
+        )
+    block = ROOT_RESULT_IMAGE_BLOCK_RE.search(old)
+    if (
+        block
+        and "<!-- result-image-links:start -->" not in content
+        and "</body>" in content
+    ):
+        text = block.group(0)
+        if not text.endswith("\n"):
+            text += "\n"
+        cut = content.rindex("</body>")
+        content = content[:cut] + text + content[cut:]
+    return content
+
+
 # The questions this site answers that people demonstrably type. Every other
 # shape we publish -- "<brand> alternative", "for <persona>", anything past
 # eight words -- measured D0/D1 in SEARCH_DEMAND_AUDIT.md, meaning nobody
@@ -2402,6 +2491,7 @@ def build_root_index(locales):
     os.makedirs(PAGES, exist_ok=True)
     dest = os.path.join(PAGES, "index.html")
     idx = carry_over_link_hub_blocks(dest, idx)
+    idx = carry_over_root_managed_markup(dest, idx)
     write_text_if_changed(dest, idx)
 
 

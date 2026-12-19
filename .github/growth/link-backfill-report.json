@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T22:07:00Z",
+ "generated": "2026-12-19T05:21:58Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 147,
+  "ok_reply": 148,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 221,
-  "ok_store_only": 510,
+  "ok_backfilled_earlier": 223,
+  "ok_store_only": 508,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18124831319121150",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhHCWjsn37f",
+   "date": "2026-12-19",
+   "app": "battai",
+   "status": "ok_reply",
+   "text": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目標と比べて減りが速いのか遅いのかを、ひと言で伝えます（推定）。設定のスクリーンショットから読み取り、保存前に確認・修正できます。アカウント不要。",
+   "why": "brand",
+   "ios_id": "6802423998",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18116248784126098",
@@ -3391,11 +3403,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWTUsD3ie",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: Odstraňte údaje Skryjte citlivé informace Skryjte soukromé údaje dřív, než je budete sdílet. Každá kopie se znovu otevře a ově",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18087349301740768",
+   "at": "2026-12-19T05:19:28Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4073,16 +4090,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWkXwjHnD",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag: Příjmy a výdaje Projekty · Štítky · Přehled Práce na volné noze, stánek, byt k pronájmu, třídní fond – každý svou knihu a jeden št",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18074910890505762",
-   "at": "2026-12-18T22:04:23Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5126,16 +5138,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWfSYlH2h",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: Naposledy Pamatuje si, kdy to bylo Udělejte to, klepněte — my si zapamatujeme kdy. Zaznamenejte každou občasnou či opakovan",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18123391862046994",
-   "at": "2026-12-18T22:04:23Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5525,11 +5532,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWZKBghVl",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi: Roztomilé úkoly Plánuj den v klidu Seznam úkolů, který tě baví používat. Útulný, roztomilý a tak uspokojivý na odškrtávání – zdarma, ",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17992611851882330",
+   "at": "2026-12-19T05:19:28Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

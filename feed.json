@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-19",
- "generated_at": "2026-12-19T02:02:02Z",
+ "generated_at": "2026-12-19T07:02:38Z",
  "items": {
   "bluesky": [
    {
@@ -20,7 +20,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -91,6 +91,27 @@
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/photo/snapportlite/ca_passport/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261219.jpg",
+    "caption": "오늘의 증명사진 규격: 캐나다 여권\n50 × 70 mm\n머리 길이(턱~정수리) 31–36 mm\n흰색 또는 밝은 색 무지 배경\n규정은 바뀔 수 있어요. 신청 전 공식 안내를 확인하세요\n\nSnapport Lite: 집에서 증명사진, 35가지 규격\nApp Store · Google Play에서 'Snapport Lite' 검색\n\n#증명사진사이즈 #반명함 #여권용사진",
+    "title": "오늘의 증명사진 규격: 캐나다 여권",
+    "alt": "Snapport Lite — 오늘의 증명사진 규격: 캐나다 여권 — 50 × 70 mm — 머리 길이(턱~정수리) 31–36 mm — 반명함·이력서용 크기 맞춤",
+    "name": "Snapport Lite",
+    "hook": "오늘의 증명사진 규격: 캐나다 여권",
+    "tags": [
+     "#증명사진사이즈",
+     "#반명함",
+     "#여권용사진",
+     "#취업사진",
+     "#SnapportLite"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SnapportLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dsnapportlite"
    }
   ],
   "mastodon": [
@@ -110,7 +131,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -181,6 +202,27 @@
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/photo/snapportlite/ca_passport/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261219.jpg",
+    "caption": "오늘의 증명사진 규격: 캐나다 여권\n50 × 70 mm\n머리 길이(턱~정수리) 31–36 mm\n흰색 또는 밝은 색 무지 배경\n규정은 바뀔 수 있어요. 신청 전 공식 안내를 확인하세요\n\nSnapport Lite: 집에서 증명사진, 35가지 규격\nApp Store · Google Play에서 'Snapport Lite' 검색\n\n#증명사진사이즈 #반명함 #여권용사진 #취업사진 #SnapportLite",
+    "title": "오늘의 증명사진 규격: 캐나다 여권",
+    "alt": "Snapport Lite — 오늘의 증명사진 규격: 캐나다 여권 — 50 × 70 mm — 머리 길이(턱~정수리) 31–36 mm — 반명함·이력서용 크기 맞춤",
+    "name": "Snapport Lite",
+    "hook": "오늘의 증명사진 규격: 캐나다 여권",
+    "tags": [
+     "#증명사진사이즈",
+     "#반명함",
+     "#여권용사진",
+     "#취업사진",
+     "#SnapportLite"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SnapportLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dsnapportlite"
    }
   ],
   "youtube": [
@@ -200,7 +242,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -319,7 +361,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -346,7 +388,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
+     "description": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
      "link": "https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8"
     },
     "slot": 1
@@ -398,6 +440,31 @@
      "link": "https://apps.apple.com/tw/app/id6787754435?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/photo/snapportlite/ca_passport/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261219.jpg",
+    "caption": "오늘의 증명사진 규격: 캐나다 여권\n50 × 70 mm\n머리 길이(턱~정수리) 31–36 mm\n흰색 또는 밝은 색 무지 배경\n규정은 바뀔 수 있어요. 신청 전 공식 안내를 확인하세요\n\nSnapport Lite: 집에서 증명사진, 35가지 규격\nApp Store · Google Play에서 'Snapport Lite' 검색\n\n#증명사진사이즈 #반명함 #여권용사진 #취업사진 #SnapportLite",
+    "title": "오늘의 증명사진 규격: 캐나다 여권",
+    "alt": "Snapport Lite — 오늘의 증명사진 규격: 캐나다 여권 — 50 × 70 mm — 머리 길이(턱~정수리) 31–36 mm — 반명함·이력서용 크기 맞춤",
+    "name": "Snapport Lite",
+    "hook": "오늘의 증명사진 규격: 캐나다 여권",
+    "tags": [
+     "#증명사진사이즈",
+     "#반명함",
+     "#여권용사진",
+     "#취업사진",
+     "#SnapportLite"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.SnapportLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dsnapportlite",
+    "pinterest": {
+     "description": "오늘의 증명사진 규격: 캐나다 여권\n50 × 70 mm\n머리 길이(턱~정수리) 31–36 mm\n흰색 또는 밝은 색 무지 배경\n규정은 바뀔 수 있어요. 신청 전 공식 안내를 확인하세요\n\nSnapport Lite: 집에서 증명사진, 35가지 규격\nApp Store · Google Play에서 'Snapport Lite' 검색\n\n#증명사진사이즈 #반명함 #여권용사진 #취업사진 #SnapportLite\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SnapportLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dsnapportlite",
+     "link": "https://apps.apple.com/kr/app/id6792856304?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -417,7 +484,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -444,7 +511,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
+     "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
     },
     "slot": 1
    },
@@ -1256,7 +1323,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -1342,7 +1409,7 @@
      "#メモ",
      "#MochiかわいいToDo"
     ],
-    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #MochiかわいいToDo",
+    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — タップで完了 — かわいいテーマ101種 — ToDoリスト・やることリスト・チェックリスト",
@@ -1726,7 +1793,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -1855,7 +1922,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -2316,18 +2383,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
     "hook": "One tap locks your apps",
     "name": "LockHour Pro: Block Apps",
-    "title": "One tap locks your apps | App Blocker & Screen Time | LockHour Pro Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
      "#BlockApps",
-     "#AppBlocker",
-     "#ScreenTime",
-     "#DeepWork",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
      "#LockHourProBlockApps"
     ],
-    "caption": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #AppBlocker #LockHourProBlockApps",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — App Blocker & Screen Time",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -2342,7 +2409,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "App Blocker & Screen Time",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -2795,7 +2862,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #Aim990",
+    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #Aim990",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Aim990: 英語弱点コーチ — 弱点に合わせた 30日プラン — 間違いの理由が、すべてわかる — TOEIC L&R 8分診断と弱点処方",
@@ -5568,7 +5635,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -5739,7 +5806,7 @@
      "#Präsentation",
      "#OnePagePPT"
     ],
-    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „OnePage PPT“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #OnePagePPT",
+    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „one pager“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #OnePagePPT",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "OnePage PPT: KI Folien — Notizen, PDFs, Screenshots einfügen — Sofort neu gestalten",
@@ -6201,17 +6268,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
     "hook": "Auto-tagged the moment you save",
     "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
+    "title": "Auto-tagged the moment you save | Save Links, Read & Watch Later | SaveTag",
     "tags": [
      "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
+     "#SaveLinks",
+     "#WatchLater",
      "#SaveTag"
     ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #SaveTag",
+    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #SaveLinks #SaveTag",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
+    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Save Links, Read & Watch Later",
     "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
     "review": {
@@ -6226,7 +6293,7 @@
      "wishlist",
      "recipes"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "Save Links, Read & Watch Later",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -6891,7 +6958,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -7360,7 +7427,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -8172,7 +8239,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #Zipbox解凍",
+    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — 中身を見て、それだけ取り出す — 暗号化ZIPも、作れる — 圧縮・解凍ツール パスワード対応",
@@ -8643,7 +8710,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -8686,7 +8753,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #UsageNow",
+    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #UsageNow",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "UsageNow：AI使用量トラッカー — UsageNowで、全アカウントの残量 — 5時間・週間ごとに 90%でお知らせ — Claude・Codex・Copilot・Gemini残量",
@@ -9025,7 +9092,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -9111,7 +9178,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #MochiかわいいToDo",
+    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — 勉強も仕事も買い物も、ぜんぶ管理 — 丸をタップして、気持ちもふわっと — ToDoリスト・やることリスト・チェックリスト",
@@ -9579,7 +9646,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -9708,7 +9775,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -10084,17 +10151,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yqfc4y.mp4",
     "hook": "A focus mode for every moment",
     "name": "LockHour Pro: Block Apps",
-    "title": "A focus mode for every moment | Block Apps | LockHour Pro Block Apps",
+    "title": "A focus mode for every moment | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#AppBlocker",
-     "#ScreenTime",
+     "#StudyTimer",
+     "#FocusTimer",
      "#DeepWork",
+     "#StudyLock",
      "#LockHourProBlockApps"
     ],
-    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#AppBlocker #ScreenTime #LockHourProBlockApps",
+    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#StudyTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding",
+    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -10109,7 +10177,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "Block Apps",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -10519,7 +10587,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -11330,7 +11398,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -11451,17 +11519,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
     "hook": "Trace on screen, then print a worksheet",
     "name": "Lumi Letters Pro: ABC Phonics",
-    "title": "Trace on screen, then print a worksheet | Kids Phonics | Lumi Letters Pro",
+    "title": "Trace on screen, then print a worksheet | Letter Sounds: Hear & Trace | Lumi Letters Pro",
     "tags": [
      "#KidsPhonics",
-     "#EndSounds",
+     "#LetterSounds",
      "#PhonemicAwareness",
      "#LumiLettersPro"
     ],
-    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #LumiLettersPro",
+    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #LetterSounds #LumiLettersPro",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Kids Phonics",
+    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Letter Sounds: Hear & Trace",
     "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
@@ -11476,7 +11544,7 @@
      "homeschool",
      "kindergarten"
     ],
-    "keyline": "Kids Phonics",
+    "keyline": "Letter Sounds: Hear & Trace",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -12528,7 +12596,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -12571,7 +12639,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -14058,7 +14126,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -16442,7 +16510,7 @@
      "#Themes",
      "#KeymochiKeyboard"
     ],
-    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “Keymochi keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Keymochikeyboard",
+    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “foldable keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Keymochikeyboard",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Keymochi: Foldable Keyboard — Switch languages with one key — Pick from 200 jelly, cream, glass — Cute Themes for 40+ Languages",
@@ -16485,7 +16553,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -16571,7 +16639,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 'Keymochi 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #Keymochi키보드",
+    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 한 손 모드 왼쪽·오른쪽 자유롭게 — 키 하나로 언어 전환 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -17704,7 +17772,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -17821,7 +17889,7 @@
      "#メモ",
      "#MochiかわいいToDo"
     ],
-    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
+    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — タップで完了 — かわいいテーマ101種 — ToDoリスト・やることリスト・チェックリスト",
@@ -18342,7 +18410,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -18519,7 +18587,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -19163,18 +19231,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
     "hook": "One tap locks your apps",
     "name": "LockHour Pro: Block Apps",
-    "title": "One tap locks your apps | App Blocker & Screen Time | LockHour Pro Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
      "#BlockApps",
-     "#AppBlocker",
-     "#ScreenTime",
-     "#DeepWork",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
      "#LockHourProBlockApps"
     ],
-    "caption": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — App Blocker & Screen Time",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -19189,7 +19257,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "App Blocker & Screen Time",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -19199,7 +19267,7 @@
     },
     "youtube": {
      "title": "One tap locks your apps | LockHour Pro Block Apps #Shorts",
-     "description": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\n\nLockHour Pro: Block Apps\nApp Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6780107485?action=write-review\n\nfocus · timer · pomodoro · study · detox · phone\n\n#Shorts #BlockApps #LockHourProBlockApps",
+     "description": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\n\nLockHour Pro: Block Apps\nApp Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6780107485?action=write-review\n\nfocus · timer · pomodoro · study · detox · phone\n\n#Shorts #BlockApps #LockHourProBlockApps",
      "tags": [
       "focus",
       "timer",
@@ -19208,9 +19276,9 @@
       "detox",
       "phone",
       "BlockApps",
-      "AppBlocker",
-      "ScreenTime",
-      "DeepWork",
+      "StudyLock",
+      "FocusLockTimer",
+      "FocusTimer",
       "LockHourProBlockApps",
       "LockHour Pro Block Apps"
      ]
@@ -19812,7 +19880,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
+    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Aim990: 英語弱点コーチ — 弱点に合わせた 30日プラン — 間違いの理由が、すべてわかる — TOEIC L&R 8分診断と弱点処方",
@@ -23597,7 +23665,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -23830,7 +23898,7 @@
      "#Präsentation",
      "#OnePagePPT"
     ],
-    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „OnePage PPT“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT",
+    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „one pager“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "OnePage PPT: KI Folien — Notizen, PDFs, Screenshots einfügen — Sofort neu gestalten",
@@ -24466,17 +24534,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
     "hook": "Auto-tagged the moment you save",
     "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
+    "title": "Auto-tagged the moment you save | Save Links, Read & Watch Later | SaveTag",
     "tags": [
      "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
+     "#SaveLinks",
+     "#WatchLater",
      "#SaveTag"
     ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
+    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #SaveLinks #WatchLater #SaveTag",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
+    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Save Links, Read & Watch Later",
     "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
     "review": {
@@ -24491,7 +24559,7 @@
      "wishlist",
      "recipes"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "Save Links, Read & Watch Later",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -24501,7 +24569,7 @@
     },
     "youtube": {
      "title": "Auto-tagged the moment you save | SaveTag #Shorts",
-     "description": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\n\nSaveTag: AI Social Bookmarks\nApp Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6802505528?action=write-review\n\nreading · list · organizer · collection · wishlist · recipes\n\n#Shorts #AISocialBookmarks #SaveTag",
+     "description": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\n\nSaveTag: AI Social Bookmarks\nApp Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6802505528?action=write-review\n\nreading · list · organizer · collection · wishlist · recipes\n\n#Shorts #AISocialBookmarks #SaveTag",
      "tags": [
       "reading",
       "list",
@@ -24510,8 +24578,8 @@
       "wishlist",
       "recipes",
       "AISocialBookmarks",
-      "LinkSaver",
-      "ReadLater",
+      "SaveLinks",
+      "WatchLater",
       "SaveTag"
      ]
     }
@@ -25402,7 +25470,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -26039,7 +26107,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -27149,7 +27217,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
+    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — 中身を見て、それだけ取り出す — 暗号化ZIPも、作れる — 圧縮・解凍ツール パスワード対応",
@@ -27784,7 +27852,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -27841,7 +27909,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
+    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "UsageNow：AI使用量トラッカー — UsageNowで、全アカウントの残量 — 5時間・週間ごとに 90%でお知らせ — Claude・Codex・Copilot・Gemini残量",
@@ -28300,7 +28368,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -28418,7 +28486,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
+    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — 勉強も仕事も買い物も、ぜんぶ管理 — 丸をタップして、気持ちもふわっと — ToDoリスト・やることリスト・チェックリスト",
@@ -29061,7 +29129,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -29238,7 +29306,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -29759,17 +29827,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yqfc4y.mp4",
     "hook": "A focus mode for every moment",
     "name": "LockHour Pro: Block Apps",
-    "title": "A focus mode for every moment | Block Apps | LockHour Pro Block Apps",
+    "title": "A focus mode for every moment | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#AppBlocker",
-     "#ScreenTime",
+     "#StudyTimer",
+     "#FocusTimer",
      "#DeepWork",
+     "#StudyLock",
      "#LockHourProBlockApps"
     ],
-    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps",
+    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#StudyTimer #FocusTimer #DeepWork #StudyLock #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding",
+    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -29784,7 +29853,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "Block Apps",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -29794,7 +29863,7 @@
     },
     "youtube": {
      "title": "A focus mode for every moment | LockHour Pro Block Apps #Shorts",
-     "description": "A focus mode for every moment\nA countdown that feels rewarding\nBlock Apps\n\nLockHour Pro: Block Apps\nApp Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6780107485?action=write-review\n\nfocus · timer · pomodoro · study · detox · phone\n\n#Shorts #AppBlocker #LockHourProBlockApps",
+     "description": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\n\nLockHour Pro: Block Apps\nApp Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6780107485?action=write-review\n\nfocus · timer · pomodoro · study · detox · phone\n\n#Shorts #StudyTimer #LockHourProBlockApps",
      "tags": [
       "focus",
       "timer",
@@ -29802,9 +29871,10 @@
       "study",
       "detox",
       "phone",
-      "AppBlocker",
-      "ScreenTime",
+      "StudyTimer",
+      "FocusTimer",
       "DeepWork",
+      "StudyLock",
       "LockHourProBlockApps",
       "LockHour Pro Block Apps"
      ]
@@ -30351,7 +30421,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -31455,7 +31525,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -31618,17 +31688,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
     "hook": "Trace on screen, then print a worksheet",
     "name": "Lumi Letters Pro: ABC Phonics",
-    "title": "Trace on screen, then print a worksheet | Kids Phonics | Lumi Letters Pro",
+    "title": "Trace on screen, then print a worksheet | Letter Sounds: Hear & Trace | Lumi Letters Pro",
     "tags": [
      "#KidsPhonics",
-     "#EndSounds",
+     "#LetterSounds",
      "#PhonemicAwareness",
      "#LumiLettersPro"
     ],
-    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
+    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #LetterSounds #PhonemicAwareness #LumiLettersPro",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Kids Phonics",
+    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Letter Sounds: Hear & Trace",
     "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
@@ -31643,7 +31713,7 @@
      "homeschool",
      "kindergarten"
     ],
-    "keyline": "Kids Phonics",
+    "keyline": "Letter Sounds: Hear & Trace",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -31653,7 +31723,7 @@
     },
     "youtube": {
      "title": "Trace on screen, then print a worksheet | Lumi Letters Pro #Shorts",
-     "description": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\n\nLumi Letters Pro: ABC Phonics\nApp Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6778491147?action=write-review\n\nshort · vowel · phonemic · awareness · homeschool · kindergarten\n\n#Shorts #KidsPhonics #LumiLettersPro",
+     "description": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\n\nLumi Letters Pro: ABC Phonics\nApp Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6778491147?action=write-review\n\nshort · vowel · phonemic · awareness · homeschool · kindergarten\n\n#Shorts #KidsPhonics #LumiLettersPro",
      "tags": [
       "short",
       "vowel",
@@ -31662,7 +31732,7 @@
       "homeschool",
       "kindergarten",
       "KidsPhonics",
-      "EndSounds",
+      "LetterSounds",
       "PhonemicAwareness",
       "LumiLettersPro",
       "Lumi Letters Pro"
@@ -33081,7 +33151,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -33138,7 +33208,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -35172,7 +35242,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -38416,7 +38486,7 @@
      "#Themes",
      "#KeymochiKeyboard"
     ],
-    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “Keymochi keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard",
+    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “foldable keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Keymochi: Foldable Keyboard — Switch languages with one key — Pick from 200 jelly, cream, glass — Cute Themes for 40+ Languages",
@@ -38476,7 +38546,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -38590,7 +38660,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 'Keymochi 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
+    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 한 손 모드 왼쪽·오른쪽 자유롭게 — 키 하나로 언어 전환 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -39576,7 +39646,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -39603,7 +39673,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -39670,7 +39740,7 @@
      "#メモ",
      "#MochiかわいいToDo"
     ],
-    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
+    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — タップで完了 — かわいいテーマ101種 — ToDoリスト・やることリスト・チェックリスト",
@@ -39697,7 +39767,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -40090,7 +40160,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -40117,7 +40187,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -40231,7 +40301,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -40258,7 +40328,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -40736,18 +40806,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
     "hook": "One tap locks your apps",
     "name": "LockHour Pro: Block Apps",
-    "title": "One tap locks your apps | App Blocker & Screen Time | LockHour Pro Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
      "#BlockApps",
-     "#AppBlocker",
-     "#ScreenTime",
-     "#DeepWork",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
      "#LockHourProBlockApps"
     ],
-    "caption": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — App Blocker & Screen Time",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -40762,7 +40832,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "App Blocker & Screen Time",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -40771,7 +40841,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+     "description": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
      "link": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8"
     }
    },
@@ -41259,7 +41329,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
+    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Aim990: 英語弱点コーチ — 弱点に合わせた 30日プラン — 間違いの理由が、すべてわかる — TOEIC L&R 8分診断と弱点処方",
@@ -41286,7 +41356,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+     "description": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
      "link": "https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8"
     }
    },
@@ -44292,7 +44362,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -44319,7 +44389,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
+     "description": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
      "link": "https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8"
     }
    },
@@ -44479,7 +44549,7 @@
      "#Präsentation",
      "#OnePagePPT"
     ],
-    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „OnePage PPT“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT",
+    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „one pager“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "OnePage PPT: KI Folien — Notizen, PDFs, Screenshots einfügen — Sofort neu gestalten",
@@ -44506,7 +44576,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „OnePage PPT“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT\n\nIm App Store laden: https://apps.apple.com/de/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
+     "description": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „one pager“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT\n\nIm App Store laden: https://apps.apple.com/de/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt",
      "link": "https://apps.apple.com/de/app/id6798814385?pt=118326163&ct=social&mt=8"
     }
    },
@@ -44985,17 +45055,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
     "hook": "Auto-tagged the moment you save",
     "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
+    "title": "Auto-tagged the moment you save | Save Links, Read & Watch Later | SaveTag",
     "tags": [
      "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
+     "#SaveLinks",
+     "#WatchLater",
      "#SaveTag"
     ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
+    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #SaveLinks #WatchLater #SaveTag",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
+    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Save Links, Read & Watch Later",
     "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
     "review": {
@@ -45010,7 +45080,7 @@
      "wishlist",
      "recipes"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "Save Links, Read & Watch Later",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -45019,7 +45089,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
+     "description": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #SaveLinks #WatchLater #SaveTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
      "link": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8"
     }
    },
@@ -45739,7 +45809,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -45766,7 +45836,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
+     "description": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
      "link": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8"
     }
    },
@@ -46252,7 +46322,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -46279,7 +46349,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock",
+     "description": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock",
      "link": "https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47140,7 +47210,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
+    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — 中身を見て、それだけ取り出す — 暗号化ZIPも、作れる — 圧縮・解凍ツール パスワード対応",
@@ -47167,7 +47237,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox",
+     "description": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox",
      "link": "https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47655,7 +47725,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -47682,7 +47752,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47702,7 +47772,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
+    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "UsageNow：AI使用量トラッカー — UsageNowで、全アカウントの残量 — 5時間・週間ごとに 90%でお知らせ — Claude・Codex・Copilot・Gemini残量",
@@ -47729,7 +47799,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48073,7 +48143,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -48100,7 +48170,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48167,7 +48237,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
+    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — 勉強も仕事も買い物も、ぜんぶ管理 — 丸をタップして、気持ちもふわっと — ToDoリスト・やることリスト・チェックリスト",
@@ -48194,7 +48264,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48679,7 +48749,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -48706,7 +48776,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48820,7 +48890,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -48847,7 +48917,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49232,17 +49302,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yqfc4y.mp4",
     "hook": "A focus mode for every moment",
     "name": "LockHour Pro: Block Apps",
-    "title": "A focus mode for every moment | Block Apps | LockHour Pro Block Apps",
+    "title": "A focus mode for every moment | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#AppBlocker",
-     "#ScreenTime",
+     "#StudyTimer",
+     "#FocusTimer",
      "#DeepWork",
+     "#StudyLock",
      "#LockHourProBlockApps"
     ],
-    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps",
+    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#StudyTimer #FocusTimer #DeepWork #StudyLock #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding",
+    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -49257,7 +49328,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "Block Apps",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -49266,7 +49337,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "A focus mode for every moment\nA countdown that feels rewarding\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+     "description": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#StudyTimer #FocusTimer #DeepWork #StudyLock #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
      "link": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49707,7 +49778,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -49734,7 +49805,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext",
+     "description": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext",
      "link": "https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50594,7 +50665,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -50621,7 +50692,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro",
+     "description": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro",
      "link": "https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50727,17 +50798,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
     "hook": "Trace on screen, then print a worksheet",
     "name": "Lumi Letters Pro: ABC Phonics",
-    "title": "Trace on screen, then print a worksheet | Kids Phonics | Lumi Letters Pro",
+    "title": "Trace on screen, then print a worksheet | Letter Sounds: Hear & Trace | Lumi Letters Pro",
     "tags": [
      "#KidsPhonics",
-     "#EndSounds",
+     "#LetterSounds",
      "#PhonemicAwareness",
      "#LumiLettersPro"
     ],
-    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
+    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #LetterSounds #PhonemicAwareness #LumiLettersPro",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Kids Phonics",
+    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Letter Sounds: Hear & Trace",
     "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
@@ -50752,7 +50823,7 @@
      "homeschool",
      "kindergarten"
     ],
-    "keyline": "Kids Phonics",
+    "keyline": "Letter Sounds: Hear & Trace",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -50761,7 +50832,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
+     "description": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #LetterSounds #PhonemicAwareness #LumiLettersPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
      "link": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8"
     }
    },
@@ -51904,7 +51975,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -51931,7 +52002,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -51951,7 +52022,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -51978,7 +52049,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -53578,7 +53649,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -53605,7 +53676,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
+     "description": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
      "link": "https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56186,7 +56257,7 @@
      "#Themes",
      "#KeymochiKeyboard"
     ],
-    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “Keymochi keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard",
+    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “foldable keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Keymochi: Foldable Keyboard — Switch languages with one key — Pick from 200 jelly, cream, glass — Cute Themes for 40+ Languages",
@@ -56213,7 +56284,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “Keymochi keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard\n\nGet it on the App Store: https://apps.apple.com/us/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
+     "description": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “foldable keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard\n\nGet it on the App Store: https://apps.apple.com/us/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
      "link": "https://apps.apple.com/us/app/id6840740260?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56233,7 +56304,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -56260,7 +56331,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
+     "description": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
      "link": "https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56327,7 +56398,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 'Keymochi 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
+    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 한 손 모드 왼쪽·오른쪽 자유롭게 — 키 하나로 언어 전환 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -56354,7 +56425,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 'Keymochi 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
+     "description": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
      "link": "https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8"
     }
    },
@@ -57260,7 +57331,7 @@
      "#ToDo",
      "#MochiCuteChecklist"
     ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
+    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
@@ -57287,7 +57358,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -57352,7 +57423,7 @@
      "#メモ",
      "#MochiかわいいToDo"
     ],
-    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
+    "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — タップで完了 — かわいいテーマ101種 — ToDoリスト・やることリスト・チェックリスト",
@@ -57379,7 +57450,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "タップで完了\nかわいいテーマ101種\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -57763,7 +57834,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Pick a blurry shot — AI fixes it on-device — Photo Enhancer: Fix Blurry",
@@ -57790,7 +57861,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Pick a blurry shot\nAI fixes it on-device\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#UnblurHD #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -57901,7 +57972,7 @@
      "#확대",
      "#Unblurry사진선명하게"
     ],
-    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
+    "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 길게 눌러 원본 확인 — 흐린 사진을 골라요 — 오래된 사진 복원·사진 화질 개선",
@@ -57928,7 +57999,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "길게 눌러 원본 확인\n흐린 사진을 골라요\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#사진선명하게 #흐림보정 #흐림제거 #확대 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -58395,18 +58466,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
     "hook": "One tap locks your apps",
     "name": "LockHour Pro: Block Apps",
-    "title": "One tap locks your apps | App Blocker & Screen Time | LockHour Pro Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
      "#BlockApps",
-     "#AppBlocker",
-     "#ScreenTime",
-     "#DeepWork",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
      "#LockHourProBlockApps"
     ],
-    "caption": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — App Blocker & Screen Time",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -58421,7 +58492,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "App Blocker & Screen Time",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -58430,7 +58501,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "One tap locks your apps\nUnlocks when time's up\nApp Blocker & Screen Time\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour"
+     "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour"
     }
    },
    {
@@ -58907,7 +58978,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
+    "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Aim990: 英語弱点コーチ — 弱点に合わせた 30日プラン — 間違いの理由が、すべてわかる — TOEIC L&R 8分診断と弱点処方",
@@ -58934,7 +59005,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
+     "caption": "弱点に合わせた 30日プラン\n間違いの理由が、すべてわかる\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
     }
    },
    {
@@ -61875,7 +61946,7 @@
      "#Infographic",
      "#OnePagePPT"
     ],
-    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
+    "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "OnePage PPT: AI Slide Maker — Paste notes, PDFs, screenshots — Restyle it instantly — Presentation & Infographic",
@@ -61902,7 +61973,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “one page summary” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
+     "caption": "Paste notes, PDFs, screenshots\nRestyle it instantly\nPresentation & Infographic\nOnePage PPT: AI Slide Maker\nSearch “OnePage PPT” on the App Store\nAlso on Google Play\n\n#AISlideMaker #Presentation #Infographic #OnePagePPT\n\nGet it on the App Store: https://apps.apple.com/us/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
     }
    },
    {
@@ -62058,7 +62129,7 @@
      "#Präsentation",
      "#OnePagePPT"
     ],
-    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „OnePage PPT“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT",
+    "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „one pager“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "OnePage PPT: KI Folien — Notizen, PDFs, Screenshots einfügen — Sofort neu gestalten",
@@ -62085,7 +62156,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „OnePage PPT“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT\n\nIm App Store laden: https://apps.apple.com/de/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
+     "caption": "Notizen, PDFs, Screenshots einfügen\nSofort neu gestalten\nOnePage PPT: KI Folien\nIm App Store nach „one pager“ suchen\nAuch bei Google Play\n\n#KIFolien #Zusammenfassung #Präsentation #OnePagePPT\n\nIm App Store laden: https://apps.apple.com/de/app/id6798814385?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OnePagePPT&referrer=utm_source%3Dsocial%26utm_campaign%3Donepageppt"
     }
    },
    {
@@ -62553,17 +62624,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6r9nrp.mp4",
     "hook": "Auto-tagged the moment you save",
     "name": "SaveTag: AI Social Bookmarks",
-    "title": "Auto-tagged the moment you save | Link Saver: Watch & Read Later | SaveTag",
+    "title": "Auto-tagged the moment you save | Save Links, Read & Watch Later | SaveTag",
     "tags": [
      "#AISocialBookmarks",
-     "#LinkSaver",
-     "#ReadLater",
+     "#SaveLinks",
+     "#WatchLater",
      "#SaveTag"
     ],
-    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag",
+    "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #SaveLinks #WatchLater #SaveTag",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Link Saver: Watch & Read Later",
+    "alt": "SaveTag: AI Social Bookmarks — Auto-tagged the moment you save — A few each day, with a streak — Save Links, Read & Watch Later",
     "store": "https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag",
     "review": {
@@ -62578,7 +62649,7 @@
      "wishlist",
      "recipes"
     ],
-    "keyline": "Link Saver: Watch & Read Later",
+    "keyline": "Save Links, Read & Watch Later",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -62587,7 +62658,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nLink Saver: Watch & Read Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #LinkSaver #ReadLater #SaveTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag"
+     "caption": "Auto-tagged the moment you save\nA few each day, with a streak\nSave Links, Read & Watch Later\nSaveTag: AI Social Bookmarks\nSearch “SaveTag” on the App Store\nAlso on Google Play\n\n#AISocialBookmarks #SaveLinks #WatchLater #SaveTag\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802505528?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.SaveTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dsavetag"
     }
    },
    {
@@ -63291,7 +63362,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -63318,7 +63389,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox"
+     "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox"
     }
    },
    {
@@ -63793,7 +63864,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -63820,7 +63891,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock"
+     "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock"
     }
    },
    {
@@ -64662,7 +64733,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
+    "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — 中身を見て、それだけ取り出す — 暗号化ZIPも、作れる — 圧縮・解凍ツール パスワード対応",
@@ -64689,7 +64760,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox"
+     "caption": "中身を見て、それだけ取り出す\n暗号化ZIPも、作れる\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox"
     }
    },
    {
@@ -65166,7 +65237,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -65193,7 +65264,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -65212,7 +65283,7 @@
      "#利用状況",
      "#UsageNow"
     ],
-    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
+    "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "UsageNow：AI使用量トラッカー — UsageNowで、全アカウントの残量 — 5時間・週間ごとに 90%でお知らせ — Claude・Codex・Copilot・Gemini残量",
@@ -65239,7 +65310,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "UsageNowで、全アカウントの残量\n5時間・週間ごとに 90%でお知らせ\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#上限 #トークン #リセット #利用状況 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -65575,7 +65646,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -65602,7 +65673,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -65667,7 +65738,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
+    "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Mochi: かわいいToDo — 勉強も仕事も買い物も、ぜんぶ管理 — 丸をタップして、気持ちもふわっと — ToDoリスト・やることリスト・チェックリスト",
@@ -65694,7 +65765,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "勉強も仕事も買い物も、ぜんぶ管理\n丸をタップして、気持ちもふわっと\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -66168,7 +66239,7 @@
      "#SuperResolution",
      "#UnblurryPro"
     ],
-    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
+    "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Unblurry Pro: Unblur & HD — Sharpen rescues camera shake — Too dark? Low Light brightens it — Photo Enhancer: Fix Blurry",
@@ -66195,7 +66266,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblur & HD” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "Sharpen rescues camera shake\nToo dark? Low Light brightens it\nPhoto Enhancer: Fix Blurry\nUnblurry Pro: Unblur & HD\nSearch “Unblurry Pro” on the App Store\nAlso on Google Play\n\n#RemoveBlur #PhotoEnhancer #FixBlurry #SuperResolution #UnblurryPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -66306,7 +66377,7 @@
      "#밝게하기",
      "#Unblurry사진선명하게"
     ],
-    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
+    "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Unblurry Pro: 사진 선명하게 — 실제 색감 그대로 자연스럽게 — 샤픈으로 흔들림 복구 — 오래된 사진 복원·사진 화질 개선",
@@ -66333,7 +66404,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 'Unblurry 사진 선명하게' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "실제 색감 그대로 자연스럽게\n샤픈으로 흔들림 복구\n오래된 사진 복원·사진 화질 개선\nUnblurry Pro: 사진 선명하게\nApp Store에서 '흐린 사진 복구' 검색\nAndroid는 Google Play에서\n\n#노이즈 #얼굴 #어두운 #밝게하기 #Unblurry사진선명하게\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -66709,17 +66780,18 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/yqfc4y.mp4",
     "hook": "A focus mode for every moment",
     "name": "LockHour Pro: Block Apps",
-    "title": "A focus mode for every moment | Block Apps | LockHour Pro Block Apps",
+    "title": "A focus mode for every moment | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#AppBlocker",
-     "#ScreenTime",
+     "#StudyTimer",
+     "#FocusTimer",
      "#DeepWork",
+     "#StudyLock",
      "#LockHourProBlockApps"
     ],
-    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps",
+    "caption": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#StudyTimer #FocusTimer #DeepWork #StudyLock #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding",
+    "alt": "LockHour Pro: Block Apps — A focus mode for every moment — A countdown that feels rewarding — Study Lock & Focus Lock Timer",
     "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
@@ -66734,7 +66806,7 @@
      "detox",
      "phone"
     ],
-    "keyline": "Block Apps",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -66743,7 +66815,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "A focus mode for every moment\nA countdown that feels rewarding\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#AppBlocker #ScreenTime #DeepWork #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour"
+     "caption": "A focus mode for every moment\nA countdown that feels rewarding\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#StudyTimer #FocusTimer #DeepWork #StudyLock #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour"
     }
    },
    {
@@ -67174,7 +67246,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -67201,7 +67273,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext"
+     "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext"
     }
    },
    {
@@ -68042,7 +68114,7 @@
      "#小一",
      "#Lumi注音星球Pro"
     ],
-    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
+    "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi注音星球 Pro — 聽到發音，釣出對的魚 — 限時挑戰，刷新紀錄 — ㄅㄆㄇ · 符號 · 練習",
@@ -68069,7 +68141,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\nLumi注音星球 Pro\n在 App Store 搜尋「幼兒 注音」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro"
+     "caption": "聽到發音，釣出對的魚\n限時挑戰，刷新紀錄\nㄅㄆㄇ · 符號 · 練習\n在 App Store 搜尋「Lumi注音星球 Pro」\nAndroid 版在 Google Play\n\n#符號 #練習 #一年級 #小一 #Lumi注音星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumibopomofopro"
     }
    },
    {
@@ -68172,17 +68244,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jks7u7.mp4",
     "hook": "Trace on screen, then print a worksheet",
     "name": "Lumi Letters Pro: ABC Phonics",
-    "title": "Trace on screen, then print a worksheet | Kids Phonics | Lumi Letters Pro",
+    "title": "Trace on screen, then print a worksheet | Letter Sounds: Hear & Trace | Lumi Letters Pro",
     "tags": [
      "#KidsPhonics",
-     "#EndSounds",
+     "#LetterSounds",
      "#PhonemicAwareness",
      "#LumiLettersPro"
     ],
-    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro",
+    "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #LetterSounds #PhonemicAwareness #LumiLettersPro",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Kids Phonics",
+    "alt": "Lumi Letters Pro: ABC Phonics — Trace on screen, then print a worksheet — See their progress at a glance — Letter Sounds: Hear & Trace",
     "store": "https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
     "review": {
@@ -68197,7 +68269,7 @@
      "homeschool",
      "kindergarten"
     ],
-    "keyline": "Kids Phonics",
+    "keyline": "Letter Sounds: Hear & Trace",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -68206,7 +68278,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nKids Phonics\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #EndSounds #PhonemicAwareness #LumiLettersPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro"
+     "caption": "Trace on screen, then print a worksheet\nSee their progress at a glance\nLetter Sounds: Hear & Trace\nLumi Letters Pro: ABC Phonics\nSearch “Lumi Letters Pro” on the App Store\nAlso on Google Play\n\n#KidsPhonics #LetterSounds #PhonemicAwareness #LumiLettersPro\n\nGet it on the App Store: https://apps.apple.com/us/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro"
     }
    },
    {
@@ -69324,7 +69396,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -69351,7 +69423,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -69370,7 +69442,7 @@
      "#使用制限",
      "#UsageNow"
     ],
-    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
+    "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "UsageNow：AI使用量トラッカー — 作業の途中で、またAIの上限？ — Claude・Codex・ Copilot・Geminiをまとめて — Claude・Codex・Copilot・Gemini残量",
@@ -69397,7 +69469,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「copilot 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "作業の途中で、またAIの上限？\nClaude・Codex・ Copilot・Geminiをまとめて\nClaude・Codex・Copilot・Gemini残量\nUsageNow：AI使用量トラッカー\nApp Storeで「claude 使用量」を検索\nAndroidはGoogle Playで\n\n#AI使用量トラッカー #開発者 #エンジニア #使用制限 #UsageNow\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -70962,7 +71034,7 @@
      "#排班",
      "#EasyAM假日鬧鐘"
     ],
-    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
+    "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 國定假日，自動跳過 — 請假、出遊，加進休假就不響 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過",
@@ -70989,7 +71061,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「國定假日 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
+     "caption": "國定假日，自動跳過\n請假、出遊，加進休假就不響\n明早要不要響？上班日、補班日照響，請假、特休自動跳過\nEasyAM: 國定假日、連假不響的智慧鬧鐘\n在 App Store 搜尋「假日不響 鬧鐘」\nAndroid 版在 Google Play\n\n#國定假日連假不響的智慧鬧鐘 #假期 #輪班 #排班 #EasyAM假日鬧鐘\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
     }
    },
    {
@@ -73514,7 +73586,7 @@
      "#Themes",
      "#KeymochiKeyboard"
     ],
-    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “Keymochi keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard",
+    "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “foldable keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Keymochi: Foldable Keyboard — Switch languages with one key — Pick from 200 jelly, cream, glass — Cute Themes for 40+ Languages",
@@ -73541,7 +73613,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “Keymochi keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard\n\nGet it on the App Store: https://apps.apple.com/us/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
+     "caption": "Switch languages with one key\nPick from 200 jelly, cream, glass\nCute Themes for 40+ Languages\nKeymochi: Foldable Keyboard\nSearch “foldable keyboard” on the App Store\nAlso on Google Play\n\n#FoldableKeyboard #Cute #Themes #KeymochiKeyboard\n\nGet it on the App Store: https://apps.apple.com/us/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
     }
    },
    {
@@ -73560,7 +73632,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -73587,7 +73659,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「Keymochi 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
+     "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
     }
    },
    {
@@ -73652,7 +73724,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 'Keymochi 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
+    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 한 손 모드 왼쪽·오른쪽 자유롭게 — 키 하나로 언어 전환 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -73679,7 +73751,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 'Keymochi 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
+     "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
     }
    },
    {
@@ -73907,9 +73979,9 @@
     "zh-Hant": {
      "hour": 12,
      "avg_views": 24.8,
-     "posts": 92,
+     "posts": 94,
      "hours": {
-      "1": 10.4,
+      "1": 10.1,
       "4": 14.0,
       "5": 0.4,
       "7": 0.1,
@@ -73933,7 +74005,7 @@
       "8": 12.7,
       "13": 11.0,
       "15": 17.5,
-      "16": 12.8
+      "16": 13.0
      }
     },
     "zh-Hant": {
@@ -73950,6 +74022,6 @@
     }
    }
   },
-  "updated_at": "2026-12-18T05:02:38Z"
+  "updated_at": "2026-12-19T04:56:09Z"
  }
 }

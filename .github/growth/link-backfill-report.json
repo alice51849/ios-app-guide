@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T05:21:58Z",
+ "generated": "2026-12-19T23:57:11Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 148,
+  "ok_reply": 150,
   "unknown_app": 52,
-  "ok_backfilled_earlier": 223,
-  "ok_store_only": 508,
+  "ok_backfilled_earlier": 227,
+  "ok_store_only": 504,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18125661851068649",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhIaAZ5mx9g",
+   "date": "2026-12-19",
+   "app": "duowallpaperstudio",
+   "status": "ok_reply",
+   "text": "折りたたみスマホの壁紙を、外画面用と内画面用で別々に探すのは意外と手間です。 「折りたたみ壁紙」は最初から2枚ひと組。どのセットも両方の画面に合わせて構図を作ってあり、保存する前に閉じた状態と開いた状態をプレビューできます。自分の写真からペアを作ることもできます。",
+   "why": "brand",
+   "ios_id": "6824946559",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18124831319121150",
@@ -24,6 +36,18 @@
    "why": "brand",
    "ios_id": "6802423998",
    "locale": "ja"
+  },
+  {
+   "channel": "threads",
+   "id": "17917889112581291",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhIvCfYn5b1",
+   "date": "2026-12-19",
+   "app": "caldaily",
+   "status": "ok_reply",
+   "text": "桌面小组件,贷款折扣小费都能算。 会记住每一笔结果的计算器:结果可以命名,下周直接搜索那次分摊的晚餐或比较过的贷款,不用重算。 CalDaily 计算器与主题",
+   "why": "brand",
+   "ios_id": "6794178671",
+   "locale": "zh-Hant"
   },
   {
    "channel": "threads",
@@ -3403,16 +3427,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWTUsD3ie",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mask My File: Odstraňte údaje Skryjte citlivé informace Skryjte soukromé údaje dřív, než je budete sdílet. Každá kopie se znovu otevře a ově",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18087349301740768",
-   "at": "2026-12-19T05:19:28Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3420,7 +3439,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWHBmgO87",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate Lite: Mluvte jistě 50 jazyků, praktické dialogy Procvičte si 8 400 dvojic replik a odpovědí v 50 jazycích. Začněte zdarma s cestov",
    "why": "url+brand",
    "ios_id": "6794725568",
@@ -3994,11 +4013,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWBNlCseq",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate: Věty pro život 47 jazyků pro každý den Zapomeň na izolovaná slovíčka. Získej 8 400 celých vět ve 47 jazycích, poslouchej systémov",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18095795429236326",
+   "at": "2026-12-19T23:54:40Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4720,7 +4744,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWMU1iUp9",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money Lite: Výdaje na cesty Výdaje, rozpočet a měny Cestovní peníze, jednoduše · Zdarma: kurzy, rozpočet, přehled · 1 cesta · 3 výdaje · J",
    "why": "url+brand",
    "ios_id": "6793436548",
@@ -5364,11 +5388,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctV8BCjGGZ",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "CalDaily: kalkulačka a motivy Widget, nástroje a historie Každý uložený výsledek může mít název a typ, takže ho později snadno najdete. Osm ",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18139178389777050",
+   "at": "2026-12-19T23:54:40Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5532,16 +5561,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctWZKBghVl",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: Roztomilé úkoly Plánuj den v klidu Seznam úkolů, který tě baví používat. Útulný, roztomilý a tak uspokojivý na odškrtávání – zdarma, ",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17992611851882330",
-   "at": "2026-12-19T05:19:28Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

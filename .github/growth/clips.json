@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:37:11Z",
+  "updated_at": "2026-12-19T09:40:08Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
     "mochi/en": {
@@ -24158,15 +24158,22 @@
     {
       "date": "2026-12-19",
       "slot": 15,
+      "channel": "telegram",
+      "clip": "aim990_t10/fr"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": 15,
       "channel": "threads",
-      "clip": "tripbee_t10b/zh-Hant",
+      "clip": "lumiweather/en",
       "floor": true
     },
     {
       "date": "2026-12-20",
       "slot": 1,
       "channel": "instagram",
-      "clip": "gbago/ko"
+      "clip": "stayclock/ja",
+      "floor": true
     },
     {
       "date": "2026-12-20",
@@ -24191,7 +24198,7 @@
       "date": "2026-12-20",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumiweather/en",
+      "clip": "cvdesk/en",
       "floor": true
     },
     {
@@ -24216,20 +24223,20 @@
       "date": "2026-12-21",
       "slot": 8,
       "channel": "telegram",
-      "clip": "metrotimehelper/ja",
+      "clip": "ledmovingtext_b/th",
       "floor": true
     },
     {
       "date": "2026-12-21",
       "slot": 9,
       "channel": "telegram",
-      "clip": "metrotimehelper/de"
+      "clip": "stayclock_t10/ja"
     },
     {
       "date": "2026-12-21",
       "slot": 15,
       "channel": "threads",
-      "clip": "dbhalo/en"
+      "clip": "aim990/en"
     },
     {
       "date": "2026-12-22",
@@ -24242,8 +24249,7 @@
       "date": "2026-12-22",
       "slot": 1,
       "channel": "telegram",
-      "clip": "notesstudio100/ja",
-      "floor": true
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2026-12-22",
@@ -24260,15 +24266,8 @@
     {
       "date": "2026-12-22",
       "slot": 15,
-      "channel": "telegram",
-      "clip": "lumimission_b/ar",
-      "floor": true
-    },
-    {
-      "date": "2026-12-22",
-      "slot": 15,
       "channel": "threads",
-      "clip": "ledmovingtext/en",
+      "clip": "tripbee_t10b/zh-Hant",
       "floor": true
     },
     {
@@ -24291,21 +24290,33 @@
     },
     {
       "date": "2026-12-23",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "battai/en"
+    },
+    {
+      "date": "2026-12-23",
       "slot": 9,
       "channel": "telegram",
-      "clip": "aim990_t10b/vi"
+      "clip": "metrotimehelper/de"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "stayclock/de"
     },
     {
       "date": "2026-12-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimathpro/en"
+      "clip": "dbhalo/en"
     },
     {
       "date": "2026-12-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "cvdesk/ko",
+      "clip": "scanto/ja",
       "floor": true
     },
     {
@@ -24318,14 +24329,8 @@
       "date": "2026-12-24",
       "slot": 1,
       "channel": "threads",
-      "clip": "scanto/zh-Hant",
+      "clip": "countdaysnow_b/zh-Hant",
       "floor": true
-    },
-    {
-      "date": "2026-12-24",
-      "slot": 15,
-      "channel": "telegram",
-      "clip": "stayclock/ar"
     },
     {
       "date": "2026-12-24",
@@ -24343,7 +24348,7 @@
       "date": "2026-12-25",
       "slot": 1,
       "channel": "telegram",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "aim990_t10b/vi"
     },
     {
       "date": "2026-12-25",
@@ -24353,21 +24358,15 @@
     },
     {
       "date": "2026-12-25",
-      "slot": 8,
-      "channel": "telegram",
-      "clip": "battai/en"
-    },
-    {
-      "date": "2026-12-25",
       "slot": 15,
       "channel": "telegram",
-      "clip": "keymochi/de"
+      "clip": "stayclock/ar"
     },
     {
       "date": "2026-12-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "metrotimehelper/en"
+      "clip": "lumimathpro/en"
     },
     {
       "date": "2026-12-26",
@@ -24379,7 +24378,7 @@
       "date": "2026-12-26",
       "slot": 1,
       "channel": "telegram",
-      "clip": "aim990/zh-Hant"
+      "clip": "battai/ko"
     },
     {
       "date": "2026-12-26",
@@ -24389,9 +24388,15 @@
     },
     {
       "date": "2026-12-26",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "keymochi/de"
+    },
+    {
+      "date": "2026-12-26",
       "slot": 15,
       "channel": "threads",
-      "clip": "battai/en"
+      "clip": "unblurry/en"
     },
     {
       "date": "2026-12-27",
@@ -24413,21 +24418,9 @@
     },
     {
       "date": "2026-12-27",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "stayclock/ja"
-    },
-    {
-      "date": "2026-12-27",
-      "slot": 15,
-      "channel": "telegram",
-      "clip": "keymochi/es"
-    },
-    {
-      "date": "2026-12-27",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk/en"
+      "clip": "battai/en"
     },
     {
       "date": "2026-12-28",
@@ -24439,13 +24432,19 @@
       "date": "2026-12-28",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "stayclock/ja"
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "threads",
       "clip": "unblurry_b/zh-Hant"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "keymochi/es"
     },
     {
       "date": "2026-12-28",
@@ -24457,13 +24456,13 @@
       "date": "2026-12-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock/ja"
+      "clip": "gbago/ko"
     },
     {
       "date": "2026-12-29",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumimission/zh-Hant"
+      "clip": "metrotimehelper/zh-Hant"
     },
     {
       "date": "2026-12-29",
@@ -24493,13 +24492,7 @@
       "date": "2026-12-30",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry/en"
-    },
-    {
-      "date": "2026-12-30",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "stayclock/zh-Hant"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2026-12-30",
@@ -24517,7 +24510,7 @@
       "date": "2026-12-31",
       "slot": 1,
       "channel": "telegram",
-      "clip": "stayclock_t10/ja"
+      "clip": "stayclock/zh-Hant"
     },
     {
       "date": "2026-12-31",
@@ -24541,13 +24534,13 @@
       "date": "2027-01-01",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumimission_b/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
       "date": "2027-01-01",
       "slot": 1,
       "channel": "threads",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "unblurry_b/en"
     },
     {
       "date": "2027-01-01",
@@ -24575,12 +24568,6 @@
     },
     {
       "date": "2027-01-02",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "stayclock/ko"
-    },
-    {
-      "date": "2027-01-02",
       "slot": 15,
       "channel": "threads",
       "clip": "lumibopomofopro/en"
@@ -24594,26 +24581,38 @@
     {
       "date": "2027-01-03",
       "slot": 1,
+      "channel": "telegram",
+      "clip": "stayclock/ko"
+    },
+    {
+      "date": "2027-01-03",
+      "slot": 1,
       "channel": "threads",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "scanto/zh-Hant"
     },
     {
       "date": "2027-01-03",
       "slot": 15,
       "channel": "threads",
-      "clip": "unblurry_b/en"
+      "clip": "ledmovingtext/en"
     },
     {
       "date": "2027-01-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumiweather/ko"
+      "clip": "aim990_t10b/vi"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-04",
       "slot": 1,
       "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-04",
@@ -24625,7 +24624,7 @@
       "date": "2027-01-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "lumiweather/ko"
     },
     {
       "date": "2027-01-05",
@@ -24654,6 +24653,12 @@
     {
       "date": "2027-01-06",
       "slot": 1,
+      "channel": "telegram",
+      "clip": "lumimission/zh-Hant"
+    },
+    {
+      "date": "2027-01-06",
+      "slot": 1,
       "channel": "threads",
       "clip": "sereno/zh-Hant"
     },
@@ -24667,7 +24672,7 @@
       "date": "2027-01-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext_b/ja"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2027-01-07",
@@ -24685,7 +24690,7 @@
       "date": "2027-01-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
       "date": "2027-01-08",
@@ -24714,6 +24719,12 @@
     {
       "date": "2027-01-09",
       "slot": 1,
+      "channel": "telegram",
+      "clip": "lumimission_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 1,
       "channel": "threads",
       "clip": "hourstaglite/zh-Hant"
     },
@@ -24727,7 +24738,7 @@
       "date": "2027-01-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext/zh-Hant"
+      "clip": "ledmovingtext_b/ja"
     },
     {
       "date": "2027-01-10",
@@ -24745,7 +24756,7 @@
       "date": "2027-01-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant"
+      "clip": "lumibopomofopro_t10/ja"
     },
     {
       "date": "2027-01-11",
@@ -24769,7 +24780,7 @@
       "date": "2027-01-12",
       "slot": 1,
       "channel": "instagram",
-      "clip": "savetag/zh-Hant"
+      "clip": "tripbeecute/zh-Hant"
     },
     {
       "date": "2027-01-12",
@@ -24787,7 +24798,7 @@
       "date": "2027-01-13",
       "slot": 1,
       "channel": "instagram",
-      "clip": "countdaysnow_b/zh-Hant"
+      "clip": "ledmovingtext/zh-Hant"
     },
     {
       "date": "2027-01-13",
@@ -24799,13 +24810,13 @@
       "date": "2027-01-13",
       "slot": 15,
       "channel": "threads",
-      "clip": "aim990/en"
+      "clip": "lumiletterspro/en"
     },
     {
       "date": "2027-01-14",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/zh-Hant"
+      "clip": "savetag/zh-Hant"
     },
     {
       "date": "2027-01-14",
@@ -24829,13 +24840,13 @@
       "date": "2027-01-15",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour_b/zh-Hant"
+      "clip": "countdaysnow_b/zh-Hant"
     },
     {
       "date": "2027-01-15",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletterspro/zh-Hant"
+      "clip": "dailymatelite/zh-Hant"
     },
     {
       "date": "2027-01-15",
@@ -24847,25 +24858,25 @@
       "date": "2027-01-16",
       "slot": 1,
       "channel": "instagram",
-      "clip": "sereno/zh-Hant"
+      "clip": "maskmyfile/zh-Hant"
     },
     {
       "date": "2027-01-16",
       "slot": 1,
       "channel": "threads",
-      "clip": "aim990/zh-Hant"
+      "clip": "lumiletterspro/zh-Hant"
     },
     {
       "date": "2027-01-16",
       "slot": 15,
       "channel": "threads",
-      "clip": "dailymatelite/en"
+      "clip": "metrotimehelper/en"
     },
     {
       "date": "2027-01-17",
       "slot": 1,
       "channel": "instagram",
-      "clip": "photocream/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
       "date": "2027-01-17",
@@ -24883,7 +24894,7 @@
       "date": "2027-01-18",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
       "date": "2027-01-18",
@@ -24895,19 +24906,19 @@
       "date": "2027-01-18",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumiletterspro/en"
+      "clip": "dailymatelite/en"
     },
     {
       "date": "2027-01-19",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990_t10b/vi"
+      "clip": "photocream/zh-Hant"
     },
     {
       "date": "2027-01-19",
       "slot": 1,
       "channel": "threads",
-      "clip": "dailymatelite/zh-Hant"
+      "clip": "metrotimehelper/zh-Hant"
     },
     {
       "date": "2027-01-19",
@@ -24919,8 +24930,7 @@
       "date": "2027-01-20",
       "slot": 1,
       "channel": "instagram",
-      "clip": "metrotimehelper/ja",
-      "variant_repost": true
+      "clip": "lockhour/zh-Hant"
     },
     {
       "date": "2027-01-20",
@@ -24938,7 +24948,7 @@
       "date": "2027-01-21",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ja",
+      "clip": "metrotimehelper/ja",
       "variant_repost": true
     },
     {
@@ -24957,7 +24967,8 @@
       "date": "2027-01-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990/zh-Hant"
+      "clip": "unblurry_b/ja",
+      "variant_repost": true
     },
     {
       "date": "2027-01-22",
@@ -24975,7 +24986,7 @@
       "date": "2027-01-23",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ja",
+      "clip": "caldaily/ja",
       "variant_repost": true
     },
     {
@@ -24994,7 +25005,7 @@
       "date": "2027-01-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ja",
+      "clip": "tripplanet_b/ja",
       "variant_repost": true
     },
     {
@@ -25052,13 +25063,6 @@
     {
       "date": "2027-01-28",
       "slot": 1,
-      "channel": "telegram",
-      "clip": "battai_t10b/zh-Hant",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-28",
-      "slot": 1,
       "channel": "threads",
       "clip": "lumimission/zh-Hant"
     },
@@ -25079,28 +25083,21 @@
       "date": "2027-01-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "scanto/ja",
+      "clip": "battai_t10/ko",
       "variant_repost": true
     },
     {
       "date": "2027-01-30",
       "slot": 1,
       "channel": "telegram",
-      "clip": "battai/ko",
+      "clip": "notesstudio100/ja",
       "variant_repost": true
     },
     {
       "date": "2027-01-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-31",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "aim990_t10/fr",
+      "clip": "cvdesk/ko",
       "variant_repost": true
     },
     {
@@ -25120,7 +25117,7 @@
       "date": "2027-02-01",
       "slot": 1,
       "channel": "telegram",
-      "clip": "ledmovingtext_b/th",
+      "clip": "unblurry/da",
       "variant_repost": true
     },
     {
@@ -25141,126 +25138,126 @@
       "date": "2027-02-08",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/da",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-09",
-      "slot": 1,
-      "channel": "telegram",
       "clip": "aim990/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-14",
+      "date": "2027-02-12",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "metrotimehelper/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-18",
       "slot": 1,
       "channel": "telegram",
       "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-02-15",
+      "date": "2027-02-21",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-23",
       "slot": 1,
       "channel": "telegram",
       "clip": "lumimission/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-22",
+      "date": "2027-02-25",
       "slot": 1,
       "channel": "instagram",
       "clip": "lumibopomofopro/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-24",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-25",
+      "date": "2027-02-26",
       "slot": 1,
       "channel": "instagram",
       "clip": "tripbeecute/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-02-26",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "savetag/ja",
-      "variant_repost": true
-    },
-    {
       "date": "2027-02-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "countdaysnow/ja",
+      "clip": "ledmovingtext/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/ja",
+      "clip": "savetag/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-01",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "countdaysnow/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-02",
       "slot": 1,
       "channel": "instagram",
-      "clip": "sereno/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-03",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "photocream/ko",
+      "clip": "maskmyfile/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/ja",
+      "clip": "sereno/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-05",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "photocream/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "metrotimehelper/ko",
+      "clip": "lockhour/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ko",
+      "clip": "metrotimehelper/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990/ja",
+      "clip": "moneytag/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "moneytag/ko",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ko",
+      "clip": "tripplanet_b/ko",
       "variant_repost": true
     },
     {
@@ -25318,19 +25315,20 @@
     "days": 7,
     "apps": [
       "wordmate",
-      "cyca",
       "wifiaid",
+      "cyca",
       "zipbox",
+      "foldparty",
       "qrcodehalo",
       "wifiaidlite",
       "tripbeecute",
       "dailymate",
       "savetag",
       "studydown",
-      "countdaysnow",
       "picclear",
       "maskmyfile",
       "tripbeelite",
+      "lockhour",
       "sononote",
       "lumimath",
       "sereno",
@@ -25345,8 +25343,10 @@
       "dailymatelite",
       "lumiletters",
       "mochidonestamp",
+      "tripplanet",
       "kumo",
-      "foldparty"
+      "notesstudio100",
+      "lumimission"
     ]
   }
 }

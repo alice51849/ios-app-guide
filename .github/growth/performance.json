@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:02:38Z",
+  "updated_at": "2026-12-19T04:56:09Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 36 posts",
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 92,
+        "posts": 94,
         "hours": {
-          "1": 10.4,
+          "1": 10.1,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -184,7 +184,7 @@
           "8": 12.7,
           "13": 11.0,
           "15": 17.5,
-          "16": 12.8
+          "16": 13.0
         }
       },
       "zh-Hant": {
@@ -239,10 +239,10 @@
       {
         "key": "gmoneylite",
         "posts": 4,
-        "views": 221,
+        "views": 223,
         "engagement": 1,
-        "score": 226,
-        "avg_score": 56.5
+        "score": 228,
+        "avg_score": 57.0
       },
       {
         "key": "gmoney",
@@ -383,10 +383,10 @@
       {
         "key": "notesstudio100",
         "posts": 5,
-        "views": 152,
+        "views": 153,
         "engagement": 2,
-        "score": 160,
-        "avg_score": 32.0
+        "score": 161,
+        "avg_score": 32.2
       },
       {
         "key": "metrotimehelper",
@@ -446,11 +446,11 @@
       },
       {
         "key": "battai",
-        "posts": 7,
-        "views": 164,
-        "engagement": 2,
-        "score": 174,
-        "avg_score": 24.9
+        "posts": 8,
+        "views": 181,
+        "engagement": 3,
+        "score": 196,
+        "avg_score": 24.5
       },
       {
         "key": "claudeusagemini_b",
@@ -645,14 +645,6 @@
         "avg_score": 8.5
       },
       {
-        "key": "lumibopomofo",
-        "posts": 16,
-        "views": 120,
-        "engagement": 3,
-        "score": 133,
-        "avg_score": 8.3
-      },
-      {
         "key": "lumimission_b",
         "posts": 3,
         "views": 25,
@@ -667,6 +659,14 @@
         "engagement": 1,
         "score": 33,
         "avg_score": 8.2
+      },
+      {
+        "key": "lumibopomofo",
+        "posts": 17,
+        "views": 120,
+        "engagement": 3,
+        "score": 133,
+        "avg_score": 7.8
       },
       {
         "key": "countdaysnow",
@@ -789,6 +789,14 @@
         "avg_score": 2.0
       },
       {
+        "key": "keymochi",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
+      },
+      {
         "key": "snapport",
         "posts": 4,
         "views": 7,
@@ -896,19 +904,19 @@
       },
       {
         "key": "ja",
-        "posts": 64,
-        "views": 1472,
-        "engagement": 4,
-        "score": 1488,
+        "posts": 65,
+        "views": 1488,
+        "engagement": 5,
+        "score": 1509,
         "avg_score": 23.2
       },
       {
         "key": "zh-Hant",
-        "posts": 109,
-        "views": 1980,
+        "posts": 111,
+        "views": 1985,
         "engagement": 20,
-        "score": 2070,
-        "avg_score": 19.0
+        "score": 2075,
+        "avg_score": 18.7
       },
       {
         "key": "fr",
@@ -921,9 +929,9 @@
       {
         "key": "en",
         "posts": 116,
-        "views": 1671,
+        "views": 1672,
         "engagement": 18,
-        "score": 1765,
+        "score": 1766,
         "avg_score": 15.2
       },
       {
@@ -1967,6 +1975,16 @@
         "avg_score": 23.0
       },
       {
+        "app": "battai",
+        "locale": "en",
+        "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
+        "posts": 1,
+        "views": 18,
+        "engagement": 1,
+        "score": 23,
+        "avg_score": 23.0
+      },
+      {
         "app": "mochi",
         "locale": "zh-Hant",
         "hook": "",
@@ -1993,16 +2011,6 @@
         "posts": 1,
         "views": 22,
         "engagement": 0,
-        "score": 22,
-        "avg_score": 22.0
-      },
-      {
-        "app": "battai",
-        "locale": "en",
-        "hook": "Уведомление о полной зарядке на выбранном уровне (50–100%), ",
-        "posts": 1,
-        "views": 17,
-        "engagement": 1,
         "score": 22,
         "avg_score": 22.0
       },
@@ -2057,6 +2065,26 @@
         "avg_score": 21.0
       },
       {
+        "app": "notesstudio100",
+        "locale": "zh-Hant",
+        "hook": "手寫筆記本、PDF標註、錄音與複習。",
+        "posts": 1,
+        "views": 16,
+        "engagement": 1,
+        "score": 21,
+        "avg_score": 21.0
+      },
+      {
+        "app": "battai",
+        "locale": "ja",
+        "hook": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目",
+        "posts": 1,
+        "views": 16,
+        "engagement": 1,
+        "score": 21,
+        "avg_score": 21.0
+      },
+      {
         "app": "aibriefpack",
         "locale": "zh-Hant",
         "hook": "截圖、PDF、筆記，一次加進來",
@@ -2080,16 +2108,6 @@
         "app": "countdaysnow",
         "locale": "en",
         "hook": "Plan backwards from the dates that matter.",
-        "posts": 1,
-        "views": 15,
-        "engagement": 1,
-        "score": 20,
-        "avg_score": 20.0
-      },
-      {
-        "app": "notesstudio100",
-        "locale": "zh-Hant",
-        "hook": "手寫筆記本、PDF標註、錄音與複習。",
         "posts": 1,
         "views": 15,
         "engagement": 1,
@@ -3287,6 +3305,16 @@
         "avg_score": 3.0
       },
       {
+        "app": "gmoneylite",
+        "locale": "zh-Hant",
+        "hook": "出國玩到一半，預算就爆了？",
+        "posts": 1,
+        "views": 3,
+        "engagement": 0,
+        "score": 3,
+        "avg_score": 3.0
+      },
+      {
         "app": "ledmovingtext",
         "locale": "de",
         "hook": "Auch ganz hinten gut lesbar",
@@ -3437,6 +3465,16 @@
         "avg_score": 2.0
       },
       {
+        "app": "keymochi",
+        "locale": "zh-Hant",
+        "hook": "一個鍵，切換語言",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
+      },
+      {
         "app": "lumibopomofo",
         "locale": "zh-Hant",
         "hook": "注音 原來這麼好玩！",
@@ -3445,16 +3483,6 @@
         "engagement": 1,
         "score": 3,
         "avg_score": 1.5
-      },
-      {
-        "app": "lumibopomofo",
-        "locale": "zh-Hant",
-        "hook": "",
-        "posts": 6,
-        "views": 1,
-        "engagement": 1,
-        "score": 6,
-        "avg_score": 1.0
       },
       {
         "app": "wordmate",
@@ -3517,14 +3545,14 @@
         "avg_score": 1.0
       },
       {
-        "app": "gmoneylite",
+        "app": "lumibopomofo",
         "locale": "zh-Hant",
-        "hook": "出國玩到一半，預算就爆了？",
-        "posts": 1,
+        "hook": "",
+        "posts": 7,
         "views": 1,
-        "engagement": 0,
-        "score": 1,
-        "avg_score": 1.0
+        "engagement": 1,
+        "score": 6,
+        "avg_score": 0.9
       },
       {
         "app": "lumiweather",
@@ -4420,11 +4448,11 @@
     "variants": [
       {
         "key": "b",
-        "posts": 113,
-        "views": 3345,
+        "posts": 114,
+        "views": 3347,
         "engagement": 10,
-        "score": 3386,
-        "avg_score": 30.0
+        "score": 3388,
+        "avg_score": 29.7
       },
       {
         "key": "c",
@@ -4437,9 +4465,9 @@
       {
         "key": "a",
         "posts": 91,
-        "views": 1297,
+        "views": 1299,
         "engagement": 4,
-        "score": 1309,
+        "score": 1311,
         "avg_score": 14.4
       }
     ]
@@ -12021,12 +12049,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 22
+      "score": 23
     },
     {
       "channel": "instagram",
@@ -12187,12 +12215,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 15,
+        "views": 16,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 20
+      "score": 21
     },
     {
       "channel": "instagram",
@@ -12309,14 +12337,75 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
-        "views": 1,
+        "views": 3,
+        "reach": 3,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 3
+    },
+    {
+      "channel": "instagram",
+      "id": "18122049530049206",
+      "link": "https://www.instagram.com/p/DhE_1uSEeWT/",
+      "posted_at": "2026-12-18T05:25:44",
+      "app": "lumibopomofo",
+      "locale": "zh-Hant",
+      "hook": "",
+      "clip": "utility/zhuyin/lumibopomofo/zy08/zh-Hant",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "threads",
+      "id": "18124831319121150",
+      "link": "https://www.threads.com/@hourstag.app/post/DhHCWjsn37f",
+      "posted_at": "2026-12-19T00:26:00",
+      "app": "battai",
+      "locale": "ja",
+      "hook": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目",
+      "clip": null,
+      "kind": "image",
+      "variant": null,
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 21
+    },
+    {
+      "channel": "instagram",
+      "id": "18111456014368761",
+      "link": "https://www.instagram.com/reel/DhHJouzBDHj/",
+      "posted_at": "2026-12-19T01:30:02",
+      "app": "keymochi",
+      "locale": "zh-Hant",
+      "hook": "一個鍵，切換語言",
+      "clip": "keymochi/zh-Hant",
+      "kind": "clip",
+      "variant": "b",
+      "metrics": {
+        "views": 2,
         "reach": 1,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 1
+      "score": 2
     }
   ]
 }

@@ -187,8 +187,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-11",
-     "live_version": "2.0.7",
+     "live_updated": "2026-12-17",
+     "live_version": "2.0.8",
      "same": true
     },
     "es-ES": {
@@ -229,8 +229,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-11",
-     "live_version": "2.0.7",
+     "live_updated": "2026-12-17",
+     "live_version": "2.0.8",
      "same": true
     },
     "zh-Hant": {
@@ -1326,20 +1326,20 @@
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "en-GB": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "es-ES": {
@@ -1347,41 +1347,41 @@
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "fr-FR": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "ja": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "ko": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "pt-BR": {
      "added": [],
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-06",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hant": {
@@ -1389,10 +1389,10 @@
      "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "hourstag": {
    "blocked_terms": [],
@@ -1596,8 +1596,8 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-08",
-     "live_version": "1.0.2",
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.3",
      "same": true
     },
     "ja": {
@@ -3089,8 +3089,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.26",
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.27",
      "same": true
     },
     "es-ES": {
@@ -3131,8 +3131,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.26",
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.27",
      "same": true
     },
     "zh-Hant": {
@@ -3170,11 +3170,13 @@
      "same": false
     },
     "en-US": {
-     "added": [],
+     "added": [
+      "Know what your side project actually earns. MoneyTag keeps a project's income and expenses in one ledger and shows the net result at a glance, on iPhone, iPad and Apple Watch."
+     ],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.1.10",
-     "same": true
+     "live_updated": "2026-12-17",
+     "live_version": "1.1.11",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -3214,8 +3216,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.1.10",
+     "live_updated": "2026-12-17",
+     "live_version": "1.1.11",
      "same": true
     },
     "zh-Hant": {
@@ -3255,8 +3257,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "es-ES": {
@@ -3297,8 +3299,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.15",
      "same": true
     },
     "zh-Hant": {
@@ -3417,9 +3419,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-28",
-     "live_version": "1.0.19",
-     "same": false
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.20",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -3459,9 +3461,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-28",
-     "live_version": "1.0.19",
-     "same": false
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.20",
+     "same": true
     },
     "zh-Hant": {
      "added": [],
@@ -3471,7 +3473,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "picclear": {
    "blocked_terms": [],
@@ -3823,8 +3825,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.1.5",
+     "live_updated": "2026-12-18",
+     "live_version": "1.1.6",
      "same": true
     },
     "es-ES": {
@@ -3865,8 +3867,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.1.5",
+     "live_updated": "2026-12-18",
+     "live_version": "1.1.6",
      "same": true
     },
     "zh-Hant": {
@@ -3904,8 +3906,8 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "es-ES": {
@@ -3946,8 +3948,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-12",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hant": {
@@ -4488,8 +4490,8 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.7",
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.8",
      "same": true
     },
     "ja": {
@@ -4761,8 +4763,8 @@
      "dropped": [
       "Enhance and save for free every day. Unlock Unblurry Pro a single time to remove watermarks, export at full original resolution, get 4× upscaling, Portrait & Restore modes, unlimited daily saves and all premium themes — yours forever, one purchase, no subscription."
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "es-ES": {
@@ -4827,8 +4829,8 @@
      "dropped": [
       "每天都能免费增强并保存照片。一次解锁 Unblurry Pro,即可去除水印、以完整原始分辨率导出、获得 4× 放大、人像与修复模式、每日无限保存,以及所有高级主题 — 一次购买,永久拥有,没有订阅。"
      ],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.22",
+     "live_updated": "2026-12-18",
+     "live_version": "1.0.23",
      "same": false
     },
     "zh-Hant": {
@@ -4870,9 +4872,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.0.18",
-     "same": false
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.19",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -4912,9 +4914,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-16",
-     "live_version": "1.0.18",
-     "same": false
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.19",
+     "same": true
     },
     "zh-Hant": {
      "added": [],
@@ -4924,7 +4926,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "wifiaidlite": {
    "blocked_terms": [],
@@ -5032,9 +5034,9 @@
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
-     "same": false
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.15",
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -5074,9 +5076,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.14",
-     "same": false
+     "live_updated": "2026-12-17",
+     "live_version": "1.0.15",
+     "same": true
     },
     "zh-Hant": {
      "added": [],
@@ -5086,7 +5088,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "wordmatelite": {
    "blocked_terms": [],
@@ -5269,11 +5271,11 @@
   "gb"
  ],
  "counts": {
-  "green": 56,
-  "red": 6,
+  "green": 60,
+  "red": 2,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-18T15:14:30Z",
+ "generated_at": "2026-12-19T03:18:33Z",
  "schema": "growth.store-copy-drift/v1"
 }

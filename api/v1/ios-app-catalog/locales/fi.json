@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-19",
-  "content_digest": "f37b7f323373554b598572bdbcedd7cfc3c3c37bb88d3889b0498d4f69ae6e5b",
+  "date_modified": "2026-12-20",
+  "content_digest": "f4cf0f772a4621678d375d6476af9088634bd3c7d5c49506812b9a52e1dc74dd",
   "locale": "fi",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -330,7 +330,7 @@
       "key": "dailymate",
       "app_store_id": "6790418321",
       "name": "DailyMate: Lauseita elämään",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Älä pänttää irrallisia sanoja. DailyMate opettaa 8 400 kokonaista lausetta, jotka sopivat luontevasti matkalle, töihin, ravintolaan, ostoksille, terveysasioihin ja sosiaalisiin tilanteisiin. Maksat kerran, eikä tilausta ole.",
       "category": "kids",
       "search_terms": [
         "arjen lauseet",
@@ -2033,7 +2033,7 @@
       "key": "tripplanet",
       "app_store_id": "6787193643",
       "name": "Trip Planet: Matkaseikkailu",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Tee jokaisesta perhematkasta pieni avaruusseikkailu. Trip Planet muuttaa pitkät lennot, täydet autot ja hotelliyöt tehtäviksi lapsille, ja mukana on kerättäviä palkintoja sekä passileima jokaisesta valmistuneesta matkasta. Kaksi vanhempaa voi jakaa saman matkan. Ei mainoksia eikä kolmansien osapuolten seurantaa.",
       "category": "kids",
       "search_terms": [
         "loma",
@@ -2442,7 +2442,7 @@
       "key": "zipbox",
       "app_store_id": "6806776579",
       "name": "Zipbox: avaa RAR, ZIP, 7z",
-      "summary": "Optimoitu iPhone Duo -laitteelle. Uusimmalla SDK:lla rakennettu sovellus täyttää koko sisänäytön ja mukauttaa asettelunsa automaattisesti, oli laite suljettuna tai auki.",
+      "summary": "Avaa RAR-, 7z- ja ZIP-tiedostot sekä 10 muuta arkistomuotoa suoraan iPhonessa. Katso sisään ennen purkamista: esikatsele kuvia, videoita, PDF:iä, tekstiä ja koodia ja ota talteen vain tarvitsemasi tiedosto. Myös salasanalla suojatut ja useaan osaan jaetut ZIP-, RAR- ja 7z-arkistot aukeavat, suoraan Tiedostoista, Safarin latauksista, Mailista tai jakovalikosta. Luo ZIP- ja 7z-arkistoja AES-256-salauksella ja osiin jaettuina.",
       "category": "utility",
       "search_terms": [
         "purku",

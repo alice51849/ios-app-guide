@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:40:08Z",
+  "updated_at": "2026-12-20T05:30:20Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
     "mochi/en": {
@@ -149,7 +149,7 @@
           "benefit": "タップで完了"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "mochi/ko": {
       "app": "mochi",
@@ -346,7 +346,7 @@
           "benefit": "Touche pour cocher"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "countdaysnow/en": {
       "app": "countdaysnow",
@@ -496,7 +496,7 @@
           "benefit": "あれから何日かも、ひと目で"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "countdaysnow/ko": {
       "app": "countdaysnow",
@@ -696,7 +696,7 @@
           "benefit": "ぼやけた1枚を、選んで"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry/ko": {
       "app": "unblurry",
@@ -796,7 +796,7 @@
           "benefit": "Vælg et sløret foto"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry/nl": {
       "app": "unblurry",
@@ -845,7 +845,7 @@
           "benefit": "Kies een wazige foto"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry/nb": {
       "app": "unblurry",
@@ -895,7 +895,7 @@
           "benefit": "Velg et uskarpt bilde"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry/pt-BR": {
       "app": "unblurry",
@@ -1093,7 +1093,7 @@
           "benefit": "タップすると、相棒が大よろこび"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimission/ko": {
       "app": "lumimission",
@@ -1192,7 +1192,7 @@
           "benefit": "Τα παιδιά πατούν, ο φίλος επευφημεί"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimission/ar": {
       "app": "lumimission",
@@ -1242,7 +1242,7 @@
           "benefit": "الطفل يضغط، والصديق يهتف"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "gmoneylite/en": {
       "app": "gmoneylite",
@@ -1391,7 +1391,7 @@
           "benefit": "現地通貨で記録、自国通貨に即換算"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "gmoneylite/ko": {
       "app": "gmoneylite",
@@ -1591,7 +1591,7 @@
           "benefit": "ワンタップで、アプリをロック"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lockhour/ko": {
       "app": "lockhour",
@@ -1895,7 +1895,7 @@
           "benefit": "Nghe rồi chọn ký hiệu đúng"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "aim990/en": {
       "app": "aim990",
@@ -2044,7 +2044,7 @@
           "benefit": "弱点に合わせた 30日プラン"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "aim990/ko": {
       "app": "aim990",
@@ -2144,7 +2144,7 @@
           "benefit": "Lộ trình 30 ngày theo điểm yếu"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "aim990/id": {
       "app": "aim990",
@@ -2193,7 +2193,7 @@
           "benefit": "Rencana 30 hari sesuai titik lemahmu"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "battai/en": {
       "app": "battai",
@@ -2545,7 +2545,7 @@
           "benefit": "テーマは 100種類"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "caldaily/ko": {
       "app": "caldaily",
@@ -2745,7 +2745,7 @@
           "benefit": "改善案をタップして、スコアアップ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "cvdesk/ko": {
       "app": "cvdesk",
@@ -2844,7 +2844,7 @@
           "benefit": "Ketuk perbaikan, naikkan skormu"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "cvdesk/th": {
       "app": "cvdesk",
@@ -2894,7 +2894,7 @@
           "benefit": "แตะคำแนะนำแก้ไข เพิ่มคะแนน"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "cyca/en": {
       "app": "cyca",
@@ -3043,7 +3043,7 @@
           "benefit": "アカウント不要、端末の中だけ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "cyca/ko": {
       "app": "cyca",
@@ -3142,7 +3142,7 @@
           "benefit": "Tanpa akun, data tetap di HP-mu"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "cyca/vi": {
       "app": "cyca",
@@ -3192,7 +3192,7 @@
           "benefit": "Không cần tài khoản, chỉ lưu trên máy bạn"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dailymatelite/en": {
       "app": "dailymatelite",
@@ -3341,7 +3341,7 @@
           "benefit": "14の生活テーマ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dailymatelite/ko": {
       "app": "dailymatelite",
@@ -3440,7 +3440,7 @@
           "benefit": "14 topik sehari-hari"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dailymatelite/vi": {
       "app": "dailymatelite",
@@ -3490,7 +3490,7 @@
           "benefit": "14 chủ đề đời thường"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dbhalo/en": {
       "app": "dbhalo",
@@ -3639,7 +3639,7 @@
           "benefit": "夜中の衝撃音も、時刻とdBで記録"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dbhalo/ko": {
       "app": "dbhalo",
@@ -3838,7 +3838,7 @@
           "benefit": "書き順どおりに、なぞり書き"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumiletters/ko": {
       "app": "lumiletters",
@@ -3937,7 +3937,7 @@
           "benefit": "تتبّع كل خط"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimath/en": {
       "app": "lumimath",
@@ -4086,7 +4086,7 @@
           "benefit": "字が読めなくても、遊べる"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimath/ko": {
       "app": "lumimath",
@@ -4285,7 +4285,7 @@
           "benefit": "着る物も持ち物も、ひと目でわかる"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumiweather/ko": {
       "app": "lumiweather",
@@ -4384,7 +4384,7 @@
           "benefit": "Langsung tahu pakai baju apa"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "maskmyfile/en": {
       "app": "maskmyfile",
@@ -4534,7 +4534,7 @@
           "benefit": "見落としは、手動で追加"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "maskmyfile/ko": {
       "app": "maskmyfile",
@@ -4634,7 +4634,7 @@
           "benefit": "Ξεχάσατε κάτι; Προσθέστε το"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "maskmyfile/cs": {
       "app": "maskmyfile",
@@ -4684,7 +4684,7 @@
           "benefit": "Něco chybí? Přidejte to"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "maskmyfile/pl": {
       "app": "maskmyfile",
@@ -4733,7 +4733,7 @@
           "benefit": "Coś pominięto? Dodaj"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "mochidonestamp/en": {
       "app": "mochidonestamp",
@@ -4882,7 +4882,7 @@
           "benefit": "済んだら、ワンタップ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "mochidonestamp/ko": {
       "app": "mochidonestamp",
@@ -5081,7 +5081,7 @@
           "benefit": "タグひとつで、全プロジェクトを集計"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "moneytag/ko": {
       "app": "moneytag",
@@ -5181,7 +5181,7 @@
           "benefit": "Một nhãn cộng dồn qua mọi dự án"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "moneytag/cs": {
       "app": "moneytag",
@@ -5230,7 +5230,7 @@
           "benefit": "Jeden štítek sečte vše napříč projekty"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "notesstudio100/en": {
       "app": "notesstudio100",
@@ -5379,7 +5379,7 @@
           "benefit": "ノートごとに、違うデザイン"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "notesstudio100/ko": {
       "app": "notesstudio100",
@@ -5478,7 +5478,7 @@
           "benefit": "У каждой тетради свой облик"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "notesstudio100/ar": {
       "app": "notesstudio100",
@@ -5527,7 +5527,7 @@
           "benefit": "لكل دفتر مظهره الخاص"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "onepageppt/en": {
       "app": "onepageppt",
@@ -5676,7 +5676,7 @@
           "benefit": "メモもPDFも、スクショも"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "onepageppt/ko": {
       "app": "onepageppt",
@@ -5925,7 +5925,7 @@
           "benefit": "フィルム加工が 100種以上"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "photocream/ko": {
       "app": "photocream",
@@ -6025,7 +6025,7 @@
           "benefit": "100+ 款胶片滤镜"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "photocream/cs": {
       "app": "photocream",
@@ -6074,7 +6074,7 @@
           "benefit": "100+ filmových filtrů"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "picclear/en": {
       "app": "picclear",
@@ -6421,7 +6421,7 @@
           "benefit": "保存した瞬間、自動でタグ付け"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "savetag/ko": {
       "app": "savetag",
@@ -6520,7 +6520,7 @@
           "benefit": "تُصنَّف تلقائيًا لحظة الحفظ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "savetag/cs": {
       "app": "savetag",
@@ -6569,7 +6569,7 @@
           "benefit": "Hned po uložení roztříděno"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "scanto/en": {
       "app": "scanto",
@@ -6719,7 +6719,7 @@
           "benefit": "数秒でPDFに"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "scanto/ko": {
       "app": "scanto",
@@ -6868,7 +6868,7 @@
           "benefit": "Jadi PDF dalam hitungan detik"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "sereno/en": {
       "app": "sereno",
@@ -7017,7 +7017,7 @@
           "benefit": "数十種類の、サウンド"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "sereno/ko": {
       "app": "sereno",
@@ -7216,7 +7216,7 @@
           "benefit": "スクショ内の文字で、検索できる"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "shotinbox/ko": {
       "app": "shotinbox",
@@ -7563,7 +7563,7 @@
           "benefit": "大きな時刻と、月間カレンダー"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "stayclock/ko": {
       "app": "stayclock",
@@ -7712,7 +7712,7 @@
           "benefit": "وقت كبير مع تقويم شهري"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripbeelite/en": {
       "app": "tripbeelite",
@@ -7845,8 +7845,7 @@
           "lead": "旅のしおりが、タイムラインに",
           "benefit": "リマインダーは、現地時間で"
         }
-      ],
-      "hook_best": "b"
+      ]
     },
     "tripbeelite/ko": {
       "app": "tripbeelite",
@@ -8040,7 +8039,7 @@
           "benefit": "移動日のミッションも、ワンタップで"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripplanet/ko": {
       "app": "tripplanet",
@@ -8139,7 +8138,7 @@
           "benefit": "Mise na den letu jedním klepnutím"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wifiaidlite/en": {
       "app": "wifiaidlite",
@@ -8288,7 +8287,7 @@
           "benefit": "Wi-Fi？DNS？それとも回線？"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wifiaidlite/ko": {
       "app": "wifiaidlite",
@@ -8387,7 +8386,7 @@
           "benefit": "WiFi, DNS, atau internet?"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wordmatelite/en": {
       "app": "wordmatelite",
@@ -8536,7 +8535,7 @@
           "benefit": "1分で完了"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wordmatelite/ko": {
       "app": "wordmatelite",
@@ -8635,7 +8634,7 @@
           "benefit": "Selesai dalam 1 menit"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wordmatelite/vi": {
       "app": "wordmatelite",
@@ -8685,7 +8684,7 @@
           "benefit": "Xong trong 1 phút"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "zipbox/en": {
       "app": "zipbox",
@@ -8834,7 +8833,7 @@
           "benefit": "中身を見て、それだけ取り出す"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "zipbox/ko": {
       "app": "zipbox",
@@ -9033,7 +9032,7 @@
           "benefit": "スクショもPDFもメモも、まとめて追加"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "aibriefpack/ko": {
       "app": "aibriefpack",
@@ -9233,7 +9232,7 @@
           "benefit": "スタートして、伏せるだけ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "studydown/ko": {
       "app": "studydown",
@@ -9422,7 +9421,7 @@
           "benefit": "UsageNowで、全アカウントの残量"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "claudeusagemini_b/de": {
       "app": "claudeusagemini_b",
@@ -9526,7 +9525,7 @@
           "benefit": "UsageNow muestra todas tus cuentas"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "claudeusagemini_b/fr": {
       "app": "claudeusagemini_b",
@@ -9578,7 +9577,7 @@
           "benefit": "UsageNow affiche tous vos comptes"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "countdaysnow_b/en": {
       "app": "countdaysnow_b",
@@ -9733,7 +9732,7 @@
           "benefit": "大切な日を、ウィジェットに"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "countdaysnow_b/ko": {
       "app": "countdaysnow_b",
@@ -9940,7 +9939,7 @@
           "benefit": "勉強も仕事も買い物も、ぜんぶ管理"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "mochi_b/ko": {
       "app": "mochi_b",
@@ -10145,7 +10144,7 @@
           "benefit": "Études, travail, courses au même endroit"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimission_b/en": {
       "app": "lumimission_b",
@@ -10300,7 +10299,7 @@
           "benefit": "おかたづけを、ミッションに"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimission_b/ko": {
       "app": "lumimission_b",
@@ -10403,7 +10402,7 @@
           "benefit": "Η τακτοποίηση γίνεται αποστολή"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimission_b/ar": {
       "app": "lumimission_b",
@@ -10455,7 +10454,7 @@
           "benefit": "حوّل الترتيب إلى مهمة"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry_b/en": {
       "app": "unblurry_b",
@@ -10611,7 +10610,7 @@
           "benefit": "シャープで、手ブレを救済"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry_b/ko": {
       "app": "unblurry_b",
@@ -10715,7 +10714,7 @@
           "benefit": "Gør billeder skarpere"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry_b/nl": {
       "app": "unblurry_b",
@@ -10766,7 +10765,7 @@
           "benefit": "Slimme modi verscherpen"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry_b/nb": {
       "app": "unblurry_b",
@@ -10818,7 +10817,7 @@
           "benefit": "Smarte moduser skjerper"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "unblurry_b/pt-BR": {
       "app": "unblurry_b",
@@ -11024,7 +11023,7 @@
           "benefit": "最新レートを、約6時間ごとに取得"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "gmoneylite_b/ko": {
       "app": "gmoneylite_b",
@@ -11232,7 +11231,7 @@
           "benefit": "場面ごとの、集中モード"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lockhour_b/ko": {
       "app": "lockhour_b",
@@ -11439,7 +11438,7 @@
           "benefit": "正しい記号で、フレンドにごはん"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumibopomofo_b/ko": {
       "app": "lumibopomofo_b",
@@ -11543,7 +11542,7 @@
           "benefit": "Chọn đúng ký hiệu"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "ledmovingtext/en": {
       "app": "ledmovingtext",
@@ -11695,7 +11694,7 @@
           "benefit": "遠くからでも、はっきり見える"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "ledmovingtext/ko": {
       "app": "ledmovingtext",
@@ -11847,7 +11846,7 @@
           "benefit": "อยู่ไกลแค่ไหน ก็มองเห็นชัด"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dailymate/en": {
       "app": "dailymate",
@@ -11996,7 +11995,7 @@
           "benefit": "どのテーマも 3レベル"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "dailymate/ko": {
       "app": "dailymate",
@@ -12294,7 +12293,7 @@
           "benefit": "Lihat ke mana uangmu, per kategori"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "hourstag/en": {
       "app": "hourstag",
@@ -12443,7 +12442,7 @@
           "benefit": "必要？欲しい？それとも衝動？"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "hourstag/ko": {
       "app": "hourstag",
@@ -12642,7 +12641,7 @@
           "benefit": "音を聞いて、正しい魚を釣ろう"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumibopomofopro/ko": {
       "app": "lumibopomofopro",
@@ -12841,7 +12840,7 @@
           "benefit": "画面でなぞって、プリントでも練習"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumiletterspro/ko": {
       "app": "lumiletterspro",
@@ -13040,7 +13039,7 @@
           "benefit": "レベルに合わせた20問、解答つき"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimathpro/ko": {
       "app": "lumimathpro",
@@ -13239,7 +13238,7 @@
           "benefit": "できたら1タップ、相棒が大よろこび"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumimissionpro/ko": {
       "app": "lumimissionpro",
@@ -13423,8 +13422,7 @@
           "lead": "Appleマップを、ワンタップで",
           "benefit": "オフラインでも、旅の計画ができる"
         }
-      ],
-      "hook_best": "b"
+      ]
     },
     "tripbee/ko": {
       "app": "tripbee",
@@ -13617,7 +13615,7 @@
           "benefit": "ワンタップで診断"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wifiaid/ko": {
       "app": "wifiaid",
@@ -13816,7 +13814,7 @@
           "benefit": "Apple Watchでも"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "wordmate/ko": {
       "app": "wordmate",
@@ -14118,7 +14116,7 @@
           "benefit": "Claude, Codex, Copilot y Gemini"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "claudeusagemini/fr": {
       "app": "claudeusagemini",
@@ -14168,7 +14166,7 @@
           "benefit": "Claude, Codex, Copilot et Gemini"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "hourstaglite/en": {
       "app": "hourstaglite",
@@ -14320,7 +14318,7 @@
           "benefit": "必要？欲しい？それとも衝動？"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "hourstaglite/ko": {
       "app": "hourstaglite",
@@ -14473,7 +14471,7 @@
           "benefit": "Besoin, envie ou impulsion ?"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "hourstaglite_b/en": {
       "app": "hourstaglite_b",
@@ -14578,7 +14576,7 @@
           "benefit": "HoursTag Liteで、衝動買いを時間に換算"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "hourstaglite_b/de": {
       "app": "hourstaglite_b",
@@ -14683,7 +14681,7 @@
           "benefit": "HoursTag Lite affiche vos achats en heures"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "ledmovingtext_b/th": {
       "app": "ledmovingtext_b",
@@ -14736,7 +14734,7 @@
           "benefit": "LED Moving Text มีป้ายสำเร็จรูปพร้อมใช้"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "ledmovingtext_b/de": {
       "app": "ledmovingtext_b",
@@ -14841,7 +14839,7 @@
           "benefit": "LED Moving Textなら、テンプレートですぐ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "aim990_t10/fr": {
       "app": "aim990_t10",
@@ -14892,7 +14890,7 @@
           "benefit": "Un plan sur 30 jours autour de vos faiblesses"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "aim990_t10b/vi": {
       "app": "aim990_t10b",
@@ -14944,7 +14942,7 @@
           "benefit": "Lộ trình 30 ngày theo điểm yếu"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "battai_t10/ko": {
       "app": "battai_t10",
@@ -15103,7 +15101,7 @@
           "benefit": "Claude・Codex・ Copilot・Geminiをまとめて"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "cvdesk_t10/en": {
       "app": "cvdesk_t10",
@@ -15200,7 +15198,7 @@
           "benefit": "Bez účtu. Zostáva v telefóne"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumibopomofo_t10/zh-Hant": {
       "app": "lumibopomofo_t10",
@@ -15305,7 +15303,7 @@
           "benefit": "音を聞いて、正しい魚を釣ろう"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumiletters_t10/zh-Hant": {
       "app": "lumiletters_t10",
@@ -15511,7 +15509,7 @@
           "benefit": "大きな時刻と、月間カレンダー"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripbee_t10/id": {
       "app": "tripbee_t10",
@@ -15557,8 +15555,7 @@
           "lead": "Buka di Maps satu ketukan",
           "benefit": "Rencanakan trip, bahkan offline"
         }
-      ],
-      "hook_best": "b"
+      ]
     },
     "tripbee_t10b/zh-Hant": {
       "app": "tripbee_t10b",
@@ -15708,7 +15705,7 @@
           "benefit": "ぼやけた1枚を、選んで"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "easyam/en": {
       "app": "easyam",
@@ -15858,7 +15855,7 @@
           "benefit": "祝日は、自動でスキップ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "easyam/ko": {
       "app": "easyam",
@@ -16156,7 +16153,7 @@
           "benefit": "セーブは4スロット、最大12まで・サムネイル付き"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "gbago/ko": {
       "app": "gbago",
@@ -16453,7 +16450,7 @@
           "benefit": "かわいい猫の、ミニゲーム200種"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "foldparty/ko": {
       "app": "foldparty",
@@ -16602,7 +16599,7 @@
           "benefit": "200 minijuegos de gatos adorables"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripbeecute/en": {
       "app": "tripbeecute",
@@ -16751,7 +16748,7 @@
           "benefit": "かわいい1冊に、旅のすべてを1ページで"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripbeecute/ko": {
       "app": "tripbeecute",
@@ -16899,7 +16896,7 @@
           "benefit": "Un librito bonito: todo el viaje en una página"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "kumo/en": {
       "app": "kumo",
@@ -17048,7 +17045,7 @@
           "benefit": "体重の記録は 1日10秒"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "kumo/ko": {
       "app": "kumo",
@@ -17196,7 +17193,7 @@
           "benefit": "Anota tu peso en 10 segundos"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "metrotimehelper/en": {
       "app": "metrotimehelper",
@@ -17345,7 +17342,7 @@
           "benefit": "乗車と乗り換えを、区間ごとのタイムライン"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "metrotimehelper/ko": {
       "app": "metrotimehelper",
@@ -17648,7 +17645,7 @@
           "benefit": "所以每一组都，为两块屏构图"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "duowallpaperstudio_f/en": {
       "app": "duowallpaperstudio_f",
@@ -17751,7 +17748,7 @@
           "benefit": "読み込むのは、選んだ写真だけ"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "duowallpaperstudio_f/de": {
       "app": "duowallpaperstudio_f",
@@ -17855,7 +17852,7 @@
           "benefit": "你的照片，只留在你的设备上"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "mochi_widget/en": {
       "app": "mochi_widget",
@@ -18112,7 +18109,7 @@
           "benefit": "チップも割り勘も、まとめて"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "caldaily_b/ko": {
       "app": "caldaily_b",
@@ -18319,7 +18316,7 @@
           "benefit": "タップして、声調の違いを聞く"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "lumibopomofo_c/ko": {
       "app": "lumibopomofo_c",
@@ -18423,7 +18420,7 @@
           "benefit": "Chạm để nghe thanh điệu đổi"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripplanet_b/en": {
       "app": "tripplanet_b",
@@ -18578,7 +18575,7 @@
           "benefit": "ミッション達成で、ごほうびGET"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "tripplanet_b/ko": {
       "app": "tripplanet_b",
@@ -18681,7 +18678,7 @@
           "benefit": "Mise splněna? Sbírejte odměny"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "keymochi/en": {
       "app": "keymochi",
@@ -18830,7 +18827,7 @@
           "benefit": "ワンキーで、言語を切り替え"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     },
     "keymochi/ko": {
       "app": "keymochi",
@@ -18978,7 +18975,7 @@
           "benefit": "Cambia de idioma con una tecla"
         }
       ],
-      "hook_best": "b"
+      "hook_best": "c"
     }
   },
   "seo": {
@@ -24191,14 +24188,14 @@
       "date": "2026-12-20",
       "slot": 9,
       "channel": "telegram",
-      "clip": "caldaily/zh-Hant",
+      "clip": "ledmovingtext_b/th",
       "floor": true
     },
     {
       "date": "2026-12-20",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk/en",
+      "clip": "tripbee_t10b/zh-Hant",
       "floor": true
     },
     {
@@ -24217,13 +24214,13 @@
       "date": "2026-12-21",
       "slot": 1,
       "channel": "threads",
-      "clip": "onepageppt/zh-Hant"
+      "clip": "lumibopomofo_b/zh-Hant"
     },
     {
       "date": "2026-12-21",
       "slot": 8,
       "channel": "telegram",
-      "clip": "ledmovingtext_b/th",
+      "clip": "gmoneylite_b/ja",
       "floor": true
     },
     {
@@ -24236,13 +24233,14 @@
       "date": "2026-12-21",
       "slot": 15,
       "channel": "threads",
-      "clip": "aim990/en"
+      "clip": "cvdesk/en",
+      "floor": true
     },
     {
       "date": "2026-12-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "moneytag/ja",
+      "clip": "stayclock_t10/ja",
       "floor": true
     },
     {
@@ -24255,7 +24253,7 @@
       "date": "2026-12-22",
       "slot": 1,
       "channel": "threads",
-      "clip": "gbago/zh-Hant"
+      "clip": "onepageppt/zh-Hant"
     },
     {
       "date": "2026-12-22",
@@ -24267,8 +24265,7 @@
       "date": "2026-12-22",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripbee_t10b/zh-Hant",
-      "floor": true
+      "clip": "aim990/en"
     },
     {
       "date": "2026-12-23",
@@ -24286,13 +24283,14 @@
       "date": "2026-12-23",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_c/zh-Hant"
+      "clip": "gbago/zh-Hant"
     },
     {
       "date": "2026-12-23",
       "slot": 8,
       "channel": "telegram",
-      "clip": "battai/en"
+      "clip": "caldaily_b/ko",
+      "floor": true
     },
     {
       "date": "2026-12-23",
@@ -24310,13 +24308,13 @@
       "date": "2026-12-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "dbhalo/en"
+      "clip": "unblurry_b/en"
     },
     {
       "date": "2026-12-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "scanto/ja",
+      "clip": "moneytag/ja",
       "floor": true
     },
     {
@@ -24329,20 +24327,20 @@
       "date": "2026-12-24",
       "slot": 1,
       "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant",
-      "floor": true
+      "clip": "lumibopomofo_c/zh-Hant"
     },
     {
       "date": "2026-12-24",
       "slot": 15,
       "channel": "threads",
-      "clip": "onepageppt/en"
+      "clip": "dbhalo/en"
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ja"
+      "clip": "lumiweather/ko",
+      "floor": true
     },
     {
       "date": "2026-12-25",
@@ -24354,7 +24352,8 @@
       "date": "2026-12-25",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry/zh-Hant"
+      "clip": "scanto/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-25",
@@ -24366,13 +24365,14 @@
       "date": "2026-12-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimathpro/en"
+      "clip": "onepageppt/en"
     },
     {
       "date": "2026-12-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock_t10/ja"
+      "clip": "tripbeecute/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-26",
@@ -24384,7 +24384,7 @@
       "date": "2026-12-26",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_t10/zh-Hant"
+      "clip": "unblurry/zh-Hant"
     },
     {
       "date": "2026-12-26",
@@ -24396,13 +24396,13 @@
       "date": "2026-12-26",
       "slot": 15,
       "channel": "threads",
-      "clip": "unblurry/en"
+      "clip": "lumimathpro/en"
     },
     {
       "date": "2026-12-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai/zh-Hant"
+      "clip": "unblurry/ja"
     },
     {
       "date": "2026-12-27",
@@ -24414,7 +24414,7 @@
       "date": "2026-12-27",
       "slot": 1,
       "channel": "threads",
-      "clip": "battai/zh-Hant"
+      "clip": "lumibopomofo_t10/zh-Hant"
     },
     {
       "date": "2026-12-27",
@@ -24426,7 +24426,7 @@
       "date": "2026-12-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/zh-Hant"
+      "clip": "battai/zh-Hant"
     },
     {
       "date": "2026-12-28",
@@ -24438,7 +24438,7 @@
       "date": "2026-12-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry_b/zh-Hant"
+      "clip": "battai/zh-Hant"
     },
     {
       "date": "2026-12-28",
@@ -24456,7 +24456,7 @@
       "date": "2026-12-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "gbago/ko"
+      "clip": "stayclock/ko"
     },
     {
       "date": "2026-12-29",
@@ -24468,19 +24468,19 @@
       "date": "2026-12-29",
       "slot": 1,
       "channel": "threads",
-      "clip": "stayclock/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2026-12-29",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofo_b/en"
+      "clip": "lumibopomofopro/en"
     },
     {
       "date": "2026-12-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2026-12-30",
@@ -24492,19 +24492,19 @@
       "date": "2026-12-30",
       "slot": 1,
       "channel": "threads",
-      "clip": "aim990/zh-Hant"
+      "clip": "stayclock/zh-Hant"
     },
     {
       "date": "2026-12-30",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk_t10/en"
+      "clip": "lumibopomofo_b/en"
     },
     {
       "date": "2026-12-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/zh-Hant"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2026-12-31",
@@ -24516,19 +24516,19 @@
       "date": "2026-12-31",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumimathpro/zh-Hant"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2026-12-31",
       "slot": 15,
       "channel": "threads",
-      "clip": "gmoneylite_b/en"
+      "clip": "cvdesk_t10/en"
     },
     {
       "date": "2027-01-01",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock/ko"
+      "clip": "aim990_t10b/vi"
     },
     {
       "date": "2027-01-01",
@@ -24540,19 +24540,19 @@
       "date": "2027-01-01",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry_b/en"
+      "clip": "lumimathpro/zh-Hant"
     },
     {
       "date": "2027-01-01",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofo_c/en"
+      "clip": "gmoneylite_b/en"
     },
     {
       "date": "2027-01-02",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai/ko"
+      "clip": "unblurry/zh-Hant"
     },
     {
       "date": "2027-01-02",
@@ -24564,19 +24564,19 @@
       "date": "2027-01-02",
       "slot": 1,
       "channel": "threads",
-      "clip": "cvdesk/zh-Hant"
+      "clip": "unblurry/en"
     },
     {
       "date": "2027-01-02",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofopro/en"
+      "clip": "lumibopomofo_c/en"
     },
     {
       "date": "2027-01-03",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ko"
+      "clip": "battai/ko"
     },
     {
       "date": "2027-01-03",
@@ -24588,7 +24588,7 @@
       "date": "2027-01-03",
       "slot": 1,
       "channel": "threads",
-      "clip": "scanto/zh-Hant"
+      "clip": "cvdesk/zh-Hant"
     },
     {
       "date": "2027-01-03",
@@ -24600,19 +24600,19 @@
       "date": "2027-01-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990_t10b/vi"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2027-01-04",
       "slot": 1,
       "channel": "telegram",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "caldaily/zh-Hant"
     },
     {
       "date": "2027-01-04",
       "slot": 1,
       "channel": "threads",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
       "date": "2027-01-04",
@@ -24624,7 +24624,7 @@
       "date": "2027-01-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumiweather/ko"
+      "clip": "unblurry_b/ko"
     },
     {
       "date": "2027-01-05",
@@ -24636,7 +24636,7 @@
       "date": "2027-01-05",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-05",
@@ -24648,7 +24648,7 @@
       "date": "2027-01-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ko"
+      "clip": "battai_t10/ko"
     },
     {
       "date": "2027-01-06",
@@ -24660,19 +24660,19 @@
       "date": "2027-01-06",
       "slot": 1,
       "channel": "threads",
-      "clip": "sereno/zh-Hant"
+      "clip": "countdaysnow_b/zh-Hant"
     },
     {
       "date": "2027-01-06",
       "slot": 15,
       "channel": "threads",
-      "clip": "shotinbox/en"
+      "clip": "sereno/en"
     },
     {
       "date": "2027-01-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990/zh-Hant"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
       "date": "2027-01-07",
@@ -24684,13 +24684,13 @@
       "date": "2027-01-07",
       "slot": 15,
       "channel": "threads",
-      "clip": "aibriefpack/en"
+      "clip": "shotinbox/en"
     },
     {
       "date": "2027-01-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "unblurry/ko"
     },
     {
       "date": "2027-01-08",
@@ -24708,13 +24708,13 @@
       "date": "2027-01-08",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimissionpro/en"
+      "clip": "aibriefpack/en"
     },
     {
       "date": "2027-01-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_t10b/ja"
+      "clip": "ledmovingtext_b/ja"
     },
     {
       "date": "2027-01-09",
@@ -24738,25 +24738,25 @@
       "date": "2027-01-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext_b/ja"
+      "clip": "lumibopomofopro_t10/ja"
     },
     {
       "date": "2027-01-10",
       "slot": 1,
       "channel": "threads",
-      "clip": "aibriefpack/zh-Hant"
+      "clip": "lumimissionpro/zh-Hant"
     },
     {
       "date": "2027-01-10",
       "slot": 15,
       "channel": "threads",
-      "clip": "hourstag/en"
+      "clip": "photocream/en"
     },
     {
       "date": "2027-01-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "unblurry_t10b/ja"
     },
     {
       "date": "2027-01-11",
@@ -24774,43 +24774,43 @@
       "date": "2027-01-11",
       "slot": 15,
       "channel": "threads",
-      "clip": "photocream/en"
+      "clip": "hourstag/en"
     },
     {
       "date": "2027-01-12",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimissionpro/zh-Hant"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "sereno/en"
-    },
-    {
-      "date": "2027-01-13",
       "slot": 1,
       "channel": "instagram",
       "clip": "ledmovingtext/zh-Hant"
     },
     {
+      "date": "2027-01-12",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "sereno/zh-Hant"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "dailymatelite/en"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "gbago/ko"
+    },
+    {
       "date": "2027-01-13",
       "slot": 1,
       "channel": "threads",
-      "clip": "hourstag/zh-Hant"
+      "clip": "aibriefpack/zh-Hant"
     },
     {
       "date": "2027-01-13",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumiletterspro/en"
+      "clip": "lumimissionpro/en"
     },
     {
       "date": "2027-01-14",
@@ -24846,7 +24846,7 @@
       "date": "2027-01-15",
       "slot": 1,
       "channel": "threads",
-      "clip": "dailymatelite/zh-Hant"
+      "clip": "hourstag/zh-Hant"
     },
     {
       "date": "2027-01-15",
@@ -24864,13 +24864,13 @@
       "date": "2027-01-16",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletterspro/zh-Hant"
+      "clip": "dailymatelite/zh-Hant"
     },
     {
       "date": "2027-01-16",
       "slot": 15,
       "channel": "threads",
-      "clip": "metrotimehelper/en"
+      "clip": "lumiletterspro/en"
     },
     {
       "date": "2027-01-17",
@@ -24882,7 +24882,7 @@
       "date": "2027-01-17",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletters_t10/zh-Hant"
+      "clip": "metrotimehelper/zh-Hant"
     },
     {
       "date": "2027-01-17",
@@ -24900,13 +24900,13 @@
       "date": "2027-01-18",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily/zh-Hant"
+      "clip": "lumiletters_t10/zh-Hant"
     },
     {
       "date": "2027-01-18",
       "slot": 15,
       "channel": "threads",
-      "clip": "dailymatelite/en"
+      "clip": "tripplanet/en"
     },
     {
       "date": "2027-01-19",
@@ -24918,13 +24918,13 @@
       "date": "2027-01-19",
       "slot": 1,
       "channel": "threads",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "lumiletterspro/zh-Hant"
     },
     {
       "date": "2027-01-19",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripplanet/en"
+      "clip": "caldaily/en"
     },
     {
       "date": "2027-01-20",
@@ -24936,13 +24936,13 @@
       "date": "2027-01-20",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletters/zh-Hant"
+      "clip": "mochidonestamp/zh-Hant"
     },
     {
       "date": "2027-01-20",
       "slot": 15,
       "channel": "threads",
-      "clip": "notesstudio100/en"
+      "clip": "metrotimehelper/en"
     },
     {
       "date": "2027-01-21",
@@ -24955,13 +24955,13 @@
       "date": "2027-01-21",
       "slot": 1,
       "channel": "threads",
-      "clip": "mochidonestamp/zh-Hant"
+      "clip": "lumiletters/zh-Hant"
     },
     {
       "date": "2027-01-21",
       "slot": 15,
       "channel": "threads",
-      "clip": "caldaily_b/en"
+      "clip": "tripplanet_b/en"
     },
     {
       "date": "2027-01-22",
@@ -24974,19 +24974,19 @@
       "date": "2027-01-22",
       "slot": 1,
       "channel": "threads",
-      "clip": "tripplanet_b/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
       "date": "2027-01-22",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimission/en"
+      "clip": "notesstudio100/en"
     },
     {
       "date": "2027-01-23",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ja",
+      "clip": "tripplanet_b/ja",
       "variant_repost": true
     },
     {
@@ -24999,20 +24999,20 @@
       "date": "2027-01-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "notesstudio100/zh-Hant"
+      "clip": "lumimission/en"
     },
     {
       "date": "2027-01-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ja",
+      "clip": "caldaily/ja",
       "variant_repost": true
     },
     {
       "date": "2027-01-24",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily/en"
+      "clip": "tripplanet/zh-Hant"
     },
     {
       "date": "2027-01-25",
@@ -25025,13 +25025,13 @@
       "date": "2027-01-25",
       "slot": 1,
       "channel": "threads",
-      "clip": "tripplanet/zh-Hant"
+      "clip": "caldaily/zh-Hant"
     },
     {
       "date": "2027-01-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimission_b/en"
+      "clip": "notesstudio100/zh-Hant"
     },
     {
       "date": "2027-01-26",
@@ -25039,6 +25039,12 @@
       "channel": "instagram",
       "clip": "notesstudio100/ko",
       "variant_repost": true
+    },
+    {
+      "date": "2027-01-26",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/zh-Hant"
     },
     {
       "date": "2027-01-27",
@@ -25051,7 +25057,7 @@
       "date": "2027-01-27",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "tripplanet_b/zh-Hant"
     },
     {
       "date": "2027-01-28",
@@ -25064,13 +25070,7 @@
       "date": "2027-01-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumimission/zh-Hant"
-    },
-    {
-      "date": "2027-01-28",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "tripplanet_b/en"
+      "clip": "caldaily_b/en"
     },
     {
       "date": "2027-01-29",
@@ -25080,10 +25080,16 @@
       "variant_repost": true
     },
     {
+      "date": "2027-01-29",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission/zh-Hant"
+    },
+    {
       "date": "2027-01-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko",
+      "clip": "scanto/ja",
       "variant_repost": true
     },
     {
@@ -25101,12 +25107,6 @@
       "variant_repost": true
     },
     {
-      "date": "2027-01-31",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission_b/zh-Hant"
-    },
-    {
       "date": "2027-02-01",
       "slot": 1,
       "channel": "instagram",
@@ -25117,8 +25117,14 @@
       "date": "2027-02-01",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/da",
+      "clip": "battai_t10b/zh-Hant",
       "variant_repost": true
+    },
+    {
+      "date": "2027-02-01",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/en"
     },
     {
       "date": "2027-02-03",
@@ -25151,15 +25157,15 @@
     {
       "date": "2027-02-18",
       "slot": 1,
-      "channel": "telegram",
-      "clip": "caldaily/ko",
+      "channel": "instagram",
+      "clip": "aim990/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-21",
+      "date": "2027-02-18",
       "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990/ja",
+      "channel": "telegram",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
@@ -25170,7 +25176,7 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-25",
+      "date": "2027-02-24",
       "slot": 1,
       "channel": "instagram",
       "clip": "lumibopomofopro/ja",
@@ -25180,14 +25186,14 @@
       "date": "2027-02-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/ko",
+      "clip": "ledmovingtext/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext/ja",
+      "clip": "tripbeecute/ko",
       "variant_repost": true
     },
     {
@@ -25250,14 +25256,14 @@
       "date": "2027-03-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ko",
+      "clip": "tripplanet_b/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ko",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
@@ -25311,7 +25317,7 @@
     }
   ],
   "bluesky_floor": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "days": 7,
     "apps": [
       "wordmate",
@@ -25321,26 +25327,26 @@
       "foldparty",
       "qrcodehalo",
       "wifiaidlite",
-      "tripbeecute",
       "dailymate",
       "savetag",
       "studydown",
+      "countdaysnow",
       "picclear",
       "maskmyfile",
       "tripbeelite",
       "lockhour",
+      "hourstaglite",
       "sononote",
-      "lumimath",
       "sereno",
       "shotinbox",
       "wordmatelite",
       "aibriefpack",
-      "hourstaglite",
       "lumimissionpro",
-      "hourstag",
       "photocream",
-      "lumiletterspro",
+      "hourstag",
+      "lumimath",
       "dailymatelite",
+      "lumiletterspro",
       "lumiletters",
       "mochidonestamp",
       "tripplanet",

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T04:56:09Z",
+  "updated_at": "2026-12-20T04:45:23Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 36 posts",
-    "threads": "ok: 7 posts"
+    "instagram": "ok: 35 posts",
+    "threads": "ok: 8 posts"
   },
   "boost": [
     "mochi_suneung",
@@ -48,12 +48,12 @@
     "locales": {
       "de": "b",
       "en": "b",
-      "ja": "b",
+      "ja": "c",
       "ko": "c",
       "pt-BR": "b",
       "zh-Hant": "b"
     },
-    "global": "b"
+    "global": "c"
   },
   "allocation": {
     "threshold": 20.0,
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 2.5,
+        "median_views": 3.0,
         "keep_slot": 1,
         "daily": 2
       },
@@ -119,9 +119,9 @@
       "ja": {
         "hour": 18,
         "avg_views": 43.4,
-        "posts": 62,
+        "posts": 63,
         "hours": {
-          "1": 33.4,
+          "1": 31.6,
           "4": 26.0,
           "5": 2.3,
           "7": 0.0,
@@ -136,7 +136,7 @@
       "ko": {
         "hour": 1,
         "avg_views": 89.4,
-        "posts": 34,
+        "posts": 35,
         "hours": {
           "1": 89.4,
           "5": 0.0,
@@ -160,7 +160,7 @@
         "avg_views": 24.8,
         "posts": 94,
         "hours": {
-          "1": 10.1,
+          "1": 10.4,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -190,12 +190,12 @@
       "zh-Hant": {
         "hour": 3,
         "avg_views": 284.0,
-        "posts": 17,
+        "posts": 18,
         "hours": {
           "3": 284.0,
           "6": 30.5,
           "13": 82.5,
-          "16": 19.0,
+          "16": 16.2,
           "23": 6.0
         }
       }
@@ -429,28 +429,20 @@
         "avg_score": 29.8
       },
       {
+        "key": "battai",
+        "posts": 8,
+        "views": 192,
+        "engagement": 3,
+        "score": 207,
+        "avg_score": 25.9
+      },
+      {
         "key": "tripbeecute",
         "posts": 3,
         "views": 76,
         "engagement": 0,
         "score": 76,
         "avg_score": 25.3
-      },
-      {
-        "key": "stayclock",
-        "posts": 3,
-        "views": 71,
-        "engagement": 1,
-        "score": 76,
-        "avg_score": 25.3
-      },
-      {
-        "key": "battai",
-        "posts": 8,
-        "views": 181,
-        "engagement": 3,
-        "score": 196,
-        "avg_score": 24.5
       },
       {
         "key": "claudeusagemini_b",
@@ -515,6 +507,14 @@
         "engagement": 2,
         "score": 376,
         "avg_score": 20.9
+      },
+      {
+        "key": "stayclock",
+        "posts": 4,
+        "views": 78,
+        "engagement": 1,
+        "score": 83,
+        "avg_score": 20.8
       },
       {
         "key": "mochi_halloween",
@@ -629,6 +629,22 @@
         "avg_score": 9.7
       },
       {
+        "key": "caldaily",
+        "posts": 5,
+        "views": 38,
+        "engagement": 2,
+        "score": 46,
+        "avg_score": 9.2
+      },
+      {
+        "key": "keymochi",
+        "posts": 1,
+        "views": 9,
+        "engagement": 0,
+        "score": 9,
+        "avg_score": 9.0
+      },
+      {
         "key": "lumimission",
         "posts": 8,
         "views": 69,
@@ -651,14 +667,6 @@
         "engagement": 0,
         "score": 25,
         "avg_score": 8.3
-      },
-      {
-        "key": "caldaily",
-        "posts": 4,
-        "views": 30,
-        "engagement": 1,
-        "score": 33,
-        "avg_score": 8.2
       },
       {
         "key": "lumibopomofo",
@@ -789,14 +797,6 @@
         "avg_score": 2.0
       },
       {
-        "key": "keymochi",
-        "posts": 1,
-        "views": 2,
-        "engagement": 0,
-        "score": 2,
-        "avg_score": 2.0
-      },
-      {
         "key": "snapport",
         "posts": 4,
         "views": 7,
@@ -814,11 +814,11 @@
       },
       {
         "key": "snapportlite",
-        "posts": 5,
+        "posts": 6,
         "views": 0,
         "engagement": 1,
         "score": 5,
-        "avg_score": 1.0
+        "avg_score": 0.8
       },
       {
         "key": "wordmate",
@@ -863,20 +863,20 @@
     ],
     "locales": [
       {
-        "key": "ko",
-        "posts": 35,
-        "views": 2032,
-        "engagement": 2,
-        "score": 2040,
-        "avg_score": 58.3
-      },
-      {
         "key": "ar",
         "posts": 2,
         "views": 113,
         "engagement": 1,
         "score": 116,
         "avg_score": 58.0
+      },
+      {
+        "key": "ko",
+        "posts": 36,
+        "views": 2032,
+        "engagement": 2,
+        "score": 2040,
+        "avg_score": 56.7
       },
       {
         "key": "sk",
@@ -904,18 +904,18 @@
       },
       {
         "key": "ja",
-        "posts": 65,
-        "views": 1488,
+        "posts": 66,
+        "views": 1506,
         "engagement": 5,
-        "score": 1509,
-        "avg_score": 23.2
+        "score": 1527,
+        "avg_score": 23.1
       },
       {
         "key": "zh-Hant",
-        "posts": 111,
-        "views": 1985,
-        "engagement": 20,
-        "score": 2075,
+        "posts": 112,
+        "views": 2000,
+        "engagement": 21,
+        "score": 2095,
         "avg_score": 18.7
       },
       {
@@ -1765,6 +1765,16 @@
         "avg_score": 32.0
       },
       {
+        "app": "battai",
+        "locale": "ja",
+        "hook": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目",
+        "posts": 1,
+        "views": 27,
+        "engagement": 1,
+        "score": 32,
+        "avg_score": 32.0
+      },
+      {
         "app": "lumiweather",
         "locale": "ja",
         "hook": "着る物も持ち物も、ひと目でわかる",
@@ -2068,16 +2078,6 @@
         "app": "notesstudio100",
         "locale": "zh-Hant",
         "hook": "手寫筆記本、PDF標註、錄音與複習。",
-        "posts": 1,
-        "views": 16,
-        "engagement": 1,
-        "score": 21,
-        "avg_score": 21.0
-      },
-      {
-        "app": "battai",
-        "locale": "ja",
-        "hook": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目",
         "posts": 1,
         "views": 16,
         "engagement": 1,
@@ -2445,6 +2445,16 @@
         "avg_score": 13.0
       },
       {
+        "app": "caldaily",
+        "locale": "zh-Hant",
+        "hook": "桌面小组件,贷款折扣小费都能算。",
+        "posts": 1,
+        "views": 8,
+        "engagement": 1,
+        "score": 13,
+        "avg_score": 13.0
+      },
+      {
         "app": "zipbox",
         "locale": "zh-Hant",
         "hook": "先看裡面有什麼 只取那一個",
@@ -2695,6 +2705,16 @@
         "avg_score": 9.0
       },
       {
+        "app": "keymochi",
+        "locale": "zh-Hant",
+        "hook": "一個鍵，切換語言",
+        "posts": 1,
+        "views": 9,
+        "engagement": 0,
+        "score": 9,
+        "avg_score": 9.0
+      },
+      {
         "app": "tripbee",
         "locale": "en",
         "hook": "Six confirmation emails, two screenshots, one note — and no ",
@@ -2858,6 +2878,16 @@
         "app": "claudeusagemini",
         "locale": "fr",
         "hook": "Limite d'IA en plein travail ?",
+        "posts": 1,
+        "views": 7,
+        "engagement": 0,
+        "score": 7,
+        "avg_score": 7.0
+      },
+      {
+        "app": "stayclock",
+        "locale": "ja",
+        "hook": "大きな時刻と、月間カレンダー",
         "posts": 1,
         "views": 7,
         "engagement": 0,
@@ -3465,16 +3495,6 @@
         "avg_score": 2.0
       },
       {
-        "app": "keymochi",
-        "locale": "zh-Hant",
-        "hook": "一個鍵，切換語言",
-        "posts": 1,
-        "views": 2,
-        "engagement": 0,
-        "score": 2,
-        "avg_score": 2.0
-      },
-      {
         "app": "lumibopomofo",
         "locale": "zh-Hant",
         "hook": "注音 原來這麼好玩！",
@@ -3878,7 +3898,7 @@
         "app": "snapportlite",
         "locale": "ko",
         "hook": "",
-        "posts": 1,
+        "posts": 2,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4447,20 +4467,20 @@
     ],
     "variants": [
       {
-        "key": "b",
-        "posts": 114,
-        "views": 3347,
-        "engagement": 10,
-        "score": 3388,
-        "avg_score": 29.7
-      },
-      {
         "key": "c",
         "posts": 74,
         "views": 2167,
         "engagement": 6,
         "score": 2198,
         "avg_score": 29.7
+      },
+      {
+        "key": "b",
+        "posts": 115,
+        "views": 3361,
+        "engagement": 10,
+        "score": 3402,
+        "avg_score": 29.6
       },
       {
         "key": "a",
@@ -12379,12 +12399,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 16,
+        "views": 27,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 21
+      "score": 32
     },
     {
       "channel": "instagram",
@@ -12398,14 +12418,75 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 2,
-        "reach": 1,
+        "views": 9,
+        "reach": 7,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 2
+      "score": 9
+    },
+    {
+      "channel": "instagram",
+      "id": "18121841144037374",
+      "link": "https://www.instagram.com/p/DhHknKZjRvd/",
+      "posted_at": "2026-12-19T05:25:32",
+      "app": "snapportlite",
+      "locale": "ko",
+      "hook": "",
+      "clip": "utility/photo/snapportlite/ca_passport/ko",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "threads",
+      "id": "17917889112581291",
+      "link": "https://www.threads.com/@hourstag.app/post/DhIvCfYn5b1",
+      "posted_at": "2026-12-19T16:26:09",
+      "app": "caldaily",
+      "locale": "zh-Hant",
+      "hook": "桌面小组件,贷款折扣小费都能算。",
+      "clip": null,
+      "kind": "image",
+      "variant": null,
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0
+      },
+      "score": 13
+    },
+    {
+      "channel": "instagram",
+      "id": "17968139241258362",
+      "link": "https://www.instagram.com/reel/DhJuz7xtFyI/",
+      "posted_at": "2026-12-20T01:33:21",
+      "app": "stayclock",
+      "locale": "ja",
+      "hook": "大きな時刻と、月間カレンダー",
+      "clip": "stayclock/ja",
+      "kind": "clip",
+      "variant": "b",
+      "metrics": {
+        "views": 7,
+        "reach": 7,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 7
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T04:45:23Z",
+  "updated_at": "2026-12-21T05:16:39Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 35 posts",
+    "instagram": "ok: 34 posts",
     "threads": "ok: 8 posts"
   },
   "boost": [
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 3.0,
+        "median_views": 3.5,
         "keep_slot": 1,
         "daily": 2
       },
@@ -119,9 +119,9 @@
       "ja": {
         "hour": 18,
         "avg_views": 43.4,
-        "posts": 63,
+        "posts": 64,
         "hours": {
-          "1": 31.6,
+          "1": 33.6,
           "4": 26.0,
           "5": 2.3,
           "7": 0.0,
@@ -136,7 +136,7 @@
       "ko": {
         "hour": 1,
         "avg_views": 89.4,
-        "posts": 35,
+        "posts": 36,
         "hours": {
           "1": 89.4,
           "5": 0.0,
@@ -373,6 +373,14 @@
         "avg_score": 34.2
       },
       {
+        "key": "keymochi",
+        "posts": 2,
+        "views": 68,
+        "engagement": 0,
+        "score": 68,
+        "avg_score": 34.0
+      },
+      {
         "key": "onepageppt",
         "posts": 8,
         "views": 247,
@@ -485,6 +493,14 @@
         "avg_score": 22.0
       },
       {
+        "key": "stayclock",
+        "posts": 4,
+        "views": 83,
+        "engagement": 1,
+        "score": 88,
+        "avg_score": 22.0
+      },
+      {
         "key": "duowallpaperstudio_e",
         "posts": 4,
         "views": 87,
@@ -507,14 +523,6 @@
         "engagement": 2,
         "score": 376,
         "avg_score": 20.9
-      },
-      {
-        "key": "stayclock",
-        "posts": 4,
-        "views": 78,
-        "engagement": 1,
-        "score": 83,
-        "avg_score": 20.8
       },
       {
         "key": "mochi_halloween",
@@ -637,14 +645,6 @@
         "avg_score": 9.2
       },
       {
-        "key": "keymochi",
-        "posts": 1,
-        "views": 9,
-        "engagement": 0,
-        "score": 9,
-        "avg_score": 9.0
-      },
-      {
         "key": "lumimission",
         "posts": 8,
         "views": 69,
@@ -733,20 +733,20 @@
         "avg_score": 4.6
       },
       {
-        "key": "lumiletters",
-        "posts": 10,
-        "views": 39,
-        "engagement": 1,
-        "score": 42,
-        "avg_score": 4.2
-      },
-      {
         "key": "caldaily_b",
         "posts": 1,
         "views": 4,
         "engagement": 0,
         "score": 4,
         "avg_score": 4.0
+      },
+      {
+        "key": "lumiletters",
+        "posts": 11,
+        "views": 39,
+        "engagement": 1,
+        "score": 42,
+        "avg_score": 3.8
       },
       {
         "key": "qrcodehalo",
@@ -872,11 +872,11 @@
       },
       {
         "key": "ko",
-        "posts": 36,
+        "posts": 37,
         "views": 2032,
         "engagement": 2,
         "score": 2040,
-        "avg_score": 56.7
+        "avg_score": 55.1
       },
       {
         "key": "sk",
@@ -904,11 +904,11 @@
       },
       {
         "key": "ja",
-        "posts": 66,
-        "views": 1506,
+        "posts": 67,
+        "views": 1570,
         "engagement": 5,
-        "score": 1527,
-        "avg_score": 23.1
+        "score": 1591,
+        "avg_score": 23.7
       },
       {
         "key": "zh-Hant",
@@ -1453,6 +1453,16 @@
         "engagement": 0,
         "score": 61,
         "avg_score": 61.0
+      },
+      {
+        "app": "keymochi",
+        "locale": "ja",
+        "hook": "片手モード、左右どちらでも",
+        "posts": 1,
+        "views": 59,
+        "engagement": 0,
+        "score": 59,
+        "avg_score": 59.0
       },
       {
         "app": "cvdesk",
@@ -2485,6 +2495,16 @@
         "avg_score": 12.0
       },
       {
+        "app": "stayclock",
+        "locale": "ja",
+        "hook": "大きな時刻と、月間カレンダー",
+        "posts": 1,
+        "views": 12,
+        "engagement": 0,
+        "score": 12,
+        "avg_score": 12.0
+      },
+      {
         "app": "dbhalo",
         "locale": "en",
         "hook": "Spectrum, Dose & Sleep Journal.",
@@ -2878,16 +2898,6 @@
         "app": "claudeusagemini",
         "locale": "fr",
         "hook": "Limite d'IA en plein travail ?",
-        "posts": 1,
-        "views": 7,
-        "engagement": 0,
-        "score": 7,
-        "avg_score": 7.0
-      },
-      {
-        "app": "stayclock",
-        "locale": "ja",
-        "hook": "大きな時刻と、月間カレンダー",
         "posts": 1,
         "views": 7,
         "engagement": 0,
@@ -3928,7 +3938,7 @@
         "app": "lumiletters",
         "locale": "ko",
         "hook": "",
-        "posts": 1,
+        "posts": 2,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4468,18 +4478,18 @@
     "variants": [
       {
         "key": "c",
-        "posts": 74,
-        "views": 2167,
+        "posts": 75,
+        "views": 2226,
         "engagement": 6,
-        "score": 2198,
-        "avg_score": 29.7
+        "score": 2257,
+        "avg_score": 30.1
       },
       {
         "key": "b",
         "posts": 115,
-        "views": 3361,
+        "views": 3366,
         "engagement": 10,
-        "score": 3402,
+        "score": 3407,
         "avg_score": 29.6
       },
       {
@@ -12479,14 +12489,56 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 7,
-        "reach": 7,
+        "views": 12,
+        "reach": 12,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 7
+      "score": 12
+    },
+    {
+      "channel": "instagram",
+      "id": "18064572317658132",
+      "link": "https://www.instagram.com/p/DhKJKZqjj6S/",
+      "posted_at": "2026-12-20T05:23:24",
+      "app": "lumiletters",
+      "locale": "ko",
+      "hook": "",
+      "clip": "utility/letter/lumiletters/letter_h/ko",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18284536684305430",
+      "link": "https://www.instagram.com/reel/DhMTTrkBnW6/",
+      "posted_at": "2026-12-21T01:30:44",
+      "app": "keymochi",
+      "locale": "ja",
+      "hook": "片手モード、左右どちらでも",
+      "clip": "keymochi/ja",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 59,
+        "reach": 52,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 59
     }
   ]
 }

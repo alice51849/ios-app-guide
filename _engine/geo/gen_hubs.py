@@ -365,16 +365,48 @@ def hub_url(key, locale=None):
     return f"{SITE}/{locale}/hubs/{key}.html"
 
 
-def hreflang_links(key):
-    links = [
-        f'<link rel="alternate" hreflang="{locale}" '
-        f'href="{hub_url(key, locale)}">'
-        for locale in OFFICIAL_LOCALES
-    ]
-    links.append(
-        f'<link rel="alternate" hreflang="x-default" href="{hub_url(key)}">'
+def hub_listed(key, locale=None, pages=None):
+    """停新增網址（K1）逐頁判斷：該款該語系（None＝根頁）的 hub 頁可不可以存在／被列出。
+    凍結關閉或站台不是 git 根目錄時一律 True（與 new_url_freeze.is_listable 一致）。"""
+    relative = f"hubs/{key}.html" if locale is None else f"{locale}/hubs/{key}.html"
+    return new_url_freeze.is_listable(relative, PAGES if pages is None else pages)
+
+
+def listed_hub_locales(key, locales=None, pages=None):
+    return tuple(
+        locale
+        for locale in (OFFICIAL_LOCALES if locales is None else locales)
+        if hub_listed(key, locale, pages)
     )
-    return "\n".join(links)
+
+
+def hub_alternates(key, locales=None, pages=None):
+    """hreflang 清單 [(hreflang, url)]：只列可列頁；x-default 在根頁不可列時改指 en-US
+    可列頁，兩者都沒有就省略（不指向不存在的頁）。"""
+    listed = listed_hub_locales(key, locales, pages)
+    rows = [(locale, hub_url(key, locale)) for locale in listed]
+    if hub_listed(key, None, pages):
+        rows.append(("x-default", hub_url(key)))
+    elif "en-US" in listed:
+        rows.append(("x-default", hub_url(key, "en-US")))
+    return rows
+
+
+def present_hubs(apps, locales, pages=None):
+    """逐頁：回 (可列的根頁款清單, {語系: 可列款清單})。"""
+    root = [key for key in apps if hub_listed(key, None, pages)]
+    localized = {
+        locale: [key for key in apps if hub_listed(key, locale, pages)]
+        for locale in locales
+    }
+    return root, localized
+
+
+def hreflang_links(key):
+    return "\n".join(
+        f'<link rel="alternate" hreflang="{hreflang}" href="{url}">'
+        for hreflang, url in hub_alternates(key)
+    )
 
 
 def _page_source(path):
@@ -761,7 +793,7 @@ def build_hub(key):
     langs_html = "".join(
         f'<a class="pill" href="{hub_url(key, locale)}" '
         f'hreflang="{locale}">{locale}</a>'
-        for locale in OFFICIAL_LOCALES
+        for locale in listed_hub_locales(key)
     )
 
     return f'''<!DOCTYPE html>
@@ -789,13 +821,14 @@ def build_hub(key):
 
 def _render_outputs(apps, locales, copies, availability):
     keys = tuple(apps)
+    root_keys, localized_keys = present_hubs(keys, locales)
     outputs = {}
-    for key in keys:
+    for key in root_keys:
         outputs[Path(HUBS, f"{key}.html")] = _stamp_source_digest(
             build_hub(key)
         )
     for locale in locales:
-        for key in keys:
+        for key in localized_keys[locale]:
             outputs[Path(PAGES, locale, "hubs", f"{key}.html")] = (
                 _stamp_source_digest(
                     build_localized_hub(
@@ -810,7 +843,7 @@ def _render_outputs(apps, locales, copies, availability):
     cards = "".join(
         f'<a class="pill" href="{SITE}/hubs/{key}.html">'
         f'{e(apps[key]["name"])}</a>'
-        for key in keys
+        for key in root_keys
     )
     idx = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f'<title>iOS App Guides — topic hubs</title><meta name="iag-hub-index" content="canonical-live-app-manifest">'
@@ -818,7 +851,7 @@ def _render_outputs(apps, locales, copies, availability):
            f'<style>{STYLE}</style></head><body><main class="wrap"><h1 style="margin-top:30px">App topic hubs</h1>'
            f'<div style="margin-top:16px">{cards}</div></main></body></html>')
     outputs[Path(HUBS, "index.html")] = _stamp_source_digest(idx)
-    expected_count = len(apps) * (len(locales) + 1) + 1
+    expected_count = len(root_keys) + sum(len(v) for v in localized_keys.values()) + 1
     if len(outputs) != expected_count:
         raise ValueError(
             f"Hub render set is incomplete: {len(outputs)} != {expected_count}"
@@ -828,10 +861,11 @@ def _render_outputs(apps, locales, copies, availability):
 
 def _sitemap_targets(apps, locales, outputs):
     targets = []
-    for key in apps:
+    root_keys, localized_keys = present_hubs(tuple(apps), locales)
+    for key in root_keys:
         targets.append((hub_url(key), Path(HUBS, f"{key}.html")))
     for locale in locales:
-        for key in apps:
+        for key in localized_keys[locale]:
             targets.append(
                 (
                     hub_url(key, locale),
@@ -855,7 +889,7 @@ def _render_sitemap(apps, locales, outputs, previous, build_date):
         rows.append(
             f"  <url><loc>{url}</loc><lastmod>{lastmod}</lastmod></url>"
         )
-    expected_count = len(apps) * (len(locales) + 1) + 1
+    expected_count = len(_sitemap_targets(apps, locales, outputs))
     if len(rows) != expected_count or len({url for url, _ in _sitemap_targets(apps, locales, outputs)}) != expected_count:
         raise ValueError("Hub sitemap must contain the exact rendered URL set")
     return (
@@ -867,11 +901,11 @@ def _render_sitemap(apps, locales, outputs, previous, build_date):
 
 
 def _prune_stale(apps, locales):
-    expected_root = {f"{key}.html" for key in apps} | {"index.html"}
+    root_keys, localized_keys = present_hubs(tuple(apps), locales)
+    expected_root = {f"{key}.html" for key in root_keys} | {"index.html"}
     directories = [(Path(HUBS), expected_root)]
-    expected_localized = {f"{key}.html" for key in apps}
     directories.extend(
-        (Path(PAGES, locale, "hubs"), expected_localized)
+        (Path(PAGES, locale, "hubs"), {f"{key}.html" for key in localized_keys[locale]})
         for locale in locales
     )
     directories.extend(
@@ -901,6 +935,12 @@ def _require_attribution_provider():
 
 def _generate(apps, locales):
     _require_attribution_provider()
+    # 停新增網址（K1）源頭擋，逐頁：只寫 present_hubs 判可列的頁（HEAD 已追蹤才列；14 天新款例外只對 en-*/<款>.html 指南頁，hubs/stories 路徑不適用）；
+    # HEAD 已有的頁照產、不被 _prune_stale 刪；hreflang／語言膠囊／index／sitemap 同一套判斷。
+    root_keys, localized_keys = present_hubs(tuple(apps), locales)
+    skipped = len(apps) * (len(locales) + 1) - len(root_keys) - sum(len(v) for v in localized_keys.values())
+    if skipped:
+        print(f"new-url-freeze[hubs]: skipped_pages={skipped}")
     copies = preflight_localized_sources(tuple(apps), locales)
     availability = load_storefront_availability(Path(PAGES))
     outputs = _render_outputs(apps, locales, copies, availability)
@@ -918,9 +958,9 @@ def _generate(apps, locales):
     removed = _prune_stale(apps, locales)
     _atomic_write_text(sitemap_path, sitemap)
     _sync_directories((*outputs, sitemap_path))
-    localized_count = len(apps) * len(locales)
+    localized_count = sum(len(v) for v in localized_keys.values())
     print(
-        f"\u2713 {len(apps)} topic hubs + {localized_count} localized hubs "
+        f"\u2713 {len(root_keys)} topic hubs + {localized_count} localized hubs "
         f"+ index + sitemap_hubs.xml; pruned={removed}"
     )
 
@@ -933,11 +973,12 @@ def regenerate_unavailable_hubs():
     copies = preflight_localized_sources(tuple(apps), tuple(dict.fromkeys(("en-US", *blocked))))
     availability = load_storefront_availability(Path(PAGES))
     outputs = {}
-    for key in apps:
+    root_keys, localized_keys = present_hubs(tuple(apps), locales)
+    for key in root_keys:
         path = Path(HUBS, f"{key}.html")
         outputs[path] = path.read_text(encoding="utf-8")
     for locale in locales:
-        for key in apps:
+        for key in localized_keys[locale]:
             path = Path(PAGES, locale, "hubs", f"{key}.html")
             outputs[path] = (
                 _stamp_source_digest(build_localized_hub(key, locale, availability, copies[(key, locale)]))
@@ -967,7 +1008,7 @@ def regenerate_unavailable_hubs():
         if path.parent.parent.name in blocked:
             _atomic_write_text(path, source)
     _atomic_write_text(sitemap_path, sitemap)
-    return {"apps": len(apps), "blocked_locales": len(blocked), "regenerated": len(apps) * len(blocked)}
+    return {"apps": len(apps), "blocked_locales": len(blocked), "regenerated": sum(len(localized_keys[l]) for l in blocked)}
 
 
 def main():

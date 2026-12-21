@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "social"))
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
 
 from appstore_live import live_app_keys  # noqa: E402
+import new_url_freeze  # noqa: E402
 from build_pages_i18n import (  # noqa: E402
     RTL,
     base_lang,
@@ -53,28 +54,51 @@ def index_url(locale=None):
     return f"{SITE}{prefix}/stories/"
 
 
-def alternate_links(path_for_locale, root_path):
-    links = [
-        f'<link rel="alternate" hreflang="x-default" href="{SITE}{root_path}">',
-        f'<link rel="alternate" hreflang="en" href="{SITE}{root_path}">',
-    ]
-    links.extend(
-        f'<link rel="alternate" hreflang="{locale}" '
-        f'href="{SITE}/{locale}{path_for_locale(locale)}">'
-        for locale in OFFICIAL_LOCALES
+def story_listed(key, locale=None):
+    """停新增網址（K1）逐頁：該款該語系（None＝根頁）的 Story 頁可不可以存在／被列出。"""
+    relative = f"stories/{key}.html" if locale is None else f"{locale}/stories/{key}.html"
+    return new_url_freeze.is_listable(relative, PAGES)
+
+
+def index_listed(locale=None):
+    relative = "stories/index.html" if locale is None else f"{locale}/stories/index.html"
+    return new_url_freeze.is_listable(relative, PAGES)
+
+
+def alternate_map(relative_path, listed):
+    """hreflang 對照 {hreflang: 完整網址}：只列 ``listed(locale|None)`` 為真的頁。
+
+    x-default 與 en 在根頁可列時指根頁，根頁不可列時改指 en-US 可列頁，兩者都沒有就省略
+    （不指向不存在的頁）。編產生器與驗證器共用，期望集合不會分歧。"""
+    result = {}
+    if listed(None):
+        default = f"{SITE}{relative_path}"
+    elif listed("en-US"):
+        default = f"{SITE}/en-US{relative_path}"
+    else:
+        default = None
+    if default:
+        result["x-default"] = default
+        result["en"] = default
+    for locale in OFFICIAL_LOCALES:
+        if listed(locale):
+            result[locale] = f"{SITE}/{locale}{relative_path}"
+    return result
+
+
+def alternate_links(relative_path, listed):
+    return "\n".join(
+        f'<link rel="alternate" hreflang="{hreflang}" href="{href}">'
+        for hreflang, href in alternate_map(relative_path, listed).items()
     )
-    return "\n".join(links)
 
 
 def story_alternate_links(key):
-    return alternate_links(
-        lambda _locale: f"/stories/{key}.html",
-        f"/stories/{key}.html",
-    )
+    return alternate_links(f"/stories/{key}.html", lambda locale: story_listed(key, locale))
 
 
 def index_alternate_links():
-    return alternate_links(lambda _locale: "/stories/", "/stories/")
+    return alternate_links("/stories/", index_listed)
 
 
 def replace_alternate_links(path, links):
@@ -247,11 +271,15 @@ def build_sitemap(keys):
     for key in keys:
         image = f"{SITE}/stories/img/{key}-poster.jpg"
         for locale in (None, *OFFICIAL_LOCALES):
+            if not story_listed(key, locale):
+                continue
             rows.append(
                 f"  <url><loc>{story_url(key, locale)}</loc><lastmod>{lastmod}</lastmod>"
                 f"<image:image><image:loc>{image}</image:loc></image:image></url>"
             )
     for locale in (None, *OFFICIAL_LOCALES):
+        if not index_listed(locale):
+            continue
         rows.append(
             f"  <url><loc>{index_url(locale)}</loc><lastmod>{lastmod}</lastmod></url>"
         )
@@ -272,13 +300,21 @@ def cleanup_stale_stories(keys):
         if locale not in OFFICIAL_LOCALES:
             continue
         for page in stories_dir.glob("*.html"):
-            if page.name != "index.html" and page.stem not in expected:
+            if page.name == "index.html":
+                continue
+            if page.stem not in expected or not story_listed(page.stem, locale):
                 page.unlink()
 
 
 def main():
     live_keys = live_app_keys(APPSTORE, str(PAGES), refresh=False)
     keys = [key for key in APPS if key in live_keys and appstore_url(key)]
+    # 停新增網址（K1）源頭擋，逐頁：每個（款、語系）頁各自用 story_listed 判；HEAD 已追蹤的頁
+    # 照產、不當 stale 刪；hreflang、語系 index、sitemap 同一套判斷。整款沒有任何可列頁就跳過該款。
+    keys = [
+        key for key in keys
+        if story_listed(key) or any(story_listed(key, locale) for locale in OFFICIAL_LOCALES)
+    ]
     if not keys:
         raise RuntimeError("No publicly available apps found for Web Stories")
     localizations_by_key = {
@@ -288,29 +324,38 @@ def main():
 
     cleanup_stale_stories(keys)
     for key in keys:
-        replace_alternate_links(
-            PAGES / "stories" / f"{key}.html",
-            story_alternate_links(key),
-        )
-    replace_alternate_links(PAGES / "stories" / "index.html", index_alternate_links())
+        if story_listed(key):
+            replace_alternate_links(
+                PAGES / "stories" / f"{key}.html",
+                story_alternate_links(key),
+            )
+    if index_listed():
+        replace_alternate_links(PAGES / "stories" / "index.html", index_alternate_links())
 
+    written = 0
+    indexes = 0
     for locale in OFFICIAL_LOCALES:
         stories_dir = PAGES / locale / "stories"
-        stories_dir.mkdir(parents=True, exist_ok=True)
-        for key in keys:
+        locale_keys = [key for key in keys if story_listed(key, locale)]
+        if locale_keys or index_listed(locale):
+            stories_dir.mkdir(parents=True, exist_ok=True)
+        for key in locale_keys:
             (stories_dir / f"{key}.html").write_text(
                 story_html(key, locale, localizations_by_key[key][locale]),
                 encoding="utf-8",
             )
-        (stories_dir / "index.html").write_text(
-            localized_index_html(locale, keys, localizations_by_key),
-            encoding="utf-8",
-        )
+            written += 1
+        if index_listed(locale):
+            (stories_dir / "index.html").write_text(
+                localized_index_html(locale, locale_keys, localizations_by_key),
+                encoding="utf-8",
+            )
+            indexes += 1
 
     build_sitemap(keys)
     print(
-        f"✓ {len(keys) * len(OFFICIAL_LOCALES)} localized Web Stories "
-        f"+ {len(OFFICIAL_LOCALES)} locale indexes → {PAGES}"
+        f"✓ {written} localized Web Stories "
+        f"+ {indexes} locale indexes → {PAGES}"
     )
 
 

@@ -98,12 +98,12 @@ UNAVAILABLE_MARKETS: Final[dict[str, dict[str, str]]] = {
 
 UNAVAILABLE_APP_MARKETS: Final = {
     "zh-Hans": frozenset({
-        "6778269699", "6776958488", "6787193643", "6775773117",
+        "6778269699", "6776958488", "6775773117",
     }),
 }
-#: 2026-09-12 共同查詢(當時查無 6778748533 與另外三款)。6778748533 已於 2026-12-13
-#: 依 APP_MARKET_LOOKUP_RECHECKS 移出名單;這筆舊證據仍是其餘三款不可售的一手紀錄,
-#: 原樣保留(值一改,三款已發佈的 market_availability 紀錄就全部失配)。
+#: 2026-09-12 共同查詢(當時查無 6778748533 與另外三款)。6778748533 已於 2026-12-13、
+#: 6787193643 已於 2026-12-21 依 APP_MARKET_LOOKUP_RECHECKS 移出名單;這筆舊證據仍是
+#: 其餘兩款不可售的一手紀錄,原樣保留(值一改,已發佈的 market_availability 紀錄就全部失配)。
 APP_MARKET_LOOKUP_EVIDENCE: Final = {
     "source_url": (
         "https://itunes.apple.com/lookup?"
@@ -160,6 +160,23 @@ APP_MARKET_LOOKUP_RECHECKS: Final = (
             "https://apps.apple.com/cn/app/lumi-letters-lite-abc-kids/id6778748533"
         ),
         "rollback": "country=cn 連續 12 小時查無就套用回退補丁（rollback_ge.patch＋rollback_guide.patch），同一提交跑 gen_market_availability.py --pages .",
+    },
+    {
+        # Trip Planet:2026-12-19 1.0.11 版起 country=cn 查得到(cn 頁 301 到在售頁);移出名單。
+        # 12-13 那筆 STILL_NOT_SOLD 是當時的一手紀錄,原樣保留。
+        "app_store_id": "6787193643",
+        "decision": "REMOVED_NOW_SOLD",
+        "source_url": "https://itunes.apple.com/lookup?id=6787193643&country=cn",
+        "observed_at": "2026-12-21",
+        "country": "CN",
+        "lookup_results": (1, 1, 1),
+        "response_sha256": "89ace6d6a18d678dbccd567604cd672ee6eb284ce52fbb16a255109d6c8bb988",
+        "locale": "zh-Hans",
+        "storefront": "cn",
+        "storefront_redirect": (
+            "https://apps.apple.com/cn/app/trip-planet-%E4%BA%B2%E5%AD%90%E6%97%85%E8%A1%8C%E6%B8%B8%E6%88%8F/id6787193643"
+        ),
+        "rollback": "country=cn 連續 12 小時查無就回退：指南站純 git revert 本次提交（不再跑 gen_market_availability.py --pages .，不帶 --path 會連帶改到其他款頁面）；GE 只還原 geo/ 的 market_availability.py、同步契約與測試釘值（不 revert 整個提交，以免刪掉 reports/ 查詢證據）。",
     },
     *(
         {

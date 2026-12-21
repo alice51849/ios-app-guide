@@ -23,10 +23,11 @@ from app_store_storefronts import (  # noqa: E402
     resolve_provider_token,
 )
 from appstore_live import live_app_keys  # noqa: E402
+import new_url_freeze  # noqa: E402
 from build_pages_i18n import RTL, base_lang, get_ui  # noqa: E402
 from gen_store_attribution import STORY_CAMPAIGN, final_store_url  # noqa: E402
 from gen_webstories import play_story_url  # noqa: E402
-from gen_webstories_i18n import validated_localizations  # noqa: E402
+from gen_webstories_i18n import alternate_map, validated_localizations  # noqa: E402
 import market_availability as market  # noqa: E402
 from official_locales import OFFICIAL_LOCALES  # noqa: E402
 from site_config import PUBLIC_SITE  # noqa: E402
@@ -81,16 +82,28 @@ def index_url(locale=None):
     return f"{SITE}{prefix}/stories/"
 
 
-def expected_alternates(relative_path):
-    root_url = f"{SITE}{relative_path}"
-    alternates = {"x-default": root_url, "en": root_url}
-    alternates.update(
-        {
-            locale: f"{SITE}/{locale}{relative_path}"
-            for locale in OFFICIAL_LOCALES
-        }
-    )
-    return alternates
+def _listed(relative):
+    return new_url_freeze.is_listable(relative, PAGES)
+
+
+def story_listed(key, locale=None):
+    return _listed(f"stories/{key}.html" if locale is None else f"{locale}/stories/{key}.html")
+
+
+def index_listed(locale=None):
+    return _listed("stories/index.html" if locale is None else f"{locale}/stories/index.html")
+
+
+def expected_alternates(relative_path, listed=None):
+    """與 gen_webstories_i18n.alternate_map 同一函式（逐頁 K1：只列可列頁）。
+    ``listed`` 預設依 relative_path 判斷（story 頁或 index）。"""
+    if listed is None:
+        if relative_path == "/stories/":
+            listed = index_listed
+        else:
+            key = relative_path.rsplit("/", 1)[-1].removesuffix(".html")
+            listed = lambda locale, key=key: story_listed(key, locale)  # noqa: E731
+    return alternate_map(relative_path, listed)
 
 
 def require_alternates(document, expected, label):
@@ -301,8 +314,11 @@ def validate_sitemap(keys):
         story_url(key, locale)
         for key in keys
         for locale in (None, *OFFICIAL_LOCALES)
+        if story_listed(key, locale)
     }
-    expected.update(index_url(locale) for locale in (None, *OFFICIAL_LOCALES))
+    expected.update(
+        index_url(locale) for locale in (None, *OFFICIAL_LOCALES) if index_listed(locale)
+    )
     namespace = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     root = ET.parse(PAGES / "sitemap_stories.xml")
     entries = root.findall("s:url", namespace)
@@ -324,7 +340,13 @@ def validate_site():
     provider = resolve_provider_token() or None
     live_keys = live_app_keys(APPSTORE, str(PAGES), refresh=False)
     keys = [key for key in APPS if key in live_keys and appstore_url(key)]
-    expected_keys = set(keys)
+    # 停新增網址（K1）逐頁：與 gen_webstories／gen_webstories_i18n 同 story_listed 判斷，
+    # 不可列的（款、語系）頁不列入期望；整款沒有任何可列頁才從 keys 拿掉。
+    keys = [
+        key for key in keys
+        if story_listed(key) or any(story_listed(key, locale) for locale in OFFICIAL_LOCALES)
+    ]
+    expected_keys = {key for key in keys if story_listed(key)}
     root_keys = {
         path.stem
         for path in (PAGES / "stories").glob("*.html")
@@ -337,15 +359,22 @@ def validate_site():
         for path in PAGES.glob("*/stories")
         if path.is_dir()
     }
-    if locale_dirs != set(OFFICIAL_LOCALES):
+    expected_dirs = {
+        locale for locale in OFFICIAL_LOCALES
+        if index_listed(locale) or any(story_listed(key, locale) for key in keys)
+    }
+    if locale_dirs != expected_dirs:
         raise ValueError("Localized Web Story directories must match 50 locales")
 
     localizations_by_key = {
         key: validated_localizations(key)
         for key in keys
     }
-    validate_index(PAGES / "stories" / "index.html", keys)
-    for key in keys:
+    if index_listed():
+        validate_index(
+            PAGES / "stories" / "index.html", [key for key in keys if story_listed(key)]
+        )
+    for key in sorted(expected_keys):
         validate_story(
             PAGES / "stories" / f"{key}.html",
             key,
@@ -359,10 +388,12 @@ def validate_site():
             for path in stories.glob("*.html")
             if path.name != "index.html"
         }
-        if locale_keys != expected_keys:
+        expected_locale_keys = {key for key in keys if story_listed(key, locale)}
+        if locale_keys != expected_locale_keys:
             raise ValueError(f"{locale}: Stories do not match live apps")
-        validate_index(stories / "index.html", keys, locale)
-        for key in keys:
+        if index_listed(locale):
+            validate_index(stories / "index.html", sorted(expected_locale_keys), locale)
+        for key in sorted(expected_locale_keys):
             validate_story(
                 stories / f"{key}.html",
                 key,
@@ -381,7 +412,9 @@ def validate_site():
     return {
         "apps": len(keys),
         "locales": len(OFFICIAL_LOCALES),
-        "localized_stories": len(keys) * len(OFFICIAL_LOCALES),
+        "localized_stories": sum(
+            1 for key in keys for locale in OFFICIAL_LOCALES if story_listed(key, locale)
+        ),
         "sitemap_urls": sitemap_urls,
     }
 

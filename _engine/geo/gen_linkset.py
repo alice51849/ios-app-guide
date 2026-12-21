@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT / "social"))
 sys.path.insert(0, str(HERE))
 
 from appstore_live import live_app_keys  # noqa: E402
+import new_url_freeze  # noqa: E402
 from app_store_storefronts import validated_app_store_url  # noqa: E402
 import gen_image_sitemap  # noqa: E402
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
@@ -322,6 +323,19 @@ def generate(
 ) -> dict[str, int]:
     if live_keys is None:
         live_keys = set(live_app_keys(APPSTORE, str(pages), refresh=False))
+    # 停新增網址（K1）逐頁：linkset 只指向根 story 與根 hub，兩頁都可列（HEAD 已追蹤）才收該款，
+    # 不指向被 enforce 刪掉的頁。凍結關閉或站台非 git 根目錄時 is_listable 一律 True。
+    unlisted = {
+        key
+        for key in live_keys
+        if not (
+            new_url_freeze.is_listable(f"stories/{key}.html", pages)
+            and new_url_freeze.is_listable(f"hubs/{key}.html", pages)
+        )
+    }
+    if unlisted:
+        live_keys = set(live_keys) - unlisted
+        print(f"new-url-freeze[linkset]: skipped_apps={len(unlisted)}")
     document, records = build_document(pages, set(live_keys), site)
     changed = int(
         _write_if_changed(

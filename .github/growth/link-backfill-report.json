@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T19:25:18Z",
+ "generated": "2026-12-21T00:28:26Z",
  "mode": "apply",
  "counts": {
   "unknown_app": 53,
   "ok_reply": 151,
-  "ok_backfilled_earlier": 231,
-  "ok_store_only": 500,
+  "ok_backfilled_earlier": 233,
+  "ok_store_only": 498,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3043,11 +3043,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVWNljX1R",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid: Diagnòstic de xarxa Diagnòstic de xarxa amb proves Troba la causa més probable amb proves independents de rutes, DNS, TCP, TLS, te",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18457861252127379",
+   "at": "2026-12-21T00:25:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3389,16 +3394,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVh9Dm2mV",
    "date": "2026-08-31",
    "app": "wordmate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate: Aprèn vocabulari 44 llengües al teu ritme Una sola compra inclou tot Wordmate: 44 llengües, tots els nivells, giny interactiu i Ap",
    "why": "url+brand",
    "ios_id": "6789917808",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18003678969111091",
-   "at": "2026-12-20T19:22:32Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3538,16 +3538,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVnTyifSc",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate Lite: vocabulari Cinc paraules al dia, offline Un minut, cinc paraules, un pas que es veu. 44 llengües, 14 temes de la vida real, s",
    "why": "url+brand",
    "ios_id": "6797601720",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18119809754067606",
-   "at": "2026-12-20T19:22:32Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5357,11 +5352,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVb7HCMwN",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid Lite Diagnòstic de xarxa amb proves Troba el problema real. Cada eina inclou un ús complet gratuït. Desbloqueig de per vida opciona",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18149738923518107",
+   "at": "2026-12-21T00:25:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

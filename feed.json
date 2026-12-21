@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-21",
- "generated_at": "2026-12-21T07:58:13Z",
+ "generated_at": "2026-12-21T15:59:58Z",
  "items": {
   "bluesky": [
    {
@@ -94,47 +94,111 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "目標也換算成，工時",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "目標也換算成，工時 | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #CountDaysNow",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #HoursTagLite",
     "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "variant": "c",
+    "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "aim990/id",
+    "locale": "id",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
+    "hook": "Temukan titik lemah TOEIC dalam 8 menit",
+    "name": "Aim990: pelatih Inggris",
+    "title": "Temukan titik lemah TOEIC dalam 8 menit | Diagnosis TOEIC 8 menit | Aim990",
+    "tags": [
+     "#PelatihInggris",
+     "#DiagnosisTOEIC8Menit",
+     "#Grammar",
+     "#Aim990"
+    ],
+    "caption": "Temukan titik lemah TOEIC dalam 8 menit\nRencana 30 hari sesuai titik lemahmu\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Aim990",
+    "button": "Unduh di App Store",
+    "variant": "a",
+    "alt": "Aim990: pelatih Inggris — Temukan titik lemah TOEIC dalam 8 menit — Rencana 30 hari sesuai titik lemahmu — Diagnosis TOEIC 8 menit",
+    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "review": {
+     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+    },
+    "keywords": [
+     "grammar",
+     "listening",
+     "membaca",
+     "kosakata",
+     "dikte",
+     "ujian"
+    ],
+    "keyline": "Diagnosis TOEIC 8 menit",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-21",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261221.jpg",
+    "caption": "Christmas 4 days to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards",
+    "title": "Christmas 4 days to go",
+    "alt": "CountDaysNow — Christmas 4 days to go — Plan the gifts backwards — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 4 days to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -303,47 +367,111 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "目標也換算成，工時",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "目標也換算成，工時 | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "variant": "c",
+    "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "aim990/id",
+    "locale": "id",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
+    "hook": "Temukan titik lemah TOEIC dalam 8 menit",
+    "name": "Aim990: pelatih Inggris",
+    "title": "Temukan titik lemah TOEIC dalam 8 menit | Diagnosis TOEIC 8 menit | Aim990",
+    "tags": [
+     "#PelatihInggris",
+     "#DiagnosisTOEIC8Menit",
+     "#Grammar",
+     "#Aim990"
+    ],
+    "caption": "Temukan titik lemah TOEIC dalam 8 menit\nRencana 30 hari sesuai titik lemahmu\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
+    "button": "Unduh di App Store",
+    "variant": "a",
+    "alt": "Aim990: pelatih Inggris — Temukan titik lemah TOEIC dalam 8 menit — Rencana 30 hari sesuai titik lemahmu — Diagnosis TOEIC 8 menit",
+    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "review": {
+     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+    },
+    "keywords": [
+     "grammar",
+     "listening",
+     "membaca",
+     "kosakata",
+     "dikte",
+     "ujian"
+    ],
+    "keyline": "Diagnosis TOEIC 8 menit",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-21",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261221.jpg",
+    "caption": "Christmas 4 days to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "Christmas 4 days to go",
+    "alt": "CountDaysNow — Christmas 4 days to go — Plan the gifts backwards — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 4 days to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -486,58 +614,117 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "必要、想要，還是衝動？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "必要、想要，還是衝動？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "alt": "HoursTag Lite：買前先算工時 — 必要、想要，還是衝動？ — 存進你的，價值模式 — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
+     "rules": "2026-10-18"
+    },
+    "youtube": {
+     "title": "必要、想要，還是衝動？ | HoursTag Lite #Shorts",
+     "description": "必要、想要，還是衝動？\n存進你的，價值模式\n衝動購物前，先換算成工時\n\nHoursTag Lite：買前先算工時\nApp Store: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6794039979?action=write-review\n\n存錢 · 省錢 · 開銷 · 預算 · 理財 · 支出\n\n#Shorts #買前先算工時 #HoursTagLite",
+     "tags": [
+      "存錢",
+      "省錢",
+      "開銷",
+      "預算",
+      "理財",
+      "支出",
+      "買前先算工時",
+      "HoursTagLite",
+      "HoursTag Lite"
+     ]
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "aim990/id",
+    "locale": "id",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
+    "hook": "Tes simulasi + estimasi skor",
+    "name": "Aim990: pelatih Inggris",
+    "title": "Tes simulasi + estimasi skor | Diagnosis TOEIC 8 menit | Aim990",
+    "tags": [
+     "#PelatihInggris",
+     "#DiagnosisTOEIC8Menit",
+     "#Grammar",
+     "#Aim990"
+    ],
+    "caption": "Tes simulasi + estimasi skor\nRencana 30 hari sesuai titik lemahmu\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
+    "button": "Unduh di App Store",
+    "variant": "c",
+    "alt": "Aim990: pelatih Inggris — Tes simulasi + estimasi skor — Rencana 30 hari sesuai titik lemahmu — Diagnosis TOEIC 8 menit",
+    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "review": {
+     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+    },
+    "keywords": [
+     "grammar",
+     "listening",
+     "membaca",
+     "kosakata",
+     "dikte",
+     "ujian"
+    ],
+    "keyline": "Diagnosis TOEIC 8 menit",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "重要日子，放上主畫面小工具 | CountDaysNow #Shorts",
-     "description": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\n\nCountDaysNow: Event Counter\nApp Store: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6807079789?action=write-review\n\n倒數計時 · 生日 · 還有幾天 · 農曆 · 鎖定畫面 · 戀愛紀念\n\n#Shorts #農曆 #CountDaysNow",
+     "title": "Tes simulasi + estimasi skor | Aim990 #Shorts",
+     "description": "Tes simulasi + estimasi skor\nRencana 30 hari sesuai titik lemahmu\nDiagnosis TOEIC 8 menit\n\nAim990: pelatih Inggris\nApp Store: https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990\nSudah memakai aplikasi ini? Beri nilai atau ulasan di App Store\nhttps://apps.apple.com/app/id6784974530?action=write-review\n\ngrammar · listening · membaca · kosakata · dikte · ujian\n\n#Shorts #PelatihInggris #Aim990",
      "tags": [
-      "倒數計時",
-      "生日",
-      "還有幾天",
-      "農曆",
-      "鎖定畫面",
-      "戀愛紀念",
-      "結婚週年",
-      "CountDaysNow"
+      "grammar",
+      "listening",
+      "membaca",
+      "kosakata",
+      "dikte",
+      "ujian",
+      "PelatihInggris",
+      "DiagnosisTOEIC8Menit",
+      "Aim990"
      ]
     },
     "slot": 15
@@ -642,51 +829,123 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "每款外觀，都有自己的配色",
-    "name": "CountDaysNow: Event Counter",
-    "title": "每款外觀，都有自己的配色 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "這個要工作，幾小時？",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "這個要工作，幾小時？ | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "每款外觀，都有自己的配色\n重要日子，放上主畫面小工具\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
-    "variant": "c",
-    "alt": "CountDaysNow: Event Counter — 每款外觀，都有自己的配色 — 重要日子，放上主畫面小工具 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "variant": "a",
+    "alt": "HoursTag Lite：買前先算工時 — 這個要工作，幾小時？ — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "這個要工作，幾小時？\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
+     "link": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "aim990/id",
+    "locale": "id",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
+    "hook": "Rencana 30 hari sesuai titik lemahmu",
+    "name": "Aim990: pelatih Inggris",
+    "title": "Rencana 30 hari sesuai titik lemahmu | Diagnosis TOEIC 8 menit | Aim990",
+    "tags": [
+     "#PelatihInggris",
+     "#DiagnosisTOEIC8Menit",
+     "#Grammar",
+     "#Aim990"
+    ],
+    "caption": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
+    "button": "Unduh di App Store",
+    "variant": "b",
+    "alt": "Aim990: pelatih Inggris — Rencana 30 hari sesuai titik lemahmu — Pahami setiap kesalahan — Diagnosis TOEIC 8 menit",
+    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "review": {
+     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+    },
+    "keywords": [
+     "grammar",
+     "listening",
+     "membaca",
+     "kosakata",
+     "dikte",
+     "ujian"
+    ],
+    "keyline": "Diagnosis TOEIC 8 menit",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "每款外觀，都有自己的配色\n重要日子，放上主畫面小工具\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
-     "link": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8"
+     "description": "Rencana 30 hari sesuai titik lemahmu\nPahami setiap kesalahan\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990\n\nUnduh di App Store: https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+     "link": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-21",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261221.jpg",
+    "caption": "Christmas 4 days to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "Christmas 4 days to go",
+    "alt": "CountDaysNow — Christmas 4 days to go — Plan the gifts backwards — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 4 days to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "pinterest": {
+     "description": "Christmas 4 days to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8"
+    }
    },
    {
     "kind": "card",
@@ -811,48 +1070,94 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "hourstaglite/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "hourstaglite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/aslmo2.mp4",
+    "hook": "目標也換算成，工時",
+    "name": "HoursTag Lite：買前先算工時",
+    "title": "目標也換算成，工時 | 衝動購物前，先換算成工時 | HoursTag Lite",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#買前先算工時",
+     "#存錢",
+     "#省錢",
+     "#開銷",
+     "#HoursTagLite"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite",
     "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "variant": "c",
+    "alt": "HoursTag Lite：買前先算工時 — 目標也換算成，工時 — 必要、想要，還是衝動？ — 衝動購物前，先換算成工時",
+    "store": "https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6794039979?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "存錢",
+     "省錢",
+     "開銷",
+     "預算",
+     "理財",
+     "支出"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "衝動購物前，先換算成工時",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "2c132c2ab95f8db8",
+     "real_recording": true,
+     "rules": "2026-10-18"
+    },
+    "tiktok": {
+     "caption": "目標也換算成，工時\n必要、想要，還是衝動？\n衝動購物前，先換算成工時\nHoursTag Lite：買前先算工時\n在 App Store 搜尋「HoursTag Lite」\nAndroid 版在 Google Play\n\n#買前先算工時 #存錢 #省錢 #開銷 #HoursTagLite\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6794039979?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.hourstaglite&referrer=utm_source%3Dsocial%26utm_campaign%3Dhourstaglite"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "aim990/id",
+    "locale": "id",
+    "app": "aim990",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/r5kerc.mp4",
+    "hook": "Temukan titik lemah TOEIC dalam 8 menit",
+    "name": "Aim990: pelatih Inggris",
+    "title": "Temukan titik lemah TOEIC dalam 8 menit | Diagnosis TOEIC 8 menit | Aim990",
+    "tags": [
+     "#PelatihInggris",
+     "#DiagnosisTOEIC8Menit",
+     "#Grammar",
+     "#Aim990"
+    ],
+    "caption": "Temukan titik lemah TOEIC dalam 8 menit\nRencana 30 hari sesuai titik lemahmu\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990",
+    "button": "Unduh di App Store",
+    "variant": "a",
+    "alt": "Aim990: pelatih Inggris — Temukan titik lemah TOEIC dalam 8 menit — Rencana 30 hari sesuai titik lemahmu — Diagnosis TOEIC 8 menit",
+    "store": "https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+    "review": {
+     "label": "Sudah memakai aplikasi ini? Beri nilai atau ulasan di App Store",
+     "url": "https://apps.apple.com/app/id6784974530?action=write-review"
+    },
+    "keywords": [
+     "grammar",
+     "listening",
+     "membaca",
+     "kosakata",
+     "dikte",
+     "ujian"
+    ],
+    "keyline": "Diagnosis TOEIC 8 menit",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "b3aec58de05e3646",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
+     "caption": "Temukan titik lemah TOEIC dalam 8 menit\nRencana 30 hari sesuai titik lemahmu\nDiagnosis TOEIC 8 menit\nAim990: pelatih Inggris\nCari “Aim990” di App Store\nJuga ada di Google Play\n\n#PelatihInggris #DiagnosisTOEIC8Menit #Grammar #Aim990\n\nUnduh di App Store: https://apps.apple.com/id/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
     },
     "slot": 15
    }

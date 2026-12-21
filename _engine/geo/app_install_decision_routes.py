@@ -11,6 +11,7 @@ import public_email
 import json
 import market_availability as market
 import market_surface_policy
+import new_url_freeze
 import os
 from pathlib import Path
 import re
@@ -410,6 +411,16 @@ def _record(
 def build_records(pages: Path = PAGES) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     intents, apps = publisher_intent_catalog.build_records(pages)
     storefront_details = app_store_storefronts.load_storefront_details(pages)
+    # 停新增網址（K1）源頭擋：凍結生效時，該款決策頁全不在 HEAD 的款不產決策頁。
+    blocked_keys = new_url_freeze.frozen_out_app_keys(
+        pages,
+        sorted(apps),
+        new_url_freeze.app_page_scope("decision"),
+    )
+    if blocked_keys:
+        apps = {key: value for key, value in apps.items() if key not in blocked_keys}
+        intents = [i for i in intents if str(i["app_key"]) not in blocked_keys]
+        print(f"new-url-freeze[decision_routes]: skipped_apps={len(blocked_keys)}")
     app_keys = sorted(apps)
     by_pair = {
         (str(intent["locale"]), str(intent["app_key"])): intent for intent in intents

@@ -25,6 +25,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "social"))
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
 from appstore_live import live_app_keys  # noqa: E402
+import new_url_freeze  # noqa: E402
 from gen_mobile_app_identity import mobile_app_schema  # noqa: E402
 from site_config import PUBLIC_SITE  # noqa: E402
 
@@ -522,21 +523,44 @@ def build_sitemap(keys):
     open(os.path.join(PAGES, "sitemap_stories.xml"), "w", encoding="utf-8").write(xml)
 
 
+def story_listed(key, locale=None):
+    """停新增網址（K1）逐頁：根頁（locale=None）或語系頁可不可以存在／被列出。"""
+    relative = f"stories/{key}.html" if locale is None else f"{locale}/stories/{key}.html"
+    return new_url_freeze.is_listable(relative, PAGES)
+
+
+def poster_keys(keys):
+    """至少有一個可列的 Story 頁（根或任一語系）的款才需要海報／圖示。"""
+    from official_locales import OFFICIAL_LOCALES
+    return [
+        k for k in keys
+        if story_listed(k) or any(story_listed(k, locale) for locale in OFFICIAL_LOCALES)
+    ]
+
+
 def main():
     os.makedirs(IMG, exist_ok=True)
     make_logo()
     live_keys = live_app_keys(APPSTORE, PAGES, refresh=False)
     keys = [k for k in APPS if k in live_keys and appstore_url(k)]
+    # 停新增網址（K1）源頭擋，逐頁：根頁只寫 story_listed 判可列的款（HEAD 已追蹤才列；14 天新款例外只對 en-*/<款>.html 指南頁，hubs/stories 路徑不適用）；
+    # HEAD 已有的頁照產、不當 stale 刪；根 index 與 sitemap 同一套判斷。海報照「任一頁可列」留。
+    all_keys = keys
+    keys = [k for k in all_keys if story_listed(k)]
     expected = set(keys)
+    asset_keys = set(poster_keys(all_keys))
     for stale in Path(STORIES).glob("*.html"):
         if stale.name != "index.html" and stale.stem not in expected:
             stale.unlink()
     for stale in Path(IMG).glob("*-poster.jpg"):
-        if stale.name.removesuffix("-poster.jpg") not in expected:
+        if stale.name.removesuffix("-poster.jpg") not in asset_keys:
             stale.unlink()
     for stale in Path(IMG).glob("*-icon.jpg"):
-        if stale.name.removesuffix("-icon.jpg") not in expected:
+        if stale.name.removesuffix("-icon.jpg") not in asset_keys:
             stale.unlink()
+    for k in all_keys:
+        if k not in expected and k in asset_keys:
+            story_html(k)  # 只為產海報／圖示（根頁不可列，不寫檔）
     for k in keys:
         open(os.path.join(STORIES, f"{k}.html"), "w", encoding="utf-8").write(story_html(k))
     build_index(keys)

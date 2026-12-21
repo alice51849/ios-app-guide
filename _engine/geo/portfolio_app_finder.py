@@ -36,6 +36,7 @@ import gen_mobile_app_identity  # noqa: E402
 from official_locales import OFFICIAL_LOCALES  # noqa: E402
 import publisher_intent_catalog  # noqa: E402
 import portfolio_offer_catalog  # noqa: E402
+import new_url_freeze  # noqa: E402
 import queries  # noqa: E402
 from videogen.registry import (  # noqa: E402
     APPS,
@@ -335,6 +336,15 @@ def install_decision_url(app_key: str, locale: str) -> str:
         f"{SITE}/apps/{app_key}/decision/l/"
         f"{decision_locale}/index.html"
     )
+
+
+def _decision_link(app_key: str, locale: str, label: str) -> str:
+    """決策頁連結；停新增網址（K1）下該頁不在 HEAD（會被擋）就只放文字，避免死連結。"""
+    url = install_decision_url(app_key, locale)
+    relative = url[len(SITE) + 1:]
+    if not new_url_freeze.is_listable(relative, PAGES):
+        return f'<span class="intent-link">{html.escape(label)}</span>'
+    return f'<a class="intent-link" href="{html.escape(url)}">{html.escape(label)}</a>'
 
 
 def hreflang_links() -> str:
@@ -1590,9 +1600,8 @@ def app_cards(
             f'<h2>{html.escape(record["name"])}</h2>'
             f'<div class="facts">{badge_html}</div>'
             f'<p class="intent"><strong>{html.escape(copy["intent"])}:</strong> '
-            f'<a class="intent-link" '
-            f'href="{html.escape(install_decision_url(str(record["key"]), locale))}">'
-            f'{html.escape(intent["publisher_query"])}</a></p>'
+            + _decision_link(str(record["key"]), locale, intent["publisher_query"]) +
+            '</p>'
             f'<p class="why"><strong>{html.escape(copy["why"])}:</strong> '
             f'{html.escape(intent["decision_context"])}</p>'
             f'<div class="app-actions"><a class="guide" '

@@ -211,6 +211,68 @@ def freeze_applies(pages, *, flag_path: Path | None = None) -> bool:
     return toplevel == Path(pages).resolve()
 
 
+def app_page_scope(scope: str):
+    """各產生器共用的「該款頁面家族」探針：回傳 ``key -> [re.Pattern]``。
+
+    scope：``hubs``（根與各語系 hubs/<key>.html）、``stories``（根與各語系 stories/<key>.html）、
+    ``decision``（apps/<key>/decision/ 底下所有頁）。
+    """
+    def probe(key: str):
+        k = re.escape(key)
+        if scope == "hubs":
+            return [re.compile(rf"(?:[^/]+/)?hubs/{k}\.html")]
+        if scope == "stories":
+            return [re.compile(rf"(?:[^/]+/)?stories/{k}\.html")]
+        if scope == "decision":
+            return [re.compile(rf"apps/{k}/decision/.+")]
+        raise ValueError(f"unknown scope: {scope}")
+    return probe
+
+
+def frozen_out_app_keys(
+    pages,
+    app_keys,
+    probe,
+    today: date | None = None,
+    *,
+    flag_path: Path = FLAG_PATH,
+    launch_list: Path = LAUNCH_LIST,
+) -> set[str]:
+    """源頭擋共用判斷：凍結生效時，回「被擋款」＝該款在此產生器範圍內的**所有頁**都不在
+    git HEAD 追蹤、也不在 14 天新款例外的款（任一頁已在 HEAD 就放行，不擋、不刪）。
+
+    ``probe(key)`` 回一個站台相對路徑字串／Path、``re.Pattern``（對 HEAD 追蹤清單 fullmatch）或
+    它們的可迭代；標準家族用 ``app_page_scope(scope)``。例外清單只比對字串路徑。
+
+    凍結關閉、站台不是 git 儲存庫根目錄（``freeze_applies`` 為假），或 HEAD 追蹤清單讀不到
+    （``_head_tracked`` 回 None）時一律回空集合＝全部放行，與 ``allow_new_page`` 的
+    tracked is None→放行一致；不可把 None 當成「HEAD 什麼都沒有」而把所有款判成被擋。
+    """
+    if not freeze_applies(pages, flag_path=flag_path):
+        return set()
+    tracked = _head_tracked(Path(pages))
+    if tracked is None:
+        return set()
+    allowed = exception_paths(today, launch_list)
+    blocked: set[str] = set()
+    for key in app_keys:
+        candidates = probe(key)
+        if isinstance(candidates, (str, os.PathLike, re.Pattern)):
+            candidates = [candidates]
+        released = False
+        for candidate in candidates:
+            if isinstance(candidate, re.Pattern):
+                released = any(candidate.fullmatch(path) for path in tracked)
+            else:
+                relative = _normalise(os.fspath(candidate))
+                released = relative in tracked or relative in allowed
+            if released:
+                break
+        if not released:
+            blocked.add(key)
+    return blocked
+
+
 def head_changed_containing(pages, needle: str) -> frozenset[str]:
     """工作樹相對 HEAD 有改動、且 HEAD 版內容含 ``needle`` 的 ``*.html``（站台相對路徑）。
 

@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.join(ROOT, "social"))
 sys.path.insert(0, HERE)
 
 from appstore_live import live_app_keys  # noqa: E402
+import new_url_freeze  # noqa: E402
 import gen_feed  # noqa: E402
 import gen_mobile_app_identity  # noqa: E402
 from videogen.registry import APPS, APPSTORE  # noqa: E402
@@ -431,7 +432,8 @@ def render_catalog(code, live_keys):
                     f'<a href="{html.escape(guide)}">'
                     f'{html.escape(t["guide"])}</a>'
                 )
-            if code == "en":
+            # 停新增網址（K1）：hub 頁沒 HEAD 追蹤（會被擋）就不放連結，避免死連結。
+            if code == "en" and new_url_freeze.is_listable(f"hubs/{key}.html", PAGES):
                 card_links.append(
                     f'<a href="{html.escape(hub)}">'
                     f'{html.escape(t["hub"])}</a>'

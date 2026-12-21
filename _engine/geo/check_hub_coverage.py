@@ -17,6 +17,7 @@ from xml.etree import ElementTree
 
 from app_store_storefronts import is_app_store_review_url
 import gen_hubs
+import new_url_freeze
 
 
 class HubContractError(ValueError):
@@ -78,13 +79,9 @@ def _one(values, label, relative):
     return values[0]
 
 
-def _expected_alternates(key, locales):
-    expected = {
-        locale: gen_hubs.hub_url(key, locale)
-        for locale in locales
-    }
-    expected["x-default"] = gen_hubs.hub_url(key)
-    return expected
+def _expected_alternates(key, locales, pages=None):
+    # 逐頁（K1）：只列可列頁；x-default 與 gen_hubs.hub_alternates 同規則。
+    return dict(gen_hubs.hub_alternates(key, locales, pages))
 
 
 def _attributed_store_links(parser, app_id, relative):
@@ -199,7 +196,7 @@ def _validate_hub(
     alternates = defaultdict(list)
     for hreflang, href in parser.alternates:
         alternates[hreflang].append(href)
-    expected_alternates = _expected_alternates(key, locales)
+    expected_alternates = _expected_alternates(key, locales, pages)
     if (
         set(alternates) != set(expected_alternates)
         or any(
@@ -314,7 +311,9 @@ def audit(pages, *, attributed=False):
     pages = Path(pages)
     apps = gen_hubs.authority_apps()
     locales = gen_hubs.official_locales()
-    expected_app_files = {f"{key}.html" for key in apps}
+    # 停新增網址（K1）逐頁：與 gen_hubs.present_hubs 同判斷，不可列的頁不列入期望。
+    root_keys, localized_keys = gen_hubs.present_hubs(tuple(apps), locales, pages)
+    expected_app_files = {f"{key}.html" for key in root_keys}
     root = pages / "hubs"
     actual_root = {path.name for path in root.glob("*.html")}
     expected_root = expected_app_files | {"index.html"}
@@ -337,11 +336,12 @@ def audit(pages, *, attributed=False):
         actual = {
             path.name for path in (pages / locale / "hubs").glob("*.html")
         }
-        if actual != expected_app_files:
+        expected_locale_files = {f"{key}.html" for key in localized_keys[locale]}
+        if actual != expected_locale_files:
             raise HubContractError(
                 f"{locale} topic hubs are incomplete: "
-                f"missing={sorted(expected_app_files - actual)}, "
-                f"unexpected={sorted(actual - expected_app_files)}"
+                f"missing={sorted(expected_locale_files - actual)}, "
+                f"unexpected={sorted(actual - expected_locale_files)}"
             )
 
     providers = set()
@@ -351,7 +351,8 @@ def audit(pages, *, attributed=False):
             f"{gen_hubs.PROVIDER_TOKEN_ENV} must be configured for verification"
         )
     english_descriptions = {}
-    for key, app in apps.items():
+    for key in root_keys:
+        app = apps[key]
         _, _, found = _validate_hub(
             pages,
             key,
@@ -361,6 +362,8 @@ def audit(pages, *, attributed=False):
             attributed=attributed,
         )
         providers.update(found)
+    for key in localized_keys.get("en-US", ()):
+        app = apps[key]
         _, description, found = _validate_hub(
             pages,
             key,
@@ -375,7 +378,8 @@ def audit(pages, *, attributed=False):
     for locale in locales:
         if locale == "en-US":
             continue
-        for key, app in apps.items():
+        for key in localized_keys[locale]:
+            app = apps[key]
             _, description, found = _validate_hub(
                 pages,
                 key,
@@ -388,6 +392,7 @@ def audit(pages, *, attributed=False):
             providers.update(found)
             if (
                 locale not in gen_hubs.ENGLISH_LOCALES
+                and key in english_descriptions
                 and gen_hubs._looks_like_english_fallback(
                     description, english_descriptions[key]
                 )
@@ -418,17 +423,17 @@ def audit(pages, *, attributed=False):
         raise HubContractError("hubs/index.html: wrong roster ownership")
     expected_index_links = {
         gen_hubs.hub_url(key)
-        for key in apps
+        for key in root_keys
     }
-    if set(index.anchors) != expected_index_links or len(index.anchors) != len(apps):
+    if set(index.anchors) != expected_index_links or len(index.anchors) != len(root_keys):
         raise HubContractError("hubs/index.html: incomplete canonical App links")
 
     expected_urls = [
-        *(gen_hubs.hub_url(key) for key in apps),
+        *(gen_hubs.hub_url(key) for key in root_keys),
         *(
             gen_hubs.hub_url(key, locale)
             for locale in locales
-            for key in apps
+            for key in localized_keys[locale]
         ),
         f"{gen_hubs.SITE}/hubs/",
     ]
@@ -441,7 +446,8 @@ def audit(pages, *, attributed=False):
         raise HubContractError(
             "sitemap_hubs.xml is not the exact canonical hub URL sequence"
         )
-    expected_count = len(apps) * (len(locales) + 1) + 1
+    localized_total = sum(len(v) for v in localized_keys.values())
+    expected_count = len(root_keys) + localized_total + 1
     if len(sitemap_urls) != expected_count:
         raise HubContractError(
             f"Topic-hub URL count mismatch: {len(sitemap_urls)} != {expected_count}"
@@ -449,8 +455,8 @@ def audit(pages, *, attributed=False):
     return {
         "apps": len(apps),
         "locales": len(locales),
-        "root_hubs": len(apps),
-        "localized_hubs": len(apps) * len(locales),
+        "root_hubs": len(root_keys),
+        "localized_hubs": localized_total,
         "index_pages": 1,
         "sitemap_urls": expected_count,
         "provider_token": next(iter(providers)),

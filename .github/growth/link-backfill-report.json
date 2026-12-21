@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T12:28:51Z",
+ "generated": "2026-12-21T00:28:26Z",
  "mode": "apply",
  "counts": {
+  "unknown_app": 53,
   "ok_reply": 151,
-  "unknown_app": 52,
-  "ok_backfilled_earlier": 229,
-  "ok_store_only": 502,
+  "ok_backfilled_earlier": 233,
+  "ok_store_only": 498,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,16 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18100417076692675",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhLPG_Qn2NY",
+   "date": "2026-12-20",
+   "app": "",
+   "status": "unknown_app",
+   "text": "多人协作出游・行李打包清单。 多人出游,一份行程大家一起编:航班、酒店、餐厅和景点按时间排成逐日行程,登机牌和预订号就放在对应站点,每一站一键打开 Apple 地图导航。 TripBee: 旅行行程规划",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "18041439017699003",
@@ -3033,11 +3043,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVWNljX1R",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid: Diagnòstic de xarxa Diagnòstic de xarxa amb proves Troba la causa més probable amb proves independents de rutes, DNS, TCP, TLS, te",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18457861252127379",
+   "at": "2026-12-21T00:25:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3379,7 +3394,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVh9Dm2mV",
    "date": "2026-08-31",
    "app": "wordmate",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate: Aprèn vocabulari 44 llengües al teu ritme Una sola compra inclou tot Wordmate: 44 llengües, tots els nivells, giny interactiu i Ap",
    "why": "url+brand",
    "ios_id": "6789917808",
@@ -3523,7 +3538,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVnTyifSc",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate Lite: vocabulari Cinc paraules al dia, offline Un minut, cinc paraules, un pas que es veu. 44 llengües, 14 temes de la vida real, s",
    "why": "url+brand",
    "ios_id": "6797601720",
@@ -4109,16 +4124,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVslWkhek",
    "date": "2026-08-31",
    "app": "aibriefpack",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "AI Brief: Ze souborů AI prompt Soubory v jasném kontextu Spojte snímky obrazovky, dokumenty a poznámky. Zachovejte fakta. Zkontrolujte soukr",
    "why": "url+brand",
    "ios_id": "6791658210",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18120378353030566",
-   "at": "2026-12-20T12:26:15Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4648,16 +4658,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVx50lLJH",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Aim990: TOEIC Příprava Získejte svůj vysněný skóre Zlepšete své dovednosti v angličtině s Aim990! Efektivní příprava na TOEIC bez reklam a b",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17975148056960154",
-   "at": "2026-12-20T12:26:15Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -5347,11 +5352,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVb7HCMwN",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid Lite Diagnòstic de xarxa amb proves Troba el problema real. Cada eina inclou un ús complet gratuït. Desbloqueig de per vida opciona",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18149738923518107",
+   "at": "2026-12-21T00:25:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

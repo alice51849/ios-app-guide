@@ -23,12 +23,14 @@ import app_install_decision_feeds as install_feeds
 import queries
 from official_locales import OFFICIAL_LOCALES
 
-TARGET_IDS = {"6778269699", "6776958488", "6787193643", "6775773117"}
+TARGET_IDS = {"6778269699", "6776958488", "6775773117"}
+#: Trip Planet:2026-12-13 複查仍查無,2026-12-21 連查 3 次都查得到後移出名單。
+TRIP_PLANET_ID = "6787193643"
 CONTROL_ID = "6791658210"
 
 
 class AppMarketContract(unittest.TestCase):
-    def test_cn_exceptions_are_exactly_the_four_observed_apps(self):
+    def test_cn_exceptions_are_exactly_the_three_observed_apps(self):
         self.assertEqual(TARGET_IDS, market.UNAVAILABLE_APP_MARKETS["zh-Hans"])
         self.assertEqual({"6775773117"}, set(market.APP_MARKET_LOOKUP_EVIDENCE_BY_APP))
         for app_id in TARGET_IDS:
@@ -50,17 +52,40 @@ class AppMarketContract(unittest.TestCase):
             f"https://apps.apple.com/cn/app/id{removed}",
             market.canonical_app_store_url_for(removed, "zh-Hans", "cn"),
         )
-        rechecks = {row["app_store_id"]: row for row in market.APP_MARKET_LOOKUP_RECHECKS}
-        self.assertEqual({removed, *TARGET_IDS}, set(rechecks))
-        for app_id, row in rechecks.items():
-            with self.subTest(app_id=app_id):
-                self.assertEqual("2026-12-13", row["observed_at"])
+        rechecks = {
+            (row["app_store_id"], row["observed_at"]): row
+            for row in market.APP_MARKET_LOOKUP_RECHECKS
+        }
+        self.assertEqual(
+            {(removed, "2026-12-13"), (TRIP_PLANET_ID, "2026-12-13"),
+             (TRIP_PLANET_ID, "2026-12-21"),
+             *((app_id, "2026-12-13") for app_id in TARGET_IDS)},
+            set(rechecks),
+        )
+        sold = {(removed, "2026-12-13"), (TRIP_PLANET_ID, "2026-12-21")}
+        for (app_id, observed_at), row in rechecks.items():
+            with self.subTest(app_id=app_id, observed_at=observed_at):
                 self.assertEqual("CN", row["country"])
                 self.assertIn(f"id={app_id}", row["source_url"])
                 self.assertIn("country=cn", row["source_url"])
-                expected = (1, 1, 1) if app_id == removed else (0, 0, 0)
-                self.assertEqual(expected, row["lookup_results"])
-        self.assertIn("12 小時", rechecks[removed]["rollback"])
+                if (app_id, observed_at) in sold:
+                    self.assertEqual("REMOVED_NOW_SOLD", row["decision"])
+                    self.assertEqual((1, 1, 1), row["lookup_results"])
+                    self.assertIn("12 小時", row["rollback"])
+                else:
+                    self.assertEqual("STILL_NOT_SOLD", row["decision"])
+                    self.assertEqual((0, 0, 0), row["lookup_results"])
+
+    def test_trip_planet_left_the_cn_list_on_recorded_lookups(self):
+        """2026-12-21 country=cn 連查 3 次都查得到才移出;其餘三款仍在名單。"""
+        self.assertFalse(market.is_unavailable("zh-Hans", TRIP_PLANET_ID))
+        self.assertEqual({}, market.record_fields("zh-Hans", TRIP_PLANET_ID))
+        self.assertEqual(
+            f"https://apps.apple.com/cn/app/id{TRIP_PLANET_ID}",
+            market.canonical_app_store_url_for(TRIP_PLANET_ID, "zh-Hans", "cn"),
+        )
+        self.assertNotIn(TRIP_PLANET_ID, market.UNAVAILABLE_APP_MARKETS["zh-Hans"])
+        self.assertEqual("cn", market.reinstated_storefront("zh-Hans", TRIP_PLANET_ID))
 
     def test_all_four_cn_cells_keep_content_without_a_fallback(self):
         for app_id in TARGET_IDS:
@@ -283,7 +308,10 @@ class ReinstatedCellContract(unittest.TestCase):
             return policy.enforce_html(source, locale)
 
     def test_only_the_rechecked_removal_is_reinstated(self):
-        self.assertEqual({"zh-Hans": frozenset({self.REINSTATED})}, market.reinstated_app_markets())
+        self.assertEqual(
+            {"zh-Hans": frozenset({self.REINSTATED, TRIP_PLANET_ID})},
+            market.reinstated_app_markets(),
+        )
         self.assertEqual("cn", market.reinstated_storefront("zh-Hans", self.REINSTATED))
         for app_id in TARGET_IDS:
             with self.subTest(app_id=app_id):
@@ -295,7 +323,10 @@ class ReinstatedCellContract(unittest.TestCase):
         listed = {**market.UNAVAILABLE_APP_MARKETS, "zh-Hans": market.UNAVAILABLE_APP_MARKETS["zh-Hans"] | {self.REINSTATED}}
         page = self.quarantined(self.REINSTATED)
         with patch.dict(market.UNAVAILABLE_APP_MARKETS, listed):
-            self.assertEqual({}, market.reinstated_app_markets())
+            self.assertEqual(
+                {"zh-Hans": frozenset({TRIP_PLANET_ID})}, market.reinstated_app_markets()
+            )
+            self.assertIsNone(market.reinstated_storefront("zh-Hans", self.REINSTATED))
             self.assertEqual(page, policy.reinstate_html(page, "zh-Hans"))
             self.assertEqual(page, policy.enforce_html(page, "zh-Hans"))
 
@@ -403,7 +434,9 @@ class ReinstatedCellContract(unittest.TestCase):
             feed = json.dumps({"records": [record, still_listed]}, ensure_ascii=False, indent=4) + "\n"
             (pages / "api/zh-Hans.json").write_text(feed, encoding="utf-8")
             report = gen.reinstate(pages)
-            self.assertEqual({"zh-Hans": [self.REINSTATED]}, report["reinstated"])
+            self.assertEqual(
+                {"zh-Hans": sorted([self.REINSTATED, TRIP_PLANET_ID])}, report["reinstated"]
+            )
             self.assertEqual(["api/zh-Hans.json", "zh-Hans/lumiletters.html"], sorted(report["paths"]))
             self.assertEqual(listed_page, (pages / "zh-Hans/lumimath.html").read_text(encoding="utf-8"))
             self.assertEqual(bengali, (pages / "bn-BD/lumiletters.html").read_text(encoding="utf-8"))

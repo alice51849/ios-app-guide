@@ -11,7 +11,7 @@
   },
   "source_dataset": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.json",
   "source_sha256": "14ce7cb3826f640dcbbb415afc063d8284dec7034b8f83841fe97f7f700d398a",
-  "content_digest": "b423f155f531e2e3d56b8ce794cff6c84da315886722cea4ec6b9fc3cee93bdd",
+  "content_digest": "696767fe7dedec6b7aeeec6a01e872bc3a1f5b880986ecfd2a578735e01e4f4e",
   "generation_digest": "22edec3ec458324cbac042ebbef5a763bbc830520153569667a3d7714c6254a7",
   "ordering": "official_locale_order_then_alphabetical_app_name",
   "app_count": 61,
@@ -31342,27 +31342,8 @@
       "image_url": "https://open.cait518.cc/ios-app-guide/visuals/zh-Hans/tripplanet.svg",
       "gallery_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/visuals/",
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/answers/best-travel-activity-app-for-kids-on-family-trips.html",
-      "app_store_url": null,
-      "sha256": "ef6930f6e7257b17e6dce105cbd308611d97ada2e353aa37c82c6de32654f485",
-      "market_availability": {
-        "state": "MARKET_UNAVAILABLE_OR_UNVERIFIED",
-        "reason": "MARKET_APP_NOT_SOLD",
-        "evidence": {
-          "source_url": "https://itunes.apple.com/lookup?id=6791658210,6778748533,6778269699,6776958488,6787193643&country=cn&entity=software",
-          "observed_at": "2026-09-12",
-          "country": "CN",
-          "lookup_app_results": 0,
-          "lookup_control_app_id": "6791658210",
-          "lookup_control_results": 1,
-          "response_sha256": "2ce68ecb1c48c973a91f0308994315ac779c5a76d8c97d281eb20e7e97a035db",
-          "app_store_id": "6787193643"
-        },
-        "value": "N/A",
-        "content_retained": true,
-        "publishable": false,
-        "facts_allowed": false,
-        "outbox_count": 0
-      }
+      "app_store_url": "https://apps.apple.com/cn/app/id6787193643",
+      "sha256": "ef6930f6e7257b17e6dce105cbd308611d97ada2e353aa37c82c6de32654f485"
     },
     {
       "locale": "zh-Hans",

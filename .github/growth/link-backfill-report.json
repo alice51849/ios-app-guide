@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T00:28:26Z",
+ "generated": "2026-12-21T21:09:28Z",
  "mode": "apply",
  "counts": {
+  "ok_reply": 153,
   "unknown_app": 53,
-  "ok_reply": 151,
-  "ok_backfilled_earlier": 233,
-  "ok_store_only": 498,
+  "ok_backfilled_earlier": 235,
+  "ok_store_only": 496,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18485706814142312",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhMe6G9m4Ix",
+   "date": "2026-12-21",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "시험 전 투두리스트는 작게 쪼개는 게 답이더라 ✏️ '영어 공부' 말고 '단어 30개', '기출 1회'처럼 나눠서 적고, 하나 끝낼 때마다 톡 체크. 귀여운 테마로 바꿔두니까 앱 여는 게 덜 부담스러움. 오늘도 체크 하나씩.",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "ko"
+  },
+  {
+   "channel": "threads",
+   "id": "18125159005971654",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhNjdeWkWqS",
+   "date": "2026-12-21",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/22 週二）穿什麼？ 台北 15–22°C 台中 12–22°C 高雄 18–23°C 以台北來說，早晚涼：長袖＋薄外套，洋蔥式穿法方便調整。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我做的 Lumi天氣星球 會把體感溫度、",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
   {
    "channel": "threads",
    "id": "18100417076692675",
@@ -3043,16 +3067,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVWNljX1R",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid: Diagnòstic de xarxa Diagnòstic de xarxa amb proves Troba la causa més probable amb proves independents de rutes, DNS, TCP, TLS, te",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18457861252127379",
-   "at": "2026-12-21T00:25:56Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4220,11 +4239,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVLf5Eihb",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee Lite: Pla de viatge Un viatge, tot ben ordenat Dedica tota l’atenció al pròxim viatge. TripBee Lite és un planificador serè i acurat",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17894188959621396",
+   "at": "2026-12-21T21:07:00Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4540,11 +4564,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVRJLgJxs",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Trip Planet: Viatges Aventura de viatge en família Gira 'Ja hi som?' en diversió. Missions de viatge fora de línia, ajuda per empaqueta",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18067847795802890",
+   "at": "2026-12-21T21:07:00Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5352,16 +5381,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVb7HCMwN",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid Lite Diagnòstic de xarxa amb proves Troba el problema real. Cada eina inclou un ús complet gratuït. Desbloqueig de per vida opciona",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18149738923518107",
-   "at": "2026-12-21T00:25:56Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

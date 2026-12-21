@@ -200,6 +200,7 @@ import gen_topic_hubs
 import gen_webstories
 import gen_webstories_i18n
 import indexnow_submit
+import new_url_freeze
 import notify_rsscloud
 import notify_websub
 import outreach_scorecard
@@ -10784,7 +10785,14 @@ class GeneratorTests(unittest.TestCase):
             refresh=False,
         )
         self.assertGreater(len(live_keys), 20)
-        for key in live_keys:
+        # 停新增網址（K1）：gen_social_previews 與 Linkset 同範圍（gen_linkset.listable_live_keys），
+        # 被擋款不產分享卡；凍結關閉或站台非 git 根目錄時仍要求全款。
+        listed, unlisted = gen_linkset.listable_live_keys(
+            Path(aeo_answers.PAGES_ROOT), set(live_keys)
+        )
+        if not new_url_freeze.freeze_applies(aeo_answers.PAGES_ROOT):
+            self.assertEqual(set(), unlisted)
+        for key in sorted(listed):
             url = gen_social_previews.verified_share_image_url(
                 key,
                 aeo_answers.PAGES_ROOT,
@@ -22176,8 +22184,13 @@ class GeneratorTests(unittest.TestCase):
                 refresh=False,
             )
         )
-        self.assertEqual(live_keys, set(story_keys))
-        for key in story_keys:
+        # 停新增網址（K1）逐頁：根 Story 只期望可列款（凍結關閉時＝全款）；
+        # 被擋款的根 Story 不得存在。語系資料與 UI 仍要求每個 live 款完整。
+        listed_keys = {key for key in live_keys if gen_webstories.story_listed(key)}
+        if not new_url_freeze.freeze_applies(build_pages_i18n.PAGES):
+            self.assertEqual(live_keys, listed_keys)
+        self.assertEqual(listed_keys, set(story_keys))
+        for key in sorted(live_keys):
             self.assertEqual(
                 list(OFFICIAL_LOCALES),
                 build_pages_i18n.all_locales_for(key),
@@ -22271,22 +22284,63 @@ class GeneratorTests(unittest.TestCase):
 
     def test_published_webstories_pass_complete_matrix_gate(self):
         result = validate_webstories.validate_site()
-        app_count = len(
+        live_keys = set(
             gen_webstories.live_app_keys(
                 APPSTORE,
                 build_pages_i18n.PAGES,
                 refresh=False,
             )
         )
+        app_count = len(live_keys)
         locale_count = len(OFFICIAL_LOCALES)
+        if not new_url_freeze.freeze_applies(build_pages_i18n.PAGES):
+            self.assertEqual(
+                {
+                    "apps": app_count,
+                    "locales": locale_count,
+                    "localized_stories": app_count * locale_count,
+                    "sitemap_urls": (
+                        app_count * (locale_count + 1) + locale_count + 1
+                    ),
+                },
+                result,
+            )
+            return
+        # 停新增網址（K1）逐頁：期望＝live 款 ∩ 可列 Story 頁（與 validate_webstories 同判斷），
+        # 被擋頁不得存在；只算有 App Store 連結的款（同 validate_webstories）。
+        keys = [
+            key for key in gen_webstories.APPS
+            if key in live_keys and gen_webstories.appstore_url(key)
+        ]
+        cells = {
+            (key, locale)
+            for key in keys
+            for locale in (None, *OFFICIAL_LOCALES)
+            if validate_webstories.story_listed(key, locale)
+        }
+        pages = Path(build_pages_i18n.PAGES)
+        for key in keys:
+            for locale in (None, *OFFICIAL_LOCALES):
+                if (key, locale) not in cells:
+                    relative = (
+                        f"stories/{key}.html"
+                        if locale is None
+                        else f"{locale}/stories/{key}.html"
+                    )
+                    self.assertFalse((pages / relative).exists(), relative)
+        index_count = sum(
+            1
+            for locale in (None, *OFFICIAL_LOCALES)
+            if validate_webstories.index_listed(locale)
+        )
         self.assertEqual(
             {
-                "apps": app_count,
+                "apps": len({key for key, _locale in cells}),
                 "locales": locale_count,
-                "localized_stories": app_count * locale_count,
-                "sitemap_urls": (
-                    app_count * (locale_count + 1) + locale_count + 1
+                "localized_stories": sum(
+                    1 for _key, locale in cells if locale is not None
                 ),
+                "sitemap_urls": len(cells) + index_count,
             },
             result,
         )
@@ -26593,8 +26647,13 @@ class GeneratorTests(unittest.TestCase):
                 refresh=False,
             )
         )
+        # 停新增網址（K1）：凍結生效時只期望可列的根 hub；被擋款的根 hub 不得存在。
+        # 凍結關閉或站台非 git 根目錄時 hub_listed 一律 True＝仍要求全款。
+        listed = {key for key in live if gen_hubs.hub_listed(key)}
+        for key in sorted(live - listed):
+            self.assertFalse((root / f"{key}.html").exists(), key)
         paths = [root / "index.html"]
-        paths.extend(root / f"{key}.html" for key in sorted(live))
+        paths.extend(root / f"{key}.html" for key in sorted(listed))
         for path in paths:
             with self.subTest(path=path):
                 source = path.read_text(encoding="utf-8")
@@ -26744,17 +26803,29 @@ class GeneratorTests(unittest.TestCase):
             )
         )
         checked = 0
+        expected = 0
         for key in live:
             root_path = Path(gen_hubs.PAGES) / "hubs" / f"{key}.html"
-            with self.subTest(key=key, locale="root"):
-                self.assert_topic_hub_primary_image(
-                    root_path.read_text(encoding="utf-8"),
-                    key,
-                    gen_hubs.hub_url(key),
-                    gen_hubs.APPS[key]["name"],
-                )
-            checked += 1
+            # 停新增網址（K1）逐頁：不可列的 hub 頁不得存在、不檢查內容；凍結關閉時全數可列。
+            if gen_hubs.hub_listed(key):
+                expected += 1
+                with self.subTest(key=key, locale="root"):
+                    self.assert_topic_hub_primary_image(
+                        root_path.read_text(encoding="utf-8"),
+                        key,
+                        gen_hubs.hub_url(key),
+                        gen_hubs.APPS[key]["name"],
+                    )
+                checked += 1
+            else:
+                self.assertFalse(root_path.exists(), root_path)
             for locale in OFFICIAL_LOCALES:
+                if not gen_hubs.hub_listed(key, locale):
+                    self.assertFalse(
+                        (Path(gen_hubs.PAGES) / locale / "hubs" / f"{key}.html").exists()
+                    )
+                    continue
+                expected += 1
                 name, _ = gen_hubs.localized_page_copy(key, locale)
                 path = (
                     Path(gen_hubs.PAGES)
@@ -26770,10 +26841,9 @@ class GeneratorTests(unittest.TestCase):
                         name,
                     )
                 checked += 1
-        self.assertEqual(
-            len(live) * (len(OFFICIAL_LOCALES) + 1),
-            checked,
-        )
+        self.assertEqual(expected, checked)
+        if not new_url_freeze.freeze_applies(gen_hubs.PAGES):
+            self.assertEqual(len(live) * (len(OFFICIAL_LOCALES) + 1), checked)
 
     def test_topic_hub_inputs_cover_every_live_app_and_official_locale(self):
         live = set(
@@ -26786,8 +26856,17 @@ class GeneratorTests(unittest.TestCase):
         checked = 0
         rich = 0
         fallback = 0
+        expected = 0
         for locale in OFFICIAL_LOCALES:
             for key in live:
+                # 停新增網址（K1）逐頁：不可列的 hub 頁不產、不要求其分享圖；凍結關閉時全數可列。
+                if not gen_hubs.hub_listed(key, locale):
+                    self.assertFalse(
+                        (Path(gen_hubs.PAGES) / locale / "hubs" / f"{key}.html").exists(),
+                        (locale, key),
+                    )
+                    continue
+                expected += 1
                 name, description = gen_hubs.localized_page_copy(key, locale)
                 title = f"{name} · {gen_hubs._ui_text(locale, 'faq_title')}"
                 metadata = gen_hubs._social_metadata(
@@ -26836,7 +26915,9 @@ class GeneratorTests(unittest.TestCase):
                 rich += int(bool(answers))
                 fallback += int(not answers)
                 checked += 1
-        self.assertEqual(len(live) * len(OFFICIAL_LOCALES), checked)
+        self.assertEqual(expected, checked)
+        if not new_url_freeze.freeze_applies(gen_hubs.PAGES):
+            self.assertEqual(len(live) * len(OFFICIAL_LOCALES), checked)
         self.assertEqual(checked, rich + fallback)
 
     def test_image_sitemap_covers_every_live_topic_hub_large_preview(self):
@@ -26852,16 +26933,27 @@ class GeneratorTests(unittest.TestCase):
             gen_image_sitemap.collect(pages, include_hubs=True)
         )
         expected = {}
+        blocked = set()
         for key in live:
             image = f"{gen_hubs.SITE}/social/img/{key}-unfurl.jpg"
-            expected[f"{gen_hubs.SITE}/hubs/{key}.html"] = image
-            for locale in OFFICIAL_LOCALES:
-                expected[
-                    f"{gen_hubs.SITE}/{locale}/hubs/{key}.html"
-                ] = image
-        self.assertEqual(len(live) * (len(OFFICIAL_LOCALES) + 1), len(expected))
+            # 停新增網址（K1）逐頁：只期望可列 hub；被擋 hub 不得出現在 Image Sitemap。
+            for locale in (None, *OFFICIAL_LOCALES):
+                url = gen_hubs.hub_url(key, locale)
+                if gen_hubs.hub_listed(key, locale):
+                    expected[url] = image
+                else:
+                    blocked.add(url)
+        self.assertEqual(
+            len(live) * (len(OFFICIAL_LOCALES) + 1), len(expected) + len(blocked)
+        )
+        if not new_url_freeze.freeze_applies(gen_hubs.PAGES):
+            self.assertFalse(blocked)
+        self.assertFalse(blocked & set(entries))
         self.assertEqual(expected, {url: entries[url] for url in expected})
-        self.assertEqual(len(live), len(set(expected.values())))
+        self.assertEqual(
+            len({key for key in live if gen_hubs.hub_listed(key) or gen_hubs.listed_hub_locales(key)}),
+            len(set(expected.values())),
+        )
 
     def test_image_sitemap_covers_every_managed_answer_large_preview(self):
         pages = Path(gen_hubs.PAGES)

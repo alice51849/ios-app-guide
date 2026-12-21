@@ -1164,6 +1164,8 @@ def enrich_oembed_responses(
 ) -> dict[str, int]:
     if live_keys is None:
         live_keys = set(live_app_keys(APPSTORE, str(pages), refresh=False))
+    # 停新增網址（K1）：generate 不為被擋款產 oEmbed，這裡同一判斷、不要求它存在。
+    live_keys, _unlisted = gen_linkset.listable_live_keys(pages, set(live_keys))
     changed = 0
     endpoint_count = 0
     for key in sorted(live_keys):
@@ -1218,6 +1220,10 @@ def generate(
 ) -> dict[str, int]:
     if live_keys is None:
         live_keys = set(live_app_keys(APPSTORE, str(pages), refresh=False))
+    # 停新增網址（K1）：與 linkset 同一判斷，被擋款不產卡片／oEmbed／預覽 metadata。
+    live_keys, unlisted = gen_linkset.listable_live_keys(pages, set(live_keys))
+    if unlisted:
+        print(f"new-url-freeze[social-previews]: skipped_apps={len(unlisted)}")
     _, records = gen_linkset.build_document(pages, set(live_keys), site)
     keys = [record["key"] for record in records]
     changed = 0

@@ -132,7 +132,21 @@ class RealBuildPath(unittest.TestCase):
         cls.rows, cls.modified = F.build_rows(pages)
 
     def test_every_row_carries_an_image(self):
-        missing = [r["id"] for r in self.rows if not r.get("image_link")]
+        # 停新增網址（K1）：分享圖來自 gen_social_previews，與 Linkset 同範圍
+        # （gen_linkset.listable_live_keys）；只有被擋款的列可以沒有圖，凍結關閉時一列都不行。
+        import gen_linkset
+        import new_url_freeze
+
+        pages = Path(F.PAGES)
+        _listed, unlisted = gen_linkset.listable_live_keys(
+            pages, {str(r["item_group_id"]) for r in self.rows}
+        )
+        if not new_url_freeze.freeze_applies(pages):
+            self.assertEqual(set(), unlisted)
+        missing = [
+            r["id"] for r in self.rows
+            if not r.get("image_link") and r["item_group_id"] not in unlisted
+        ]
         self.assertEqual([], missing[:20], f"{len(missing)} rows without an image")
 
     def test_no_rating_reaches_any_published_surface(self):

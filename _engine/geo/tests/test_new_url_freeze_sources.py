@@ -236,5 +236,38 @@ class FreezeCheckScriptTest(SiteFixture):
         self.assertEqual(new_url_freeze_check.main([str(self.site)]), 1)
 
 
+class LinksetListableKeysTest(SiteFixture):
+    """gen_linkset 讀根 guide、指向根 story 與根 hub：三頁任一被 K1 擋就整款不進 Linkset。"""
+
+    def setUp(self):
+        super().setUp()
+        for rel in ("stories/snap.html", "hubs/snap.html", "stories/newapp.html", "hubs/newapp.html"):
+            (self.site / rel).parent.mkdir(parents=True, exist_ok=True)
+            (self.site / rel).write_text(page(rel), encoding="utf-8")
+        git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+        subprocess.run(["git", "add", "stories", "hubs"], cwd=self.site, check=True)
+        subprocess.run([*git, "commit", "-qm", "stories+hubs"], cwd=self.site, check=True)
+        new_url_freeze.reset_listing_cache()
+
+    def test_untracked_guide_keeps_app_out_of_linkset(self):
+        import gen_linkset
+
+        # newapp：story、hub 已在 HEAD，guides/newapp.html 只在工作樹（會被 enforce 刪）。
+        listed, unlisted = gen_linkset.listable_live_keys(self.site, {"snap", "newapp"})
+        self.assertEqual((listed, unlisted), ({"snap"}, {"newapp"}))
+        (self.site / "guides" / "newapp.html").unlink()
+        new_url_freeze.reset_listing_cache()
+        listed, unlisted = gen_linkset.listable_live_keys(self.site, {"snap", "newapp"})
+        self.assertEqual((listed, unlisted), ({"snap"}, {"newapp"}))
+
+    def test_unfrozen_site_lists_every_live_app(self):
+        import gen_linkset
+
+        with mock.patch.object(new_url_freeze, "is_frozen", lambda *a, **k: False):
+            new_url_freeze.reset_listing_cache()
+            listed, unlisted = gen_linkset.listable_live_keys(self.site, {"snap", "newapp"})
+        self.assertEqual((listed, unlisted), ({"snap", "newapp"}, set()))
+
+
 if __name__ == "__main__":
     unittest.main()

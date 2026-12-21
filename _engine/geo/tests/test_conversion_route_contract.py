@@ -140,11 +140,26 @@ class ConversionRouteContractTests(unittest.TestCase):
         self.assertIn("de-DE", self.contracts["mochidonestamp"]["localized"])
 
     def test_existing_every_app_by_50_install_decision_baseline_is_intact(self):
+        import new_url_freeze
+
         baseline = json.loads((self.pages / "data/app-install-decision-routes.json").read_text())
-        self.assertEqual((ROSTER_APP_COUNT, 50, ROSTER_APP_COUNT * 50), (
+        # 停新增網址（K1）：與 app_install_decision_routes.build_records 同一判斷，凍結生效時
+        # 決策頁全不在 HEAD 的款不進基線；凍結關閉或非 git 根目錄＝空集合＝仍要求全名冊×50。
+        blocked = new_url_freeze.frozen_out_app_keys(
+            self.pages,
+            sorted(canonical_manifest()["apps"]),
+            new_url_freeze.app_page_scope("decision"),
+        )
+        if not new_url_freeze.freeze_applies(self.pages):
+            self.assertEqual(set(), blocked)
+        app_count = ROSTER_APP_COUNT - len(blocked)
+        self.assertEqual((app_count, 50, app_count * 50), (
             baseline["app_count"], baseline["locale_count"], baseline["record_count"],
         ))
-        self.assertEqual(ROSTER_APP_COUNT * 50, len(baseline["records"]))
+        self.assertEqual(app_count * 50, len(baseline["records"]))
+        self.assertEqual(
+            set(), {record["app_key"] for record in baseline["records"]} & blocked
+        )
         self.assertEqual(50, len(set(baseline["locales"])))
 
     def test_missing_reference_and_wrong_app_id_fail_closed(self):

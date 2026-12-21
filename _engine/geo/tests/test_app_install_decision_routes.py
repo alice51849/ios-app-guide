@@ -21,6 +21,7 @@ import app_install_decision_routes
 import app_store_storefronts
 import gen_social_previews
 import market_availability as market
+import new_url_freeze
 from official_locales import OFFICIAL_LOCALES, open_graph_locale
 import portfolio_app_finder
 import publisher_intent_catalog
@@ -50,7 +51,17 @@ class AppInstallDecisionRouteTests(unittest.TestCase):
             )
         )
         cls.records = cls.payload["records"]
-        cls.apps = publisher_intent_catalog.build_records(cls.pages)[1]
+        apps = publisher_intent_catalog.build_records(cls.pages)[1]
+        # 停新增網址（K1）：與 app_install_decision_routes.build_records 同一判斷，凍結生效時
+        # 決策頁全不在 HEAD 的款不產決策頁；凍結關閉或非 git 根目錄＝空集合＝仍要求全款。
+        cls.blocked_app_keys = new_url_freeze.frozen_out_app_keys(
+            cls.pages,
+            sorted(apps),
+            new_url_freeze.app_page_scope("decision"),
+        )
+        cls.apps = {
+            key: value for key, value in apps.items() if key not in cls.blocked_app_keys
+        }
         cls.storefront_details = (
             app_store_storefronts.load_storefront_details(cls.pages)
         )
@@ -60,6 +71,22 @@ class AppInstallDecisionRouteTests(unittest.TestCase):
             ]
             for locale in OFFICIAL_LOCALES
         }
+
+    def test_frozen_out_apps_have_no_routes_pages_or_sitemap_entries(self) -> None:
+        if not new_url_freeze.freeze_applies(self.pages):
+            self.assertEqual(set(), self.blocked_app_keys)
+        record_keys = {record["app_key"] for record in self.records}
+        sitemap = (
+            self.pages / app_install_decision_routes.SITEMAP_NAME
+        ).read_text(encoding="utf-8")
+        for key in sorted(self.blocked_app_keys):
+            with self.subTest(app=key):
+                self.assertNotIn(key, record_keys)
+                decision_dir = self.pages / "apps" / key / "decision"
+                self.assertFalse(
+                    decision_dir.exists() and any(decision_dir.rglob("*.html"))
+                )
+                self.assertNotIn(f"/apps/{key}/decision/", sitemap)
 
     def test_dataset_covers_every_live_app_locale_with_bounded_priority(self) -> None:
         expected_app_count = len(self.apps)

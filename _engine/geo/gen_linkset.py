@@ -316,6 +316,27 @@ def _write_if_changed(path: Path, content: str) -> bool:
     return True
 
 
+def listable_live_keys(
+    pages: Path, live_keys: set[str]
+) -> tuple[set[str], set[str]]:
+    """停新增網址（K1）逐頁：linkset 讀根 guide、指向根 story 與根 hub，三頁都可列（HEAD 已追蹤）
+    才收該款，不讀、不指向被 enforce 刪掉的頁（_guide_context 缺 guides 頁會 FileNotFoundError）。凍結關閉或站台非 git 根目錄時 is_listable 一律 True。
+
+    回 (可收款, 被擋款)。所有呼叫 ``build_document`` 的產生器（gen_social_previews、
+    gen_smart_app_banners）共用這一個判斷，與 linkset 本身同一範圍。
+    """
+    unlisted = {
+        key
+        for key in live_keys
+        if not (
+            new_url_freeze.is_listable(f"guides/{key}.html", pages)
+            and new_url_freeze.is_listable(f"stories/{key}.html", pages)
+            and new_url_freeze.is_listable(f"hubs/{key}.html", pages)
+        )
+    }
+    return set(live_keys) - unlisted, unlisted
+
+
 def generate(
     pages: Path = PAGES,
     live_keys: set[str] | None = None,
@@ -323,18 +344,8 @@ def generate(
 ) -> dict[str, int]:
     if live_keys is None:
         live_keys = set(live_app_keys(APPSTORE, str(pages), refresh=False))
-    # 停新增網址（K1）逐頁：linkset 只指向根 story 與根 hub，兩頁都可列（HEAD 已追蹤）才收該款，
-    # 不指向被 enforce 刪掉的頁。凍結關閉或站台非 git 根目錄時 is_listable 一律 True。
-    unlisted = {
-        key
-        for key in live_keys
-        if not (
-            new_url_freeze.is_listable(f"stories/{key}.html", pages)
-            and new_url_freeze.is_listable(f"hubs/{key}.html", pages)
-        )
-    }
+    live_keys, unlisted = listable_live_keys(pages, live_keys)
     if unlisted:
-        live_keys = set(live_keys) - unlisted
         print(f"new-url-freeze[linkset]: skipped_apps={len(unlisted)}")
     document, records = build_document(pages, set(live_keys), site)
     changed = int(

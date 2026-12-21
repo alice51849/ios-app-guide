@@ -206,6 +206,8 @@ def single_app_id(
 def build_targets(
     pages: Path, live_keys: set[str], site: str = SITE
 ) -> tuple[dict[Path, str], int]:
+    # 停新增網址（K1）：與 linkset 同一判斷，只收根 story／hub 都可列的款。
+    live_keys, _unlisted = gen_linkset.listable_live_keys(pages, set(live_keys))
     document, records = gen_linkset.build_document(pages, live_keys, site)
     contexts = document["linkset"][1:]
     if len(contexts) != len(records):

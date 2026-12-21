@@ -555,12 +555,17 @@ def main():
     for stale in Path(IMG).glob("*-poster.jpg"):
         if stale.name.removesuffix("-poster.jpg") not in asset_keys:
             stale.unlink()
+    # 圖示不是頁面網址（enforce 只管 *.html 與網站地圖），且 publisher_intent_visuals、hub 卡片
+    # 對每個 live 款都要讀 stories/img/<款>-icon.jpg：被擋款（沒有任何可列 Story 頁）也保留、
+    # 也補齊（HEAD 已追蹤的圖示不可刪），只是不產海報。
     for stale in Path(IMG).glob("*-icon.jpg"):
-        if stale.name.removesuffix("-icon.jpg") not in asset_keys:
+        if stale.name.removesuffix("-icon.jpg") not in all_keys:
             stale.unlink()
     for k in all_keys:
         if k not in expected and k in asset_keys:
             story_html(k)  # 只為產海報／圖示（根頁不可列，不寫檔）
+        elif k not in asset_keys:
+            ensure_app_icon(k)
     for k in keys:
         open(os.path.join(STORIES, f"{k}.html"), "w", encoding="utf-8").write(story_html(k))
     build_index(keys)

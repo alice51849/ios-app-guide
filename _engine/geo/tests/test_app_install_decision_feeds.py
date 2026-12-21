@@ -20,6 +20,7 @@ if str(GEO) not in sys.path:
 
 import app_install_decision_feeds
 import app_install_decision_routes
+import new_url_freeze
 from official_locales import OFFICIAL_LOCALES
 from live_app_manifest import canonical_manifest
 
@@ -52,6 +53,14 @@ class AppInstallDecisionFeedTests(unittest.TestCase):
             ).read_text(encoding="utf-8")
         )
         cls.records = cls.payload["records"]
+        # 停新增網址（K1）：與 app_install_decision_routes.build_records 同一判斷，凍結生效時
+        # 決策頁全不在 HEAD 的款不產決策頁與 feed 紀錄；凍結關閉或非 git 根目錄＝空集合＝仍要求全名冊。
+        cls.blocked_app_keys = new_url_freeze.frozen_out_app_keys(
+            cls.pages,
+            sorted(canonical_manifest()["apps"]),
+            new_url_freeze.app_page_scope("decision"),
+        )
+        cls.expected_app_count = ROSTER_APP_COUNT - len(cls.blocked_app_keys)
         cls.by_locale = {
             locale: [
                 record
@@ -60,6 +69,12 @@ class AppInstallDecisionFeedTests(unittest.TestCase):
             ]
             for locale in OFFICIAL_LOCALES
         }
+
+    def test_frozen_out_apps_have_no_feed_records(self) -> None:
+        if not new_url_freeze.freeze_applies(self.pages):
+            self.assertEqual(set(), self.blocked_app_keys)
+        record_keys = {record["app_key"] for record in self.records}
+        self.assertEqual(set(), record_keys & self.blocked_app_keys)
 
     def test_every_locale_has_three_valid_complete_feeds(self) -> None:
         atom_ns = "{http://www.w3.org/2005/Atom}"
@@ -96,7 +111,7 @@ class AppInstallDecisionFeedTests(unittest.TestCase):
             for path in (atom_path, rss_path, json_path):
                 self.assertTrue(path.is_file(), path)
             if locale == "bn-BD":
-                self.assertEqual(len(records), ROSTER_APP_COUNT)
+                self.assertEqual(len(records), self.expected_app_count)
                 for record in records:
                     assert_blocked_record(self, record)
                 for path in (atom_path, rss_path, json_path):

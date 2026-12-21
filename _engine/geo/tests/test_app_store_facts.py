@@ -300,6 +300,15 @@ class AppStoreFactsTests(unittest.TestCase):
             facts.live_app_keys(APPSTORE, str(pages), refresh=False)
         )
         self.assertEqual(verified, live)
+        # 停新增網址（K1）：MobileApplication 由 gen_mobile_app_identity 依 Linkset 範圍
+        # （gen_linkset.listable_live_keys）掛上，被擋款的語系頁沒有它，gen_app_store_facts 也只走
+        # 移除 facts 路徑；凍結關閉或站台非 git 根目錄時被擋款為空、仍要求全款。
+        import gen_linkset
+        import new_url_freeze
+
+        _listed, frozen_keys = gen_linkset.listable_live_keys(Path(pages), set(live))
+        if not new_url_freeze.freeze_applies(pages):
+            self.assertEqual(set(), frozen_keys)
         checked = 0
         blocked = 0
         for locale in OFFICIAL_LOCALES:
@@ -314,6 +323,11 @@ class AppStoreFactsTests(unittest.TestCase):
                     self.assertNotIn('"offers"', source)
                     self.assertNotIn('"aggregateRating"', source)
                     blocked += 1
+                    continue
+                if key in frozen_keys:
+                    with self.subTest(locale=locale, app=key, frozen_out=True):
+                        self.assertNotIn(facts.FACT_START, source)
+                        self.assertNotIn('"aggregateRating"', source)
                     continue
                 detail = details.get(country, {}).get(app_id)
                 schema = _mobile_schema(source)

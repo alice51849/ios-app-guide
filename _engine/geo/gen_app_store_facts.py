@@ -353,6 +353,11 @@ def generate(
 
     availability = load_storefront_availability(pages)
     details = load_storefront_details(pages)
+    # 停新增網址（K1）：被擋款（根 story／hub 不可列＝不在 linkset）的語系頁不會被
+    # gen_mobile_app_identity 掛 MobileApplication，這裡只走「移除不可驗證 facts」路徑、不寫入。
+    _listed, frozen_keys = gen_smart_app_banners.gen_linkset.listable_live_keys(
+        pages, set(live_keys)
+    )
     changed = 0
     facts = 0
     rated = 0
@@ -381,6 +386,18 @@ def generate(
                 availability,
             )
             detail = None
+            if key in frozen_keys:
+                changed += int(
+                    ensure_page_facts(
+                        path,
+                        app_id,
+                        locale,
+                        None,
+                        store_url,
+                        site=site,
+                    )
+                )
+                continue
             if app_id in availability.get(country, frozenset()):
                 detail = details.get(country, {}).get(app_id)
             if detail is not None:

@@ -17,6 +17,7 @@ from external_app_identity import (
 )
 from regen_indic_identity import STORE_URL, path_locale, repair_document, repair_text
 from live_app_manifest import canonical_manifest
+import new_url_freeze
 
 # The roster is the single source of truth for how many public Apps exist;
 # spelling the count out here goes stale the day a new App ships.
@@ -98,6 +99,18 @@ class IndicIdentityTests(unittest.TestCase):
             (pages / "bn-BD" / f"{app['key']}.html").read_text().count('class="market-availability"')
             for app in apps
         ), ROSTER_APP_COUNT)
+        # 停新增網址（K1）：QR 卡的對象來自 gen_smart_app_banners 的 Linkset 範圍
+        # （gen_linkset.listable_live_keys），被擋款不掛 QR 卡；凍結關閉或站台非 git 根目錄時仍要求全名冊。
+        import gen_linkset
+
+        _listed, unlisted = gen_linkset.listable_live_keys(
+            pages, {str(app["key"]) for app in apps}
+        )
+        if not new_url_freeze.freeze_applies(pages):
+            self.assertEqual(set(), unlisted)
+        expected_ids = {
+            str(app["app_store_id"]) for app in apps if str(app["key"]) not in unlisted
+        }
         for locale in (locale for locale in INDIC_LOCALES if locale != "bn-BD"):
             checked = 0
             primary_ids = set()
@@ -118,7 +131,7 @@ class IndicIdentityTests(unittest.TestCase):
                     if path.parent == pages / locale:
                         primary_ids.add(image["app"])
                     checked += 1
-            self.assertEqual(primary_ids, {str(app["app_store_id"]) for app in apps}, locale)
+            self.assertEqual(primary_ids, expected_ids, locale)
             self.assertGreaterEqual(checked, len(primary_ids), locale)
 
     def test_api_feed_identity_changes_advance_only_the_changed_timestamp(self):
@@ -159,8 +172,24 @@ class IndicIdentityTests(unittest.TestCase):
             locale: json.loads((pages / f"api/v1/ios-app-catalog/feeds/{locale}.json").read_text())
             for locale in INDIC_LOCALES
         }
+        # 停新增網址（K1）：與 app_install_decision_routes.build_records 同一判斷；凍結生效時
+        # 決策頁全不在 HEAD 的款不產決策頁與路由紀錄，期望改「名冊 − 被擋款」，並斷言被擋款
+        # 沒有紀錄、沒有決策頁。凍結關閉或非 git 根目錄＝空集合＝仍要求全名冊。
+        blocked = new_url_freeze.frozen_out_app_keys(
+            pages, sorted(apps), new_url_freeze.app_page_scope("decision")
+        )
+        if not new_url_freeze.freeze_applies(pages):
+            self.assertEqual(set(), blocked)
         checked = 0
         for key, app_id in apps.items():
+            if key in blocked:
+                with self.subTest(app=key, frozen_out=True):
+                    self.assertFalse(any(owned_key == key for owned_key, _ in owned))
+                    for locale in INDIC_LOCALES:
+                        self.assertFalse(
+                            (pages / f"apps/{key}/decision/l/{locale}/index.html").exists()
+                        )
+                continue
             for locale in INDIC_LOCALES:
                 with self.subTest(app=key, locale=locale):
                     if locale == "bn-BD":
@@ -240,7 +269,7 @@ class IndicIdentityTests(unittest.TestCase):
                         if locale == "bn-BD":
                             self.assertNotRegex(feed, r"apps\.apple\.com/(?:in/)?app/id")
                     checked += 1
-        self.assertEqual(checked, ROSTER_APP_COUNT * len(INDIC_LOCALES))
+        self.assertEqual(checked, (ROSTER_APP_COUNT - len(blocked)) * len(INDIC_LOCALES))
 
     def test_trip_planet_identity_is_exact_in_all_ten_locales(self):
         for locale in INDIC_LOCALES:

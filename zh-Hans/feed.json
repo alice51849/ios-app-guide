@@ -1,6 +1,6 @@
 {
   "_owned_feed": {
-    "date_modified": "2026-12-20T15:56:06Z",
+    "date_modified": "2026-12-21T03:59:02Z",
     "notification_eligible": true,
     "schema": "lumi.owned-app-feeds/v2"
   },
@@ -1391,39 +1391,21 @@
     {
       "_owned_app": {
         "app_key": "tripplanet",
+        "app_store_cta_label": "在App Store查看",
         "app_store_id": "6787193643",
-        "availability_note": "Apple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。这里保留产品介绍，不提供跨区下载链接。",
-        "content_digest": "f3702d50e996f94e1a65c63f0df1465e2983fcfacb39a6ba779402b6ca3664a6",
+        "content_digest": "79f9008a5fa53d8e3df2c5718010a0e3f4ab0ca0abd497df11c1d42e15100de8",
         "independent_ranking": false,
-        "market_availability": {
-          "content_retained": true,
-          "evidence": {
-            "app_store_id": "6787193643",
-            "country": "CN",
-            "lookup_app_results": 0,
-            "lookup_control_app_id": "6791658210",
-            "lookup_control_results": 1,
-            "observed_at": "2026-09-12",
-            "response_sha256": "2ce68ecb1c48c973a91f0308994315ac779c5a76d8c97d281eb20e7e97a035db",
-            "source_url": "https://itunes.apple.com/lookup?id=6791658210,6778748533,6778269699,6776958488,6787193643&country=cn&entity=software"
-          },
-          "facts_allowed": false,
-          "outbox_count": 0,
-          "publishable": false,
-          "reason": "MARKET_APP_NOT_SOLD",
-          "state": "MARKET_UNAVAILABLE_OR_UNVERIFIED",
-          "value": "N/A"
-        },
         "one_time_option": true,
         "publisher_disclosure": "这是由 Lumi Studio 发布的第一方资料；Lumi Studio 是每款列出 App 的开发者。",
         "purchase_label": "免费开始使用 · 一次购买解锁",
         "purchase_model": "free_with_lifetime_unlock",
         "source_locale": "zh-Hans"
       },
-      "content_html": "<p>把每一次亲子旅行，变成孩子会期待的星际冒险。长途飞行、漫长车程和酒店住宿，都能化为孩子的小任务；完成就能收集奖励，每走完一趟旅程，还会在旅行护照上盖章。两位家长可以用各自的设备共享同一趟旅程。没有广告，也没有第三方追踪。</p><p>免费开始使用 · 一次购买解锁</p><p>Apple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。这里保留产品介绍，不提供跨区下载链接。</p><p>这是由 Lumi Studio 发布的第一方资料；Lumi Studio 是每款列出 App 的开发者。</p>",
-      "content_text": "把每一次亲子旅行，变成孩子会期待的星际冒险。长途飞行、漫长车程和酒店住宿，都能化为孩子的小任务；完成就能收集奖励，每走完一趟旅程，还会在旅行护照上盖章。两位家长可以用各自的设备共享同一趟旅程。没有广告，也没有第三方追踪。\n\n免费开始使用 · 一次购买解锁\n\nApple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。这里保留产品介绍，不提供跨区下载链接。\n\n这是由 Lumi Studio 发布的第一方资料；Lumi Studio 是每款列出 App 的开发者。",
-      "date_modified": "2026-12-20T15:56:06Z",
+      "content_html": "<p>把每一次亲子旅行，变成孩子会期待的星际冒险。长途飞行、漫长车程和酒店住宿，都能化为孩子的小任务；完成就能收集奖励，每走完一趟旅程，还会在旅行护照上盖章。两位家长可以用各自的设备共享同一趟旅程。没有广告，也没有第三方追踪。</p><p>免费开始使用 · 一次购买解锁</p><p><a href=\"https://apps.apple.com/cn/app/id6787193643?pt=118326163&amp;ct=geo_pick&amp;mt=8\">在App Store查看</a></p><p>这是由 Lumi Studio 发布的第一方资料；Lumi Studio 是每款列出 App 的开发者。</p>",
+      "content_text": "把每一次亲子旅行，变成孩子会期待的星际冒险。长途飞行、漫长车程和酒店住宿，都能化为孩子的小任务；完成就能收集奖励，每走完一趟旅程，还会在旅行护照上盖章。两位家长可以用各自的设备共享同一趟旅程。没有广告，也没有第三方追踪。\n\n免费开始使用 · 一次购买解锁\n\n在App Store查看: https://apps.apple.com/cn/app/id6787193643?pt=118326163&ct=geo_pick&mt=8\n\n这是由 Lumi Studio 发布的第一方资料；Lumi Studio 是每款列出 App 的开发者。",
+      "date_modified": "2026-12-21T03:59:02Z",
       "date_published": "2026-09-12T04:40:18Z",
+      "external_url": "https://apps.apple.com/cn/app/id6787193643?pt=118326163&ct=geo_pick&mt=8",
       "id": "urn:lumi:app-store:6787193643:locale:zh-Hans",
       "language": "zh-Hans",
       "summary": "把每一次亲子旅行，变成孩子会期待的星际冒险。长途飞行、漫长车程和酒店住宿，都能化为孩子的小任务；完成就能收集奖励，每走完一趟旅程，还会在旅行护照上盖章。两位家长可以用各自的设备共享同一趟旅程。没有广告，也没有第三方追踪。",

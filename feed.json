@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-21",
- "generated_at": "2026-12-21T02:02:58Z",
+ "generated_at": "2026-12-21T07:58:13Z",
  "items": {
   "bluesky": [
    {
@@ -94,47 +94,122 @@
    },
    {
     "kind": "clip",
-    "key": "scanto/zh-Hant",
+    "key": "countdaysnow_b/zh-Hant",
     "locale": "zh-Hant",
-    "app": "scanto",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
-    "hook": "身分證要傳出去？先加密碼",
-    "name": "ScanTo Pro: 離線PDF掃描",
-    "title": "身分證要傳出去？先加密碼 | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#離線PDF掃描",
-     "#掃描器",
-     "#掃描檔",
-     "#圖片轉文字",
-     "#ScanToPro離線PDF掃描"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "身分證要傳出去？先加密碼\n幾秒就掃成 PDF\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #ScanToPro離線PDF掃描",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #CountDaysNow",
     "button": "在 App Store 下載",
-    "variant": "a",
-    "alt": "ScanTo Pro: 離線PDF掃描 — 身分證要傳出去？先加密碼 — 幾秒就掃成 PDF",
-    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+    "variant": "b",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "掃描器",
-     "掃描檔",
-     "圖片轉文字",
-     "文字掃描",
-     "名片",
-     "合約"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "離線PDF掃描",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "bdb90d0a80a48d75",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/count/lumimath/count_8/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261221.jpg",
+    "caption": "오늘의 숫자 세기: 8\n별 8개\n5 + 3 = 8\n한 손 5개, 다른 손 3개\n\nLumi 수학 행성: 문제를 맞힐 때마다 작은 행성에 불이 켜져요\nApp Store · Google Play에서 'Lumi 수학 행성' 검색\n\n#유아수학놀이 #곱셈 #나눗셈",
+    "title": "오늘의 숫자 세기: 8",
+    "alt": "Lumi Math Planet — 오늘의 숫자 세기: 8 — 별 8개 — 5 + 3 = 8 — 예비초등 덧셈 뺄셈 구구단",
+    "name": "Lumi Math Planet",
+    "hook": "오늘의 숫자 세기: 8",
+    "tags": [
+     "#유아수학놀이",
+     "#곱셈",
+     "#나눗셈",
+     "#셈하기",
+     "#Lumi수학행성체험판"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6778269699?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath"
+   },
+   {
+    "kind": "card",
+    "key": "carousel/duowallpaperstudio-en-pain-20261221",
+    "locale": "en",
+    "app": "duowallpaperstudio",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/duowallpaperstudio-en-pain-20261221/01.jpg",
+    "images": [
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/duowallpaperstudio-en-pain-20261221/01.jpg",
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/duowallpaperstudio-en-pain-20261221/02.jpg",
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/duowallpaperstudio-en-pain-20261221/03.jpg",
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/duowallpaperstudio-en-pain-20261221/05.jpg"
+    ],
+    "caption": "Your foldable has two screens. Your wallpaper fits one.\n\nEvery set is a true pair, composed for both screens.\nSearch “Foldable Wallpaper Studio” on the App Store\n\n#FoldableWallpaper #Foldable #FoldableWallpaperStudio",
+    "title": "Your foldable has two screens. Your wallpaper fits one.",
+    "alt": "Your foldable has two screens. Your wallpaper fits one. | Every set is a true pair, composed for both screens | Widgets in the same colors as your wallpaper | Recolor any set and add your own words | Foldable Wallpaper Studio / Fold & Dual Screen Pairs / Search “Foldable Wallpaper Studio” on the App Store",
+    "name": "Foldable Wallpaper Studio",
+    "hook": "Your foldable has two screens. Your wallpaper fits one.",
+    "tags": [
+     "#FoldableWallpaper",
+     "#Foldable",
+     "#FoldableWallpaperStudio"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
+    "format": "pain",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+   },
+   {
+    "kind": "card",
+    "key": "carousel/lumiweather-en-pain-20261221",
+    "locale": "en",
+    "app": "lumiweather",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/lumiweather-en-pain-20261221/01.jpg",
+    "images": [
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/lumiweather-en-pain-20261221/01.jpg",
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/lumiweather-en-pain-20261221/02.jpg",
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/lumiweather-en-pain-20261221/03.jpg",
+     "https://raw.githubusercontent.com/alice51849/ios-app-guide/carousel-cards/lumiweather-en-pain-20261221/04.jpg"
+    ],
+    "caption": "Standing at the door, not sure what to wear?\n\nLumi turns the forecast into a quick outfit checklist\nSearch “Lumi Weather” on the App Store\n\n#WhatToWear #WeatherApp #LumiWeather",
+    "title": "Standing at the door, not sure what to wear?",
+    "alt": "Standing at the door, not sure what to wear? | Lumi turns the forecast into a quick outfit checklist | Find the ideal time to head outside | Lumi Weather: What to Wear / Outfit Tips & Outing Score, UV / Search “Lumi Weather” on the App Store",
+    "name": "Lumi Weather: What to Wear",
+    "hook": "Standing at the door, not sure what to wear?",
+    "tags": [
+     "#WhatToWear",
+     "#WeatherApp",
+     "#LumiWeather"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=social&mt=8",
+    "format": "pain",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
    }
   ],
   "mastodon": [
@@ -228,47 +303,68 @@
    },
    {
     "kind": "clip",
-    "key": "scanto/zh-Hant",
+    "key": "countdaysnow_b/zh-Hant",
     "locale": "zh-Hant",
-    "app": "scanto",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
-    "hook": "身分證要傳出去？先加密碼",
-    "name": "ScanTo Pro: 離線PDF掃描",
-    "title": "身分證要傳出去？先加密碼 | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#離線PDF掃描",
-     "#掃描器",
-     "#掃描檔",
-     "#圖片轉文字",
-     "#ScanToPro離線PDF掃描"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "身分證要傳出去？先加密碼\n幾秒就掃成 PDF\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
     "button": "在 App Store 下載",
-    "variant": "a",
-    "alt": "ScanTo Pro: 離線PDF掃描 — 身分證要傳出去？先加密碼 — 幾秒就掃成 PDF",
-    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+    "variant": "b",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "掃描器",
-     "掃描檔",
-     "圖片轉文字",
-     "文字掃描",
-     "名片",
-     "合約"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "離線PDF掃描",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "bdb90d0a80a48d75",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/count/lumimath/count_8/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261221.jpg",
+    "caption": "오늘의 숫자 세기: 8\n별 8개\n5 + 3 = 8\n한 손 5개, 다른 손 3개\n\nLumi 수학 행성: 문제를 맞힐 때마다 작은 행성에 불이 켜져요\nApp Store · Google Play에서 'Lumi 수학 행성' 검색\n\n#유아수학놀이 #곱셈 #나눗셈 #셈하기 #Lumi수학행성체험판",
+    "title": "오늘의 숫자 세기: 8",
+    "alt": "Lumi Math Planet — 오늘의 숫자 세기: 8 — 별 8개 — 5 + 3 = 8 — 예비초등 덧셈 뺄셈 구구단",
+    "name": "Lumi Math Planet",
+    "hook": "오늘의 숫자 세기: 8",
+    "tags": [
+     "#유아수학놀이",
+     "#곱셈",
+     "#나눗셈",
+     "#셈하기",
+     "#Lumi수학행성체험판"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6778269699?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath"
    }
   ],
   "youtube": [
@@ -390,59 +486,58 @@
    },
    {
     "kind": "clip",
-    "key": "scanto/zh-Hant",
+    "key": "countdaysnow_b/zh-Hant",
     "locale": "zh-Hant",
-    "app": "scanto",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
-    "hook": "幾秒就掃成 PDF",
-    "name": "ScanTo Pro: 離線PDF掃描",
-    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#離線PDF掃描",
-     "#掃描器",
-     "#掃描檔",
-     "#圖片轉文字",
-     "#ScanToPro離線PDF掃描"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
-    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "掃描器",
-     "掃描檔",
-     "圖片轉文字",
-     "文字掃描",
-     "名片",
-     "合約"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "離線PDF掃描",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "bdb90d0a80a48d75",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "幾秒就掃成 PDF | ScanTo Pro 離線PDF掃描 #Shorts",
-     "description": "幾秒就掃成 PDF\n不上雲，完全離線\n離線PDF掃描\n\nScanTo Pro: 離線PDF掃描\nApp Store: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6779977651?action=write-review\n\n掃描器 · 掃描檔 · 圖片轉文字 · 文字掃描 · 名片 · 合約\n\n#Shorts #離線PDF掃描 #ScanToPro離線PDF掃描",
+     "title": "重要日子，放上主畫面小工具 | CountDaysNow #Shorts",
+     "description": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\n\nCountDaysNow: Event Counter\nApp Store: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6807079789?action=write-review\n\n倒數計時 · 生日 · 還有幾天 · 農曆 · 鎖定畫面 · 戀愛紀念\n\n#Shorts #農曆 #CountDaysNow",
      "tags": [
-      "掃描器",
-      "掃描檔",
-      "圖片轉文字",
-      "文字掃描",
-      "名片",
-      "合約",
-      "離線PDF掃描",
-      "ScanToPro離線PDF掃描",
-      "ScanTo Pro 離線PDF掃描"
+      "倒數計時",
+      "生日",
+      "還有幾天",
+      "農曆",
+      "鎖定畫面",
+      "戀愛紀念",
+      "結婚週年",
+      "CountDaysNow"
      ]
     },
     "slot": 15
@@ -547,51 +642,76 @@
    },
    {
     "kind": "clip",
-    "key": "scanto/zh-Hant",
+    "key": "countdaysnow_b/zh-Hant",
     "locale": "zh-Hant",
-    "app": "scanto",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
-    "hook": "幾秒就掃成 PDF",
-    "name": "ScanTo Pro: 離線PDF掃描",
-    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "每款外觀，都有自己的配色",
+    "name": "CountDaysNow: Event Counter",
+    "title": "每款外觀，都有自己的配色 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#離線PDF掃描",
-     "#掃描器",
-     "#掃描檔",
-     "#圖片轉文字",
-     "#ScanToPro離線PDF掃描"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
+    "caption": "每款外觀，都有自己的配色\n重要日子，放上主畫面小工具\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
     "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
-    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+    "variant": "c",
+    "alt": "CountDaysNow: Event Counter — 每款外觀，都有自己的配色 — 重要日子，放上主畫面小工具 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "掃描器",
-     "掃描檔",
-     "圖片轉文字",
-     "文字掃描",
-     "名片",
-     "合約"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "離線PDF掃描",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "bdb90d0a80a48d75",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
-     "link": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8"
+     "description": "每款外觀，都有自己的配色\n重要日子，放上主畫面小工具\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/count/lumimath/count_8/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261221.jpg",
+    "caption": "오늘의 숫자 세기: 8\n별 8개\n5 + 3 = 8\n한 손 5개, 다른 손 3개\n\nLumi 수학 행성: 문제를 맞힐 때마다 작은 행성에 불이 켜져요\nApp Store · Google Play에서 'Lumi 수학 행성' 검색\n\n#유아수학놀이 #곱셈 #나눗셈 #셈하기 #Lumi수학행성체험판",
+    "title": "오늘의 숫자 세기: 8",
+    "alt": "Lumi Math Planet — 오늘의 숫자 세기: 8 — 별 8개 — 5 + 3 = 8 — 예비초등 덧셈 뺄셈 구구단",
+    "name": "Lumi Math Planet",
+    "hook": "오늘의 숫자 세기: 8",
+    "tags": [
+     "#유아수학놀이",
+     "#곱셈",
+     "#나눗셈",
+     "#셈하기",
+     "#Lumi수학행성체험판"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6778269699?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath",
+    "pinterest": {
+     "description": "오늘의 숫자 세기: 8\n별 8개\n5 + 3 = 8\n한 손 5개, 다른 손 3개\n\nLumi 수학 행성: 문제를 맞힐 때마다 작은 행성에 불이 켜져요\nApp Store · Google Play에서 'Lumi 수학 행성' 검색\n\n#유아수학놀이 #곱셈 #나눗셈 #셈하기 #Lumi수학행성체험판\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6778269699?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiMathFree&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimath",
+     "link": "https://apps.apple.com/kr/app/id6778269699?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -691,48 +811,48 @@
    },
    {
     "kind": "clip",
-    "key": "scanto/zh-Hant",
+    "key": "countdaysnow_b/zh-Hant",
     "locale": "zh-Hant",
-    "app": "scanto",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
-    "hook": "身分證要傳出去？先加密碼",
-    "name": "ScanTo Pro: 離線PDF掃描",
-    "title": "身分證要傳出去？先加密碼 | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#離線PDF掃描",
-     "#掃描器",
-     "#掃描檔",
-     "#圖片轉文字",
-     "#ScanToPro離線PDF掃描"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "身分證要傳出去？先加密碼\n幾秒就掃成 PDF\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
     "button": "在 App Store 下載",
-    "variant": "a",
-    "alt": "ScanTo Pro: 離線PDF掃描 — 身分證要傳出去？先加密碼 — 幾秒就掃成 PDF",
-    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+    "variant": "b",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "掃描器",
-     "掃描檔",
-     "圖片轉文字",
-     "文字掃描",
-     "名片",
-     "合約"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "離線PDF掃描",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "bdb90d0a80a48d75",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "身分證要傳出去？先加密碼\n幾秒就掃成 PDF\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto"
+     "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
     },
     "slot": 15
    }
@@ -2053,7 +2173,7 @@
      "#画像",
      "#Unblurry写真高画質化"
     ],
-    "caption": "ぼやけた1枚を、選んで\nAIが端末内で補正\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #Unblurry写真高画質化",
+    "caption": "ぼやけた1枚を、選んで\nAIが端末内で補正\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Unblurry Pro：写真高画質化 — ぼやけた1枚を、選んで — AIが端末内で補正 — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -3335,7 +3455,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "배터리 상태 점수와 점수를 만드는 요소\n성능 최대치의 추세\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #BattAI배터리",
+    "caption": "배터리 상태 점수와 점수를 만드는 요소\n성능 최대치의 추세\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "BattAI: 배터리 상태 점수 — 배터리 상태 점수와 점수를 만드는 요소 — 성능 최대치의 추세 — 배터리 성능·수명 확인·완충 알림",
@@ -3591,7 +3711,7 @@
      "#生理期",
      "#Cyca經期"
     ],
-    "caption": "不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #Cyca經期",
+    "caption": "不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期 追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #Cyca經期",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Cyca 經期週期追蹤・排卵 — 每日身體預報 — 不用帳號，只存在你的手機 — 經痛紀錄・經期日曆・每日身體預報",
@@ -4657,7 +4777,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「降雨機率與紫外線」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #Lumi天氣星球",
+    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣預報與穿搭建議」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 今天要不要，擦防曬？ — 穿什麼、帶什麼，直接告訴你 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -8541,7 +8661,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #AIBrief",
+    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「ai 提示詞」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #AIBrief",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "AI Brief：檔案轉 AI 提示詞 — AI 答不到重點？缺的是脈絡 — 截圖、PDF、筆記，一次加進來 — 檔案、PDF 轉提示詞與摘要",
@@ -8884,7 +9004,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -9906,7 +10026,7 @@
      "#ノイズ除去",
      "#Unblurry写真高画質化"
     ],
-    "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #Unblurry写真高画質化",
+    "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Unblurry Pro：写真高画質化 — 本来の色を守る、自然な仕上がり — シャープで、手ブレを救済 — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -10761,7 +10881,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "彩虹、漸層文字 108 種顏色\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #LEDMovingText",
+    "caption": "彩虹、漸層文字 108 種顏色\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "LED Moving Text — 彩虹、漸層文字 108 種顏色 — 隔著人群，也看得清楚 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -11743,7 +11863,7 @@
      "#幼兒",
      "#Lumi字母星球Pro"
     ],
-    "caption": "收集 26 位，字母小夥伴\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「兒童 自然發音」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #Lumi字母星球Pro",
+    "caption": "收集 26 位，字母小夥伴\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「Lumi 字母星球 Pro」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #Lumi字母星球Pro",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Lumi 字母星球 Pro：ABC啟蒙 — 收集 26 位，字母小夥伴 — 螢幕上描完，再印成學習單 — 聽音辨首中尾音・短母音・CVC拼讀",
@@ -12770,7 +12890,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
+    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 寫到一半 AI 額度又爆了？ — Claude、Codex、Copilot、Gemini 一起看 — Claude、Codex、Copilot 重置倒數",
@@ -16727,7 +16847,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "單手模式，左右手都好按\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #Keymochi鍵盤",
+    "caption": "單手模式，左右手都好按\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「可愛 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 單手模式，左右手都好按 — 一個鍵，切換語言 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -16813,7 +16933,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "키 하나로 언어 전환\n200종 중에서 고르기 젤리·크림·글라스\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #Keymochi키보드",
+    "caption": "키 하나로 언어 전환\n200종 중에서 고르기 젤리·크림·글라스\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '분리 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 키 하나로 언어 전환 — 200종 중에서 고르기 젤리·크림·글라스 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -18703,7 +18823,7 @@
      "#画像",
      "#Unblurry写真高画質化"
     ],
-    "caption": "長押しで、元画像を確認\nぼやけた1枚を、選んで\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化",
+    "caption": "長押しで、元画像を確認\nぼやけた1枚を、選んで\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Unblurry Pro：写真高画質化 — 長押しで、元画像を確認 — ぼやけた1枚を、選んで — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -20460,7 +20580,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
+    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "BattAI: 배터리 상태 점수 — 수리·중고 판매에 쓰는 배터리 리포트 — 배터리 상태 점수와 점수를 만드는 요소 — 배터리 성능·수명 확인·완충 알림",
@@ -20806,7 +20926,7 @@
      "#生理期",
      "#Cyca經期"
     ],
-    "caption": "不用帳號，只存在你的手機\n經期、排卵日，一眼看清\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期",
+    "caption": "不用帳號，只存在你的手機\n經期、排卵日，一眼看清\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期 追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Cyca 經期週期追蹤・排卵 — 不用帳號，只存在你的手機 — 經期、排卵日，一眼看清 — 經痛紀錄・經期日曆・每日身體預報",
@@ -22265,7 +22385,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「降雨機率與紫外線」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
+    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣預報與穿搭建議」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 穿什麼、帶什麼，直接告訴你 — 適合出門嗎？看懂為什麼 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -27564,7 +27684,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「ai 提示詞」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -28026,7 +28146,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -29422,7 +29542,7 @@
      "#ノイズ除去",
      "#Unblurry写真高画質化"
     ],
-    "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化",
+    "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Unblurry Pro：写真高画質化 — 本来の色を守る、自然な仕上がり — シャープで、手ブレを救済 — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -30595,7 +30715,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -31929,7 +32049,7 @@
      "#幼兒",
      "#Lumi字母星球Pro"
     ],
-    "caption": "螢幕上描完，再印成學習單\n孩子的進步，一眼看見\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「兒童 自然發音」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro",
+    "caption": "螢幕上描完，再印成學習單\n孩子的進步，一眼看見\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「Lumi 字母星球 Pro」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi 字母星球 Pro：ABC啟蒙 — 螢幕上描完，再印成學習單 — 孩子的進步，一眼看見 — 聽音辨首中尾音・短母音・CVC拼讀",
@@ -33325,7 +33445,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -38720,7 +38840,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "一個鍵，切換語言\n可選 200 款主題，果凍・奶霜・玻璃\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「可愛 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 一個鍵，切換語言 — 可選 200 款主題，果凍・奶霜・玻璃 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -38834,7 +38954,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
+    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '분리 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 한 손 모드 왼쪽·오른쪽 자유롭게 — 키 하나로 언어 전환 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -40428,7 +40548,7 @@
      "#画像",
      "#Unblurry写真高画質化"
     ],
-    "caption": "長押しで、元画像を確認\nぼやけた1枚を、選んで\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化",
+    "caption": "長押しで、元画像を確認\nぼやけた1枚を、選んで\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Unblurry Pro：写真高画質化 — 長押しで、元画像を確認 — ぼやけた1枚を、選んで — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -40455,7 +40575,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "長押しで、元画像を確認\nぼやけた1枚を、選んで\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "長押しで、元画像を確認\nぼやけた1枚を、選んで\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -41830,7 +41950,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
+    "caption": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "BattAI: 배터리 상태 점수 — 수리·중고 판매에 쓰는 배터리 리포트 — 배터리 상태 점수와 점수를 만드는 요소 — 배터리 성능·수명 확인·완충 알림",
@@ -41857,7 +41977,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
+     "description": "수리·중고 판매에 쓰는 배터리 리포트\n배터리 상태 점수와 점수를 만드는 요소\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai",
      "link": "https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8"
     }
    },
@@ -42110,7 +42230,7 @@
      "#生理期",
      "#Cyca經期"
     ],
-    "caption": "你的經期資料，都存到哪去了？\n不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期",
+    "caption": "你的經期資料，都存到哪去了？\n不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期 追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Cyca 經期週期追蹤・排卵 — 你的經期資料，都存到哪去了？ — 不用帳號，只存在你的手機 — 經痛紀錄・經期日曆・每日身體預報",
@@ -42137,7 +42257,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "你的經期資料，都存到哪去了？\n不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782251621?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cyca&referrer=utm_source%3Dsocial%26utm_campaign%3Dcyca",
+     "description": "你的經期資料，都存到哪去了？\n不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期 追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782251621?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cyca&referrer=utm_source%3Dsocial%26utm_campaign%3Dcyca",
      "link": "https://apps.apple.com/tw/app/id6782251621?pt=118326163&ct=social&mt=8"
     }
    },
@@ -43276,7 +43396,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「降雨機率與紫外線」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
+    "caption": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣預報與穿搭建議」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 穿什麼、帶什麼，直接告訴你 — 適合出門嗎？看懂為什麼 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -43303,7 +43423,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「降雨機率與紫外線」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
+     "description": "穿什麼、帶什麼，直接告訴你\n適合出門嗎？看懂為什麼\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣預報與穿搭建議」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather",
      "link": "https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47524,7 +47644,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「ai 提示詞」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "AI Brief：檔案轉 AI 提示詞 — 截圖、PDF、筆記，一次加進來 — 說清楚你要的結果 — 檔案、PDF 轉提示詞與摘要",
@@ -47551,7 +47671,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack",
+     "description": "截圖、PDF、筆記，一次加進來\n說清楚你要的結果\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「ai 提示詞」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack",
      "link": "https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47899,7 +48019,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -47926,7 +48046,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49017,7 +49137,7 @@
      "#ノイズ除去",
      "#Unblurry写真高画質化"
     ],
-    "caption": "手ブレで、写真がぼやけた？\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化",
+    "caption": "手ブレで、写真がぼやけた？\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "a",
     "alt": "Unblurry Pro：写真高画質化 — 手ブレで、写真がぼやけた？ — シャープで、手ブレを救済 — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -49044,7 +49164,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "手ブレで、写真がぼやけた？\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
+     "description": "手ブレで、写真がぼやけた？\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry",
      "link": "https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8"
     }
    },
@@ -49952,7 +50072,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "把手機變成 LED 看板\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "把手機變成 LED 看板\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "LED Moving Text — 把手機變成 LED 看板 — 隔著人群，也看得清楚 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -49979,7 +50099,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "把手機變成 LED 看板\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext",
+     "description": "把手機變成 LED 看板\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext",
      "link": "https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8"
     }
    },
@@ -51026,7 +51146,7 @@
      "#幼兒",
      "#Lumi字母星球Pro"
     ],
-    "caption": "會唱 ABC 卻還不會拼讀？\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「兒童 自然發音」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro",
+    "caption": "會唱 ABC 卻還不會拼讀？\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「Lumi 字母星球 Pro」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Lumi 字母星球 Pro：ABC啟蒙 — 會唱 ABC 卻還不會拼讀？ — 螢幕上描完，再印成學習單 — 聽音辨首中尾音・短母音・CVC拼讀",
@@ -51053,7 +51173,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "會唱 ABC 卻還不會拼讀？\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「兒童 自然發音」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
+     "description": "會唱 ABC 卻還不會拼讀？\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「Lumi 字母星球 Pro」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro",
      "link": "https://apps.apple.com/tw/app/id6778491147?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52149,7 +52269,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "UsageNow：AI 用量與額度追蹤 — Claude、Codex、Copilot、Gemini 一起看 — 剩多少、何時重置，一眼看清 — Claude、Codex、Copilot 重置倒數",
@@ -52176,7 +52296,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
+     "description": "Claude、Codex、Copilot、Gemini 一起看\n剩多少、何時重置，一眼看清\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini",
      "link": "https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56478,7 +56598,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "你的語言，也有可愛鍵盤\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "你的語言，也有可愛鍵盤\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「可愛 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 你的語言，也有可愛鍵盤 — 一個鍵，切換語言 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -56505,7 +56625,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "你的語言，也有可愛鍵盤\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
+     "description": "你的語言，也有可愛鍵盤\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「可愛 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
      "link": "https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56572,7 +56692,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
+    "caption": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '분리 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "c",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 한 손 모드 왼쪽·오른쪽 자유롭게 — 키 하나로 언어 전환 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -56599,7 +56719,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
+     "description": "한 손 모드 왼쪽·오른쪽 자유롭게\n키 하나로 언어 전환\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '분리 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi",
      "link": "https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8"
     }
    },
@@ -58100,7 +58220,7 @@
      "#画像",
      "#Unblurry写真高画質化"
     ],
-    "caption": "ぼやけた1枚を、選んで\nAIが端末内で補正\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化",
+    "caption": "ぼやけた1枚を、選んで\nAIが端末内で補正\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "b",
     "alt": "Unblurry Pro：写真高画質化 — ぼやけた1枚を、選んで — AIが端末内で補正 — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -58127,7 +58247,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "ぼやけた1枚を、選んで\nAIが端末内で補正\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "ぼやけた1枚を、選んで\nAIが端末内で補正\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#ぼやけた写真を修正 #鮮明化 #ぼかし除去 #画像 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -59472,7 +59592,7 @@
      "#사이클",
      "#BattAI배터리"
     ],
-    "caption": "배터리 상태 점수와 점수를 만드는 요소\n성능 최대치의 추세\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
+    "caption": "배터리 상태 점수와 점수를 만드는 요소\n성능 최대치의 추세\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "BattAI: 배터리 상태 점수 — 배터리 상태 점수와 점수를 만드는 요소 — 성능 최대치의 추세 — 배터리 성능·수명 확인·완충 알림",
@@ -59499,7 +59619,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "배터리 상태 점수와 점수를 만드는 요소\n성능 최대치의 추세\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리 용량' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai"
+     "caption": "배터리 상태 점수와 점수를 만드는 요소\n성능 최대치의 추세\n배터리 성능·수명 확인·완충 알림\nBattAI: 배터리 상태 점수\nApp Store에서 '배터리' 검색\nAndroid는 Google Play에서\n\n#배터리성능상태점수 #효율 #점검 #사이클 #BattAI배터리\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6802423998?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.BattAI&referrer=utm_source%3Dsocial%26utm_campaign%3Dbattai"
     }
    },
    {
@@ -59746,7 +59866,7 @@
      "#生理期",
      "#Cyca經期"
     ],
-    "caption": "不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期",
+    "caption": "不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期 追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Cyca 經期週期追蹤・排卵 — 每日身體預報 — 不用帳號，只存在你的手機 — 經痛紀錄・經期日曆・每日身體預報",
@@ -59773,7 +59893,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782251621?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cyca&referrer=utm_source%3Dsocial%26utm_campaign%3Dcyca"
+     "caption": "不用帳號，只存在你的手機\n經痛紀錄・經期日曆・每日身體預報\nCyca 經期週期追蹤・排卵\n在 App Store 搜尋「經期 追蹤」\nAndroid 版在 Google Play\n\n#經期追蹤排卵期月經週期 #經期記錄 #排卵日 #生理期 #Cyca經期\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6782251621?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cyca&referrer=utm_source%3Dsocial%26utm_campaign%3Dcyca"
     }
    },
    {
@@ -60887,7 +61007,7 @@
      "#下雨",
      "#Lumi天氣星球"
     ],
-    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「降雨機率與紫外線」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
+    "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣預報與穿搭建議」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "Lumi天氣星球：天氣預報與穿搭建議 — 今天要不要，擦防曬？ — 穿什麼、帶什麼，直接告訴你 — 今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線",
@@ -60914,7 +61034,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「降雨機率與紫外線」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
+     "caption": "今天要不要，擦防曬？\n穿什麼、帶什麼，直接告訴你\n今天穿什麼・溫差・體感溫度・帶傘嗎・降雨機率與紫外線\nLumi天氣星球：天氣預報與穿搭建議\n在 App Store 搜尋「天氣預報與穿搭建議」\nAndroid 版在 Google Play\n\n#天氣預報與穿搭建議 #氣象預報 #台灣 #下雨 #Lumi天氣星球\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiWeather&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiweather"
     }
    },
    {
@@ -65044,7 +65164,7 @@
      "#生成式AI",
      "#AIBrief"
     ],
-    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
+    "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「ai 提示詞」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "AI Brief：檔案轉 AI 提示詞 — AI 答不到重點？缺的是脈絡 — 截圖、PDF、筆記，一次加進來 — 檔案、PDF 轉提示詞與摘要",
@@ -65071,7 +65191,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「提示詞管理」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack"
+     "caption": "AI 答不到重點？缺的是脈絡\n截圖、PDF、筆記，一次加進來\n檔案、PDF 轉提示詞與摘要\nAI Brief：檔案轉 AI 提示詞\n在 App Store 搜尋「ai 提示詞」\nAndroid 版在 Google Play\n\n#檔案轉AI提示詞產生器 #圖片轉文字 #文件 #生成式AI #AIBrief\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6791658210?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.AIBriefPack&referrer=utm_source%3Dsocial%26utm_campaign%3Daibriefpack"
     }
    },
    {
@@ -65411,7 +65531,7 @@
      "#剩餘",
      "#UsageNow"
     ],
-    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
+    "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 哪個 AI 帳號，還有額度？",
@@ -65438,7 +65558,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "哪個 AI 帳號，還有額度？\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#限額 #配額 #限制 #剩餘 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -66505,7 +66625,7 @@
      "#ノイズ除去",
      "#Unblurry写真高画質化"
     ],
-    "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化",
+    "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Unblurry Pro：写真高画質化 — 本来の色を守る、自然な仕上がり — シャープで、手ブレを救済 — 写真高画質化・ぼやけ補正・古い写真の復元",
@@ -66532,7 +66652,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけ補正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
+     "caption": "本来の色を守る、自然な仕上がり\nシャープで、手ブレを救済\n写真高画質化・ぼやけ補正・古い写真の復元\nUnblurry Pro：写真高画質化\nApp Storeで「ぼやけた 写真 修正」を検索\nAndroidはGoogle Playで\n\n#修復 #ピンボケ補正 #拡大 #ノイズ除去 #Unblurry写真高画質化\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6782275018?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.unblurry.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dunblurry"
     }
    },
    {
@@ -67420,7 +67540,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "彩虹、漸層文字 108 種顏色\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "彩虹、漸層文字 108 種顏色\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "LED Moving Text — 彩虹、漸層文字 108 種顏色 — 隔著人群，也看得清楚 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -67447,7 +67567,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "彩虹、漸層文字 108 種顏色\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\n在 App Store 搜尋「LED Moving Text」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext"
+     "caption": "彩虹、漸層文字 108 種顏色\n隔著人群，也看得清楚\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext"
     }
    },
    {
@@ -68471,7 +68591,7 @@
      "#幼兒",
      "#Lumi字母星球Pro"
     ],
-    "caption": "收集 26 位，字母小夥伴\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「兒童 自然發音」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro",
+    "caption": "收集 26 位，字母小夥伴\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「Lumi 字母星球 Pro」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Lumi 字母星球 Pro：ABC啟蒙 — 收集 26 位，字母小夥伴 — 螢幕上描完，再印成學習單 — 聽音辨首中尾音・短母音・CVC拼讀",
@@ -68498,7 +68618,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "收集 26 位，字母小夥伴\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「兒童 自然發音」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro"
+     "caption": "收集 26 位，字母小夥伴\n螢幕上描完，再印成學習單\n聽音辨首中尾音・短母音・CVC拼讀\nLumi 字母星球 Pro：ABC啟蒙\n在 App Store 搜尋「Lumi 字母星球 Pro」\nAndroid 版在 Google Play\n\n#兒童英文自然發音 #美語 #英語 #幼兒 #Lumi字母星球Pro\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6778491147?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LumiLetters&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumiletterspro"
     }
    },
    {
@@ -69570,7 +69690,7 @@
      "#使用量",
      "#UsageNow"
     ],
-    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
+    "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow",
     "button": "在 App Store 下載",
     "variant": "a",
     "alt": "UsageNow：AI 用量與額度追蹤 — 寫到一半 AI 額度又爆了？ — Claude、Codex、Copilot、Gemini 一起看 — Claude、Codex、Copilot 重置倒數",
@@ -69597,7 +69717,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「codex 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
+     "caption": "寫到一半 AI 額度又爆了？\nClaude、Codex、Copilot、Gemini 一起看\nClaude、Codex、Copilot 重置倒數\nUsageNow：AI 用量與額度追蹤\n在 App Store 搜尋「claude 額度」\nAndroid 版在 Google Play\n\n#AI用量與額度追蹤 #開發者 #工程師 #使用量 #UsageNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ClaudeUsageMini&referrer=utm_source%3Dsocial%26utm_campaign%3Dclaudeusagemini"
     }
    },
    {
@@ -73806,7 +73926,7 @@
      "#輸入法",
      "#Keymochi鍵盤"
     ],
-    "caption": "單手模式，左右手都好按\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
+    "caption": "單手模式，左右手都好按\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「可愛 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤",
     "button": "在 App Store 下載",
     "variant": "c",
     "alt": "Keymochi 摺疊手機鍵盤－可愛鍵盤主題200款 — 單手模式，左右手都好按 — 一個鍵，切換語言 — 注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
@@ -73833,7 +73953,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "單手模式，左右手都好按\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「摺疊手機 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
+     "caption": "單手模式，左右手都好按\n一個鍵，切換語言\n注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效\nKeymochi 摺疊手機鍵盤－可愛鍵盤主題200款\n在 App Store 搜尋「可愛 鍵盤」\nAndroid 版在 Google Play\n\n#注音鍵盤 #倉頡輸入法 #速成輸入法 #輸入法 #Keymochi鍵盤\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
     }
    },
    {
@@ -73898,7 +74018,7 @@
      "#모찌",
      "#Keymochi키보드"
     ],
-    "caption": "키 하나로 언어 전환\n200종 중에서 고르기 젤리·크림·글라스\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
+    "caption": "키 하나로 언어 전환\n200종 중에서 고르기 젤리·크림·글라스\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '분리 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드",
     "button": "App Store에서 받기",
     "variant": "b",
     "alt": "Keymochi: 폴더블 키보드 꾸미기 테마 — 키 하나로 언어 전환 — 200종 중에서 고르기 젤리·크림·글라스 — 귀여운 감성 200종·키소리·한글 등 40여 개 언어",
@@ -73925,7 +74045,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "키 하나로 언어 전환\n200종 중에서 고르기 젤리·크림·글라스\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '폴더블 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
+     "caption": "키 하나로 언어 전환\n200종 중에서 고르기 젤리·크림·글라스\n귀여운 감성 200종·키소리·한글 등 40여 개 언어\nKeymochi: 폴더블 키보드 꾸미기 테마\nApp Store에서 '분리 키보드' 검색\nAndroid는 Google Play에서\n\n#폴더블키보드꾸미기테마 #예쁜 #파스텔 #모찌 #Keymochi키보드\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6840740260?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&referrer=utm_source%3Dsocial%26utm_campaign%3Dkeymochi"
     }
    },
    {
@@ -74114,9 +74234,9 @@
     "ja": {
      "hour": 18,
      "avg_views": 43.4,
-     "posts": 63,
+     "posts": 64,
      "hours": {
-      "1": 31.6,
+      "1": 33.6,
       "4": 26.0,
       "5": 2.3,
       "7": 0.0,
@@ -74131,7 +74251,7 @@
     "ko": {
      "hour": 1,
      "avg_views": 89.4,
-     "posts": 35,
+     "posts": 36,
      "hours": {
       "1": 89.4,
       "5": 0.0,
@@ -74196,6 +74316,6 @@
     }
    }
   },
-  "updated_at": "2026-12-20T04:45:23Z"
+  "updated_at": "2026-12-21T05:16:39Z"
  }
 }

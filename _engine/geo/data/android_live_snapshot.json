@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-21T12:10:06+0800",
+ "source_generated": "2026-12-23T00:59:25+0800",
  "count": 62,
- "content_sha256": "b04a487ed5705582638acb3e3c33c1f54fa4e656f914c3e71f0c9b0805a5de85",
+ "content_sha256": "dff2fc45054785e2100a22943a97b66218fdd0e9a022e1f28189bc8989c71aae",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -199,11 +199,11 @@
    "copy": {
     "en-US": {
      "title": "DailyMate Lite: Phrasebook",
-     "short_description": "Travel phrasebook and speaking practice in 50 languages with natural replies"
+     "short_description": "Travel phrasebook and speaking practice: 50 languages with natural replies"
     },
     "zh-TW": {
      "title": "DailyMate Lite：開口練習",
-     "short_description": "出國點餐、問路、出差都用得上：英文、日語、韓語等 50 種語言的情境會話與口說練習"
+     "short_description": "開口練習：出國點餐、問路、出差都用得上，50 種語言情境會話與口說練習"
     }
    }
   },
@@ -220,7 +220,7 @@
    "copy": {
     "en-US": {
      "title": "dB Halo: Decibel Sound Meter",
-     "short_description": "Decibel meter & sound detector: live dB, spectrum, noise log and sleep journal"
+     "short_description": "Decibel meter & sound detector: live dB, noise log, PDF report, sleep journal"
     },
     "zh-TW": {
      "title": "dB Halo：分貝計與聲級計",
@@ -265,7 +265,8 @@
      "short_description": "Holiday alarm clock: rings on workdays, skips public holidays and your days off"
     },
     "zh-TW": {
-     "title": "EasyAM: 國定假日、連假不響的智慧鬧鐘"
+     "title": "EasyAM: 國定假日、連假不響的智慧鬧鐘",
+     "short_description": "國定假日、連假不響的上班鬧鐘：補班日照響，請假設成休假也不響，7 天預覽"
     }
    }
   },
@@ -307,7 +308,7 @@
     },
     "zh-TW": {
      "title": "GBAGo 掌機模擬器：視覺存檔",
-     "short_description": "懷舊掌機模擬器：復原地圖、即時存檔縮圖與自動快照，金手指、快轉、手把都支援"
+     "short_description": "懷舊掌機模擬器（支援 .gba 檔）：復原地圖、自動快照、視覺存檔、金手指、快轉，遊戲檔案需自備"
     }
    }
   },
@@ -328,7 +329,7 @@
     },
     "zh-TW": {
      "title": "G+Money：旅遊記帳・匯率換算",
-     "short_description": "出國旅遊記帳＋匯率換算一次搞定，50 種貨幣，沒網路也能換算台幣"
+     "short_description": "出國旅遊記帳＋匯率換算：50 種貨幣、每趟旅程分開記，沒網路也能換算台幣"
     }
    }
   },
@@ -366,11 +367,11 @@
    "copy": {
     "en-US": {
      "title": "HoursTag: Stop Impulse Buying",
-     "short_description": "Stop impulse buying: an expense tracker that turns prices into hours of work"
+     "short_description": "Hourly wage calculator & expense tracker: see every price in hours of work"
     },
     "zh-TW": {
      "title": "HoursTag：記帳・時薪換算",
-     "short_description": "把價格換算成工作時數的記帳 App：設定時薪，標記必要、想要或衝動，花得清楚"
+     "short_description": "時薪換算與花費記帳：把價格換成工作時數，衝動購物前先算一下"
     }
    }
   },
@@ -387,11 +388,11 @@
    "copy": {
     "en-US": {
      "title": "HoursTag Lite: Impulse Buying",
-     "short_description": "Stop impulse buying: see any price in work hours, then tag Need, Want or Impulse"
+     "short_description": "Price in work hours: stop impulse buying and stick to your budget"
     },
     "zh-TW": {
      "title": "HoursTag Lite：價格換工時・時薪計算",
-     "short_description": "買東西前先換算要工作幾小時，標記必要、想要或衝動，花得清楚，存錢也更有方向"
+     "short_description": "買前先算工時：把價格換成工作時數，衝動購物一眼現形"
     }
    }
   },

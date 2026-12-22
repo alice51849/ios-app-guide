@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T21:09:28Z",
+ "generated": "2026-12-22T02:45:24Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 153,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 235,
-  "ok_store_only": 496,
+  "ok_backfilled_earlier": 237,
+  "ok_store_only": 494,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -4239,16 +4239,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVLf5Eihb",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee Lite: Pla de viatge Un viatge, tot ben ordenat Dedica tota l’atenció al pròxim viatge. TripBee Lite és un planificador serè i acurat",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17894188959621396",
-   "at": "2026-12-21T21:07:00Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4256,11 +4251,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVAUGFci7",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport Lite: Fotos de carnet Crea fotos d'ID a casa Fes fotos de passaport, visat i documents amb dimensions guiades, eines de fons i expo",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18424093684083992",
+   "at": "2026-12-22T02:42:59Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4564,16 +4564,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVRJLgJxs",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Trip Planet: Viatges Aventura de viatge en família Gira 'Ja hi som?' en diversió. Missions de viatge fora de línia, ajuda per empaqueta",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18067847795802890",
-   "at": "2026-12-21T21:07:00Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4699,11 +4694,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVFS3gGXl",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee: Planifica Viatges Itinerari i equipatge Planifica millor, fes la maleta lleugera i viatja feliç. Compra única, sense subscripció ni",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18147965731614490",
+   "at": "2026-12-22T02:42:59Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

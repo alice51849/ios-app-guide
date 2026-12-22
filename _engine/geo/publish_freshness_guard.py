@@ -73,8 +73,9 @@ class PublishFreshnessBlocked(RuntimeError):
 
 
 def _git(repo, *args, check=True):
+    # core.quotepath=false：中文檔名不加引號／跳脫，否則 affects_output 的前綴比對會失效。
     result = subprocess.run(
-        ["git", *args], cwd=str(repo), text=True,
+        ["git", "-c", "core.quotepath=false", *args], cwd=str(repo), text=True,
         capture_output=True, check=False,
     )
     if check and result.returncode != 0:
@@ -181,7 +182,10 @@ def _alignment(repo, label, problems, *, allow_harmless_behind):
         )
         return head, remote
     changed = [
-        line for line in _out(repo, "diff", "--name-only", head, remote).splitlines() if line
+        # --no-renames：輸出檔被改名到非輸出路徑時，舊路徑仍要列出才擋得到。
+        line for line in _out(
+            repo, "diff", "--name-only", "--no-renames", head, remote,
+        ).splitlines() if line
     ]
     output_paths = [path for path in changed if affects_output(path)]
     if not allow_harmless_behind or output_paths:

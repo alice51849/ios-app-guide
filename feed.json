@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-22",
- "generated_at": "2026-12-22T02:01:09Z",
+ "generated_at": "2026-12-22T08:01:35Z",
  "items": {
   "bluesky": [
    {
@@ -138,47 +138,68 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "countdaysnow_b/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #CountDaysNow",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/bedtime/lumimission/bedtime_plush/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261222.jpg",
+    "caption": "오늘 밤 잠자기 전 5단계: 인형도 코 자요\n1. 장난감 정리하기\n2. 인형에게 잘 자 인사\n3. 세수하고 손 씻기\n4. 양치하기\n5. 꼭 안고 잘 자 인사\n순서는 아이에게 맞게 바꿔도 돼요\n\nLumi 미션 별: 하루 일과를 다정한 미션으로\nApp Store · Google Play에서 'Lumi 미션 별' 검색\n\n#생활습관루틴 #참잘했어요 #양치",
+    "title": "오늘 밤 잠자기 전 5단계: 인형도 코 자요",
+    "alt": "Lumi Mission Planet — 오늘 밤 잠자기 전 5단계: 인형도 코 자요 — 1. 장난감 정리하기 — 2. 인형에게 잘 자 인사 — 칭찬 스티커판·도장판 보상표",
+    "name": "Lumi Mission Planet",
+    "hook": "오늘 밤 잠자기 전 5단계: 인형도 코 자요",
+    "tags": [
+     "#생활습관루틴",
+     "#참잘했어요",
+     "#양치",
+     "#편식",
+     "#Lumi미션별"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6779750237?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission"
    },
    {
     "kind": "card",
@@ -370,47 +391,68 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "countdaysnow_b/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/bedtime/lumimission/bedtime_plush/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261222.jpg",
+    "caption": "오늘 밤 잠자기 전 5단계: 인형도 코 자요\n1. 장난감 정리하기\n2. 인형에게 잘 자 인사\n3. 세수하고 손 씻기\n4. 양치하기\n5. 꼭 안고 잘 자 인사\n순서는 아이에게 맞게 바꿔도 돼요\n\nLumi 미션 별: 하루 일과를 다정한 미션으로\nApp Store · Google Play에서 'Lumi 미션 별' 검색\n\n#생활습관루틴 #참잘했어요 #양치 #편식 #Lumi미션별",
+    "title": "오늘 밤 잠자기 전 5단계: 인형도 코 자요",
+    "alt": "Lumi Mission Planet — 오늘 밤 잠자기 전 5단계: 인형도 코 자요 — 1. 장난감 정리하기 — 2. 인형에게 잘 자 인사 — 칭찬 스티커판·도장판 보상표",
+    "name": "Lumi Mission Planet",
+    "hook": "오늘 밤 잠자기 전 5단계: 인형도 코 자요",
+    "tags": [
+     "#생활습관루틴",
+     "#참잘했어요",
+     "#양치",
+     "#편식",
+     "#Lumi미션별"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6779750237?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission"
    }
   ],
   "youtube": [
@@ -592,62 +634,58 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "countdaysnow_b/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Tap a fix, lift your score | CV Desk ATS Resume #Shorts",
-     "description": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\n\nCV Desk: ATS Resume Builder\nApp Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6781337213?action=write-review\n\nmaker · score · docx · keywords · parse · watermark\n\n#Shorts #ATSResumeBuilder #CVDeskATSResume",
+     "title": "重要日子，放上主畫面小工具 | CountDaysNow #Shorts",
+     "description": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\n\nCountDaysNow: Event Counter\nApp Store: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6807079789?action=write-review\n\n倒數計時 · 生日 · 還有幾天 · 農曆 · 鎖定畫面 · 戀愛紀念\n\n#Shorts #農曆 #CountDaysNow",
      "tags": [
-      "maker",
-      "score",
-      "docx",
-      "keywords",
-      "parse",
-      "watermark",
-      "ATSResumeBuilder",
-      "ResumeChecker",
-      "ApplicantTracking",
-      "TrackingSystem",
-      "CVDeskATSResume",
-      "CV Desk ATS Resume"
+      "倒數計時",
+      "生日",
+      "還有幾天",
+      "農曆",
+      "鎖定畫面",
+      "戀愛紀念",
+      "結婚週年",
+      "CountDaysNow"
      ]
     },
     "slot": 15
@@ -800,51 +838,76 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "countdaysnow_b/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
-     "link": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8"
+     "description": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/bedtime/lumimission/bedtime_plush/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261222.jpg",
+    "caption": "오늘 밤 잠자기 전 5단계: 인형도 코 자요\n1. 장난감 정리하기\n2. 인형에게 잘 자 인사\n3. 세수하고 손 씻기\n4. 양치하기\n5. 꼭 안고 잘 자 인사\n순서는 아이에게 맞게 바꿔도 돼요\n\nLumi 미션 별: 하루 일과를 다정한 미션으로\nApp Store · Google Play에서 'Lumi 미션 별' 검색\n\n#생활습관루틴 #참잘했어요 #양치 #편식 #Lumi미션별",
+    "title": "오늘 밤 잠자기 전 5단계: 인형도 코 자요",
+    "alt": "Lumi Mission Planet — 오늘 밤 잠자기 전 5단계: 인형도 코 자요 — 1. 장난감 정리하기 — 2. 인형에게 잘 자 인사 — 칭찬 스티커판·도장판 보상표",
+    "name": "Lumi Mission Planet",
+    "hook": "오늘 밤 잠자기 전 5단계: 인형도 코 자요",
+    "tags": [
+     "#생활습관루틴",
+     "#참잘했어요",
+     "#양치",
+     "#편식",
+     "#Lumi미션별"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6779750237?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
+    "pinterest": {
+     "description": "오늘 밤 잠자기 전 5단계: 인형도 코 자요\n1. 장난감 정리하기\n2. 인형에게 잘 자 인사\n3. 세수하고 손 씻기\n4. 양치하기\n5. 꼭 안고 잘 자 인사\n순서는 아이에게 맞게 바꿔도 돼요\n\nLumi 미션 별: 하루 일과를 다정한 미션으로\nApp Store · Google Play에서 'Lumi 미션 별' 검색\n\n#생활습관루틴 #참잘했어요 #양치 #편식 #Lumi미션별\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6779750237?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.lumimissionlite&referrer=utm_source%3Dsocial%26utm_campaign%3Dlumimission",
+     "link": "https://apps.apple.com/kr/app/id6779750237?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -991,48 +1054,48 @@
    },
    {
     "kind": "clip",
-    "key": "cvdesk/en",
-    "locale": "en",
-    "app": "cvdesk",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/tai5p4.mp4",
-    "hook": "Tap a fix, lift your score",
-    "name": "CV Desk: ATS Resume Builder",
-    "title": "Tap a fix, lift your score | Resume Checker & Templates | CV Desk ATS Resume",
+    "key": "countdaysnow_b/zh-Hant",
+    "locale": "zh-Hant",
+    "app": "countdaysnow_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
+    "hook": "重要日子，放上主畫面小工具",
+    "name": "CountDaysNow: Event Counter",
+    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
     "tags": [
-     "#ATSResumeBuilder",
-     "#ResumeChecker",
-     "#ApplicantTracking",
-     "#TrackingSystem",
-     "#CVDeskATSResume"
+     "#農曆",
+     "#鎖定畫面",
+     "#戀愛紀念",
+     "#結婚週年",
+     "#CountDaysNow"
     ],
-    "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume",
-    "button": "Get it on the App Store",
+    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CV Desk: ATS Resume Builder — Tap a fix, lift your score — Every template ATS-safe — Resume Checker & Templates",
-    "store": "https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk",
+    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
+    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6781337213?action=write-review"
+     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
+     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
     },
     "keywords": [
-     "maker",
-     "score",
-     "docx",
-     "keywords",
-     "parse",
-     "watermark"
+     "倒數計時",
+     "生日",
+     "還有幾天",
+     "農曆",
+     "鎖定畫面",
+     "戀愛紀念"
     ],
-    "keyline": "Resume Checker & Templates",
+    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "586d998433c4f736",
+     "board": "62080a3e042abae1",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Tap a fix, lift your score\nEvery template ATS-safe\nResume Checker & Templates\nCV Desk: ATS Resume Builder\nSearch “CV Desk ATS Resume” on the App Store\nAlso on Google Play\n\n#ATSResumeBuilder #ResumeChecker #ApplicantTracking #TrackingSystem #CVDeskATSResume\n\nGet it on the App Store: https://apps.apple.com/us/app/id6781337213?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.cvdesk&referrer=utm_source%3Dsocial%26utm_campaign%3Dcvdesk"
+     "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
     },
     "slot": 15
    }
@@ -7432,7 +7495,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -8158,7 +8221,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -12899,7 +12962,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #Wordmate背單字",
+    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Wordmate：44 種語言背單字 — 手腕上也能背 — 連續學習不中斷 — 英文日文韓文單字卡・小工具複習",
@@ -16771,7 +16834,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -25944,7 +26007,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -26935,7 +26998,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -33393,7 +33456,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
+    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Wordmate：44 種語言背單字 — 手腕上也能背 — 連續學習不中斷 — 英文日文韓文單字卡・小工具複習",
@@ -38668,7 +38731,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -46283,7 +46346,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -46310,7 +46373,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
+     "description": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox",
      "link": "https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47077,7 +47140,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -47104,7 +47167,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -52262,7 +52325,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
+    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Wordmate：44 種語言背單字 — 手腕上也能背 — 連續學習不中斷 — 英文日文韓文單字卡・小工具複習",
@@ -52289,7 +52352,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate",
+     "description": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate",
      "link": "https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8"
     }
    },
@@ -56498,7 +56561,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -56525,7 +56588,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
+     "description": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet",
      "link": "https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8"
     }
    },
@@ -63836,7 +63899,7 @@
      "#PhotoCleaner",
      "#ShotInbox"
     ],
-    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
+    "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "ShotInbox AI: Sort Screenshots — Search the text inside them — Receipts, tickets…all sorted — OCR Search & Photo Cleaner",
@@ -63863,7 +63926,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “ShotInbox” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox"
+     "caption": "Search the text inside them\nReceipts, tickets…all sorted\nOCR Search & Photo Cleaner\nShotInbox AI: Sort Screenshots\nSearch “Sort Screenshots” on the App Store\nAlso on Google Play\n\n#SortScreenshots #OCRSearch #PhotoCleaner #ShotInbox\n\nGet it on the App Store: https://apps.apple.com/us/app/id6802166527?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.ShotInbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dshotinbox"
     }
    },
    {
@@ -64613,7 +64676,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Quest — Flight-day missions in one tap — Mom & Dad plan together — Road Trip & Flight Missions",
@@ -64640,7 +64703,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Flight-day missions in one tap\nMom & Dad plan together\nRoad Trip & Flight Missions\nTrip Planet: Kids Quest\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#KidsTravelGames #RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -69687,7 +69750,7 @@
      "#字彙",
      "#Wordmate背單字"
     ],
-    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
+    "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "Wordmate：44 種語言背單字 — 手腕上也能背 — 連續學習不中斷 — 英文日文韓文單字卡・小工具複習",
@@ -69714,7 +69777,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「Wordmate 背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate"
+     "caption": "手腕上也能背\n連續學習不中斷\n英文日文韓文單字卡・小工具複習\nWordmate：44 種語言背單字\n在 App Store 搜尋「44 種語言背單字」\nAndroid 版在 Google Play\n\n#44種語言背單字 #學習 #外語 #字彙 #Wordmate背單字\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6789917808?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.caitlyn.flashdot&referrer=utm_source%3Dsocial%26utm_campaign%3Dwordmate"
     }
    },
    {
@@ -73832,7 +73895,7 @@
      "#PassportStamps",
      "#TripPlanet"
     ],
-    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
+    "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Trip Planet: Kids Travel Games — Mission done? Earn a reward — Pick a background for every trip — Road Trip & Flight Missions",
@@ -73859,7 +73922,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “Trip Planet” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
+     "caption": "Mission done? Earn a reward\nPick a background for every trip\nRoad Trip & Flight Missions\nTrip Planet: Kids Travel Games\nSearch “kids travel games” on the App Store\nAlso on Google Play\n\n#RoadTrip #FlightMissions #PassportStamps #TripPlanet\n\nGet it on the App Store: https://apps.apple.com/us/app/id6787193643?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.TripPlanet&referrer=utm_source%3Dsocial%26utm_campaign%3Dtripplanet"
     }
    },
    {
@@ -74416,7 +74479,7 @@
      "avg_views": 43.4,
      "posts": 64,
      "hours": {
-      "1": 33.6,
+      "1": 35.8,
       "4": 26.0,
       "5": 2.3,
       "7": 0.0,
@@ -74429,11 +74492,11 @@
      }
     },
     "ko": {
-     "hour": 1,
-     "avg_views": 89.4,
-     "posts": 36,
+     "hour": 22,
+     "avg_views": 88.0,
+     "posts": 39,
      "hours": {
-      "1": 89.4,
+      "1": 81.2,
       "5": 0.0,
       "9": 65.5,
       "12": 41.4,
@@ -74496,6 +74559,6 @@
     }
    }
   },
-  "updated_at": "2026-12-21T05:16:39Z"
+  "updated_at": "2026-12-22T06:32:57Z"
  }
 }

@@ -9,6 +9,8 @@ threads-autopilot duo_line.py（aso/duo/sync_duo_copies.py 複製並記錄雜湊
   * 公開查詢（iTunes Lookup）讀到的線上版本號要等於清單的 live_version，查不到或不同就不加；
   * claim_lines.json 的 append_blocked_apps 列出的款一律不加（判定共用 duo_list.append_blocked；雙螢幕桌布在欄位
     缺失或讀不到時也不加，統籌 2026-12-22 19:07 加輪卡一）；
+  * claim_lines.json 頂層 social_append_hold 預設為真（缺失、格式錯、讀不到＝全部款不加），只有明文 false 放行；
+    只對副本生效，00 正本自己的出口不受影響（統籌 2026-12-22 19:07，裁定其他款是否附句前維持不附）；
   * 加上去會超過平台字數上限就不加（寧可不加，也不讓發文失敗或擠掉下載連結）；文字已含 iPhone Duo 也不加。
 資料位置（找第一個有 aso/duo/duo_list.py 的）：本檔旁的 duo_source/（threads-autopilot）、
 repo 根的 _engine/（ios-app-guide）、repo 根（00_GrowthEngine）；環境變數 DUO_DATA_ROOT 可指定。
@@ -41,6 +43,14 @@ def data_root():
     return None
 
 
+def _is_origin(root):
+    """資料根就是本檔所在的 00_GrowthEngine 正本（root/aso/duo/duo_line.py 就是本檔）。"""
+    try:
+        return (Path(root) / "aso" / "duo" / "duo_line.py").resolve() == _FILE
+    except OSError:
+        return False
+
+
 @functools.lru_cache(maxsize=1)
 def _state():
     """({app_id: app, slug: app}, {locale: line}, {已複審 PASS 的 locale: line})；任何一份讀不了就是空的（不宣稱）。"""
@@ -63,6 +73,11 @@ def _state():
     passed = {}
     # claim_lines.json 頂層 status 以「暫停」開頭＝統籌暫停引用（例：11-21 第 53 項），一律不附句（已發過比對仍可用 known_lines）。
     paused = str(claims.get("status") or "").strip().startswith("暫停")
+    # 全域第二道閘：social_append_hold 預設為真（缺失／格式錯＝擋），只有明文 false 放行；統籌 12-22 19:07 未裁前其他款維持不附。
+    # 只對副本（threads-autopilot duo_source、ios-app-guide _engine 或 DUO_DATA_ROOT 指的資料根）生效；
+    # 00_GrowthEngine 自己的出口（shorts 等）行為維持 12-10 起的現狀，不因此變嚴。
+    if not paused and module.social_append_held(claims) and not _is_origin(root):
+        paused = True
     for it in ([] if paused else (review.get("items") or [])):
         if not isinstance(it, dict) or (it.get("field") or it.get("kind")) != "social_line":
             continue

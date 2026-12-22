@@ -40,6 +40,11 @@ def copied_paused():
     return str(doc.get("status") or "").strip().startswith("暫停")
 
 
+def copied_held():
+    doc = json.loads(CLAIMS.read_text(encoding="utf-8"))
+    return copied_paused() or doc.get("social_append_hold") is not False
+
+
 def fake_root(tmp, status=None):
     """可宣稱 1 款（111111111 / alpha，線上 1.2）；en-US 句已複審 PASS。duo_list.py 用副本。"""
     tmp = Path(tmp)
@@ -53,7 +58,7 @@ def fake_root(tmp, status=None):
         "verified": [{"key": "A", "asc_app_id": "111111111", "verdict": "pass", "pass_version": "1.2",
                       "pass_build": "5", "live_version": "1.2", "live_build": "5", "via": "direct"}],
         "needs_duo_run": [], "not_live": []}))
-    claims = {"social_line": {"en-US": EN}}
+    claims = {"social_append_hold": False, "social_line": {"en-US": EN}}
     if status is not None:
         claims["status"] = status
     (tmp / "aso" / "duo" / "claim_lines.json").write_text(json.dumps(claims))
@@ -84,7 +89,7 @@ class DuoCopyTest(unittest.TestCase):
         by, all_lines, lines = D._state()
         self.assertGreater(len({a["app_id"] for a in by.values()}), 0)
         self.assertIn("en-US", all_lines)          # 已發過比對用的全部句子照常讀得到
-        if copied_paused():
+        if copied_held():
             self.assertEqual(lines, {})            # 暫停引用中：可附的句表為空
             for app in list(by.values())[:5]:
                 self.assertEqual(D.line(app["app_id"], "en-US", lambda _id, v=app["live_version"]: v), "")
@@ -272,7 +277,8 @@ class AppendBlockedTest(unittest.TestCase):
         self.assertIn("6824946559", claims["append_blocked_apps"])
         self.assertFalse(copied_paused())              # 擋住的是按款欄位，不是全域暫停
         self.assert_blocked(claims)
-        self.assertTrue(D.line("6785004775", "en-US", lambda _id: D._state()[0]["6785004775"]["live_version"]))   # 其他款照正本規則
+        self.assertIs(True, claims["social_append_hold"])   # 全域第二道閘：其他款也不附（SocialAppendHoldTest 驗 50 語系）
+        self.assertEqual("", D.line("6785004775", "en-US", lambda _id: "x"))
 
     def test_missing_field_still_blocks(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -283,11 +289,92 @@ class AppendBlockedTest(unittest.TestCase):
                 shutil.copyfile(CLAIMS.parents[2] / name, root / name)
             claims = json.loads(CLAIMS.read_text(encoding="utf-8"))
             claims.pop("append_blocked_apps")
+            claims["social_append_hold"] = False   # 只驗按款欄位缺失；全域閘已放行
             (root / "aso/duo/claim_lines.json").write_text(json.dumps(claims, ensure_ascii=False), encoding="utf-8")
             os.environ["DUO_DATA_ROOT"] = str(root)
             D.reset()
             self.assert_blocked(claims)
             self.assertTrue(D.line("6785004775", "en-US", lambda _id: D._state()[0]["6785004775"]["live_version"]))
+
+
+class SocialAppendHoldTest(unittest.TestCase):
+    """統籌 2026-12-22 19:07 全域第二道閘：真實副本 claim_lines.json 的 social_append_hold 預設為真，
+    只有明文 false 才放行；hold 為真時其他款 50 語系全回空，放行後其他款恢復、雙螢幕桌布仍空。"""
+    DUO_SLUG = "duowallpaperstudio"
+
+    def setUp(self):
+        self.old = os.environ.pop("DUO_DATA_ROOT", None)
+        D.reset()
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        for name in ("aso/duo/duo_list.py", "aso/duo/review_second_model.json", "ops/company/duo_verified.json",
+                     "geo/live_app_manifest.json"):
+            (self.root / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(CLAIMS.parents[2] / name, self.root / name)
+        self.claims = json.loads(CLAIMS.read_text(encoding="utf-8"))
+        os.environ["DUO_DATA_ROOT"] = str(self.root)
+        self.addCleanup(self.restore)
+
+    def restore(self):
+        os.environ.pop("DUO_DATA_ROOT", None)
+        if self.old is not None:
+            os.environ["DUO_DATA_ROOT"] = self.old
+        D.reset()
+
+    def write(self, claims):
+        (self.root / "aso/duo/claim_lines.json").write_text(
+            claims if isinstance(claims, str) else json.dumps(claims, ensure_ascii=False), encoding="utf-8")
+        D.reset()
+
+    def all_lines(self):
+        by, _all, _passed = D._state()
+        apps = {a["app_id"]: a for a in by.values()}
+        return {(a["slug"], loc): D.line(a["app_id"], loc, lambda _id, v=a["live_version"]: v)
+                for a in apps.values() for loc in self.claims["social_line"]}
+
+    def full_lines(self):
+        """不看 _state（hold 時為空）：直接讀名單算出全部款×50 語系，hold 時每格都要是空字串。"""
+        rows = json.loads((self.root / "ops/company/duo_verified.json").read_text(encoding="utf-8"))["verified"]
+        manifest = json.loads((self.root / "geo/live_app_manifest.json").read_text(encoding="utf-8"))["apps"]
+        ids = {v["app_id"]: k for k, v in manifest.items() if v.get("app_id")}
+        return {(ids.get(str(r["asc_app_id"]), r["asc_app_id"]), loc):
+                D.line(str(r["asc_app_id"]), loc, lambda _id, v=r["live_version"]: v)
+                for r in rows for loc in self.claims["social_line"]}
+
+    def test_real_copy_ships_with_the_hold_on(self):
+        self.assertIs(True, self.claims["social_append_hold"])
+        self.assertTrue(self.claims["social_append_hold_note"])
+        self.assertEqual(50, len(self.claims["social_line"]))
+
+    def test_hold_true_empties_every_app_in_every_locale(self):
+        self.write(self.claims)
+        got = self.full_lines()
+        self.assertGreater(len({slug for slug, _ in got}), 40)
+        self.assertFalse(any(got.values()))
+        self.assertEqual({}, D._state()[2])
+
+    def test_hold_false_restores_the_other_apps_but_never_the_duo_wallpaper(self):
+        self.write({**self.claims, "social_append_hold": False})
+        got = self.full_lines()
+        self.assertGreater(sum(1 for v in got.values() if v), 1000)
+        self.assertEqual({""}, {v for (slug, _), v in got.items() if slug == self.DUO_SLUG})
+
+    def test_missing_or_malformed_hold_means_hold(self):
+        base = {k: v for k, v in self.claims.items() if k != "social_append_hold"}
+        for claims in (base, {**base, "social_append_hold": None}, {**base, "social_append_hold": "false"},
+                       {**base, "social_append_hold": 0}, {**base, "social_append_hold": []}):
+            self.write(claims)
+            self.assertFalse(any(self.full_lines().values()), claims.get("social_append_hold", "missing"))
+        self.write("{bad")
+        self.assertEqual(({}, {}, {}), D._state())
+        (self.root / "aso/duo/claim_lines.json").unlink()
+        D.reset()
+        self.assertEqual(({}, {}, {}), D._state())
+
+    def test_hold_is_independent_of_the_paused_status(self):
+        self.write({**self.claims, "social_append_hold": False, "status": "暫停引用（測試）"})
+        self.assertFalse(any(self.full_lines().values()))
 
 
 if __name__ == "__main__":

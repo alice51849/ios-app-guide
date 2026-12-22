@@ -137,6 +137,8 @@ def guarded_locales(key, values, path=None, claim_lines_path=None):
                 paused = duo_claim_paused(claim_lines_path)
             if not paused:
                 continue
+        if row.get("existing_claim_kept") is True:
+            continue  # published pages already carry the sentence; the ruling keeps it even when the store text is the old exact value
         updated = dict(current)
         if "description" in row and _sha256(
             current.get("description", "")

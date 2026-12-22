@@ -211,7 +211,19 @@ class AppendBlockedGuardTests(unittest.TestCase):
             for path in (None, no_field, Path(tmp) / "absent.json"):
                 out = store_copy_guard.guarded_locales(self.KEY, exact, claim_lines_path=path)
                 for loc, row in self.rows.items():
-                    self.assertEqual(row["promotionalText"], out[loc]["promotionalText"], loc)
+                    want = row["old_promotionalText"] if loc in self.kept else row["promotionalText"]
+                    self.assertEqual(want, out[loc]["promotionalText"], loc)
+
+    def test_exact_old_text_keeps_the_sentence_in_the_existing_locales(self):
+        self.assertEqual(22, len(self.kept))
+        exact = {loc: {"promotionalText": row["old_promotionalText"], "subtitle": "Sub"}
+                 for loc, row in self.rows.items()}
+        out = store_copy_guard.guarded_locales(self.KEY, exact)
+        for loc in self.kept:
+            self.assertEqual(self.rows[loc]["old_promotionalText"], out[loc]["promotionalText"], loc)
+            self.assertEqual(exact[loc], out[loc], loc)
+        for loc in set(self.rows) - self.kept:
+            self.assertEqual(self.rows[loc]["promotionalText"], out[loc]["promotionalText"], loc)
 
     def test_missing_judgement_module_blocks_only_this_app(self):
         with unittest.mock.patch.object(store_copy_guard, "DUO_LIST_PATH", "/nonexistent/duo_list.py"):

@@ -28,6 +28,17 @@ APPEND_BLOCK_FIELD = "append_blocked_apps"
 DUO_WALLPAPER_IDS = frozenset({"6824946559", "duowallpaperstudio", "com.alice51849.duowallpaperstudio"})
 
 
+# 全域第二道閘（統籌 2026-12-22 19:07）：其他款社群附句是否受 11-18「只要一次就好」限制未裁，維持不附。
+# claim_lines.json 頂層 social_append_hold 預設為真：欄位缺失、格式錯、讀不到都算 hold；只有明文 false 才放行。
+# 與頂層 status 以「暫停」開頭各自獨立，兩者任一成立就不附（duo_line._state 判定；只管發文庫與指南站副本）。
+SOCIAL_HOLD_FIELD = "social_append_hold"
+
+
+def social_append_held(claims) -> bool:
+    """全部款的社群附句是否被全域閘擋住：claims 不是物件、欄位不在、不是布林 false＝擋。"""
+    return not (isinstance(claims, dict) and claims.get(SOCIAL_HOLD_FIELD) is False)
+
+
 def append_blocked(*identities, claims=None) -> bool:
     """這一款是否禁附滿版句（各出口共用的唯一判定）。identities：App Store id、名冊 key、Play 套件名任一；
     claims：claim_lines.json 整份內容，讀不到就傳 None。"""

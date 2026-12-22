@@ -62,9 +62,13 @@ PASSPORT_PRESETS = {
     "tw": {"w": 35.0, "h": 45.0, "top": 4.0, "head_min": 32.0, "head_max": 36.0},
     "jp": {"w": 35.0, "h": 45.0, "top": 4.0, "head_min": 32.0, "head_max": 36.0},
 }
-# Pixel proportions of the two screens Foldable Wallpaper Studio exports
-# (outreach/press/duo_pairs_pack: cover 1398x2034, inner 2853x2007).
-DUO_SCREENS = {"outer": [1398, 2034], "inner": [2853, 2007]}
+# Canvas proportions for the in-browser preview only (press-pack sample pairs,
+# outreach/press/duo_pairs_pack).  Never shown as what the app saves: the
+# "sizes" table restates the current App Store description instead (1.0.8
+# lists 1398 x 2034 for the cover screen and only "a matching inner-screen
+# image" for the inner screen), and geo/tests/test_web_tools_pilot.py checks
+# every "W x H" on the page against data/duowallpaperstudio_full.json.
+DUO_PREVIEW_CANVAS = {"outer": [1398, 2034], "inner": [2853, 2007]}
 
 # Official size table (13-2): photo size and head height (chin to top of head),
 # each row with its official source.  Same numbers as PASSPORT_PRESETS.
@@ -94,13 +98,14 @@ DUO = {
                 "Foldable Wallpaper Studio makes wallpapers in pairs: a close-up for the cover screen "
                 "and the full scene for the inner screen, cut from the same original artwork.",
             ],
-            "sizes_title": "Screen sizes Foldable Wallpaper Studio saves",
-            "sizes_head": ["Screen", "Pixels (width x height)"],
+            "sizes_title": "Images Foldable Wallpaper Studio saves",
+            "sizes_head": ["Screen", "HD export"],
+            "sizes_rows": ["1398 x 2034", "A matching inner-screen image"],
             "sizes_source": "Source: Foldable Wallpaper Studio App Store description",
             "privacy": "Images are not uploaded; only download-button clicks are counted",
             "scope": "Preview only; proportions are approximate",
-            "outer_label": "Cover screen image (closed)",
-            "inner_label": "Inner screen image (open)",
+            "outer_label": "Tall image (cover screen ratio)",
+            "inner_label": "Wide image (inner screen ratio)",
             "one_help": "Choose only one image and it fills both screens.",
             "samples": "Or try a sample pair",
             "sample_names": ["Summer railway", "Glacier aurora", "Clay puppy"],
@@ -139,15 +144,16 @@ DUO = {
             "lead": "設定之前，先看外螢幕和內螢幕兩張桌布放在一起的樣子。",
             "answer": [
                 "這個外螢幕桌布預覽把瘦長的外螢幕圖和偏寬的內螢幕圖並排放在瀏覽器裡，設定前兩邊都能先確認。",
-                "「摺疊手機桌布 - 雙螢幕成對桌布」的桌布成對製作：合上，外螢幕是特寫；展開，內螢幕是整片全景，兩張出自同一幅原創畫面。",
+                "「摺疊手機桌布 - 雙螢幕成對桌布」的桌布成對製作：一組兩張出自同一幅原創畫面，為外螢幕做特寫構圖、為內螢幕做全景構圖。",
             ],
-            "sizes_title": "摺疊手機桌布儲存的螢幕尺寸",
-            "sizes_head": ["螢幕", "像素（寬 x 高）"],
+            "sizes_title": "摺疊手機桌布儲存的圖片",
+            "sizes_head": ["螢幕", "高畫質輸出"],
+            "sizes_rows": ["1398 x 2034", "另附一張內螢幕用圖"],
             "sizes_source": "出處：摺疊手機桌布 App Store 商店說明",
             "privacy": "圖片不會上傳；只計算下載鈕點擊次數",
             "scope": "僅供預覽；比例為近似值",
-            "outer_label": "外螢幕圖片（闔上時）",
-            "inner_label": "內螢幕圖片（打開時）",
+            "outer_label": "瘦長圖片（外螢幕比例）",
+            "inner_label": "偏寬圖片（內螢幕比例）",
             "one_help": "只選一張圖片時，兩個螢幕都會用這張。",
             "samples": "或試試範例配對",
             "sample_names": ["夏日鐵道", "冰河極光", "黏土小狗"],
@@ -182,15 +188,16 @@ DUO = {
             "lead": "設定する前に、カバー画面とメイン画面の壁紙を並べて確認できます。",
             "answer": [
                 "この外画面の壁紙プレビューでは、縦長のカバー画面の画像と横長のメイン画面の画像をブラウザ内で並べ、設定前に両方を確認できます。",
-                "「折りたたみ壁紙 - 外画面と内画面」の壁紙はペアで作られ、閉じれば外画面にクローズアップ、開けば内画面に全景。2枚は同じオリジナル作品から切り出しています。",
+                "「折りたたみ壁紙 - 外画面と内画面」の壁紙はペアで作られ、外画面の比率と内画面の比率に合わせた2枚組です。2枚は同じオリジナル作品から切り出しています。",
             ],
-            "sizes_title": "「折りたたみ壁紙」が保存する画面サイズ",
-            "sizes_head": ["画面", "ピクセル（幅 x 高さ）"],
+            "sizes_title": "「折りたたみ壁紙」が高画質で保存する画像",
+            "sizes_head": ["画面", "保存する画像"],
+            "sizes_rows": ["1398 x 2034ピクセル", "内画面用の画像"],
             "sizes_source": "出典：「折りたたみ壁紙」App Store の説明",
             "privacy": "画像はアップロードされません。ダウンロードボタンのクリック数だけを数えます",
             "scope": "プレビュー専用・比率は目安です",
-            "outer_label": "カバー画面の画像（閉じたとき）",
-            "inner_label": "メイン画面の画像（開いたとき）",
+            "outer_label": "縦長の画像（外画面の比率）",
+            "inner_label": "横長の画像（内画面の比率）",
             "one_help": "1枚だけ選ぶと、両方の画面に同じ画像を使います。",
             "samples": "サンプルのペアで試す",
             "sample_names": ["夏の線路", "氷河とオーロラ", "ねんどの子犬"],
@@ -613,7 +620,8 @@ def _table(head: list[str], rows: list[list[str]]) -> str:
 def _duo_sizes(locale: str) -> str:
     t = DUO["copy"][locale]
     names = (t["outer_title"], t["inner_title"])
-    rows = [[_e(name), f"{w} x {h}"] for name, (w, h) in zip(names, DUO_SCREENS.values(), strict=True)]
+    # Restates the store description's HD export line; no size of our own.
+    rows = [[_e(name), _e(cell)] for name, cell in zip(names, t["sizes_rows"], strict=True)]
     # Plain text: the page keeps only its tracked App Store CTAs.
     source = _e(t["sizes_source"])
     return (f'<section class="card wrap" id="sizes"><h2>{_e(t["sizes_title"])}</h2>'
@@ -668,7 +676,7 @@ def render_duo(locale: str, show_cta: bool, android_apps: dict | None = None) ->
 <div class="field"><label for="zoom">{_e(t["zoom"])}</label><input id="zoom" type="range" min="100" max="300" value="100"><label for="pos-x">{_e(t["pos_x"])}</label><input id="pos-x" type="range" min="0" max="100" value="50"><label for="pos-y">{_e(t["pos_y"])}</label><input id="pos-y" type="range" min="0" max="100" value="50"><label for="inner-x">{_e(t["inner_x"])}</label><input id="inner-x" type="range" min="0" max="100" value="50"></div>
 <div class="row"><button class="button secondary" id="swap" type="button">{_e(t["swap"])}</button></div>
 <p class="status" id="status" aria-live="polite">{_e(t["status_empty"])}</p>
-</div><div class="stage" aria-label="{_e(t["heading"])}"><div class="device outer"><canvas id="outer" width="{DUO_SCREENS["outer"][0] // 3}" height="{DUO_SCREENS["outer"][1] // 3}"></canvas><span>{_e(t["outer_title"])}</span></div><div class="device inner"><canvas id="inner" width="{DUO_SCREENS["inner"][0] // 3}" height="{DUO_SCREENS["inner"][1] // 3}"></canvas><span>{_e(t["inner_title"])}</span></div></div></div></section>
+</div><div class="stage" aria-label="{_e(t["heading"])}"><div class="device outer"><canvas id="outer" width="{DUO_PREVIEW_CANVAS["outer"][0] // 3}" height="{DUO_PREVIEW_CANVAS["outer"][1] // 3}"></canvas><span>{_e(t["outer_title"])}</span></div><div class="device inner"><canvas id="inner" width="{DUO_PREVIEW_CANVAS["inner"][0] // 3}" height="{DUO_PREVIEW_CANVAS["inner"][1] // 3}"></canvas><span>{_e(t["inner_title"])}</span></div></div></div></section>
 <section class="card wrap"><h2>{_e(t["how_title"])}</h2><ul>{how}</ul><p class="help">{_e(t["credit"])}</p></section>
 {_duo_sizes(locale)}{_cta(DUO, locale, show_cta)}</main>
 <script>

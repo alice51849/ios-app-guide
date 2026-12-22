@@ -1,10 +1,10 @@
 {
-  "contract_digest": "327d83b4d0fc399d46f84cc1893323458c12d795be5c0fda606abb6ec89c4bc6",
+  "contract_digest": "f55b54b667083b3543a7d93db3cb153d6ab7093e78ac307e8bcde0f72e28682f",
   "copy_mode": "byte_for_byte",
   "files": [
     {
       "engine_relative_path": "high_intent_decision_routes.py",
-      "sha256": "21e10fbb805ab90eabd277eb0e584e53b5f5d74e6974d72e3bf0aef2265e9101",
+      "sha256": "457e988561f9a547a93b9dfd62c460147157ce3ae5581c25a0f093b34f836fb4",
       "source_path": "geo/high_intent_decision_routes.py",
       "target_path": "_engine/geo/high_intent_decision_routes.py"
     },
@@ -55,6 +55,18 @@
       "sha256": "e8320a7c017fa81af1668ec73414884074b15b134dcb15e00679d1b7a13905e1",
       "source_path": "geo/market_surface_policy.py",
       "target_path": "_engine/geo/market_surface_policy.py"
+    },
+    {
+      "engine_relative_path": "new_url_freeze.py",
+      "sha256": "84d0983af26319fef028394e58167a54f640010d6adfeef45c326afb1b59f458",
+      "source_path": "geo/new_url_freeze.py",
+      "target_path": "_engine/geo/new_url_freeze.py"
+    },
+    {
+      "engine_relative_path": "data/new_url_freeze.json",
+      "sha256": "a444bec038d2c5ad3f06d9e141fda80f89b0efd1de92c08506e29485fbe2fdf3",
+      "source_path": "geo/data/new_url_freeze.json",
+      "target_path": "_engine/geo/data/new_url_freeze.json"
     },
     {
       "engine_relative_path": "gen_market_availability.py",

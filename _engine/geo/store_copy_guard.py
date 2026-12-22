@@ -9,15 +9,26 @@ one retires on its own once its store text is updated and synced into data/. A m
 
 promotionalText works like keywords/subtitle (exact old value). A locale row with
 "while_duo_claim_paused": true applies only while aso/duo/claim_lines.json top-level
-status starts with 暫停 (paused iPhone Duo claim, 11-21 coordinator item 53).
+status starts with 暫停 (paused iPhone Duo claim, 11-21 coordinator item 53), or while the
+App is append-blocked (claim_lines.json append_blocked_apps, 2026-12-22 19:07 ruling, card 1).
+
+An append-blocked App also never gains the full-screen sentence through drifted store
+text: when a locale's promotionalText changed so that no exact row matches, the known
+claim sentences are removed from it. A row with "existing_claim_kept": true is a locale
+whose published pages already carried the sentence before the ruling; it keeps the store
+text (the ruling keeps existing sentences and does not take them down).
 """
 import hashlib
+import importlib.util
 import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GUARD_PATH = os.path.join(HERE, "data", "store_copy_guard.json")
 CLAIM_LINES_PATH = os.path.join(HERE, os.pardir, "aso", "duo", "claim_lines.json")
+DUO_LIST_PATH = os.path.join(HERE, os.pardir, "aso", "duo", "duo_list.py")
+DUO_WALLPAPER_KEY = "duowallpaperstudio"
+CLAIM_FIELDS = ("promo_line_long", "promo_line", "description_block", "social_line")
 
 
 def _sha256(text):
@@ -47,6 +58,44 @@ def duo_claim_paused(path=None):
     return str(status or "").strip().startswith("暫停")
 
 
+def append_blocked(key, claim_lines_path=None):
+    """Shared per-App judgement (duo_list.append_blocked); if it cannot be read, the Duo wallpaper App is blocked."""
+    path = CLAIM_LINES_PATH if claim_lines_path is None else claim_lines_path
+    try:
+        spec = importlib.util.spec_from_file_location("duo_list_for_store_copy_guard", DUO_LIST_PATH)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module.append_blocked_at(path, key)
+    except Exception:  # noqa: BLE001 - no judgement means no claim for this App; other Apps are unchanged
+        return key == DUO_WALLPAPER_KEY
+
+
+def _claim_sentences(locale, row, claim_lines_path=None):
+    """Known claim sentences for a locale: claim_lines.json plus the prefix the guard row removes."""
+    path = CLAIM_LINES_PATH if claim_lines_path is None else claim_lines_path
+    found = []
+    try:
+        with open(path, encoding="utf-8") as f:
+            document = json.load(f)
+    except (OSError, ValueError):
+        document = None
+    for field in CLAIM_FIELDS:
+        lines = document.get(field) if isinstance(document, dict) else None
+        found.append(lines.get(locale) if isinstance(lines, dict) else None)
+    old, new = row.get("old_promotionalText"), row.get("promotionalText")
+    if isinstance(old, str) and isinstance(new, str) and new and old.endswith(new):
+        found.append(old[: -len(new)])
+    return sorted({s.strip() for s in found if isinstance(s, str) and s.strip()}, key=len, reverse=True)
+
+
+def _without_claim(text, sentences):
+    for sentence in sentences:
+        if sentence in text:
+            head, _, tail = text.partition(sentence)
+            text = (head.rstrip() + " " + tail.lstrip()).strip() if head.strip() else tail.strip()
+    return text
+
+
 def _stat(path):
     try:
         stat = os.stat(path)
@@ -60,7 +109,7 @@ def guard_signature(path=None):
     stat = _stat(path)
     if stat is None:
         return None
-    return (*stat, _stat(CLAIM_LINES_PATH))
+    return (*stat, _stat(CLAIM_LINES_PATH), _stat(DUO_LIST_PATH))
 
 
 def guarded_locales(key, values, path=None, claim_lines_path=None):
@@ -72,10 +121,13 @@ def guarded_locales(key, values, path=None, claim_lines_path=None):
     store copy for that field is updated.
     """
     rows = load_guard(path).get(key)
+    blocked = append_blocked(key, claim_lines_path)
     if not isinstance(rows, dict):
-        return values
+        if not blocked:
+            return values
+        rows = {}
     result = dict(values)
-    paused = None
+    paused = True if blocked else None
     for locale, row in rows.items():
         current = values.get(locale)
         if not isinstance(current, dict) or not isinstance(row, dict):
@@ -85,6 +137,8 @@ def guarded_locales(key, values, path=None, claim_lines_path=None):
                 paused = duo_claim_paused(claim_lines_path)
             if not paused:
                 continue
+        if row.get("existing_claim_kept") is True:
+            continue  # published pages already carry the sentence; the ruling keeps it even when the store text is the old exact value
         updated = dict(current)
         if "description" in row and _sha256(
             current.get("description", "")
@@ -95,4 +149,19 @@ def guarded_locales(key, values, path=None, claim_lines_path=None):
                 updated[field] = row[field]
         if updated != current:
             result[locale] = updated
+    if blocked:
+        _strip_claims(rows, result, claim_lines_path)
     return result
+
+
+def _strip_claims(rows, result, claim_lines_path):
+    for locale, current in result.items():
+        row = rows.get(locale)
+        row = row if isinstance(row, dict) else {}
+        text = current.get("promotionalText") if isinstance(current, dict) else None
+        if not isinstance(text, str) or row.get("existing_claim_kept") is True:
+            continue
+        clean = _without_claim(text, _claim_sentences(locale, row, claim_lines_path))
+        if clean != text:
+            # Generators need a non-empty value; the subtitle carries no claim.
+            result[locale] = {**current, "promotionalText": clean or current.get("subtitle") or ""}

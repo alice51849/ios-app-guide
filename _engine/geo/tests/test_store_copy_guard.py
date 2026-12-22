@@ -10,6 +10,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+import unittest.mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
@@ -171,6 +172,72 @@ class RealDuoWallpaperGuardTests(unittest.TestCase):
             self.assertTrue(new and old.endswith(new) and len(new) < len(old), locale)
             self.assertIn("Duo", old[: len(old) - len(new)], locale)
             self.assertNotIn("Duo", new.split()[0] if new.split() else "", locale)
+
+
+class AppendBlockedGuardTests(unittest.TestCase):
+    """2026-12-22 19:07 ruling, card 1: per-App block, real claim_lines.json."""
+    KEY = "duowallpaperstudio"
+
+    def setUp(self):
+        self.claims = json.loads(Path(store_copy_guard.CLAIM_LINES_PATH).read_text(encoding="utf-8"))
+        self.rows = store_copy_guard.load_guard()[self.KEY]
+        self.kept = {loc for loc, row in self.rows.items() if row.get("existing_claim_kept")}
+
+    def drifted(self):
+        return {loc: {"promotionalText": f"{line} New store text.", "subtitle": "Sub"}
+                for loc, line in self.claims["promo_line"].items()}
+
+    def test_drifted_store_text_never_gains_the_claim(self):
+        out = store_copy_guard.guarded_locales(self.KEY, self.drifted())
+        self.assertEqual(50, len(out))
+        for loc, row in out.items():
+            if loc not in self.kept:
+                self.assertEqual("New store text.", row["promotionalText"], loc)
+
+    def test_existing_locales_keep_their_published_sentence(self):
+        self.assertEqual(22, len(self.kept))
+        values = self.drifted()
+        out = store_copy_guard.guarded_locales(self.KEY, values)
+        for loc in self.kept:
+            self.assertEqual(values[loc], out[loc], loc)
+
+    def test_exact_rows_apply_without_the_field_or_the_file(self):
+        exact = {loc: {"promotionalText": row["old_promotionalText"], "subtitle": "Sub"}
+                 for loc, row in self.rows.items()}
+        with tempfile.TemporaryDirectory() as tmp:
+            no_field = Path(tmp) / "claims.json"
+            no_field.write_text(json.dumps({k: v for k, v in self.claims.items() if k != "append_blocked_apps"},
+                                           ensure_ascii=False), encoding="utf-8")
+            for path in (None, no_field, Path(tmp) / "absent.json"):
+                out = store_copy_guard.guarded_locales(self.KEY, exact, claim_lines_path=path)
+                for loc, row in self.rows.items():
+                    want = row["old_promotionalText"] if loc in self.kept else row["promotionalText"]
+                    self.assertEqual(want, out[loc]["promotionalText"], loc)
+
+    def test_exact_old_text_keeps_the_sentence_in_the_existing_locales(self):
+        self.assertEqual(22, len(self.kept))
+        exact = {loc: {"promotionalText": row["old_promotionalText"], "subtitle": "Sub"}
+                 for loc, row in self.rows.items()}
+        out = store_copy_guard.guarded_locales(self.KEY, exact)
+        for loc in self.kept:
+            self.assertEqual(self.rows[loc]["old_promotionalText"], out[loc]["promotionalText"], loc)
+            self.assertEqual(exact[loc], out[loc], loc)
+        for loc in set(self.rows) - self.kept:
+            self.assertEqual(self.rows[loc]["promotionalText"], out[loc]["promotionalText"], loc)
+
+    def test_missing_judgement_module_blocks_only_this_app(self):
+        with unittest.mock.patch.object(store_copy_guard, "DUO_LIST_PATH", "/nonexistent/duo_list.py"):
+            self.assertTrue(store_copy_guard.append_blocked(self.KEY))
+            self.assertFalse(store_copy_guard.append_blocked("mochi"))
+
+    def test_other_apps_keep_the_claim(self):
+        values = self.drifted()
+        self.assertEqual(values, store_copy_guard.guarded_locales("mochi", values))
+        self.assertEqual(values, store_copy_guard.guarded_locales("mochi", values, claim_lines_path="/nonexistent"))
+
+    def test_claim_only_text_falls_back_to_the_subtitle(self):
+        values = {"en-US": {"promotionalText": self.claims["promo_line"]["en-US"], "subtitle": "Sub"}}
+        self.assertEqual("Sub", store_copy_guard.guarded_locales(self.KEY, values)["en-US"]["promotionalText"])
 
 
 if __name__ == "__main__":

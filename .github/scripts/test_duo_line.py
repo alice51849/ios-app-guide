@@ -242,5 +242,53 @@ class DuoOutletTest(unittest.TestCase):
         with mock.patch.dict(C.post_qa.LIMITS, {"threads": len(plain) + len(LINE)}):
             self.assertEqual(C.caption(clip, "threads"), plain)
 
+class AppendBlockedTest(unittest.TestCase):
+    """統籌 2026-12-22 19:07 加輪卡一：真實副本 claim_lines.json，雙螢幕桌布 50 語系一句都不附；欄位缺失照樣不附。"""
+    DUO = ("6824946559", "duowallpaperstudio", "https://apps.apple.com/app/id6824946559?ct=x")
+
+    def setUp(self):
+        self.old = os.environ.pop("DUO_DATA_ROOT", None)
+        D.reset()
+
+    def tearDown(self):
+        os.environ.pop("DUO_DATA_ROOT", None)
+        if self.old is not None:
+            os.environ["DUO_DATA_ROOT"] = self.old
+        D.reset()
+
+    def assert_blocked(self, claims):
+        locales = list(claims["social_line"])
+        self.assertEqual(50, len(locales))
+        rows = json.loads((CLAIMS.parents[2] / "ops/company/duo_verified.json").read_text(encoding="utf-8"))["verified"]
+        version = next(r["live_version"] for r in rows if str(r.get("asc_app_id")) == "6824946559")
+        for loc in locales:
+            for app in self.DUO:
+                self.assertEqual("", D.line(app, loc, lambda _id: version), (app, loc))
+                self.assertEqual("Hi", D.append("Hi", app, loc, lookup=lambda _id: version), (app, loc))
+            self.assertTrue(D.known_lines(loc), loc)   # 已發過比對照常
+
+    def test_real_copy_never_appends_to_the_duo_wallpaper(self):
+        claims = json.loads(CLAIMS.read_text(encoding="utf-8"))
+        self.assertIn("6824946559", claims["append_blocked_apps"])
+        self.assertFalse(copied_paused())              # 擋住的是按款欄位，不是全域暫停
+        self.assert_blocked(claims)
+        self.assertTrue(D.line("6785004775", "en-US", lambda _id: D._state()[0]["6785004775"]["live_version"]))   # 其他款照正本規則
+
+    def test_missing_field_still_blocks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for name in ("aso/duo/duo_list.py", "aso/duo/review_second_model.json", "ops/company/duo_verified.json",
+                         "geo/live_app_manifest.json"):
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(CLAIMS.parents[2] / name, root / name)
+            claims = json.loads(CLAIMS.read_text(encoding="utf-8"))
+            claims.pop("append_blocked_apps")
+            (root / "aso/duo/claim_lines.json").write_text(json.dumps(claims, ensure_ascii=False), encoding="utf-8")
+            os.environ["DUO_DATA_ROOT"] = str(root)
+            D.reset()
+            self.assert_blocked(claims)
+            self.assertTrue(D.line("6785004775", "en-US", lambda _id: D._state()[0]["6785004775"]["live_version"]))
+
+
 if __name__ == "__main__":
     unittest.main()

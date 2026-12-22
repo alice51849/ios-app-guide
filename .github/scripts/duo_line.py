@@ -7,6 +7,8 @@ threads-autopilot duo_line.py（aso/duo/sync_duo_copies.py 複製並記錄雜湊
   * 款只取 aso/duo/duo_list.py 的 load()（不另抄清單）；句子只取 aso/duo/claim_lines.json 的 social_line，
     且 aso/duo/review_second_model.json 該語系 social_line 複審 PASS、句子一字不差；
   * 公開查詢（iTunes Lookup）讀到的線上版本號要等於清單的 live_version，查不到或不同就不加；
+  * claim_lines.json 的 append_blocked_apps 列出的款一律不加（判定共用 duo_list.append_blocked；雙螢幕桌布在欄位
+    缺失或讀不到時也不加，統籌 2026-12-22 19:07 加輪卡一）；
   * 加上去會超過平台字數上限就不加（寧可不加，也不讓發文失敗或擠掉下載連結）；文字已含 iPhone Duo 也不加。
 資料位置（找第一個有 aso/duo/duo_list.py 的）：本檔旁的 duo_source/（threads-autopilot）、
 repo 根的 _engine/（ios-app-guide）、repo 根（00_GrowthEngine）；環境變數 DUO_DATA_ROOT 可指定。
@@ -52,6 +54,7 @@ def _state():
         apps, _rejected, error = module.load()
         claims = json.loads((root / "aso" / "duo" / "claim_lines.json").read_text(encoding="utf-8"))
         lines = claims.get("social_line")
+        apps = [a for a in apps if not module.append_blocked(a["app_id"], a["slug"], claims=claims)]
         review = json.loads((root / "aso" / "duo" / "review_second_model.json").read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001 - 讀不了就不宣稱
         return {}, {}, {}

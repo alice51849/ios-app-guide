@@ -587,7 +587,7 @@ def lookup_versions(app_ids, opener=urllib.request.urlopen) -> dict[str, str]:
     return out
 
 
-def claimable_apps(load=duo_list.load, versions=None) -> tuple[dict[str, str], list[dict]]:
+def claimable_apps(load=duo_list.load, versions=None, claim_lines: Path = CLAIM_LINES) -> tuple[dict[str, str], list[dict]]:
     """{key: app_id} that may carry the iPhone Duo claim right now, and the refusals."""
     apps, rejected, error = load()
     if error:
@@ -595,6 +595,9 @@ def claimable_apps(load=duo_list.load, versions=None) -> tuple[dict[str, str], l
     live = lookup_versions(a["app_id"] for a in apps) if versions is None else versions
     out, refused = {}, list(rejected)
     for app in apps:
+        if duo_list.append_blocked_at(claim_lines, app["app_id"], app["slug"]):
+            refused.append({"source_key": app["source_key"], "app_id": app["app_id"], "reason": "append_blocked"})
+            continue
         if live.get(app["app_id"]) != app["live_version"]:
             refused.append({"source_key": app["source_key"], "app_id": app["app_id"],
                             "reason": f"live_version_mismatch:{live.get(app['app_id'])!r}"})

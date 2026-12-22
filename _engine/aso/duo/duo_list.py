@@ -20,6 +20,37 @@ VERIFIED_PATH = ROOT / "ops" / "company" / "duo_verified.json"
 MANIFEST_PATH = ROOT / "geo" / "live_app_manifest.json"
 
 
+CLAIM_LINES_PATH = ROOT / "aso" / "duo" / "claim_lines.json"
+# 按款禁附（統籌 2026-12-22 19:07 加輪卡一）：claim_lines.json 頂層 append_blocked_apps 列出的款，任何出口不得自動附或
+# 新寫 iPhone Duo 滿版句；其他款不受影響。雙螢幕桌布欄位缺失、格式不對或整份讀不到時一律禁附（fail closed）；
+# 實機查證通過後，統籌裁定才把它從欄位拿掉（欄位留著、清單不含本款＝解除）。
+APPEND_BLOCK_FIELD = "append_blocked_apps"
+DUO_WALLPAPER_IDS = frozenset({"6824946559", "duowallpaperstudio", "com.alice51849.duowallpaperstudio"})
+
+
+def append_blocked(*identities, claims=None) -> bool:
+    """這一款是否禁附滿版句（各出口共用的唯一判定）。identities：App Store id、名冊 key、Play 套件名任一；
+    claims：claim_lines.json 整份內容，讀不到就傳 None。"""
+    mine = {str(i).strip().lower() for i in identities if i}
+    if mine & DUO_WALLPAPER_IDS:
+        mine |= DUO_WALLPAPER_IDS
+    field = claims.get(APPEND_BLOCK_FIELD) if isinstance(claims, dict) else None
+    valid = isinstance(field, list) and all(isinstance(x, str) and x.strip() for x in field)
+    if not valid and mine & DUO_WALLPAPER_IDS:
+        return True
+    listed = {x.strip().lower() for x in field if isinstance(x, str)} if isinstance(field, list) else set()
+    return bool(mine & listed)
+
+
+def append_blocked_at(claim_lines_path, *identities) -> bool:
+    """同 append_blocked，自己讀 claim_lines.json（讀不到＝None，雙螢幕桌布照樣禁附）。"""
+    try:
+        claims = json.loads(Path(claim_lines_path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        claims = None
+    return append_blocked(*identities, claims=claims)
+
+
 def _manifest_by_id(manifest_path):
     try:
         apps = json.loads(Path(manifest_path).read_text(encoding="utf-8")).get("apps", {})

@@ -70,6 +70,15 @@ class ClaimGateTests(unittest.TestCase):
             self.assertNotIn("duo-badge\">", source, relative)
             self.assertNotIn("真正滿版", source, relative)
 
+    def test_append_blocked_app_is_never_claimable(self):
+        apps = [{"source_key": k, "slug": k, "app_id": i, "live_version": "1.0"}
+                for k, i in (("duowallpaperstudio", "6824946559"), ("mochi", "6785004775"))]
+        versions = {a["app_id"]: "1.0" for a in apps}
+        for claims in (gen.CLAIM_LINES, gen.ROOT / "no_such_claim_lines.json"):
+            out, refused = gen.claimable_apps(load=lambda: (apps, [], None), versions=versions, claim_lines=claims)
+            self.assertEqual({"mochi": "6785004775"}, out)
+            self.assertEqual(["append_blocked"], [r["reason"] for r in refused])
+
     def test_every_listed_app_has_a_line_and_one_group(self):
         grouped = [key for _, keys in gen.DUO_GROUPS for key in keys]
         self.assertEqual(len(grouped), len(set(grouped)))

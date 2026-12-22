@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-21T12:10:06+0800",
+ "source_generated": "2026-12-23T00:59:25+0800",
  "count": 62,
- "content_sha256": "b04a487ed5705582638acb3e3c33c1f54fa4e656f914c3e71f0c9b0805a5de85",
+ "content_sha256": "33cf9851156f411ae7caa8943c156e25ae02e7265bdc62a183acb9dbdc34270f",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -199,11 +199,11 @@
    "copy": {
     "en-US": {
      "title": "DailyMate Lite: Phrasebook",
-     "short_description": "Travel phrasebook and speaking practice in 50 languages with natural replies"
+     "short_description": "Travel phrasebook and speaking practice: 50 languages with natural replies"
     },
     "zh-TW": {
      "title": "DailyMate Lite：開口練習",
-     "short_description": "出國點餐、問路、出差都用得上：英文、日語、韓語等 50 種語言的情境會話與口說練習"
+     "short_description": "開口練習：出國點餐、問路、出差都用得上，50 種語言情境會話與口說練習"
     }
    }
   },

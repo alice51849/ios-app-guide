@@ -324,8 +324,8 @@ WALLPAPER_GALLERY = {
             "how_title": "How to use a pair",
             "how": [
                 "On iPhone, the app saves each pair as two images to Photos, one for each screen.",
-                "iOS does not let an app change your wallpaper, so the iPhone app's Settings tab shows how to set "
-                "the cover screen and the inner screen in a few steps.",
+                "iOS does not let apps change your wallpaper automatically, so after you save, you apply the saved "
+                "images yourself in iOS wallpaper settings.",
             ],
             "note": "iPhone is a trademark of Apple Inc., registered in the U.S. and other countries. "
                     "This page is not made or endorsed by Apple.",
@@ -334,7 +334,7 @@ WALLPAPER_GALLERY = {
         },
         "ja": {
             "title": "折りたたみスマホ 壁紙ギャラリー｜外画面と内画面のペア壁紙",
-            "description": "折りたたみ壁紙アプリ「折りたたみ壁紙 - 外画面と内画面」のペア壁紙。閉じれば外画面にクローズアップ、開けば内画面に全景。2枚は同じオリジナル作品から切り出しています。",
+            "description": "折りたたみ壁紙アプリ「折りたたみ壁紙 - 外画面と内画面」のペア壁紙。外画面の比率と内画面の比率に合わせた2枚組です。2枚は同じオリジナル作品から切り出しています。",
             "tools": "ツール",
             "heading": "折りたたみスマホ 壁紙ギャラリー：外画面と内画面のペア",
             "answer": [
@@ -354,7 +354,7 @@ WALLPAPER_GALLERY = {
             "how_title": "ペア壁紙の使い方",
             "how": [
                 "iPhone版アプリで保存すると、外画面用と内画面用の2枚が写真に保存されます。",
-                "外画面にはクローズアップ、内画面には全景を設定します。",
+                "iOSではアプリが壁紙を自動で変更することはできません。保存後、iOSの壁紙設定からご自身で適用します。",
             ],
             "note": "iPhoneは米国およびその他の国で登録されたApple Inc.の商標です。このページはAppleが作成・推奨したものではありません。",
             "index_title": "折りたたみスマホ 壁紙ギャラリー",
@@ -362,7 +362,7 @@ WALLPAPER_GALLERY = {
         },
         "ko": {
             "title": "폴더블 배경화면 갤러리 | 커버 화면·메인 화면 세트",
-            "description": "폴더블 배경화면 - 커버·메인 세트 앱의 세트 배경화면. 접으면 커버 화면에 클로즈업, 펼치면 메인 화면에 같은 장면의 전경이 펼쳐집니다.",
+            "description": "폴더블 배경화면 - 커버·메인 세트 앱의 세트 배경화면. 하나의 원본 작품에서 커버 화면용 클로즈업과 메인 화면용 전경을 잘라 냈습니다.",
             "tools": "도구",
             "heading": "폴더블 배경화면 갤러리: 커버 화면과 메인 화면 세트",
             "answer": [
@@ -382,7 +382,7 @@ WALLPAPER_GALLERY = {
             "how_title": "세트 배경화면 사용법",
             "how": [
                 "iPhone 앱에서 저장하면 커버 화면용과 메인 화면용 두 장이 사진 앱에 저장됩니다.",
-                "iOS에서는 앱이 배경화면을 자동으로 바꿀 수 없어서, iPhone 앱의 설정 탭에서 적용 방법을 짧게 안내합니다.",
+                "iOS에서는 앱이 배경화면을 자동으로 바꿀 수 없으므로, 저장한 이미지로 iOS 배경화면 설정에서 직접 바꾸면 됩니다.",
             ],
             "note": "iPhone은 미국 및 기타 국가에 등록된 Apple Inc.의 상표입니다. 이 페이지는 Apple이 만들거나 보증하지 않았습니다.",
             "index_title": "폴더블 배경화면 갤러리",
@@ -390,7 +390,7 @@ WALLPAPER_GALLERY = {
         },
         "zh-Hant": {
             "title": "摺疊手機桌布圖庫｜外螢幕＋內螢幕成對桌布",
-            "description": "「摺疊手機桌布 - 雙螢幕成對桌布」的成對桌布：合上，外螢幕是特寫；展開，內螢幕是整片全景，兩張出自同一幅原創畫面。",
+            "description": "「摺疊手機桌布 - 雙螢幕成對桌布」的成對桌布：一組兩張出自同一幅原創畫面，為外螢幕做特寫構圖、為內螢幕做全景構圖。",
             "tools": "工具",
             "heading": "摺疊手機桌布圖庫：外螢幕與內螢幕成對桌布",
             "answer": [
@@ -410,7 +410,7 @@ WALLPAPER_GALLERY = {
             "how_title": "成對桌布怎麼用",
             "how": [
                 "在 iPhone 版 App 裡儲存，外螢幕與內螢幕各一張會存到「照片」。",
-                "iOS 不允許 App 自動換桌布，儲存後在「設定」分頁有外螢幕與內螢幕的簡短教學。",
+                "iOS 不允許 App 自動換桌布，請在 iOS 桌布設定自己套用這兩張。",
             ],
             "note": "iPhone 是 Apple Inc. 在美國及其他國家註冊的商標。本頁並非 Apple 製作或背書。",
             "index_title": "摺疊手機桌布圖庫",
@@ -438,7 +438,7 @@ WALLPAPER_GALLERY = {
             "how_title": "So nutzt du ein Paar",
             "how": [
                 "Die iPhone-App speichert jedes Paar als zwei Bilder, eines für jedes Display.",
-                "Eine kurze Anleitung in den Einstellungen der iPhone-App zeigt, wie du Außen- und Innendisplay einrichtest.",
+                "iOS lässt Apps das Hintergrundbild nicht ändern, deshalb legst du die beiden Bilder selbst in den iOS-Einstellungen für Hintergrundbilder fest.",
             ],
             "note": "iPhone ist eine Marke der Apple Inc., die in den USA und weiteren Ländern eingetragen ist. Diese Seite stammt nicht von Apple und wird nicht von Apple unterstützt.",
             "index_title": "Galerie: Foldable Hintergrundbilder",
@@ -466,7 +466,8 @@ WALLPAPER_GALLERY = {
             "how_title": "Utiliser une paire",
             "how": [
                 "Sur iPhone, l'app enregistre chaque paire en deux images dans Photos, une par écran.",
-                "Réglez le gros plan sur l'écran externe et toute la scène sur l'écran interne.",
+                "iOS ne permet pas à une app de changer le fond d'écran automatiquement : vous définissez vous-même "
+                "les images enregistrées comme fond d'écran dans les réglages d'iOS.",
             ],
             "note": "iPhone est une marque d'Apple Inc., déposée aux États-Unis et dans d'autres pays. Cette page n'est ni créée ni approuvée par Apple.",
             "index_title": "Galerie de fonds d'écran pliables",
@@ -494,7 +495,8 @@ WALLPAPER_GALLERY = {
             "how_title": "Como usar um par",
             "how": [
                 "No iPhone, o app salva cada par como duas imagens no app Fotos, uma para cada tela.",
-                "Depois de salvar, a aba de ajustes do app para iPhone mostra um passo a passo curto para as duas telas.",
+                "O iOS não permite que apps troquem o papel de parede sozinhos. Depois de salvar as duas imagens no "
+                "app Fotos, você mesmo as aplica nos ajustes de papel de parede do iOS.",
             ],
             "note": "iPhone é uma marca registrada da Apple Inc. nos EUA e em outros países. Esta página não foi criada nem endossada pela Apple.",
             "index_title": "Galeria de papel de parede dobrável",

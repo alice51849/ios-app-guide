@@ -173,6 +173,30 @@ class WallpaperGalleryPageTest(unittest.TestCase):
             self.assertIn("1398 x 2034", " ".join(copy["answer"]))
             self.assertIn("300", copy["hero_text"])
 
+    def test_no_closed_open_landing_or_in_app_tutorial_lines(self):
+        # duo_claim_rules.md section 8 C2/C4/C5 (closed -> close-up, open -> whole scene) and
+        # B1/B6 (the app's Settings tab tutorial); 12-01 ruling 2026-12-01_0107_extra 二之4.
+        pages = self.tree()
+        self.build(pages)
+        banned = ("合上，外螢幕", "展開，內螢幕", "閉じれば", "開けば", "접으면", "펼치면",
+                  "「設定」分頁", "Einstellungen der iPhone-App",
+                  # 12-01 2.7 review must-fix 2: en/ko/pt-BR in-app tutorial, ja/fr-FR closed/open landing.
+                  "Settings tab", "설정 탭", "aba de ajustes", "Réglez le gros plan", "全景を設定")
+        for locale in STORE_LOCALE:
+            page = self.page(pages, locale)
+            blob = json.dumps(GALLERY["copy"][locale], ensure_ascii=False)
+            for phrase in banned:
+                self.assertNotIn(phrase, page, (locale, phrase))
+                self.assertNotIn(phrase, blob, (locale, phrase))
+
+    def test_how_apply_line_is_the_store_description_line(self):
+        # 12-01 2.7 review must-fix 2: the second how line restates the 1.0.8 store description
+        # word for word (apply in iOS wallpaper settings yourself), not an in-app tutorial.
+        for locale in ("en", "ja", "ko", "fr-FR", "pt-BR"):
+            line = GALLERY["copy"][locale]["how"][1]
+            description = STORE[STORE_LOCALE[locale]]["description"]
+            self.assertIn(line.rstrip("."), description, locale)
+
     def test_fail_closed(self):
         for kwargs, originals in (({"android": {}}, True), ({"live": ()}, True), ({}, False)):
             pages = self.tree(originals=originals)

@@ -17,6 +17,11 @@ text: when a locale's promotionalText changed so that no exact row matches, the 
 claim sentences are removed from it. A row with "existing_claim_kept": true is a locale
 whose published pages already carried the sentence before the ruling; it keeps the store
 text (the ruling keeps existing sentences and does not take them down).
+
+Fields listed in a row's "always_fields" apply whether or not the claim is paused
+(each still only while its data value equals the recorded old value): used for a
+store line that duo_claim_rules.md section 8 blocks on the guide site until the
+store text itself changes (12-01 coordinator ruling 2026-12-01_0107_extra 二之4②).
 """
 import hashlib
 import importlib.util
@@ -112,6 +117,9 @@ def guard_signature(path=None):
     return (*stat, _stat(CLAIM_LINES_PATH), _stat(DUO_LIST_PATH))
 
 
+FIELDS = ("description", "keywords", "subtitle", "promotionalText")
+
+
 def guarded_locales(key, values, path=None, claim_lines_path=None):
     """Return values with each guarded field applied while it is still old.
 
@@ -132,20 +140,25 @@ def guarded_locales(key, values, path=None, claim_lines_path=None):
         current = values.get(locale)
         if not isinstance(current, dict) or not isinstance(row, dict):
             continue
+        fields = FIELDS
         if row.get("while_duo_claim_paused"):
             if paused is None:
                 paused = duo_claim_paused(claim_lines_path)
             if not paused:
-                continue
+                always = row.get("always_fields")
+                always = always if isinstance(always, list) else []
+                fields = tuple(field for field in FIELDS if field in always)
+                if not fields:
+                    continue
         if row.get("existing_claim_kept") is True:
             continue  # published pages already carry the sentence; the ruling keeps it even when the store text is the old exact value
         updated = dict(current)
-        if "description" in row and _sha256(
+        if "description" in fields and "description" in row and _sha256(
             current.get("description", "")
         ) == row.get("old_sha256"):
             updated["description"] = row["description"]
         for field in ("keywords", "subtitle", "promotionalText"):
-            if field in row and current.get(field) == row.get(f"old_{field}"):
+            if field in fields and field in row and current.get(field) == row.get(f"old_{field}"):
                 updated[field] = row[field]
         if updated != current:
             result[locale] = updated

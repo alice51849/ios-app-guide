@@ -29,6 +29,7 @@ import xml.etree.ElementTree as ET
 import app_store_storefronts
 import conversion_route_contract
 import gen_store_attribution
+import new_url_freeze
 from official_locales import OFFICIAL_LOCALES
 import sync_standard_site
 from site_config import PUBLIC_SITE
@@ -53,6 +54,8 @@ SYNC_ENGINE_FILES = (
     Path("gen_store_attribution.py"),
     Path("market_availability.py"),
     Path("market_surface_policy.py"),
+    Path("new_url_freeze.py"),
+    Path("data") / "new_url_freeze.json",
     Path("gen_market_availability.py"),
     Path("official_locales.py"),
     Path("publish.py"),
@@ -93,6 +96,9 @@ MANAGED_OUTPUT_KINDS = frozenset(
 PERCENT_CONFUSABLES = frozenset({"\u0025", "\u066a", "\ufe6a", "\uff05"})
 RELEASE_STATE_EXACT = "exact"
 RELEASE_STATE_INVENTORY_GAP = "degraded_missing_route_copy"
+# 甲′（審核員 12-22 定案，reports/yi_review/log.md「12-22 18:xx」）：停增網址凍結期間，
+# 還沒有決策路由的新款最多豁免幾款；超過就整批不豁免，照舊嚴格擋部署。
+FROZEN_ROUTE_EXEMPT_LIMIT = 2
 INTENT_TYPES = frozenset(
     {"problem_aware", "alternative", "workflow", "privacy_pay_once"}
 )
@@ -442,12 +448,15 @@ def deployment_identity(route_manifest_digest: str) -> str:
     return f"{DEPLOYMENT_ID_PREFIX}:{route_manifest_digest}"
 
 
+def _app_keys_digest(keys: Iterable[str]) -> str:
+    return hashlib.sha256("\n".join(sorted(keys)).encode("utf-8")).hexdigest()
+
+
 def _inventory_digests(
     apps: Iterable[dict[str, Any]],
 ) -> tuple[str, str]:
     projection = _inventory_projection(apps)
-    keys = "\n".join(str(app["key"]) for app in projection)
-    return hashlib.sha256(keys.encode("utf-8")).hexdigest(), _sha256_json(
+    return _app_keys_digest(str(app["key"]) for app in projection), _sha256_json(
         projection
     )
 
@@ -603,6 +612,59 @@ def load_route_source(path: Path = SOURCE_PATH) -> dict[str, Any]:
     return payload
 
 
+def _decision_route_probe(key: str) -> list[re.Pattern[str]]:
+    """Every tracked decision-route page of one App, in any locale."""
+    return [re.compile(rf"(?:[^/]+/)?decide/{re.escape(key)}/.+")]
+
+
+def frozen_route_exempt_keys(
+    output_dir: Path | None,
+    app_keys: Iterable[str],
+    contracted_keys: Iterable[str],
+) -> list[str]:
+    """Apps whose missing decision route is caused only by the new-URL freeze.
+
+    All three must hold: the App is outside the reviewed route contract, the
+    freeze is in force for ``output_dir`` (flag on, Git repository root), and
+    the site HEAD tracks no decision page of that App in any locale. The
+    working tree is never consulted. Over the limit nothing is exempt.
+    """
+    candidates = sorted(set(app_keys) - set(contracted_keys))
+    if output_dir is None or not candidates:
+        return []
+    exempt = sorted(
+        new_url_freeze.frozen_out_app_keys(
+            Path(output_dir),
+            candidates,
+            _decision_route_probe,
+            flag_path=new_url_freeze.FLAG_PATH,
+        )
+    )
+    if len(exempt) > FROZEN_ROUTE_EXEMPT_LIMIT:
+        print(
+            "::warning::High-intent freeze exemption refused: "
+            f"{len(exempt)} apps exceed the limit of "
+            f"{FROZEN_ROUTE_EXEMPT_LIMIT}: {exempt}",
+            file=sys.stderr,
+        )
+        return []
+    if exempt:
+        print(
+            "High-intent freeze exemption (no decision route while new URLs "
+            f"are frozen; limit {FROZEN_ROUTE_EXEMPT_LIMIT}): {exempt}",
+            file=sys.stderr,
+        )
+    return exempt
+
+
+def _deployment_eligible(report: dict[str, Any]) -> bool:
+    """Exact releases, or gaps that are all frozen-out, may be deployed."""
+    gaps = report["coverage"]["missing_route_app_keys"]
+    return report["release_state"] == RELEASE_STATE_EXACT or (
+        bool(gaps) and set(gaps) <= set(report.get("frozen_route_exempt_app_keys", []))
+    )
+
+
 def validate_inventory_binding(
     source: dict[str, Any],
     apps: dict[str, dict[str, Any]],
@@ -615,6 +677,7 @@ def _validate_inventory_binding(
     apps: dict[str, dict[str, Any]],
     *,
     allow_new_live_apps: bool,
+    exempt_app_keys: Iterable[str] = (),
 ) -> tuple[dict[str, Any], list[str]]:
     expectations = release_expectations(source)
     expected_keys = set(expectations["app_keys"])
@@ -648,10 +711,11 @@ def _validate_inventory_binding(
             f"fingerprints: {fingerprints})"
         )
     extra = sorted(current_keys - expected_keys)
-    if extra and not allow_new_live_apps:
+    unreviewed = sorted(set(extra) - set(exempt_app_keys))
+    if unreviewed and not allow_new_live_apps:
         raise ValueError(
             "Every current public app needs reviewed native route copy: "
-            f"missing={extra}"
+            f"missing={unreviewed}"
         )
     return expectations, extra
 
@@ -776,11 +840,13 @@ def _validate_source_binding(
     apps: dict[str, dict[str, Any]],
     *,
     allow_new_live_apps: bool,
+    exempt_app_keys: Iterable[str] = (),
 ) -> tuple[dict[str, dict[str, Any]], list[str], dict[str, Any]]:
     expectations, inventory_gaps = _validate_inventory_binding(
         source,
         apps,
         allow_new_live_apps=allow_new_live_apps,
+        exempt_app_keys=exempt_app_keys,
     )
     expected_keys = set(expectations["app_keys"])
     routes: dict[str, dict[str, Any]] = {}
@@ -1211,19 +1277,24 @@ def build(
     source_path: Path = SOURCE_PATH,
     provider_token: str,
     allow_new_live_app_gaps: bool = False,
+    output_dir: Path | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     inventory_path = inventory_path or PAGES / "data" / INVENTORY_FILENAME
     apps = load_inventory(inventory_path)
     source = load_route_source(source_path)
+    exempt_keys = frozen_route_exempt_keys(
+        output_dir, apps, release_expectations(source)["app_keys"],
+    )
     routes, inventory_gaps, expectations = _validate_source_binding(
         source,
         apps,
         allow_new_live_apps=allow_new_live_app_gaps,
+        exempt_app_keys=exempt_keys,
     )
     if inventory_gaps:
         # 備案：新上線、還沒有複審過路線文案的款只略過那幾款並明確警告，
         # 不讓整輪失敗；有文案的款照舊嚴格檢查。正式部署（prepare_pages_
-        # deployment）仍走嚴格模式。
+        # deployment）仍走嚴格模式，只放行 frozen_route_exempt_keys 的款。
         print(
             "::warning::High-intent routes skipped apps without reviewed "
             f"native route copy: {inventory_gaps}",
@@ -1463,13 +1534,16 @@ def build(
         "locales": locale_rows,
         "apps": app_rows,
     }
+    if inventory_gaps and exempt_keys:
+        report["frozen_route_exempt_app_keys"] = exempt_keys
     if not report["quality"]["all_gates_passed"]:
         failed = [
             name for name, gate in gates.items() if not gate["passed"]
         ]
         allowed = (
             {"current_inventory_coverage"}
-            if allow_new_live_app_gaps and inventory_gaps
+            if inventory_gaps
+            and (allow_new_live_app_gaps or set(inventory_gaps) <= set(exempt_keys))
             else set()
         )
         if set(failed) != allowed:
@@ -2280,9 +2354,7 @@ def _rendered_outputs(
         **report,
         "publication": {
             "state": report["release_state"],
-            "deployment_eligible": (
-                report["release_state"] == RELEASE_STATE_EXACT
-            ),
+            "deployment_eligible": _deployment_eligible(report),
             "managed_owner": MANAGED_OWNER,
             "expected_route_pages": len(records),
             "feed_items": sum(not market.is_unavailable(str(record["locale"]), str(record["app_store_id"])) for record in records),
@@ -2343,6 +2415,7 @@ def _validate_release_cardinality(
     manifest: dict[str, Any],
     *,
     source_path: Path = SOURCE_PATH,
+    output_dir: Path | None = None,
 ) -> None:
     _validate_manifest(manifest)
     routes = manifest.get("routes")
@@ -2368,8 +2441,12 @@ def _validate_release_cardinality(
     route_paths = [path.as_posix() for path in validated_route_paths]
     app_keys = {str(route.get("app_key")) for route in routes}
     creative_ids = {str(route.get("creative_id")) for route in routes}
+    # 缺口（_validate_manifest 已驗過狀態與清單一致）必須全部是凍結豁免款；
+    # 合約內的款缺漏、超過上限、旗標關閉都不在豁免集合，照舊失敗。
+    gaps = manifest["current_inventory"]["missing_route_app_keys"]
+    exempt = frozen_route_exempt_keys(output_dir, gaps, expectations["app_keys"])
     if (
-        manifest.get("release_state") != RELEASE_STATE_EXACT
+        not set(gaps) <= set(exempt)
         or manifest.get("release_contract_digest")
         != expectations["release_contract_digest"]
         or manifest.get("route_count") != expectations["route_count"]
@@ -2421,14 +2498,17 @@ def _validate_release_cardinality(
     current_inventory = manifest.get("current_inventory")
     if (
         not isinstance(current_inventory, dict)
-        or current_inventory.get("public_apps") != expectations["app_count"]
+        or current_inventory.get("public_apps")
+        != expectations["app_count"] + len(gaps)
         or current_inventory.get("app_keys_sha256")
-        != expectations["app_keys_sha256"]
-        or current_inventory.get("copy_sha256")
-        != expectations["copy_sha256"]
-        or current_inventory.get("missing_route_app_keys") != []
+        != _app_keys_digest([*expectations["app_keys"], *gaps])
+        or (
+            not gaps
+            and current_inventory.get("copy_sha256")
+            != expectations["copy_sha256"]
+        )
         or current_inventory.get("missing_route_app_keys_sha256")
-        != _sha256_json([])
+        != _sha256_json(gaps)
     ):
         raise ValueError(
             "High-intent release is not exact for the current inventory"
@@ -2538,7 +2618,9 @@ def verify_production_closure(
     manifest = _read_json(output_dir / MANIFEST_RELATIVE)
     _validate_manifest(manifest, output_dir=output_dir)
     if strict_release:
-        _validate_release_cardinality(manifest, source_path=source_path)
+        _validate_release_cardinality(
+            manifest, source_path=source_path, output_dir=output_dir,
+        )
         if expected_manifest is None:
             validate_sync_contract()
             provider_token = (
@@ -2557,6 +2639,7 @@ def verify_production_closure(
                 ),
                 source_path=source_path,
                 provider_token=provider_token,
+                output_dir=output_dir,
             )
             _, expected_manifest = _rendered_outputs(
                 sorted(records, key=lambda item: str(item["route_id"])),
@@ -2706,6 +2789,7 @@ def verify_materialization_closure(
         source_path=source_path,
         provider_token=provider_token,
         allow_new_live_app_gaps=True,
+        output_dir=output_dir,
     )
     _, expected_manifest = _rendered_outputs(
         sorted(records, key=lambda item: str(item["route_id"])),
@@ -2724,9 +2808,7 @@ def verify_materialization_closure(
         "missing_route_app_keys": report["coverage"][
             "missing_route_app_keys"
         ],
-        "deployment_eligible": (
-            report["release_state"] == RELEASE_STATE_EXACT
-        ),
+        "deployment_eligible": _deployment_eligible(report),
     }
 
 
@@ -2964,7 +3046,9 @@ def _write_incremental_outputs(
 ) -> dict[str, Any]:
     output_dir = output_dir.resolve()
     rendered, manifest = _rendered_outputs(records, report, output_dir)
-    _validate_release_cardinality(manifest, source_path=source_path)
+    _validate_release_cardinality(
+        manifest, source_path=source_path, output_dir=output_dir,
+    )
     heads = _verify_incremental_route_heads(records, rendered)
     updates, fragments = _incremental_fragment_plan(output_dir, rendered, changed_paths)
     written = write_outputs(records, report, output_dir)
@@ -2984,6 +3068,7 @@ def materialize_incremental(
 ) -> dict[str, Any]:
     records, report = build(
         inventory_path=inventory_path, source_path=source_path, provider_token=provider_token,
+        output_dir=output_dir,
     )
     return _write_incremental_outputs(
         sorted(records, key=lambda item: str(item["route_id"])), report, output_dir,
@@ -3018,6 +3103,7 @@ def prepare_pages_deployment(
         inventory_path=inventory_path,
         source_path=source_path,
         provider_token=provider_token,
+        output_dir=output_dir,
     )
     ordered = sorted(records, key=lambda item: str(item["route_id"]))
     _, expected_manifest = _rendered_outputs(ordered, report, output_dir.resolve())
@@ -3276,6 +3362,7 @@ def main() -> int:
         source_path=args.routes,
         provider_token=provider_token,
         allow_new_live_app_gaps=args.materialize_current_inventory,
+        output_dir=args.output_dir,
     )
     selected = _select(records, args.app_key, args.locale, args.limit)
     for record in selected:
@@ -3306,9 +3393,7 @@ def main() -> int:
                     **report,
                     "publication": {
                         "state": report["release_state"],
-                        "deployment_eligible": (
-                            report["release_state"] == RELEASE_STATE_EXACT
-                        ),
+                        "deployment_eligible": _deployment_eligible(report),
                         "managed_owner": MANAGED_OWNER,
                     },
                 }
@@ -3319,9 +3404,7 @@ def main() -> int:
             {
                 "mode": "dry-run" if args.dry_run else "emit",
                 "release_state": report["release_state"],
-                "deployment_eligible": (
-                    report["release_state"] == RELEASE_STATE_EXACT
-                ),
+                "deployment_eligible": _deployment_eligible(report),
                 "missing_route_apps": report["coverage"][
                     "missing_route_apps"
                 ],

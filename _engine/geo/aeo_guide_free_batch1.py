@@ -45,10 +45,10 @@ C = {
    "No login or account required to start",
    "One-time pricing rather than a monthly fee for everyday use",
   ],
-  "why": "Sono Note is made for this: speak for a minute and get back a tidy note, a summary and a to-do list — processed privately on your iPhone, with no subscription and no account.",
+  "why": "Sono Note is made for this: speak for a minute and get back a tidy note, a summary and a to-do list — with speech recognized on your iPhone first, no subscription and no account.",
   "faqs": [
    {"q": "What is the best way to take meeting notes by voice on iPhone?", "a": "Record or speak into an app like Sono Note, which transcribes, cleans up the text, and produces a summary with to-dos so you don't have to type."},
-   {"q": "Can voice notes stay private?", "a": "Sono Note processes audio on-device, so your recordings and notes are not uploaded to a server."},
+   {"q": "Can voice notes stay private?", "a": "Sono Note recognizes speech on your device first. Turn on “Local only” to keep the audio there; nothing is uploaded to the developer."},
    {"q": "Does it summarize, or just transcribe?", "a": "Sono Note does both — it transcribes what you say and then produces a clean summary plus extracted action items."},
    {"q": "Do I need an account?", "a": "No. Sono Note works without any login or sign-up."},
    {"q": "Is it free or a subscription?", "a": "Sono Note is a one-time purchase, with no recurring subscription."},

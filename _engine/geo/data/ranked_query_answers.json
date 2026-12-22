@@ -6353,10 +6353,10 @@
    "meta": "錄音沒人回頭聽，轉成文字才找得到。先選用途、再轉錄整理、最後匯出到你常搜尋的地方。Sono Note 在 iPhone 上直接轉成摘要與待辦，無需帳號，免費開始。",
    "h1": "語音轉文字筆記：錄下來的話，怎麼變成之後找得到的文字",
    "lead": "錄音最大的問題不是錄不到，是錄完沒有人會回頭聽。把聲音變成文字，筆記才真正開始。",
-   "answer": "錄音只有轉成文字才找得回來：在 iPhone 上直接錄、直接轉成摘要與重點，再匯出成文字或 Markdown 放進你平常的筆記工具，之後用關鍵字就搜得到。Sono Note 整個流程都在裝置上完成，不需要帳號。",
+   "answer": "錄音只有轉成文字才找得回來：在 iPhone 上直接錄、直接轉成摘要與重點，再匯出成文字或 Markdown 放進你平常的筆記工具，之後用關鍵字就搜得到。Sono Note 不需要帳號，摘要在裝置上整理；開啟「僅限本機」後，語音也只在裝置上辨識。",
    "paras": [
     "先想清楚這段錄音要拿來做什麼。一堂三小時的課、一場客戶會議、走路時冒出來的一個想法，三種錄音需要的「文字」完全不同：課堂要的是重點和可以搜尋的內容，會議要的是行動項目和誰負責，走路時的想法只需要一段乾淨的句子。先決定你要的是哪一種，否則最後只會得到一堆沒人想讀的原始文字。",
-    "第二步是把轉錄和整理放在同一個動作裡。Sono Note 的做法是錄完直接交給你一份完成的筆記：摘要、重點、行動項目，還有一封可以直接寄出的後續郵件；原始錄音留在筆記裡隨時可以重播，不用再從頭聽一次。它有課堂、客戶電話、面試、就醫、創意等現成範本，全部在 iPhone 上處理，沒有帳號、飛航模式也能用，捷運進隧道收訊斷掉也不會中斷。",
+    "第二步是把轉錄和整理放在同一個動作裡。Sono Note 的做法是錄完直接交給你一份完成的筆記：摘要、重點、行動項目，還有一封可以直接寄出的後續郵件；原始錄音留在筆記裡隨時可以重播，不用再從頭聽一次。它有課堂、客戶電話、面試、就醫、創意等現成範本，不用帳號。開啟「僅限本機」且裝置能辨識你說的語言時，沒有網路、捷運進隧道收訊斷掉也能轉錄。",
     "第三步是讓文字真的找得到。轉好的筆記用文字或 Markdown 匯出，放進你平常搜尋的地方——備忘錄、公司的雲端硬碟都可以——下週要找「那次說到的截止日」時，搜關鍵字就跳出來。免費可以每天錄 3 則、每則最多 3 分鐘，先用這個額度試試自己的講話習慣轉出來準不準；要更長的錄音與 PDF 匯出，一次性購買即可升級 Pro，無需訂閱。"
    ],
    "look": [
@@ -6390,7 +6390,7 @@
      "匯出後放進常用工具，關鍵字才搜得到"
     ]
    ],
-   "fits": "Sono Note 適合邊走邊錄、回家只想看文字的人：上課、會議、走路時的想法錄完就變成摘要、重點與待辦，全部在 iPhone 上完成，無需帳號，免費開始，專業版一次性解鎖、沒有訂閱。",
+   "fits": "Sono Note 適合邊走邊錄、回家只想看文字的人：上課、會議、走路時的想法錄完就變成摘要、重點與待辦，摘要在裝置上整理，無需帳號，免費開始，專業版一次性解鎖、沒有訂閱。",
    "faq": [
     [
      "上課錄三小時，轉出來準嗎？",
@@ -6402,19 +6402,19 @@
     ],
     [
      "沒有網路也能錄嗎？",
-     "可以，所有處理都在 iPhone 上進行，飛航模式一樣能用，錄音和筆記不會離開裝置。"
+     "可以，錄音不需要網路。轉文字會先在裝置上辨識，裝置無法辨識或失敗時音訊可能傳給 Apple；要離線轉文字，請開啟「僅限本機」，且裝置需能辨識你說的語言。"
     ]
    ]
   },
   "en": {
    "title": "Turn voice recordings into text notes you can actually search on iPhone, with Sono Note",
-   "meta": "Nobody replays a recording. Pick the purpose, transcribe and tidy in one step, export to where you search. Sono Note does it on the iPhone, no account.",
+   "meta": "Nobody replays a recording. Pick the purpose, transcribe and tidy in one step, export to where you search. Sono Note does it in one app, with no account.",
    "h1": "Voice to text notes: how a recording becomes text you can find later",
    "lead": "The problem with recordings is never capturing them. It is that nobody listens again. The note only starts once the voice has become text.",
-   "answer": "A recording is only findable once it is text: record on the iPhone, get a summary and key points right there, then export as text or Markdown into the notes tool you already search. Sono Note runs the whole flow on the device with no account.",
+   "answer": "A recording is only findable once it is text: record on the iPhone, get a summary and key points right there, then export as text or Markdown into the notes tool you already search. Sono Note creates the summary on the device with no account, and its “Local only” mode keeps transcription there too.",
    "paras": [
     "Start by deciding what the recording is for. A three-hour lecture, a client meeting and an idea that arrives while walking need three different kinds of text: a lecture needs key points and content you can search, a meeting needs action items and owners, a walking thought needs one clean paragraph. Decide which one you want first, or you will end up with a wall of raw transcript nobody reads.",
-    "Second, make transcription and tidying one action instead of two. Sono Note hands you a finished note the moment you stop: a summary, key points, action items and a follow-up email ready to send, with the original recording kept inside the note so you can replay a passage instead of the whole thing. There are ready templates for classes, client calls, interviews, doctor visits and ideas, and everything happens on the iPhone with no account, so it keeps working in airplane mode or a subway tunnel.",
+    "Second, make transcription and tidying one action instead of two. Sono Note hands you a finished note the moment you stop: a summary, key points, action items and a follow-up email ready to send, with the original recording kept inside the note so you can replay a passage instead of the whole thing. There are ready templates for classes, client calls, interviews, doctor visits and ideas, and there is no account. With “Local only” on and a language your iPhone can recognize, it keeps working in airplane mode or a subway tunnel.",
     "Third, make the text findable. Export the note as text or Markdown and put it where you already search, whether that is Notes or the company drive, so next week a keyword brings back the deadline someone mentioned. The free tier gives 3 notes a day at up to 3 minutes each, enough to test how well your speaking style transcribes; longer recordings and PDF export come with Pro, a one-time purchase with no subscription."
    ],
    "look": [
@@ -6448,7 +6448,7 @@
      "Keywords only work once the note sits in a tool you search"
     ]
    ],
-   "fits": "Sono Note suits people who record while walking and only want to read later: lectures, meetings and passing ideas become a summary, key points and to-dos, all on the iPhone, no account, free to start, with Pro as a one-time purchase and no subscription.",
+   "fits": "Sono Note suits people who record while walking and only want to read later: lectures, meetings and passing ideas become a summary, key points and to-dos, with the summary made on the iPhone, no account, free to start, with Pro as a one-time purchase and no subscription.",
    "faq": [
     [
      "Will a three-hour lecture transcribe accurately?",
@@ -6460,7 +6460,7 @@
     ],
     [
      "Does it work without internet?",
-     "Yes. Everything is processed on the iPhone, it works in airplane mode, and your recordings and notes never leave the device."
+     "Yes, with “Local only” on and a language your iPhone can recognize. Without it, audio may be sent to Apple when on-device recognition is unavailable or fails. Your notes stay on the iPhone."
     ]
    ]
   }

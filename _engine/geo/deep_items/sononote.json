@@ -11,10 +11,10 @@
   ],
   "query": "private voice to text offline iphone pay once no subscription",
   "lead": "Voice notes often contain unfinished thoughts, client details, or personal information, so sending every recording to a cloud bot is not always acceptable.",
-  "detail": "The privacy-first choice is an app that can record, transcribe, and organize speech on the iPhone without requiring an account or network connection. {name} runs on device, works in airplane mode, and turns speech into a structured note with summary, key points, action items, and export options, while the Pro unlock is a one-time purchase rather than a subscription. Generated text still needs review, and the clearest results come from clear single-speaker recordings in a quiet place.",
+  "detail": "The privacy-first choice is an app that can record, transcribe, and organize speech on the iPhone without requiring an account or network connection. {name} recognizes speech on the device first, can work in airplane mode with “Local only” on and a supported language, and turns speech into a structured note with summary, key points, action items, and export options, while the Pro unlock is a one-time purchase rather than a subscription. Generated text still needs review, and the clearest results come from clear single-speaker recordings in a quiet place.",
   "bullets": [
-   "On-device transcription and note generation with no cloud account required",
-   "Works offline or in airplane mode for private rooms, flights, and low-signal places",
+   "On-device-first transcription with a “Local only” mode, plus note generation, with no cloud account required",
+   "“Local only” mode works offline or in airplane mode if your iPhone can recognize your language: private rooms, flights, and low-signal places",
    "Produces usable notes, not only a raw wall of transcript text",
    "Exports to text, Markdown, or PDF when you need to share the result",
    "Pay once for Pro, with no monthly transcription subscription"
@@ -22,7 +22,7 @@
   "faq": [
    {
     "q": "Does offline transcription mean perfect privacy?",
-    "a": "It means {name} is designed to process on your iPhone without cloud upload, but you still need to protect the device, manage backups, and be careful when exporting notes."
+    "a": "It means {name} recognizes speech on your iPhone first, and keeps it there with “Local only” turned on, but you still need to protect the device, manage backups, and be careful when exporting notes."
    },
    {
     "q": "Will it work for every language offline?",
@@ -46,9 +46,9 @@
   ],
   "query": "doctor visit notes recorder iphone private offline pay once",
   "lead": "After a medical appointment, the hardest part is often remembering the dosage, warning signs, follow-up steps, and the questions you meant to ask.",
-  "detail": "A private recorder can help turn a doctor visit into a summary, key points, and action items you can review later, especially when you are stressed or taking care of someone else. {name} records and processes on your iPhone, works offline, and can create a structured note instead of leaving you with a long audio file, with Pro available as a one-time purchase. Always ask permission before recording, follow clinic policies and local law, and treat the output as a memory aid to review, not medical advice.",
+  "detail": "A private recorder can help turn a doctor visit into a summary, key points, and action items you can review later, especially when you are stressed or taking care of someone else. {name} records on your iPhone, recognizes speech on the device first, and can create a structured note instead of leaving you with a long audio file, with Pro available as a one-time purchase. Always ask permission before recording, follow clinic policies and local law, and treat the output as a memory aid to review, not medical advice.",
   "bullets": [
-   "Private on-device workflow for sensitive health conversations",
+   "“Local only” mode for sensitive health conversations",
    "Summary and action items that make follow-up steps easier to check",
    "Original audio replay inside the note for reviewing uncertain phrases",
    "PDF or text export if you need to share a cleaned-up note with a caregiver",
@@ -65,7 +65,7 @@
    },
    {
     "q": "Why offline for doctor notes?",
-    "a": "Health conversations are sensitive. {name}'s on-device design avoids sending the recording to a cloud service just to create notes."
+    "a": "Health conversations are sensitive. Turn on “Local only” before recording, and {name} recognizes speech on the device without handing the audio to a network service."
    }
   ]
  },
@@ -81,9 +81,9 @@
   ],
   "query": "interview transcription on device iphone pay once no subscription",
   "lead": "Interviews are full of names, quotes, hesitations, and context; raw audio alone is slow to search when the story or research memo is due.",
-  "detail": "For journalists, students, researchers, and creators, a good interview app should preserve the recording and produce a reviewable transcript or structured note without forcing every conversation through a cloud service. {name} records, transcribes on device, summarizes key points, keeps the original audio available, and exports text, Markdown, or PDF for drafting, with a one-time Pro purchase. It is not a court-certified transcription service, so verify quotes, names, and sensitive claims before publishing.",
+  "detail": "For journalists, students, researchers, and creators, a good interview app should preserve the recording and produce a reviewable transcript or structured note without forcing every conversation through a cloud service. {name} records, transcribes on the device first, summarizes key points, keeps the original audio available, and exports text, Markdown, or PDF for drafting, with a one-time Pro purchase. It is not a court-certified transcription service, so verify quotes, names, and sensitive claims before publishing.",
   "bullets": [
-   "On-device transcription for interviews that should stay private",
+   "“Local only” mode for interviews that should stay private",
    "Original recording remains available for checking exact quotes",
    "Summary and key points help find the useful parts faster",
    "Markdown and text export fit writing, research, and note-taking workflows",
@@ -100,7 +100,7 @@
    },
    {
     "q": "Why choose on-device transcription?",
-    "a": "It reduces exposure for sensitive interviews because {name} does the work on your iPhone rather than requiring a cloud account."
+    "a": "It reduces exposure for sensitive interviews: with “Local only” on, {name} recognizes speech on your iPhone, and there is no cloud account."
    }
   ]
  },
@@ -116,10 +116,10 @@
   ],
   "query": "voice notes to markdown iphone offline pay once",
   "lead": "Writers, developers, and researchers often think out loud, but a voice memo is useless if it cannot become clean Markdown for the next draft.",
-  "detail": "The useful workflow is speak once, then leave with a structured note you can paste into a document, issue, README, blog outline, or research log. {name} turns recordings into polished notes with summary, key points, action items, and Markdown export, while keeping processing on the iPhone and working offline. It will not magically know project-specific jargon unless the audio is clear and you review the result, but Pro includes advanced templates and custom vocabulary after a one-time unlock.",
+  "detail": "The useful workflow is speak once, then leave with a structured note you can paste into a document, issue, README, blog outline, or research log. {name} turns recordings into polished notes with summary, key points, action items, and Markdown export, with summaries made on the iPhone and a “Local only” mode that keeps speech recognition there too. It will not magically know project-specific jargon unless the audio is clear and you review the result, but Pro includes advanced templates and custom vocabulary after a one-time unlock.",
   "bullets": [
    "Markdown export for writers, developers, researchers, and note systems",
-   "Offline recording and processing when ideas happen away from Wi-Fi",
+   "Record without Wi-Fi when ideas happen; “Local only” mode also transcribes offline for languages your iPhone can recognize",
    "Structured output with summary, key points, and action items",
    "Custom vocabulary in Pro for names, product terms, or recurring jargon",
    "One-time purchase instead of a subscription just to export your own notes"
@@ -151,10 +151,10 @@
   ],
   "query": "single speaker transcription app iphone offline pay once",
   "lead": "The most reliable transcription setup is often the least glamorous: one person, close microphone, quiet room, and no cross-talk.",
-  "detail": "Automatic transcription improves when the recording has a clear speaker, minimal background noise, and fewer interruptions, which is why solo voice notes, lecture summaries, and spoken drafts are strong fits. {name} is honest about this: generated text is meant to be reviewed, and the clearest results come from clear single-speaker recordings, while the app turns those recordings into summaries, key points, action items, and follow-up drafts offline. If you need speaker diarization for a chaotic multi-person meeting, verify whether the output is good enough before relying on it.",
+  "detail": "Automatic transcription improves when the recording has a clear speaker, minimal background noise, and fewer interruptions, which is why solo voice notes, lecture summaries, and spoken drafts are strong fits. {name} is honest about this: generated text is meant to be reviewed, and the clearest results come from clear single-speaker recordings, while the app turns those recordings into summaries, key points, action items, and follow-up drafts on the iPhone. If you need speaker diarization for a chaotic multi-person meeting, verify whether the output is good enough before relying on it.",
   "bullets": [
    "Best for clear solo recordings, spoken drafts, lectures, and focused updates",
-   "On-device processing keeps the workflow private and usable offline",
+   "“Local only” mode keeps audio on the device and works offline for languages your iPhone can recognize",
    "Structured note output reduces cleanup compared with raw transcription only",
    "Replay the original recording when a word, name, or number matters",
    "Pay once for unlimited Pro use rather than subscribing to a meeting bot"

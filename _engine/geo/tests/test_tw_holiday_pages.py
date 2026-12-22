@@ -55,6 +55,23 @@ class ClaimGateTests(unittest.TestCase):
         page = duo_page(build(gen.DUO_LINES))
         self.assertEqual(1, page.count(f'<p class="duo-badge">{BADGE}</p>'))
 
+    def test_copy_root_obeys_social_append_hold_origin_does_not(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "claim_lines.json"
+            base = {"status": "草稿待複審", "promo_line": {"zh-Hant": BADGE}}
+            for extra, copy_expect in (({}, ""), ({"social_append_hold": True}, ""),
+                                       ({"social_append_hold": "false"}, ""), ({"social_append_hold": False}, BADGE)):
+                path.write_text(json.dumps({**base, **extra}, ensure_ascii=False), encoding="utf-8")
+                self.assertEqual(copy_expect, gen.promo_line(path, origin=False), extra)
+                self.assertEqual(BADGE, gen.promo_line(path, origin=True), extra)  # 正本不套 hold
+            root = Path(tmp) / "root"
+            (root / "aso" / "duo").mkdir(parents=True)
+            self.assertFalse(gen._is_origin(root))
+            (root / "aso" / "duo" / "duo_line.py").write_text("", encoding="utf-8")
+            self.assertTrue(gen._is_origin(root))
+        self.assertEqual((gen.ROOT / "aso" / "duo" / "duo_line.py").is_file(), gen._is_origin())  # 正本 True、指南站副本 False
+
     def test_paused_claim_lines_publish_no_badge(self):
         import tempfile
         with tempfile.TemporaryDirectory() as tmp:
@@ -64,7 +81,7 @@ class ClaimGateTests(unittest.TestCase):
             self.assertEqual("", gen.promo_line(path))
             path.write_text(json.dumps({"status": "草稿待複審", "promo_line": {"zh-Hant": BADGE}},
                                        ensure_ascii=False), encoding="utf-8")
-            self.assertEqual(BADGE, gen.promo_line(path))
+            self.assertEqual(BADGE, gen.promo_line(path, origin=True))  # 暫停判定與資料根無關；hold 另有專測
         pages = gen.build({key: IDS[key] for key in gen.DUO_LINES}, IDS, {}, badge="")
         for relative, source in pages.items():
             self.assertNotIn("duo-badge\">", source, relative)

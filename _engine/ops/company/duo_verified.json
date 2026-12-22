@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:37:45+00:00",
+ "generated_at": "2026-12-22T12:11:36+00:00",
  "source": "本機 02 session：state/duo 驗證收據＋ASC 線上版本（唯讀）＋本機 git 差異；宣稱 Duo 滿版優化只可用 verified 列的款",
  "verified": [
   {
@@ -78,8 +78,8 @@
    "pass_build": "74",
    "bundle_id": "com.alice51849.LumiZhuyin",
    "asc_app_id": "6773017109",
-   "live_version": "1.0.25",
-   "live_build": "95",
+   "live_version": "1.0.26",
+   "live_build": "99",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
@@ -112,8 +112,8 @@
    "pass_build": "46",
    "bundle_id": "com.alice51849.LumiMissionLite",
    "asc_app_id": "6779750237",
-   "live_version": "1.4.14",
-   "live_build": "64",
+   "live_version": "1.4.15",
+   "live_build": "67",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
@@ -265,13 +265,13 @@
    "pass_build": "36",
    "bundle_id": "com.alice51849.cvdesk",
    "asc_app_id": "6781337213",
-   "live_version": "1.4.12",
-   "live_build": "42",
+   "live_version": "1.4.13",
+   "live_build": "45",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
     "note": "曾通過一次 Duo 驗證；依業主 10-28 規則不再重驗",
-    "diff": "差異含 App 程式或資源：Resuma/App/RootView.swift、Resuma/DesignSystem/AppTypography.swift、Resuma/DesignSystem/Components/ScoreRing.swift、Resuma/Features/ATSScore/ATSScoreDetailView.swift、Resuma/Features/Home/ExampleGallery.swift"
+    "diff": "差異含 App 程式或資源：Resuma/App/OnboardingView.swift、Resuma/App/RootView.swift、Resuma/DesignSystem/AppTypography.swift、Resuma/DesignSystem/Components/ScoreRing.swift、Resuma/Features/ATSScore/ATSScoreDetailView.swift"
    }
   },
   {
@@ -810,8 +810,8 @@
    "pass_build": "18",
    "bundle_id": "com.alice51849.LEDMovingText",
    "asc_app_id": "6806639602",
-   "live_version": "1.0.10",
-   "live_build": "28",
+   "live_version": "1.0.11",
+   "live_build": "36",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
@@ -844,8 +844,8 @@
    "pass_build": "23",
    "bundle_id": "com.alice51849.GBAGo",
    "asc_app_id": "6804564400",
-   "live_version": "1.0.4",
-   "live_build": "28",
+   "live_version": "1.0.5",
+   "live_build": "29",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
@@ -963,13 +963,13 @@
    "pass_build": "73",
    "bundle_id": "com.alice51849.Offday",
    "asc_app_id": "6821790092",
-   "live_version": "1.0.5",
-   "live_build": "84",
+   "live_version": "1.0.6",
+   "live_build": "85",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
     "note": "曾通過一次 Duo 驗證；依業主 10-28 規則不再重驗",
-    "diff": "差異含 App 程式或資源：OFFDAY.xcodeproj/project.pbxproj、Packages/OffdayFeatures/Sources/OffdayFeatures/Editor/AlarmEditorView.swift、Packages/OffdayFeatures/Sources/OffdayFeatures/Onboarding/OnboardingFlow.swift、StoreAssets/contracts/portfolio-distinctness.json、StoreAssets/metadata/ar-SA.json"
+    "diff": "差異含 App 程式或資源：OFFDAY.xcodeproj/project.pbxproj、Packages/OffdayFeatures/Sources/OffdayFeatures/Components/CountryRegionList.swift、Packages/OffdayFeatures/Sources/OffdayFeatures/Editor/AlarmEditorView.swift、Packages/OffdayFeatures/Sources/OffdayFeatures/Onboarding/OnboardingFlow.swift、StoreAssets/contracts/portfolio-distinctness.json"
    }
   },
   {
@@ -980,8 +980,8 @@
    "pass_build": "1",
    "bundle_id": "com.alice51849.FoldParty",
    "asc_app_id": "6829184924",
-   "live_version": "1.0.2",
-   "live_build": "21",
+   "live_version": "1.0.3",
+   "live_build": "22",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",

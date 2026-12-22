@@ -557,10 +557,19 @@ def store_url(app_id: str, key: str, seg: str) -> str:
                                    provider_token=PROVIDER_TOKEN)
 
 
-def promo_line(path: Path = CLAIM_LINES) -> str:
-    """zh-Hant badge line; "" while claim_lines.json top-level status starts with 暫停 (paused: no badge)."""
+def _is_origin(root: Path = ROOT) -> bool:
+    """資料根是 00_GrowthEngine 正本（只有正本有 aso/duo/duo_line.py；指南站 _engine 副本沒有）。"""
+    return (Path(root) / "aso" / "duo" / "duo_line.py").is_file()
+
+
+def promo_line(path: Path = CLAIM_LINES, origin: bool | None = None) -> str:
+    """zh-Hant badge line; "" while claim_lines.json top-level status starts with 暫停 (paused: no badge).
+    Copy data roots (ios-app-guide _engine) also return "" while social_append_hold is not an explicit false
+    (duo_list.social_append_held); the 00 origin keeps its own behaviour (same exemption as duo_line._is_origin)."""
     claims = json.loads(path.read_text(encoding="utf-8"))
     if str(claims.get("status") or "").strip().startswith("暫停"):
+        return ""
+    if not (_is_origin() if origin is None else origin) and duo_list.social_append_held(claims):
         return ""
     lines = claims["promo_line"]
     line = lines.get(LANG) if isinstance(lines, dict) else None

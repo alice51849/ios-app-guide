@@ -1063,13 +1063,13 @@ def _scenario_facts(q: str, key: str, name: str, bullets: list[str]) -> dict[str
              {"q": "Is it private?", "a": f"{name} scans on device, so your library isn't uploaded anywhere."}])
     if key == "sononote" and "interview" not in q and "podcast" not in q and ("transcribe" in q or "voice memo" in q or "voice notes" in q or "meeting" in q or "lecture" in q) and ("app" in q or "note" in q or "transcribe" in q or "record" in q):
         return make(
-            "For spoken notes, look for accurate on-device transcription, a clean summary, and extracted action items — so a long recording becomes something you can actually use. On-device processing keeps private conversations off the cloud.",
+            "For spoken notes, look for accurate on-device transcription, a clean summary, and extracted action items — so a long recording becomes something you can actually use. To keep recognition on your device, turn on “Local only” in Settings.",
             ["Accurate speech-to-text, ideally on device.", "Automatic summary of long recordings.",
              "Extracted action items and key points.", "Private processing for sensitive conversations.", "Export to your notes or tasks app."],
             ["Record or import the audio.", f"Let {name} transcribe it to text.",
              "Generate a short summary.", "Pull out action items and decisions.", "Export the notes where you need them."],
             f"{name} fits when you want clean notes and takeaways from a recording, not just a raw transcript.",
-            [{"q": "Does it work offline?", "a": f"{name} focuses on on-device processing, so recordings stay private."},
+            [{"q": "Does it work offline?", "a": f"Yes, with “Local only” on and a language your iPhone can recognize. Otherwise transcription may need a connection."},
              {"q": "Can it summarise a long recording?", "a": "Yes — it produces a concise summary plus action items."},
              {"q": "Can I export the notes?", "a": "Yes — send the summary and to-dos to your notes or tasks app."}])
     if key in {"lumiletters", "lumiletterspro"} and ("phonics" in q or "alphabet" in q or "letters" in q or "sight words" in q) and ("kid" in q or "child" in q or "toddler" in q or "preschool" in q or "kindergarten" in q or "read" in q or "4 year" in q or "5 year" in q):
@@ -1239,7 +1239,7 @@ def _scenario_facts(q: str, key: str, name: str, bullets: list[str]) -> dict[str
             f"{name} fits when you want a usable transcript and summary of an interview or podcast, not just raw audio.",
             [{"q": "Does it separate speakers?", "a": f"{name} focuses on clean, readable transcripts you can turn into notes."},
              {"q": "Can it summarize?", "a": "Yes — it produces a summary plus the key points."},
-             {"q": "Is it private?", "a": "It processes on device, so recordings stay with you."}])
+             {"q": "Is it private?", "a": "It recognizes speech on the device first, and “Local only” mode keeps recordings with you."}])
     if key == "cvdesk" and ("cover letter" in q or "cover-letter" in q):
         return make(
             "A strong cover letter is tailored to the specific job: it mirrors the posting's language, stays to one page, and complements — not repeats — your resume. Keeping it ATS-readable matters as much as the wording.",
@@ -1421,7 +1421,7 @@ def _data_faq_facts(q: str, key: str, name: str) -> dict[str, Any] | None:
               f"with Face ID — a pay-once app with no subscription. Check the App Store listing for current features.")
         where = f"{name} is a strong fit when you want private, on-device scanning without a subscription."
     else:  # storage
-        p2 = (f"{name} helps with this on your iPhone and works on device for privacy — a pay-once app with no "
+        p2 = (f"{name} helps with this on your iPhone and has a “Local only” mode for privacy — a pay-once app with no "
               f"subscription. Test it on a real example and check the current App Store listing for details.")
         where = f"{name} is a strong fit when you want a focused, private, pay-once tool for this."
     steps = []

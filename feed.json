@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-22",
- "generated_at": "2026-12-22T08:01:35Z",
+ "generated_at": "2026-12-22T16:00:17Z",
  "items": {
   "bluesky": [
    {
@@ -138,47 +138,112 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #CountDaysNow",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "gmoneylite/ja",
+    "locale": "ja",
+    "app": "gmoneylite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zq3wv8.mp4",
+    "hook": "今日あといくら？すぐわかる",
+    "name": "G+Money Lite：旅の家計簿・為替",
+    "title": "今日あといくら？すぐわかる | 旅行費用・旅費管理・外貨換算 | G+Money Lite 旅の家計簿",
+    "tags": [
+     "#旅の家計簿為替",
+     "#支出",
+     "#小遣い",
+     "#クイック入力",
+     "#GMoneyLite旅の家計簿"
+    ],
+    "caption": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #GMoneyLite旅の家計簿",
+    "button": "App Storeで入手",
+    "variant": "c",
+    "alt": "G+Money Lite：旅の家計簿・為替 — 今日あといくら？すぐわかる — 現地通貨で記録、自国通貨に即換算 — 旅行費用・旅費管理・外貨換算",
+    "store": "https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite",
+    "review": {
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6793436548?action=write-review"
+    },
+    "keywords": [
+     "支出",
+     "小遣い",
+     "クイック入力",
+     "手首",
+     "ホーム画面",
+     "スマートウォッチ"
+    ],
+    "keyline": "旅行費用・旅費管理・外貨換算",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "13219b82506e626f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-22",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261222.jpg",
+    "caption": "Christmas 3 days to go\nOrder early, relax later\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards",
+    "title": "Christmas 3 days to go",
+    "alt": "CountDaysNow — Christmas 3 days to go — Order early, relax later — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 3 days to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -391,47 +456,112 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "gmoneylite/ja",
+    "locale": "ja",
+    "app": "gmoneylite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zq3wv8.mp4",
+    "hook": "今日あといくら？すぐわかる",
+    "name": "G+Money Lite：旅の家計簿・為替",
+    "title": "今日あといくら？すぐわかる | 旅行費用・旅費管理・外貨換算 | G+Money Lite 旅の家計簿",
+    "tags": [
+     "#旅の家計簿為替",
+     "#支出",
+     "#小遣い",
+     "#クイック入力",
+     "#GMoneyLite旅の家計簿"
+    ],
+    "caption": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #小遣い #クイック入力 #GMoneyLite旅の家計簿",
+    "button": "App Storeで入手",
+    "variant": "c",
+    "alt": "G+Money Lite：旅の家計簿・為替 — 今日あといくら？すぐわかる — 現地通貨で記録、自国通貨に即換算 — 旅行費用・旅費管理・外貨換算",
+    "store": "https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite",
+    "review": {
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6793436548?action=write-review"
+    },
+    "keywords": [
+     "支出",
+     "小遣い",
+     "クイック入力",
+     "手首",
+     "ホーム画面",
+     "スマートウォッチ"
+    ],
+    "keyline": "旅行費用・旅費管理・外貨換算",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "13219b82506e626f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-22",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261222.jpg",
+    "caption": "Christmas 3 days to go\nOrder early, relax later\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "Christmas 3 days to go",
+    "alt": "CountDaysNow — Christmas 3 days to go — Order early, relax later — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 3 days to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -634,58 +764,118 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "重要日子，放上主畫面小工具 | CountDaysNow #Shorts",
-     "description": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\n\nCountDaysNow: Event Counter\nApp Store: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6807079789?action=write-review\n\n倒數計時 · 生日 · 還有幾天 · 農曆 · 鎖定畫面 · 戀愛紀念\n\n#Shorts #農曆 #CountDaysNow",
+     "title": "幾秒就掃成 PDF | ScanTo Pro 離線PDF掃描 #Shorts",
+     "description": "幾秒就掃成 PDF\n不上雲，完全離線\n離線PDF掃描\n\nScanTo Pro: 離線PDF掃描\nApp Store: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6779977651?action=write-review\n\n掃描器 · 掃描檔 · 圖片轉文字 · 文字掃描 · 名片 · 合約\n\n#Shorts #離線PDF掃描 #ScanToPro離線PDF掃描",
      "tags": [
-      "倒數計時",
-      "生日",
-      "還有幾天",
-      "農曆",
-      "鎖定畫面",
-      "戀愛紀念",
-      "結婚週年",
-      "CountDaysNow"
+      "掃描器",
+      "掃描檔",
+      "圖片轉文字",
+      "文字掃描",
+      "名片",
+      "合約",
+      "離線PDF掃描",
+      "ScanToPro離線PDF掃描",
+      "ScanTo Pro 離線PDF掃描"
+     ]
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "gmoneylite/ja",
+    "locale": "ja",
+    "app": "gmoneylite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zq3wv8.mp4",
+    "hook": "今日あといくら？すぐわかる",
+    "name": "G+Money Lite：旅の家計簿・為替",
+    "title": "今日あといくら？すぐわかる | 旅行費用・旅費管理・外貨換算 | G+Money Lite 旅の家計簿",
+    "tags": [
+     "#旅の家計簿為替",
+     "#支出",
+     "#小遣い",
+     "#クイック入力",
+     "#GMoneyLite旅の家計簿"
+    ],
+    "caption": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #小遣い #クイック入力 #GMoneyLite旅の家計簿",
+    "button": "App Storeで入手",
+    "variant": "c",
+    "alt": "G+Money Lite：旅の家計簿・為替 — 今日あといくら？すぐわかる — 現地通貨で記録、自国通貨に即換算 — 旅行費用・旅費管理・外貨換算",
+    "store": "https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite",
+    "review": {
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6793436548?action=write-review"
+    },
+    "keywords": [
+     "支出",
+     "小遣い",
+     "クイック入力",
+     "手首",
+     "ホーム画面",
+     "スマートウォッチ"
+    ],
+    "keyline": "旅行費用・旅費管理・外貨換算",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "13219b82506e626f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "youtube": {
+     "title": "今日あといくら？すぐわかる | G+Money Lite 旅の家計簿 #Shorts",
+     "description": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\n\nG+Money Lite：旅の家計簿・為替\nApp Store: https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6793436548?action=write-review\n\n支出 · 小遣い · クイック入力 · 手首 · ホーム画面 · スマートウォッチ\n\n#Shorts #旅の家計簿為替 #GMoneyLite旅の家計簿",
+     "tags": [
+      "支出",
+      "小遣い",
+      "クイック入力",
+      "手首",
+      "ホーム画面",
+      "スマートウォッチ",
+      "旅の家計簿為替",
+      "GMoneyLite旅の家計簿",
+      "G+Money Lite 旅の家計簿"
      ]
     },
     "slot": 15
@@ -838,51 +1028,124 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
-     "link": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8"
+     "description": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
+     "link": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "gmoneylite/ja",
+    "locale": "ja",
+    "app": "gmoneylite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zq3wv8.mp4",
+    "hook": "今日あといくら？すぐわかる",
+    "name": "G+Money Lite：旅の家計簿・為替",
+    "title": "今日あといくら？すぐわかる | 旅行費用・旅費管理・外貨換算 | G+Money Lite 旅の家計簿",
+    "tags": [
+     "#旅の家計簿為替",
+     "#支出",
+     "#小遣い",
+     "#クイック入力",
+     "#GMoneyLite旅の家計簿"
+    ],
+    "caption": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #小遣い #クイック入力 #GMoneyLite旅の家計簿",
+    "button": "App Storeで入手",
+    "variant": "c",
+    "alt": "G+Money Lite：旅の家計簿・為替 — 今日あといくら？すぐわかる — 現地通貨で記録、自国通貨に即換算 — 旅行費用・旅費管理・外貨換算",
+    "store": "https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite",
+    "review": {
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6793436548?action=write-review"
+    },
+    "keywords": [
+     "支出",
+     "小遣い",
+     "クイック入力",
+     "手首",
+     "ホーム画面",
+     "スマートウォッチ"
+    ],
+    "keyline": "旅行費用・旅費管理・外貨換算",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "13219b82506e626f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "pinterest": {
+     "description": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #小遣い #クイック入力 #GMoneyLite旅の家計簿\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite",
+     "link": "https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-22",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261222.jpg",
+    "caption": "Christmas 3 days to go\nOrder early, relax later\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "Christmas 3 days to go",
+    "alt": "CountDaysNow — Christmas 3 days to go — Order early, relax later — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 3 days to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "pinterest": {
+     "description": "Christmas 3 days to go\nOrder early, relax later\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8"
+    }
    },
    {
     "kind": "card",
@@ -1054,48 +1317,95 @@
    },
    {
     "kind": "clip",
-    "key": "countdaysnow_b/zh-Hant",
+    "key": "scanto/zh-Hant",
     "locale": "zh-Hant",
-    "app": "countdaysnow_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eyvnfp.mp4",
-    "hook": "重要日子，放上主畫面小工具",
-    "name": "CountDaysNow: Event Counter",
-    "title": "重要日子，放上主畫面小工具 | 倒數日・倒數小工具・紀念日・每日焦點 | CountDaysNow",
+    "app": "scanto",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c6jzjk.mp4",
+    "hook": "幾秒就掃成 PDF",
+    "name": "ScanTo Pro: 離線PDF掃描",
+    "title": "幾秒就掃成 PDF | 離線PDF掃描 | ScanTo Pro 離線PDF掃描",
     "tags": [
-     "#農曆",
-     "#鎖定畫面",
-     "#戀愛紀念",
-     "#結婚週年",
-     "#CountDaysNow"
+     "#離線PDF掃描",
+     "#掃描器",
+     "#掃描檔",
+     "#圖片轉文字",
+     "#ScanToPro離線PDF掃描"
     ],
-    "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow",
+    "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描",
     "button": "在 App Store 下載",
     "variant": "b",
-    "alt": "CountDaysNow: Event Counter — 重要日子，放上主畫面小工具 — 私人事件，用 Face ID 鎖住 — 倒數日・倒數小工具・紀念日・每日焦點",
-    "store": "https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "alt": "ScanTo Pro: 離線PDF掃描 — 幾秒就掃成 PDF — 不上雲，完全離線",
+    "store": "https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto",
     "review": {
      "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6807079789?action=write-review"
+     "url": "https://apps.apple.com/app/id6779977651?action=write-review"
     },
     "keywords": [
-     "倒數計時",
-     "生日",
-     "還有幾天",
-     "農曆",
-     "鎖定畫面",
-     "戀愛紀念"
+     "掃描器",
+     "掃描檔",
+     "圖片轉文字",
+     "文字掃描",
+     "名片",
+     "合約"
     ],
-    "keyline": "倒數日・倒數小工具・紀念日・每日焦點",
+    "keyline": "離線PDF掃描",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "62080a3e042abae1",
+     "board": "bdb90d0a80a48d75",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "重要日子，放上主畫面小工具\n私人事件，用 Face ID 鎖住\n倒數日・倒數小工具・紀念日・每日焦點\nCountDaysNow: Event Counter\n在 App Store 搜尋「CountDaysNow」\nAndroid 版在 Google Play\n\n#農曆 #鎖定畫面 #戀愛紀念 #結婚週年 #CountDaysNow\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
+     "caption": "幾秒就掃成 PDF\n不上雲，完全離線\nScanTo Pro: 離線PDF掃描\n在 App Store 搜尋「ScanTo Pro 離線PDF掃描」\nAndroid 版在 Google Play\n\n#離線PDF掃描 #掃描器 #掃描檔 #圖片轉文字 #ScanToPro離線PDF掃描\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6779977651?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&referrer=utm_source%3Dsocial%26utm_campaign%3Dscanto"
+    },
+    "slot": 15
+   },
+   {
+    "kind": "clip",
+    "key": "gmoneylite/ja",
+    "locale": "ja",
+    "app": "gmoneylite",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zq3wv8.mp4",
+    "hook": "今日あといくら？すぐわかる",
+    "name": "G+Money Lite：旅の家計簿・為替",
+    "title": "今日あといくら？すぐわかる | 旅行費用・旅費管理・外貨換算 | G+Money Lite 旅の家計簿",
+    "tags": [
+     "#旅の家計簿為替",
+     "#支出",
+     "#小遣い",
+     "#クイック入力",
+     "#GMoneyLite旅の家計簿"
+    ],
+    "caption": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #小遣い #クイック入力 #GMoneyLite旅の家計簿",
+    "button": "App Storeで入手",
+    "variant": "c",
+    "alt": "G+Money Lite：旅の家計簿・為替 — 今日あといくら？すぐわかる — 現地通貨で記録、自国通貨に即換算 — 旅行費用・旅費管理・外貨換算",
+    "store": "https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite",
+    "review": {
+     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
+     "url": "https://apps.apple.com/app/id6793436548?action=write-review"
+    },
+    "keywords": [
+     "支出",
+     "小遣い",
+     "クイック入力",
+     "手首",
+     "ホーム画面",
+     "スマートウォッチ"
+    ],
+    "keyline": "旅行費用・旅費管理・外貨換算",
+    "compliance": {
+     "store_claims_ok": true,
+     "screen_text_ok": true,
+     "board": "13219b82506e626f",
+     "real_recording": false,
+     "rules": "2026-10-18"
+    },
+    "tiktok": {
+     "caption": "今日あといくら？すぐわかる\n現地通貨で記録、自国通貨に即換算\n旅行費用・旅費管理・外貨換算\nG+Money Lite：旅の家計簿・為替\nApp Storeで「G+Money Lite 旅の家計簿」を検索\nAndroidはGoogle Playで\n\n#旅の家計簿為替 #支出 #小遣い #クイック入力 #GMoneyLite旅の家計簿\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6793436548?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.GMoneyLite&referrer=utm_source%3Dsocial%26utm_campaign%3Dgmoneylite"
     },
     "slot": 15
    }

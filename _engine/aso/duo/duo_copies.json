@@ -1,7 +1,7 @@
 {
  "schema": "duo-copies/v1",
  "source_repo": "00_GrowthEngine",
- "source_head": "47b428976bc3",
+ "source_head": "5e60f51a8013",
  "note": "逐 byte 副本，正本在 00_GrowthEngine；用 aso/duo/sync_duo_copies.py 更新，不要手改",
  "files": {
   ".github/scripts/duo_line.py": {
@@ -14,7 +14,7 @@
   },
   "_engine/aso/duo/claim_lines.json": {
    "source": "aso/duo/claim_lines.json",
-   "sha256": "b4b8ea25017e0f082de0f03129f83c33636b6b5e6f87493aba3e19158bc7cf20"
+   "sha256": "597558e27082d9fa70c8e16b42febca005c9b7ddc0b83966c290153153324c97"
   },
   "_engine/aso/duo/review_second_model.json": {
    "source": "aso/duo/review_second_model.json",

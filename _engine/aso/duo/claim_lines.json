@@ -2,7 +2,7 @@
  "schema": "duo-claim-lines/v1",
  "status": "既有保留、新稿不新增，待實機查證（11-29 裁定 rulings/2026-11-29_2307_extra.md；12-10 11:07 統籌更正，下列為 11-21 舊註記「暫停引用」的原因）：「已針對 iPhone Duo 最佳化／滿版／填滿內螢幕」對雙螢幕桌布 1.0.6 未實機查證（11-19 本機實機走查未驗：iPad 鎖定且未安裝；duo_verified 僅 1.0.1 build 16 通過、1.0.6 為 carry_forward 未重驗），線上美韓法德描述皆無此句；確認前外宣與頁面不引用。原狀態：草稿待複審。",
  "social_append_hold": true,
- "social_append_hold_note": "統籌 12-22 19:07：其他款社群附句是否受 11-18『只要一次就好』限制未裁，維持不附；裁定後改 false",
+ "social_append_hold_note": "統籌 12-22 21:07 裁（rulings/2026-12-22_2107_round.md 卡一）：social_append_hold 維持 true；依據 11-29、12-10 裁定「既有保留、新稿不新增，待實機查證」；實機查證有結果或業主另說才重開、改 false 並重跑 sync_duo_copies",
  "append_blocked_apps": ["6824946559", "duowallpaperstudio"],
  "promo_line": {
   "en-US": "Optimized for iPhone Duo: truly full screen.",

@@ -15,6 +15,7 @@ from aeo_guide import GUIDES, PAGES, render, write_sitemap  # noqa: E402
 from aeo_guide_free_batch3 import C as CURATED_CONTENT  # noqa: E402
 from aeo_guide_i18n import reconcile_hreflang  # noqa: E402
 from appstore_live import live_app_keys  # noqa: E402
+import new_url_freeze  # noqa: E402
 from videogen.registry import APPS, APPSTORE  # noqa: E402
 
 
@@ -96,6 +97,10 @@ def ensure_live_guides() -> list[str]:
             continue
         path = Path(GUIDES) / f"{key}.html"
         if path.is_file():
+            continue
+        # K1 源頭擋：先寫再被 enforce 刪，會讓同輪的 feed 與列表頁留下死連結。
+        if not new_url_freeze.is_listable(f"guides/{key}.html", Path(GUIDES).parent):
+            print(f"FROZEN guides/{key}: new guide URL blocked by new_url_freeze")
             continue
         content = CURATED_CONTENT.get(key) or fallback_content(key)
         path.write_text(render(key, content), encoding="utf-8")

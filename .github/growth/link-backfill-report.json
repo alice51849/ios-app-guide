@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T02:45:24Z",
+ "generated": "2026-12-22T10:24:02Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 153,
+  "ok_reply": 154,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 237,
-  "ok_store_only": 494,
+  "ok_backfilled_earlier": 239,
+  "ok_store_only": 492,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18084416756421279",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhPD0pljeir",
+   "date": "2026-12-22",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "First time hosting Thanksgiving and my brain is just a pile of tiny jobs. So it all went into a cute checklist: menu, groceries, who's bring",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18485706814142312",
@@ -3389,11 +3401,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctU6Xaks3b",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sereno: Sons per Dormir Relaxació i concentració total Compra una vegada, dorm per sempre. Barreja dotzenes de sons vius en més de 1000 pais",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "17907995568370920",
+   "at": "2026-12-22T10:21:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4251,16 +4268,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVAUGFci7",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport Lite: Fotos de carnet Crea fotos d'ID a casa Fes fotos de passaport, visat i documents amb dimensions guiades, eines de fons i expo",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18424093684083992",
-   "at": "2026-12-22T02:42:59Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4636,11 +4648,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUzxHjZRf",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "OnePage PPT: diapositives IA Els apunts, en una pàgina Enganxa notes, captures o un PDF i obtén una diapositiva 16:9 impecable amb gràfics d",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18125513266984825",
+   "at": "2026-12-22T10:21:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4694,16 +4711,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctVFS3gGXl",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee: Planifica Viatges Itinerari i equipatge Planifica millor, fes la maleta lleugera i viatja feliç. Compra única, sense subscripció ni",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18147965731614490",
-   "at": "2026-12-22T02:42:59Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

@@ -32,6 +32,11 @@ class LocaleGateTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "Cross-script"):
                     locale_gate.validate_text(locale, copy[locale]["disclosure"] + foreign, "mixed")
 
+    def test_japanese_iteration_mark_is_native_cjk_not_unknown(self):
+        locale_gate.validate_text("ja", "次々に表示し、求人ごとに別々に保存できます。", "summary")
+        with self.assertRaisesRegex(ValueError, "Cross-script"):
+            locale_gate.validate_text("en-US", "Show \u3005 one after another", "summary")
+
     def test_kannada_source_is_not_the_old_simplified_chinese_sentence(self):
         value = build_pages_i18n.external_localized_values("lumimathpro", "kn-IN")
         locale_gate.validate_summary("kn-IN", value["description"], "paid_upfront")

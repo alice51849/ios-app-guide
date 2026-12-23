@@ -581,6 +581,8 @@ class HighIntentRouteSourceTests(unittest.TestCase):
                 "_engine/geo/gen_store_attribution.py",
                 "_engine/geo/market_availability.py",
                 "_engine/geo/market_surface_policy.py",
+                "_engine/geo/new_url_freeze.py",
+                "_engine/geo/data/new_url_freeze.json",
                 "_engine/geo/gen_market_availability.py",
                 "_engine/geo/official_locales.py",
                 "_engine/geo/publish.py",

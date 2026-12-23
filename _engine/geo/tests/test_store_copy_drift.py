@@ -61,6 +61,49 @@ class CompareTests(unittest.TestCase):
         self.assertEqual("unknown", drift.compare_app("battai", REPO, {}, CURATED)["status"])
 
 
+class StaleLookupTests(unittest.TestCase):
+    """2026-12-23：es、cn 的 Lookup 仍回舊版（段落順序不同），被標紅而且例子是空的。"""
+
+    @staticmethod
+    def rec(description, released):
+        return {"description": description, "version": released[:10], "currentVersionReleaseDate": released}
+
+    NEW, OLD = "2026-12-22T10:00:00Z", "2026-11-28T10:00:00Z"
+    REPO = {"en-US": {"description": "Intro\n\nDuo ready"}, "es-ES": {"description": "Intro\n\nDuo"}}
+
+    NOW = dt.datetime(2026, 12, 23, 4, 0, tzinfo=dt.timezone.utc)
+
+    def run_case(self, en, es, now=None):
+        return drift.compare_app("x", self.REPO, {"en-US": en, "es-ES": es}, now=now or self.NOW)
+
+    def test_stale_country_past_grace_turns_red(self):
+        late = dt.datetime(2026, 12, 25, 10, 0, tzinfo=dt.timezone.utc)  # 新版發布滿 72 小時
+        app = self.run_case(self.rec("Intro\n\nDuo ready", self.NEW), self.rec("Duo\n\nIntro", self.OLD), late)
+        self.assertEqual("red", app["status"])
+
+    def test_same_version_string_is_never_stale(self):
+        es = dict(self.rec("Duo\n\nIntro", self.OLD), version=self.NEW[:10])
+        self.assertEqual("red", self.run_case(self.rec("Intro\n\nDuo ready", self.NEW), es)["status"])
+
+    def test_stale_country_is_neither_red_nor_green(self):
+        app = self.run_case(self.rec("Intro\n\nDuo ready", self.NEW), self.rec("Duo\n\nIntro", self.OLD))
+        self.assertEqual("unknown", app["status"])
+        self.assertTrue(app["locales"]["es-ES"]["stale"])
+        self.assertIn("es-ES", drift.render_md({"generated_at": "", "countries": [], "errors": [],
+                                                "counts": {"red": 0, "green": 0, "unknown": 1}, "apps": {"x": app}}))
+
+    def test_real_difference_in_current_version_stays_red(self):
+        current = self.rec("Duo\n\nIntro", self.NEW)           # 同版、只有順序不同：真差異
+        app = self.run_case(self.rec("Intro\n\nDuo ready", self.NEW), current)
+        self.assertEqual("red", app["status"])
+        md = drift.render_md({"generated_at": "", "countries": [], "errors": [],
+                              "counts": {"red": 1, "green": 0, "unknown": 0}, "apps": {"x": app}})
+        self.assertIn("只有順序", md)
+        stale = self.run_case(self.rec("Intro", self.NEW), self.rec("Duo\n\nIntro", self.OLD))
+        self.assertEqual("red", stale["status"])                 # 新版那一店不同照樣紅
+        self.assertIn("Duo ready", stale["blocked_terms"])
+
+
 class GuardTests(unittest.TestCase):
     def setUp(self):
         self.app = drift.compare_app("battai", REPO, LIVE, CURATED)

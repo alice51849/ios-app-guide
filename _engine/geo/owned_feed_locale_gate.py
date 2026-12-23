@@ -54,6 +54,10 @@ FREE_TERMS = {
 def script(character: str) -> str | None:
     if not character.isalpha():
         return None
+    # U+3005 (ideographic iteration mark, as in 次々/別々) is ordinary CJK text
+    # but its Unicode name carries no script word, so it read as UNKNOWN.
+    if character == "\u3005":
+        return "CJK"
     name = unicodedata.name(character, "")
     for value in sorted(KNOWN_SCRIPTS):
         if value in name:

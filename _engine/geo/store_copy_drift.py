@@ -118,11 +118,35 @@ def norm_keep_lines(text: str) -> str:
 
 # ------------------------------------------------------------------ 比對
 
-def compare_app(key: str, repo: dict, live: dict[str, dict], curated: dict | None = None) -> dict:
+STALE_GRACE_HOURS = 72  # 新版發布未滿這麼久，才把「某店還回舊版」當 Lookup 快取；逾時照比、照紅，不讓真錯一直藏著
+
+
+def _within_stale_grace(newest: str, now: dt.datetime | None) -> bool:
+    try:
+        released = dt.datetime.fromisoformat(newest.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if released.tzinfo is None:
+        released = released.replace(tzinfo=dt.timezone.utc)
+    return (now or dt.datetime.now(dt.timezone.utc)) - released < dt.timedelta(hours=STALE_GRACE_HOURS)
+
+
+def compare_app(key: str, repo: dict, live: dict[str, dict], curated: dict | None = None,
+                now: dt.datetime | None = None) -> dict:
     """一款的比對結果。live＝{語系: Lookup 結果}；沒查到的語系不比。"""
     locales: dict[str, dict] = {}
-    live_all = "\n".join(norm(rec.get("description", "")) for rec in live.values()).casefold()
     dropped_terms: set[str] = set()
+    newest = max((rec.get("currentVersionReleaseDate") or "" for rec in live.values()), default="")
+    newest_version = next((rec.get("version") for rec in live.values()
+                           if (rec.get("currentVersionReleaseDate") or "") == newest), None)
+    in_grace = _within_stale_grace(newest, now)
+
+    def cached(rec: dict) -> bool:  # 發布時間較舊、版本字串也不同，且新版發布未滿寬限
+        released = rec.get("currentVersionReleaseDate") or ""
+        return bool(in_grace and released and released < newest and rec.get("version") != newest_version)
+
+    live_all = "\n".join(norm(rec.get("description", "")) for rec in live.values()     # 舊版快取不算「線上還有」
+                         if not cached(rec)).casefold()
     for locale, rec in sorted(live.items()):
         repo_desc = ((repo or {}).get(locale) or {}).get("description") if isinstance(repo, dict) else None
         if not repo_desc:
@@ -130,6 +154,12 @@ def compare_app(key: str, repo: dict, live: dict[str, dict], curated: dict | Non
             continue
         live_desc = rec.get("description", "")
         same = norm(repo_desc) == norm(live_desc)
+        released = rec.get("currentVersionReleaseDate") or ""
+        if not same and cached(rec):
+            # 版本發布時間各店相同；比其他店舊＝Lookup 快取還沒換版，拿舊版文字比不算數（也不算一致）。
+            locales[locale] = {"same": None, "stale": True, "reason": "Lookup 回舊版快取，下一輪再比",
+                               "live_version": rec.get("version"), "live_updated": released[:10]}
+            continue
         live_lines = set(lines(live_desc))
         repo_lines = lines(repo_desc)
         dropped = [line for line in repo_lines if line not in live_lines]
@@ -144,18 +174,19 @@ def compare_app(key: str, repo: dict, live: dict[str, dict], curated: dict | Non
                     dropped_terms.add(line)
     extra = [t for t in ((curated or {}).get(key) or {}).get("terms", []) if t.casefold() not in live_all]
     compared = [v for v in locales.values() if v.get("same") is not None]
-    if not compared:
-        status = "unknown"
-    elif all(v["same"] for v in compared):
-        status = "green"
-    else:
+    if any(not v["same"] for v in compared):
         status = "red"
+    elif not compared or any(v.get("stale") for v in locales.values()):
+        status = "unknown"
+    else:
+        status = "green"
     return {
         "status": status,
         "locales": locales,
         "brands": brands(repo),
         "blocked_terms": sorted(dropped_terms | set(extra), key=lambda s: (s.casefold(), s)) if status == "red" else [],
-        "live_version": next((v.get("live_version") for v in locales.values() if v.get("live_version")), None),
+        "live_version": next((v.get("live_version") for v in locales.values()
+                              if v.get("live_version") and not v.get("stale")), None),
         "live_updated": max((v.get("live_updated") or "" for v in locales.values()), default="") or None,
     }
 
@@ -331,7 +362,12 @@ def render_md(report: dict) -> str:
         if sample:
             out.append(f"- 倉儲有、線上沒有（例）：{'／'.join(sample['dropped'][:6])}")
             out.append(f"- 線上有、倉儲沒有（例）：{'／'.join(sample['added'][:6])}")
+            if not sample["dropped"] and not sample["added"]:
+                out.append("- 條列內容相同，只有順序、空行或條列符號不同")
         out.append("")
+    stale = {k: [loc for loc, v in a["locales"].items() if v.get("stale")] for k, a in report["apps"].items()}
+    if any(stale.values()):
+        out += ["Lookup 回舊版快取、本輪未比：" + "；".join(f"{k}（{'、'.join(v)}）" for k, v in stale.items() if v), ""]
     return "\n".join(out) + "\n"
 
 

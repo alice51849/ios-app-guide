@@ -22,11 +22,17 @@ from live_app_manifest import (  # noqa: E402
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
 import queries  # noqa: E402
 from aeo_answers import is_english_answer_question  # noqa: E402
+import new_url_freeze  # noqa: E402
 
 PAGES = os.environ.get("GEO_PAGES", os.path.join(HERE, "pages"))
 REPORTS = os.environ.get("GEO_REPORTS", str(runtime_manifest_path().parent / "outreach"))
 JSON_OUT = os.path.join(REPORTS, "outreach_coverage.json")
 MD_OUT = os.path.join(REPORTS, "outreach_coverage.md")
+# (b′)（審核員 12-22 定案，reports/yi_review/log.md「12-22 11:xx」）：停增網址凍結期間，
+# HEAD 上凍結家族（答案頁、hubs、alternatives、guides、stories）一頁都沒有的新款，
+# 這些項目不計入 gate_score 的分母；en-US 頁、社群語言、目錄永遠要計。coverage_score 不變。
+FROZEN_K1_LIMIT = 2
+ALWAYS_REQUIRED_WEIGHT = 0.20 + 0.10 + 0.05
 
 
 def validate_public_inventory(
@@ -152,6 +158,75 @@ def _exists(relative):
     return os.path.exists(os.path.join(PAGES, relative))
 
 
+def _planned_answer_slugs(key):
+    # Only English questions produce a page under answers/. CJK-only queries
+    # (e.g. "教小孩注音的 app") collapse to a degenerate slug and are served by
+    # the localized pipeline under <locale>/answers/, so counting them here
+    # invented a permanent gap that could never be closed.
+    return {
+        slugify(question)
+        for question in queries.ALL.get(key, queries.CURATED.get(key, []))
+        if slugify(question) and is_english_answer_question(question)
+    }
+
+
+def _frozen_family_probe(key):
+    """Every page of the freeze-blocked families for one App, in any locale."""
+    name = re.escape(key)
+    patterns = [
+        *new_url_freeze.app_page_scope("hubs")(key),
+        *new_url_freeze.app_page_scope("stories")(key),
+        re.compile(rf"(?:[^/]+/)?guides/{name}\.html"),
+        re.compile(rf"(?:[^/]+/)?alternatives/{name}(?:-.+)?\.html"),
+    ]
+    slugs = "|".join(re.escape(slug) for slug in sorted(_planned_answer_slugs(key)))
+    if slugs:
+        patterns.append(re.compile(rf"(?:[^/]+/)?answers/(?:{slugs})\.html"))
+    return patterns
+
+
+def frozen_k1_keys(keys):
+    """Apps whose frozen page families never reached the site HEAD.
+
+    Decided from HEAD only, never the working tree: a page that was published
+    and later dropped keeps failing. Over the limit nobody is exempt, so the
+    completion gate fails for all of them.
+    """
+    if not keys:
+        return []
+    frozen = sorted(new_url_freeze.frozen_out_app_keys(
+        PAGES, sorted(keys), _frozen_family_probe, flag_path=new_url_freeze.FLAG_PATH,
+    ))
+    if len(frozen) > FROZEN_K1_LIMIT:
+        print(
+            f"outreach freeze exemption refused: {len(frozen)} apps exceed the "
+            f"limit of {FROZEN_K1_LIMIT}: {', '.join(frozen)}",
+            file=sys.stderr,
+        )
+        return []
+    if frozen:
+        print(
+            "outreach freeze exemption (page families blocked by the new-URL "
+            f"freeze; limit {FROZEN_K1_LIMIT}): {', '.join(frozen)}",
+            file=sys.stderr,
+        )
+    return frozen
+
+
+def _apply_gate_scores(rows):
+    frozen = set(frozen_k1_keys({
+        row["key"] for row in rows if row["public"] and row["coverage_score"] < 1.0
+    }))
+    for row in rows:
+        row["frozen_k1"] = row["key"] in frozen
+        row["gate_score"] = round((
+            min(len(row["social_languages"]) / 3, 1.0) * 0.20
+            + float(row["detail"]) * 0.10
+            + float(row["catalog"]) * 0.05
+        ) / ALWAYS_REQUIRED_WEIGHT, 3) if row["frozen_k1"] else row["coverage_score"]
+    return rows
+
+
 def build_rows(public_keys=None, *, manifest=None, now=None):
     manifest = (
         load_manifest(require_fresh=False, now=now)
@@ -193,15 +268,7 @@ def build_rows(public_keys=None, *, manifest=None, now=None):
         languages = sorted({
             item.get("lang") for item in app_posts if item.get("lang")
         })
-        # Only English questions produce a page under answers/. CJK-only queries
-        # (e.g. "教小孩注音的 app") collapse to a degenerate slug and are served by
-        # the localized pipeline under <locale>/answers/, so counting them here
-        # invented a permanent gap that could never be closed.
-        planned = {
-            slugify(question)
-            for question in queries.ALL.get(key, queries.CURATED.get(key, []))
-            if slugify(question) and is_english_answer_question(question)
-        }
+        planned = _planned_answer_slugs(key)
         answers = sum(
             _exists(f"answers/{slug}.html") for slug in planned
         )
@@ -243,7 +310,7 @@ def build_rows(public_keys=None, *, manifest=None, now=None):
             "alternatives": alt_count,
             **assets,
         })
-    return rows
+    return _apply_gate_scores(rows)
 
 
 def write_reports(rows, manifest=None):
@@ -272,6 +339,7 @@ def write_reports(rows, manifest=None):
         ),
         "availability_complete": not inventory_gaps,
         "average_public_coverage": average,
+        "frozen_k1": sorted(row["key"] for row in rows if row.get("frozen_k1")),
         "rows": rows,
     }
     if manifest is not None:
@@ -326,7 +394,7 @@ def incomplete_public_rows(rows):
     return [
         row
         for row in rows
-        if row["public"] and row["coverage_score"] < 1.0
+        if row["public"] and row.get("gate_score", row["coverage_score"]) < 1.0
     ]
 
 
@@ -340,7 +408,10 @@ def main(argv=None):
     parser.add_argument(
         "--require-complete",
         action="store_true",
-        help="Exit non-zero when any public App has less than full coverage.",
+        help=(
+            "Exit non-zero when any public App has less than full coverage "
+            "(page families blocked by the new-URL freeze are not counted)."
+        ),
     )
     args = parser.parse_args(argv)
     try:
@@ -369,7 +440,7 @@ def main(argv=None):
     incomplete = incomplete_public_rows(rows)
     if args.require_complete and incomplete:
         summary = ", ".join(
-            f"{row['key']}={row['coverage_score']:.1%}"
+            f"{row['key']}={row.get('gate_score', row['coverage_score']):.1%}"
             for row in incomplete
         )
         print(f"outreach coverage incomplete: {summary}", file=sys.stderr)

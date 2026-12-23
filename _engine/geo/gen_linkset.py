@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from collections.abc import Iterable
 from html.parser import HTMLParser
 import json
 import os
@@ -34,6 +35,14 @@ SITE = os.environ.get(
 LINKSET_TYPE = "application/linkset+json"
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 PRIORITY_KEYS = ("lumibopomofopro", "lumibopomofo")
+# 替代路 A（審核員 12-22 定案，reports/yi_review/log.md「12-22 21:5x」）：停增網址凍結期間，
+# HEAD 上凍結家族一頁都沒有的新款不新增網址，Linkset 項的錨點改指既有 en-US/<key>.html。
+FROZEN_LINKSET_LIMIT = 2
+FROZEN_ANCHOR_LOCALE = "en-US"
+# 根項目上的標記（RFC 9264 §4.2.4.3 擴充目標屬性，值必須是字串陣列）；發文庫只對有標記的項接受
+# en-US 錨點。
+FROZEN_ITEM_ATTRIBUTE = "new-url-freeze"
+FROZEN_ITEM_VALUE = ["exempt"]
 DISCOVERY_RE = re.compile(
     r"\s*<link\b(?=[^>]*\brel=[\"'][^\"']*\blinkset\b[^\"']*[\"'])[^>]*>\s*",
     flags=re.IGNORECASE,
@@ -111,6 +120,19 @@ def _english_title(value: str) -> list[dict[str, str]]:
     return [{"value": value, "language": "en"}]
 
 
+def _store_url(key: str) -> str:
+    store_url = appstore_url(key, "iag_linkset")
+    try:
+        validated_app_store_url(store_url, APPSTORE[key])
+    except ValueError as error:
+        raise ValueError(
+            f"Invalid App Store Linkset target for {key}: {store_url}"
+        ) from error
+    if "?" in store_url and "ct=iag_linkset" not in store_url:
+        raise ValueError(f"Invalid App Store Linkset campaign for {key}: {store_url}")
+    return store_url
+
+
 def _guide_context(
     key: str,
     pages: Path,
@@ -142,16 +164,7 @@ def _guide_context(
     hub_url = f"{site}/hubs/{key}.html"
     _owned_path(hub_url, pages, site)
 
-    store_url = appstore_url(key, "iag_linkset")
-    try:
-        validated_app_store_url(store_url, APPSTORE[key])
-    except ValueError as error:
-        raise ValueError(
-            f"Invalid App Store Linkset target for {key}: {store_url}"
-        ) from error
-    if "?" in store_url and "ct=iag_linkset" not in store_url:
-        raise ValueError(f"Invalid App Store Linkset campaign for {key}: {store_url}")
-
+    store_url = _store_url(key)
     name = APPS[key]["name"]
     context: dict[str, object] = {
         "anchor": expected_guide,
@@ -200,10 +213,121 @@ def _guide_context(
     }
 
 
+def _frozen_family_probe(key: str) -> list[re.Pattern[str]]:
+    """凍結家族（答案頁、hubs、alternatives、guides、stories）任一語系的頁。
+
+    與 (b′) outreach_scorecard 的凍結家族同一範圍，兩道閘的豁免款才會一致。
+    """
+    # 延後匯入：gen_smart_app_banners 等模組也匯入本檔，避免循環。
+    from outreach_scorecard import is_english_answer_question, slugify
+    import queries
+
+    name = re.escape(key)
+    patterns = [
+        *new_url_freeze.app_page_scope("hubs")(key),
+        *new_url_freeze.app_page_scope("stories")(key),
+        re.compile(rf"(?:[^/]+/)?guides/{name}\.html"),
+        re.compile(rf"(?:[^/]+/)?alternatives/{name}(?:-.+)?\.html"),
+    ]
+    slugs = {
+        slugify(question)
+        for question in queries.ALL.get(key, queries.CURATED.get(key, []))
+        if slugify(question) and is_english_answer_question(question)
+    }
+    if slugs:
+        joined = "|".join(re.escape(slug) for slug in sorted(slugs))
+        patterns.append(re.compile(rf"(?:[^/]+/)?answers/(?:{joined})\.html"))
+    return patterns
+
+
+def frozen_linkset_keys(pages: Path, unlisted_keys: set[str]) -> list[str]:
+    """改用 en-US 錨點入列的凍結豁免款；只看指南站 HEAD，不看工作樹。
+
+    凍結關閉或站台非 git 根目錄時為空。超過上限直接失敗，不挑款、也不靜默略過。
+    en-US 頁還沒進 HEAD 的款照舊不收（錨點不得指向尚未上線的頁）。
+    """
+    if not unlisted_keys:
+        return []
+    exempt = sorted(new_url_freeze.frozen_out_app_keys(
+        pages, sorted(unlisted_keys), _frozen_family_probe,
+        flag_path=new_url_freeze.FLAG_PATH,
+    ))
+    if len(exempt) > FROZEN_LINKSET_LIMIT:
+        raise ValueError(
+            f"Linkset freeze exemption refused: {len(exempt)} apps exceed the "
+            f"limit of {FROZEN_LINKSET_LIMIT}: {exempt}"
+        )
+    tracked = new_url_freeze._head_tracked(Path(pages)) or frozenset()
+    ready = [
+        key for key in exempt if f"{FROZEN_ANCHOR_LOCALE}/{key}.html" in tracked
+    ]
+    if ready != exempt:
+        print(
+            f"::warning::Linkset skipped frozen apps whose {FROZEN_ANCHOR_LOCALE} "
+            f"page is not in HEAD: {sorted(set(exempt) - set(ready))}",
+            file=sys.stderr,
+        )
+    return ready
+
+
+def _frozen_context(
+    key: str, pages: Path, site: str
+) -> tuple[dict[str, object], dict[str, str]]:
+    """凍結豁免款：錨點＝既有 en-US 頁，不指向 guide、story、hub。"""
+    anchor = f"{site}/{FROZEN_ANCHOR_LOCALE}/{key}.html"
+    page_path = _owned_path(anchor, pages, site)
+    metadata = _page_metadata(page_path)
+    canonicals = list(dict.fromkeys(metadata.canonicals))
+    if canonicals != [anchor]:
+        raise ValueError(
+            f"{page_path} must have canonical {anchor}; found {canonicals}"
+        )
+    tracked = new_url_freeze._head_tracked(Path(pages)) or frozenset()
+    alternates: dict[str, set[str]] = {}
+    for href, language in metadata.alternates:
+        absolute = _absolute_url(href, anchor)
+        relative = urllib.parse.unquote(absolute.removeprefix(f"{site}/"))
+        if relative not in tracked:
+            continue  # 只列 HEAD 已有的語系頁
+        _owned_path(absolute, pages, site)
+        if not re.fullmatch(rf"[^/]+/{re.escape(key)}\.html", relative):
+            raise ValueError(f"Unexpected language alternate for {key}: {absolute}")
+        alternates.setdefault(absolute, set()).add(language)
+    if anchor not in alternates:
+        raise ValueError(f"Public app page does not list itself: {page_path}")
+
+    name = APPS[key]["name"]
+    store_url = _store_url(key)
+    return {
+        "anchor": anchor,
+        "alternate": [
+            {"href": href, "hreflang": sorted(languages), "type": "text/html"}
+            for href, languages in sorted(alternates.items())
+        ],
+        "related": [
+            {
+                "href": store_url,
+                "type": "text/html",
+                "title*": _english_title(f"{name} on the App Store"),
+            }
+        ],
+    }, {"guide": anchor, "name": name, "store": store_url}
+
+
 def build_document(
-    pages: Path, live_keys: set[str], site: str = SITE
+    pages: Path,
+    live_keys: set[str],
+    site: str = SITE,
+    *,
+    frozen_keys: Iterable[str] = (),
 ) -> tuple[dict[str, object], list[dict[str, str]]]:
-    unknown = live_keys - set(APPS)
+    """``frozen_keys`` 只由 ``generate`` 傳入；其他呼叫者（預覽圖、橫幅）範圍不變。"""
+    frozen = set(frozen_keys)
+    if frozen & live_keys:
+        raise ValueError(
+            f"Frozen apps are also fully listed: {sorted(frozen & live_keys)}"
+        )
+    unknown = (live_keys | frozen) - set(APPS)
     if unknown:
         raise ValueError(f"Public app keys are missing from the registry: {unknown}")
 
@@ -220,8 +344,12 @@ def build_document(
 
     records: list[dict[str, str]] = []
     contexts: list[dict[str, object]] = []
-    for key in _ordered_keys(live_keys):
-        context, record = _guide_context(key, pages, site, story_map)
+    for key in _ordered_keys(live_keys | frozen):
+        context, record = (
+            _frozen_context(key, pages, site)
+            if key in frozen
+            else _guide_context(key, pages, site, story_map)
+        )
         contexts.append(context)
         records.append({"key": key, **record})
 
@@ -253,6 +381,11 @@ def build_document(
                 "href": record["guide"],
                 "type": "text/html",
                 "title*": _english_title(record["name"]),
+                **(
+                    {FROZEN_ITEM_ATTRIBUTE: list(FROZEN_ITEM_VALUE)}
+                    if record["key"] in frozen
+                    else {}
+                ),
             }
             for record in records
         ],
@@ -345,9 +478,15 @@ def generate(
     if live_keys is None:
         live_keys = set(live_app_keys(APPSTORE, str(pages), refresh=False))
     live_keys, unlisted = listable_live_keys(pages, live_keys)
+    frozen = frozen_linkset_keys(pages, unlisted)
     if unlisted:
-        print(f"new-url-freeze[linkset]: skipped_apps={len(unlisted)}")
-    document, records = build_document(pages, set(live_keys), site)
+        print(
+            f"new-url-freeze[linkset]: skipped_apps={len(unlisted) - len(frozen)} "
+            f"{FROZEN_ANCHOR_LOCALE}_anchor_apps={frozen}"
+        )
+    document, records = build_document(
+        pages, set(live_keys), site, frozen_keys=frozen
+    )
     changed = int(
         _write_if_changed(
             pages / "linkset.json",
@@ -358,7 +497,9 @@ def generate(
         _write_if_changed(pages / "sitemap_linkset.xml", render_sitemap(site))
     )
     discovery_paths = [pages / "index.html"] + [
-        pages / "guides" / f"{record['key']}.html" for record in records
+        pages / "guides" / f"{record['key']}.html"
+        for record in records
+        if record["key"] not in frozen
     ]
     for path in discovery_paths:
         if not path.is_file():

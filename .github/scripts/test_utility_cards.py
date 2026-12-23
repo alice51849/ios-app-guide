@@ -40,6 +40,38 @@ def tearDownModule():
 DAY0 = U.EPOCH
 
 
+class HeldAppTest(unittest.TestCase):
+    PHOTO_DAY = dt.date(2026, 12, 28)  # the next photo-size day when Snapport Lite was held
+
+    def post(self, day):
+        card = U.pick(day)
+        calls = []
+        with mock.patch.object(sys, "argv", ["u", "post", "--card", "x.jpg"]), \
+                mock.patch.object(U.Path, "read_text", return_value='{"key": "k", "caption": "c"}'), \
+                mock.patch.object(U, "card_from_meta", return_value=card), \
+                mock.patch.object(U, "qa_problems", return_value=[]), \
+                mock.patch.object(U.CR, "paused_notice", return_value=False), \
+                mock.patch.object(U, "post_telegram", side_effect=lambda *a: calls.append("telegram")), \
+                mock.patch.object(U, "post_instagram", side_effect=lambda *a: calls.append("instagram")), \
+                mock.patch.object(U, "post_threads", side_effect=lambda *a: calls.append("threads")), \
+                mock.patch("clip_progress.record_post"), contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(0, U.main())
+        return calls
+
+    def test_the_held_photo_card_is_not_posted_and_the_next_day_is(self):
+        self.assertEqual(("photo", "snapportlite"), (U.pick(self.PHOTO_DAY)["type"], U.pick(self.PHOTO_DAY)["app"]))
+        self.assertEqual([], self.post(self.PHOTO_DAY))
+        self.assertEqual(["telegram", "instagram", "threads"], self.post(self.PHOTO_DAY + dt.timedelta(days=1)))
+
+    def test_the_extra_platforms_drop_the_held_card_too(self):
+        import social_extra as SE
+        channel = next(c for c in SE.PLAN if not SE.PLAN[c].get("locales"))
+        for day, expected in ((self.PHOTO_DAY, False), (self.PHOTO_DAY + dt.timedelta(days=1), True)):
+            with contextlib.redirect_stdout(io.StringIO()):
+                keys = [str(c.get("key")) for c in SE.todays_cards(day, channel)]
+            self.assertEqual(expected, any(k.startswith("utility/") for k in keys), (day, keys))
+
+
 class PickTest(unittest.TestCase):
     def test_types_rotate_daily_and_start_at_the_top_of_each_list(self):
         n = len(U.TYPES)

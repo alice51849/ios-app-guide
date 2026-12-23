@@ -482,6 +482,14 @@ def filter_reachable_apps(apps, validator=validate_url, max_workers=3):
     return reachable
 
 
+def without_held(apps):
+    """The catalog without the Apps held off listings (telegram_post.held_listing_apps)."""
+    held = telegram_post.held_listing_apps()
+    if held:
+        print(f"::notice::Daily portfolio: held Apps left out: {','.join(sorted(held))}")
+    return [app for app in apps if app.app_id not in held]
+
+
 def _pack_apps(
     apps, entry_text, separator, capacity, max_items=None
 ):
@@ -841,7 +849,7 @@ def main(argv=None):
     try:
         if not args.dry_run and already_published_today(args.platform):
             return 0
-        apps = filter_reachable_apps(load_public_apps())
+        apps = filter_reachable_apps(without_held(load_public_apps()))
         messages = (
             telegram_messages(
                 apps,

@@ -30,6 +30,7 @@ sys.path.insert(0, os.path.join(ROOT, "social"))
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
 from appstore_live import live_app_keys  # noqa: E402
 import gen_store_attribution  # noqa: E402
+import new_url_freeze  # noqa: E402
 
 # Campaign token for this page family.  gen_store_attribution.py is the
 # single authority on ?ct= for the whole tree and it runs last, *after*
@@ -345,6 +346,12 @@ def main():
     for k in keys:
         target = os.path.join(GUIDES, f"{k}.html")
         if args.missing and os.path.exists(target):
+            continue
+        # K1 源頭擋：先寫再被 enforce 刪，會讓同輪的 feed 與列表頁留下死連結。
+        if not os.path.exists(target) and not new_url_freeze.is_listable(
+            f"guides/{k}.html", PAGES
+        ):
+            print(f"FROZEN guides/{k}: new guide URL blocked by new_url_freeze")
             continue
         try:
             c = deterministic_content(k) if args.missing else gen_content(k)

@@ -1695,6 +1695,17 @@ def held_apps(path=None):
     return {str(app): str(reason) for app, reason in hold.items()}
 
 
+# Held Apps that also come off what is not a single-App Telegram post: the daily all-App catalog
+# (portfolio_daily.py) and the utility cards (utility_cards.py, social_extra.py). hold_apps stays the one
+# switch: taking the App's line out of it lifts this too. Other held Apps (JellyDay) keep their listings.
+LISTING_HOLD_APPS = frozenset({"6780575828", "6792856304"})  # Snapport, Snapport Lite (coordinator 2026-12-23)
+
+
+def held_listing_apps(path=None):
+    """LISTING_HOLD_APPS that hold_apps still holds (an unreadable hold file: all of them)."""
+    return LISTING_HOLD_APPS & set(held_apps(path))
+
+
 def manual_qa_problems(item):
     """post_qa.py on the words of a hand-written row: language, template leftovers, hashtags, superlatives,
     competitor names, claims the live product page does not back (free / no ads / no subscription / one-time

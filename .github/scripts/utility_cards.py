@@ -219,6 +219,12 @@ def pick(day, data=None):
             "key": f"utility/{kind}/{app}/{item['id']}/{locale}"}  # own_posts.Catalog reads app and locale from it
 
 
+def held(card):
+    """True while the card's App is held off listings (telegram_post.held_listing_apps): no card that day."""
+    import telegram_post  # not at module top: ig_bio and ig_bio_hub import this file only for APPS
+    return APPS[card["app"]]["id"] in telegram_post.held_listing_apps()
+
+
 def campaign(card, channel):
     """ut_<app>_<platform>: the card type stays in the post log; per-type tokens split the same
     downloads into rows Apple never reveals (it shows a campaign only past 5 first-time downloads)."""
@@ -654,6 +660,9 @@ def main():
     import clip_progress
     meta = json.loads(Path(args.card).with_suffix(".json").read_text(encoding="utf-8"))
     card = card_from_meta(meta)
+    if card.get("app") and held(card):
+        print(f"::notice::utility: {card['app']} is held (telegram-manual-queue.json hold_apps); no card today")
+        return 0
     for name, fn in (("telegram", lambda: post_telegram(args.card, meta, card)),
                      ("instagram", lambda: post_instagram(args.url, meta, card)),
                      ("threads", lambda: post_threads(args.url, meta, card, day))):

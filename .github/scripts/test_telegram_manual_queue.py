@@ -109,6 +109,46 @@ class ShippedManualQueueTests(unittest.TestCase):
             with self.subTest(lang=item.get("lang"), source=item.get("source")):
                 self.assertNotRegex(item.get("text") or "", r"official headways|公式の運転間隔|공식 배차")
 
+    def test_held_snapport_apps_are_out_of_the_daily_catalog(self):
+        import portfolio_daily
+        listed = portfolio_daily.load_public_apps()
+        self.assertLessEqual(SNAPPORT_APPS, {app.app_id for app in listed})
+        self.assertEqual(SNAPPORT_APPS, set(telegram_post.held_listing_apps()))
+        with contextlib.redirect_stdout(io.StringIO()):
+            apps = portfolio_daily.without_held(listed)
+            messages = portfolio_daily.telegram_messages(apps, today=dt.date(2026, 12, 24))
+        # only the two go: every other App, JellyDay (a single-App post hold) included, stays
+        self.assertEqual({app.app_id for app in listed} - SNAPPORT_APPS, {app.app_id for app in apps})
+        self.assertIn(JELLYDAY, {app.app_id for app in apps})
+        portfolio_daily.validate_coverage("telegram", apps, messages)
+        text = "\n".join(message.text for message in messages)
+        for needle in ("Snapport", *SNAPPORT_APPS):
+            self.assertNotIn(needle, text)
+
+    def test_the_daily_catalog_run_itself_leaves_held_apps_out(self):
+        import portfolio_daily
+        sent = []
+        with mock.patch.object(portfolio_daily.CR, "paused_notice", return_value=False), \
+                mock.patch.object(portfolio_daily, "already_published_today", return_value=False), \
+                mock.patch.object(portfolio_daily, "filter_reachable_apps", side_effect=list), \
+                mock.patch.object(telegram_post, "page_unready_apps", return_value=frozenset()), \
+                mock.patch.object(portfolio_daily, "publish", side_effect=lambda platform, messages: sent.extend(messages)), \
+                contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(0, portfolio_daily.main(["--platform", "telegram"]))
+        self.assertTrue(sent)
+        self.assertFalse(SNAPPORT_APPS & {app_id for message in sent for app_id in message.app_ids})
+
+    def test_lifting_the_hold_line_lifts_the_listing_hold_too(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "queue.json")
+            with open(path, "w", encoding="utf-8") as handle:
+                json.dump({"hold_apps": {JELLYDAY: "still held"}}, handle)
+            self.assertEqual(set(), set(telegram_post.held_listing_apps(path)))
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write("{")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(SNAPPORT_APPS, set(telegram_post.held_listing_apps(path)))
+
     def test_snapport_rows_name_no_removed_feature(self):
         for item in self.items:
             if item["app"] in SNAPPORT_APPS:

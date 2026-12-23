@@ -129,6 +129,54 @@ class NewUrlFreezeCountTest(unittest.TestCase):
         self.run_main("2026-11-25T02:00:00+00:00")
         self.assertNotIn("http", self.output.read_text(encoding="utf-8"))
 
+    def write_frozen_log(self, answers, alternatives):
+        lines = [f"FROZEN {slug}: new answer URL blocked by new_url_freeze" for slug in answers]
+        lines.append(f"停新增網址：略過 {len(alternatives)} 個新比較頁（new_url_freeze）")
+        lines += [f"停新增網址比較頁：{name}.html" for name in alternatives]
+        self.frozen_log.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    def test_same_page_counted_only_first_time_across_runs_and_days(self):
+        source = dict(SOURCE, blocked_new_urls=1, blocked_paths=["guides/snap.html"])
+        self.source.write_text(json.dumps(source), encoding="utf-8")
+        self.write_frozen_log(["a", "b"], ["x-vs-y"])
+        doc = self.run_main("2026-11-25T02:00:00+00:00", run_id="1", frozen_log=True)
+        self.assertEqual(doc["latest"]["blocked_first_seen"], 4)
+        self.assertEqual(doc["latest"]["blocked_unidentified"], 0)
+        doc = self.run_main("2026-11-25T08:00:00+00:00", run_id="2", frozen_log=True)
+        self.assertEqual(doc["latest"]["blocked_first_seen"], 0)
+        self.assertEqual(doc["days"][0]["blocked_first_seen"], 4)
+        doc = self.run_main("2026-11-26T02:00:00+00:00", run_id="3", frozen_log=True)
+        self.assertEqual(doc["days"][-1]["blocked_first_seen"], 0)
+        # 毛數照舊（停損基準不變）。
+        self.assertEqual(doc["days"][-1]["blocked_total_max"], 4)
+        self.write_frozen_log(["a", "b", "c"], ["x-vs-y", "z-vs-w"])
+        doc = self.run_main("2026-11-26T08:00:00+00:00", run_id="4", frozen_log=True)
+        self.assertEqual(doc["days"][-1]["blocked_first_seen"], 2)
+        self.assertEqual(len(doc["counted"]), 6)
+        text = self.output.read_text(encoding="utf-8")
+        for leaked in ("x-vs-y", "guides/snap", "answers/a.html", "http"):
+            self.assertNotIn(leaked, text)
+
+    def test_counted_pages_survive_history_trim(self):
+        self.write_frozen_log(["a"], [])
+        self.run_main("2026-11-25T02:00:00+00:00", frozen_log=True)
+        doc = self.run_main("2027-03-25T02:00:00+00:00", run_id="2", frozen_log=True)
+        self.assertEqual([d["date"] for d in doc["days"]], ["2027-03-25"])
+        self.assertEqual(doc["days"][0]["blocked_first_seen"], 0)
+
+    def test_unnamed_pages_are_not_counted(self):
+        # 清單截斷（守門只留 500 筆）與沒逐頁列名的比較頁：認不出來就不計，不灌名額。
+        self.source.write_text(json.dumps(SOURCE), encoding="utf-8")  # 7 頁只列得出 1 頁
+        self.frozen_log.write_text("停新增網址：略過 4 個新比較頁（new_url_freeze）\n", encoding="utf-8")
+        doc = self.run_main("2026-11-25T02:00:00+00:00", frozen_log=True)
+        self.assertEqual(doc["latest"]["blocked_first_seen"], 1)
+        self.assertEqual(doc["latest"]["blocked_unidentified"], 10)
+
+    def test_no_evidence_leaves_first_seen_empty(self):
+        doc = self.run_main("2026-11-25T02:00:00+00:00")
+        self.assertIsNone(doc["latest"]["blocked_first_seen"])
+        self.assertNotIn("blocked_first_seen", doc["days"][0])
+
     def test_history_trimmed(self):
         old = {"days": [{"date": "2026-08-01", "runs": 1, "blocked_new_urls_max": 1}]}
         self.output.parent.mkdir(parents=True)

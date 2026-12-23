@@ -1701,6 +1701,9 @@ def main():
     removed = prune_stale_pages(managed_keys, set(written))
     if frozen:
         print(f"停新增網址：略過 {len(frozen)} 個新比較頁（new_url_freeze）")
+        # 逐頁列名：計數步驟靠它認出「已計過的同一頁」，不每天重算。
+        for name in sorted(set(frozen)):
+            print(f"停新增網址比較頁：{name}")
     all_files = listable_alternatives()
     build_index(all_files)
     write_sitemap(all_files)

@@ -1,15 +1,6 @@
 {
  "apps": {
   "aibriefpack": {
-   "RU": {
-    "date": "2026-12-19",
-    "locale": "ru",
-    "paid": false,
-    "rank": 4,
-    "results": 102,
-    "term": "промпт ии",
-    "weight": 0.1
-   },
    "TW": {
     "date": "2026-12-21",
     "locale": "zh-Hant",
@@ -22,7 +13,7 @@
   },
   "aim990": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
     "rank": 5,
@@ -40,7 +31,7 @@
     "weight": 0.3
    },
    "JP": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "ja",
     "paid": false,
     "rank": 1,
@@ -96,11 +87,11 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 10,
-    "results": 26,
+    "results": 27,
     "term": "емкость батареи",
     "weight": 0.1
    },
@@ -181,7 +172,7 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 4,
@@ -228,11 +219,11 @@
     "weight": 0.2
    },
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
-    "rank": 3,
-    "results": 72,
+    "rank": 4,
+    "results": 71,
     "term": "ats 简历",
     "weight": 0.45
    },
@@ -295,11 +286,11 @@
   },
   "dailymate": {
    "GB": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
     "rank": 5,
-    "results": 152,
+    "results": 151,
     "term": "everyday phrases",
     "weight": 0.45
    }
@@ -315,12 +306,12 @@
     "weight": 0.2
    },
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": true,
     "rank": 2,
-    "results": 18,
-    "term": "双屏壁纸",
+    "results": 46,
+    "term": "折叠屏 壁纸",
     "weight": 0.45
    },
    "DE": {
@@ -342,11 +333,11 @@
     "weight": 0.3
    },
    "GB": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
     "rank": 1,
-    "results": 168,
+    "results": 169,
     "term": "foldable wallpaper",
     "weight": 0.45
    },
@@ -369,7 +360,7 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 2,
@@ -396,11 +387,11 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": true,
     "rank": 2,
-    "results": 160,
+    "results": 176,
     "term": "foldable wallpaper",
     "weight": 1.0
    },
@@ -443,12 +434,12 @@
     "weight": 0.3
    },
    "GB": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
-    "rank": 4,
-    "results": 150,
-    "term": "holiday alarm clock",
+    "rank": 2,
+    "results": 179,
+    "term": "workday alarm",
     "weight": 0.45
    },
    "JP": {
@@ -461,7 +452,7 @@
     "weight": 0.6
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 5,
@@ -488,11 +479,11 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
     "rank": 2,
-    "results": 151,
+    "results": 155,
     "term": "holiday alarm clock",
     "weight": 1.0
    },
@@ -577,7 +568,7 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 7,
@@ -635,10 +626,10 @@
     "weight": 0.2
    },
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
-    "rank": 4,
+    "rank": 2,
     "results": 20,
     "term": "折叠屏 键盘",
     "weight": 0.45
@@ -662,11 +653,11 @@
     "weight": 0.3
    },
    "GB": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
-    "rank": 5,
-    "results": 183,
+    "rank": 7,
+    "results": 181,
     "term": "foldable keyboard",
     "weight": 0.45
    },
@@ -689,12 +680,12 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
-    "rank": 3,
-    "results": 5,
-    "term": "клавиатура складной",
+    "rank": 2,
+    "results": 6,
+    "term": "сплит-клавиатура",
     "weight": 0.1
    },
    "TH": {
@@ -716,11 +707,11 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
     "rank": 3,
-    "results": 179,
+    "results": 182,
     "term": "foldable keyboard",
     "weight": 1.0
    },
@@ -794,11 +785,11 @@
     "weight": 0.3
    },
    "GB": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
-    "rank": 6,
-    "results": 185,
+    "rank": 4,
+    "results": 186,
     "term": "learn zhuyin",
     "weight": 0.45
    },
@@ -821,7 +812,7 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 3,
@@ -848,11 +839,11 @@
     "weight": 0.3
    },
    "US": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
-    "rank": 7,
-    "results": 186,
+    "rank": 4,
+    "results": 185,
     "term": "learn zhuyin",
     "weight": 1.0
    }
@@ -868,10 +859,10 @@
     "weight": 0.4
    },
    "JP": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "ja",
     "paid": false,
-    "rank": 3,
+    "rank": 2,
     "results": 3,
     "term": "ボポモフォ 子供",
     "weight": 0.6
@@ -886,36 +877,36 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 2,
-    "results": 7,
+    "results": 8,
     "term": "чжуинь",
     "weight": 0.1
    }
   },
   "lumimission": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
     "rank": 1,
-    "results": 63,
+    "results": 61,
     "term": "奖励 贴纸",
     "weight": 0.45
    },
    "DE": {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "locale": "de",
     "paid": false,
     "rank": 6,
     "results": 57,
-    "term": "Belohnungstafel",
+    "term": "belohnungstafel",
     "weight": 0.4
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 3,
@@ -1011,7 +1002,7 @@
     "weight": 0.3
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 2,
@@ -1040,38 +1031,38 @@
   },
   "mochi": {
    "BR": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "pt-BR",
     "paid": false,
     "rank": 3,
-    "results": 187,
+    "results": 186,
     "term": "lista de tarefas",
     "weight": 0.2
    },
    "CA": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": true,
     "rank": 2,
-    "results": 190,
+    "results": 184,
     "term": "cute to do list",
     "weight": 0.25
    },
    "GB": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
     "rank": 2,
-    "results": 185,
+    "results": 184,
     "term": "cute to do list",
     "weight": 0.45
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 3,
-    "results": 18,
+    "results": 19,
     "term": "милый планер",
     "weight": 0.1
    },
@@ -1085,11 +1076,11 @@
     "weight": 0.1
    },
    "US": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": true,
     "rank": 2,
-    "results": 186,
+    "results": 188,
     "term": "cute todo list",
     "weight": 1.0
    }
@@ -1105,11 +1096,11 @@
     "weight": 0.2
    },
    "RU": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "ru",
     "paid": false,
     "rank": 3,
-    "results": 18,
+    "results": 17,
     "term": "когда последний раз",
     "weight": 0.1
    },
@@ -1134,10 +1125,10 @@
   },
   "moneytag": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
-    "rank": 3,
+    "rank": 6,
     "results": 38,
     "term": "项目支出",
     "weight": 0.45
@@ -1163,10 +1154,10 @@
   },
   "onepageppt": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": true,
-    "rank": 5,
+    "rank": 7,
     "results": 17,
     "term": "一页 总结",
     "weight": 0.45
@@ -1221,7 +1212,7 @@
   },
   "qrcodehalo": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
     "rank": 10,
@@ -1241,11 +1232,11 @@
   },
   "scanto": {
    "US": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": true,
     "rank": 4,
-    "results": 189,
+    "results": 190,
     "term": "Offline PDF & OCR",
     "weight": 1.0
    }
@@ -1262,6 +1253,15 @@
    }
   },
   "shotinbox": {
+   "US": {
+    "date": "2026-12-22",
+    "locale": "en",
+    "paid": false,
+    "rank": 8,
+    "results": 189,
+    "term": "Sort Screenshots",
+    "weight": 1.0
+   },
    "VN": {
     "date": "2026-12-20",
     "locale": "vi",
@@ -1285,11 +1285,11 @@
   },
   "tripbeecute": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
     "paid": false,
     "rank": 1,
-    "results": 16,
+    "results": 17,
     "term": "出发 倒计时",
     "weight": 0.45
    },
@@ -1314,16 +1314,25 @@
   },
   "tripbeelite": {
    "JP": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "ja",
     "paid": false,
     "rank": 10,
-    "results": 192,
+    "results": 189,
     "term": "旅程",
     "weight": 0.6
    }
   },
   "tripplanet": {
+   "GB": {
+    "date": "2026-12-22",
+    "locale": "en",
+    "paid": false,
+    "rank": 10,
+    "results": 160,
+    "term": "kids travel games",
+    "weight": 0.45
+   },
    "JP": {
     "date": "2026-12-20",
     "locale": "ja",
@@ -1394,10 +1403,10 @@
     "weight": 0.4
    },
    "JP": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "ja",
     "paid": false,
-    "rank": 5,
+    "rank": 8,
     "results": 14,
     "term": "wifi つながらない",
     "weight": 0.6
@@ -1422,12 +1431,21 @@
    }
   },
   "wordmate": {
+   "TW": {
+    "date": "2026-12-22",
+    "locale": "zh-Hant",
+    "paid": false,
+    "rank": 10,
+    "results": 187,
+    "term": "44 種語言背單字",
+    "weight": 0.3
+   },
    "US": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "locale": "en",
     "paid": false,
     "rank": 1,
-    "results": 177,
+    "results": 180,
     "term": "44 languages",
     "weight": 1.0
    }
@@ -1445,11 +1463,11 @@
   },
   "zipbox": {
    "CN": {
-    "date": "2026-12-19",
+    "date": "2026-12-22",
     "locale": "zh-Hans",
-    "paid": true,
-    "rank": 9,
-    "results": 17,
+    "paid": false,
+    "rank": 8,
+    "results": 18,
     "term": "密码保护 zip",
     "weight": 0.45
    },
@@ -1464,7 +1482,7 @@
    }
   }
  },
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "fresh_days": 7,
  "schema": "lumi.search-terms/v1",
  "source": "00_GrowthEngine data/rank_watch/history.csv + reports/funnel-latest.json",

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T01:29:32Z",
+ "generated": "2026-12-23T19:06:03Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 156,
+  "ok_reply": 158,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 241,
-  "ok_store_only": 490,
+  "ok_backfilled_earlier": 245,
+  "ok_store_only": 486,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17962059588326648",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhRuwFhDv0l",
+   "date": "2026-12-23",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Starting my reset now instead of waiting for January. One small checklist for the rest of the year: drink water, a short walk, read before b",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "17939438010148076",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhTE8ViCbma",
+   "date": "2026-12-23",
+   "app": "savetag",
+   "status": "ok_reply",
+   "text": "稍后阅读・链接整理・自动标签。 先存下来,而且这次真的会看完。从任何 App 分享链接进来,自动贴上美食、旅行、穿搭、购物等主题标签。 SaveTag:AI 链接收藏",
+   "why": "brand",
+   "ios_id": "6802505528",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18084416756421279",
@@ -3043,7 +3067,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUjm9iWXO",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: Última vegada Recorda quan ho vas fer Fes-ho, toca i recordarem quan. Registra qualsevol esdeveniment ocasional o periòdic ",
    "why": "url+brand",
    "ios_id": "6790800323",
@@ -3221,16 +3245,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUoaIleZZ",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag: Ingressos i despeses Projectes · Etiquetes Encàrrecs, una parada al mercat, un pis llogat, la caixa de l'escala: cadascun amb el s",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17923485945538592",
-   "at": "2026-12-23T01:27:02Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4244,11 +4263,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctURETkdzT",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "G+Money Lite: Diners de viatge Despeses, pressupost i canvi Dinero de viatge, fet senzill · Gratis: canvi, pressupost i resum · 1 viatge · 3",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18135774313692249",
+   "at": "2026-12-23T19:03:33Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4540,7 +4564,7 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUeRaD_fa",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: Llista bonica Organitza el dia amb calma La llista de tasques que t'agrada de debò. Acollidora, bufona i tan satisfactòria de marcar:",
    "why": "url+brand",
    "ios_id": "6785004775",
@@ -4910,11 +4934,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUYwoiKE_",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: Esborra dades Oculta dades abans d'enviar Amaga dades privades al dispositiu abans de compartir. Cada còpia es torna a obrir i",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18121248536165757",
+   "at": "2026-12-23T19:03:33Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5028,16 +5057,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUuQZjZRW",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper Quadern a mà, PDF i estudi Escriu en privat i sense connexió amb tauleta i llapis digital. Anota PDF, desa cad",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17964687243326891",
-   "at": "2026-12-23T01:27:02Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

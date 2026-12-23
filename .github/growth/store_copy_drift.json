@@ -525,9 +525,9 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-28",
-     "live_version": "1.4.12",
-     "same": false
+     "live_updated": "2026-12-22",
+     "live_version": "1.4.13",
+     "same": true
     },
     "fr-FR": {
      "added": [],
@@ -560,9 +560,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-28",
-     "live_version": "1.4.12",
-     "same": false
+     "live_updated": "2026-12-22",
+     "live_version": "1.4.13",
+     "same": true
     },
     "zh-Hant": {
      "added": [],
@@ -572,7 +572,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "cyca": {
    "blocked_terms": [],
@@ -740,12 +740,7 @@
    "status": "green"
   },
   "dailymatelite": {
-   "blocked_terms": [
-    "COMECE GRÁTIS",
-    "COMMENCEZ GRATUITEMENT",
-    "EMPIEZA GRATIS",
-    "START FREE"
-   ],
+   "blocked_terms": [],
    "brands": [
     "DailyMate Lite"
    ],
@@ -753,117 +748,77 @@
    "live_version": "1.0.12",
    "locales": {
     "de-DE": {
-     "added": [
-      "KOSTENLOSE VERSION"
-     ],
-     "dropped": [
-      "KOSTENLOS EINSTEIGEN"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "en-GB": {
-     "added": [
-      "FREE VERSION"
-     ],
-     "dropped": [
-      "START FREE"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "en-US": {
-     "added": [
-      "FREE VERSION"
-     ],
-     "dropped": [
-      "START FREE"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "es-ES": {
-     "added": [
-      "VERSIÓN GRATUITA"
-     ],
-     "dropped": [
-      "EMPIEZA GRATIS"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "fr-FR": {
-     "added": [
-      "VERSION GRATUITE"
-     ],
-     "dropped": [
-      "COMMENCEZ GRATUITEMENT"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "ja": {
-     "added": [
-      "無料版"
-     ],
-     "dropped": [
-      "無料で始める"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "ko": {
-     "added": [
-      "무료 버전"
-     ],
-     "dropped": [
-      "무료로 시작하세요"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "pt-BR": {
-     "added": [
-      "VERSÃO GRATUITA"
-     ],
-     "dropped": [
-      "COMECE GRÁTIS"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "zh-Hans": {
-     "added": [
-      "免费版"
-     ],
-     "dropped": [
-      "免费开始"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "免費版"
-     ],
-     "dropped": [
-      "免費開始"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-19",
      "live_version": "1.0.12",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "dbhalo": {
    "blocked_terms": [],
@@ -1094,22 +1049,22 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.5",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.6",
      "same": true
     },
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.5",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.6",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.5",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.6",
      "same": true
     }
    },
@@ -1182,15 +1137,15 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-11",
-     "live_version": "1.0.2",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.3",
      "same": true
     },
     "zh-Hant": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-11",
-     "live_version": "1.0.2",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.3",
      "same": true
     }
    },
@@ -1228,8 +1183,8 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.4",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.5",
      "same": true
     },
     "fr-FR": {
@@ -1263,8 +1218,8 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-14",
-     "live_version": "1.0.4",
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.5",
      "same": true
     },
     "zh-Hant": {
@@ -1455,15 +1410,11 @@
      "same": true
     },
     "en-GB": {
-     "added": [
-      "What does it really cost? Not just in money, but in hours of your life."
-     ],
-     "dropped": [
-      "What does it really cost? Not just in pounds, but in hours of your life."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "3.0.21",
-     "same": false
+     "same": true
     },
     "en-US": {
      "added": [],
@@ -1522,7 +1473,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "hourstaglite": {
    "blocked_terms": [],
@@ -1888,9 +1839,9 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-25",
-     "live_version": "1.0.10",
-     "same": false
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.11",
+     "same": true
     },
     "fr-FR": {
      "added": [],
@@ -1923,9 +1874,9 @@
     "zh-Hans": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-11-25",
-     "live_version": "1.0.10",
-     "same": false
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.11",
+     "same": true
     },
     "zh-Hant": {
      "added": [],
@@ -1935,7 +1886,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "lockhour": {
    "blocked_terms": [],
@@ -2061,9 +2012,9 @@
     "es-ES": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-05",
-     "live_version": "1.0.25",
-     "same": false
+     "live_updated": "2026-12-22",
+     "live_version": "1.0.26",
+     "same": true
     },
     "fr-FR": {
      "added": [],
@@ -2101,7 +2052,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "lumibopomofopro": {
    "blocked_terms": [],
@@ -3069,17 +3020,11 @@
      "same": true
     },
     "en-US": {
-     "added": [
-      "Mochi is a cute, cozy to-do list and checklist for school, work, chores and errands — every task can get its own little emoji, and you tap the circle when it’s done.",
-      "Planning your new year? Make one list for your goals and one for the habits you want to keep, then check them off one by one."
-     ],
-     "dropped": [
-      "Mochi is the cute, cozy to-do list where every task can get its own little emoji — tap the circle when you’re done and enjoy that tiny burst of calm.",
-      "Plan school, work, errands, groceries, habits and daily routines in one adorable place."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.24",
-     "same": false
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -3131,7 +3076,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "mochidonestamp": {
    "blocked_terms": [],
@@ -3230,22 +3175,18 @@
      "same": true
     },
     "en-GB": {
-     "added": [
-      "Know what your side project actually earns. MoneyTag keeps a project's income and expenses in one ledger and shows the net result at a glance, on iPhone, iPad and Apple Watch."
-     ],
+     "added": [],
      "dropped": [],
      "live_updated": "2026-12-17",
      "live_version": "1.1.11",
-     "same": false
+     "same": true
     },
     "en-US": {
-     "added": [
-      "Know what your side project actually earns. MoneyTag keeps a project's income and expenses in one ledger and shows the net result at a glance, on iPhone, iPad and Apple Watch."
-     ],
+     "added": [],
      "dropped": [],
      "live_updated": "2026-12-17",
      "live_version": "1.1.11",
-     "same": false
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -3290,16 +3231,14 @@
      "same": true
     },
     "zh-Hant": {
-     "added": [
-      "副業到底賺多少,一眼就知道。MoneyTag 把一個專案的收入和支出記在同一本帳,直接算出淨額;iPhone、iPad 與 Apple Watch 都能用。"
-     ],
+     "added": [],
      "dropped": [],
      "live_updated": "2026-12-17",
      "live_version": "1.1.11",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "notesstudio100": {
    "blocked_terms": [],
@@ -3708,17 +3647,7 @@
    "status": "green"
   },
   "savetag": {
-   "blocked_terms": [
-    "every feature",
-    "never leave the device",
-    "never leave your device",
-    "never leaves your device",
-    "never leaves your iPhone",
-    "不会离开这台设备",
-    "不會離開裝置",
-    "不會離開這台",
-    "端末の外に出ることはありません"
-   ],
+   "blocked_terms": [],
    "brands": [
     "SaveTag"
    ],
@@ -3726,185 +3655,77 @@
    "live_version": "1.0.11",
    "locales": {
     "de-DE": {
-     "added": [
-      "Eigene Schlagworte, wenn du dein eigenes System willst (Pro)",
-      "Kein Konto. Keine Cloud. Keine Werbung. Kein Tracking. Deine Einträge werden nur auf deinem Gerät gespeichert. Um Titel und Vorschau eines Links zu laden, verbindet sich SaveTag mit der jeweiligen Webseite. Die Verschlagwortung nutzt Apples Textverarbeitung direkt auf dem Gerät und liest deine Einträge lokal, um sie einzuordnen. Es ist kein Chatbot und schreibt nichts für dich.",
-      "Ohne Kauf bekommst du die Grundfunktionen und behältst deine letzten 5 Einträge. SaveTag Pro ist ein einmaliger In-App-Kauf: unbegrenzte Einträge, eigene Schlagworte, Markdown-Export und Sicherung sowie Familienfreigabe. Kein Abo, niemals.",
-      "Markdown-Export, damit deine Daten dir gehören (Pro)"
-     ],
-     "dropped": [
-      "Eigene Schlagworte, wenn du dein eigenes System willst",
-      "Kein Konto. Keine Cloud. Keine Werbung. Kein Tracking. Deine Einträge verlassen das Gerät nicht. Die Verschlagwortung nutzt Apples Textverarbeitung direkt auf dem Gerät und liest deine Einträge lokal, um sie einzuordnen. Es ist kein Chatbot und schreibt nichts für dich.",
-      "Ohne Kauf bekommst du alle Funktionen mit deinen letzten 5 Einträgen. SaveTag Pro ist ein einmaliger In-App-Kauf: unbegrenzte Einträge, eigene Schlagworte, Markdown-Export und Sicherung sowie Familienfreigabe. Kein Abo, niemals.",
-      "Markdown-Export, damit deine Daten dir gehören"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "en-GB": {
-     "added": [
-      "Add your own custom tags when you want your own system (Pro)",
-      "No account. No cloud. No adverts. No tracking. Your saves are stored only on your device. To pull in a link's title and preview, SaveTag connects to that web page. Tagging runs on Apple's on-device text intelligence, reading your saves locally to file them. It is not a chatbot and it never writes content for you.",
-      "Without a purchase you get the core features and keep your latest 5 saves. SaveTag Pro is a one-time in-app purchase: unlimited saves, custom tags, Markdown export and backup, and Family Sharing. No subscription, ever.",
-      "Markdown export, so your saves are never locked in (Pro)"
-     ],
-     "dropped": [
-      "Add your own custom tags when you want your own system",
-      "No account. No cloud. No adverts. No tracking. Your saves never leave your device. Tagging runs on Apple's on-device text intelligence, reading your saves locally to file them. It is not a chatbot and it never writes content for you.",
-      "Without a purchase you get every feature with your latest 5 saves. SaveTag Pro is a one-time in-app purchase: unlimited saves, custom tags, Markdown export and backup, and Family Sharing. No subscription, ever.",
-      "Markdown export, so your saves are never locked in"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "en-US": {
-     "added": [
-      "Add your own custom tags when you want your own system (Pro)",
-      "No account. No cloud. No ads. No tracking. Your saves are stored only on your device. To pull in a link's title and preview, SaveTag connects to that web page. Tagging runs on Apple's on-device text intelligence, reading your saves locally to file them. It is not a chatbot and it never writes content for you.",
-      "Without a purchase you get the core features and keep your latest 5 saves. SaveTag Pro is a one-time in-app purchase: unlimited saves, custom tags, Markdown export and backup, and Family Sharing. No subscription, ever.",
-      "Markdown export, so your saves are never locked in (Pro)"
-     ],
-     "dropped": [
-      "Add your own custom tags when you want your own system",
-      "No account. No cloud. No ads. No tracking. Your saves never leave your device. Tagging runs on Apple's on-device text intelligence, reading your saves locally to file them. It is not a chatbot and it never writes content for you.",
-      "Without a purchase you get every feature with your latest 5 saves. SaveTag Pro is a one-time in-app purchase: unlimited saves, custom tags, Markdown export and backup, and Family Sharing. No subscription, ever.",
-      "Markdown export, so your saves are never locked in"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "es-ES": {
-     "added": [
-      "Añade tus propias etiquetas si prefieres tu propio sistema (Pro)",
-      "Sin cuenta. Sin nube. Sin publicidad. Sin seguimiento. Lo que guardas se almacena solo en tu dispositivo. Para traer el título y la vista previa de un enlace, SaveTag se conecta a esa página web. La clasificación usa el análisis de texto de Apple en el propio dispositivo, que lee tus elementos en local para ordenarlos. No es un asistente de conversación y no escribe nada por ti.",
-      "Sin comprar nada tienes las funciones básicas y se guardan tus 5 elementos más recientes. SaveTag Pro es una compra única dentro de la app: elementos ilimitados, etiquetas propias, exportación Markdown y copia de seguridad, y compartir en familia. Nunca hay suscripción.",
-      "Exportación Markdown, para que tus datos sigan siendo tuyos (Pro)"
-     ],
-     "dropped": [
-      "Añade tus propias etiquetas si prefieres tu propio sistema",
-      "Sin cuenta. Sin nube. Sin publicidad. Sin seguimiento. Lo que guardas no sale del dispositivo. La clasificación usa el análisis de texto de Apple en el propio dispositivo, que lee tus elementos en local para ordenarlos. No es un asistente de conversación y no escribe nada por ti.",
-      "Sin comprar nada tienes todas las funciones con tus 5 elementos más recientes. SaveTag Pro es una compra única dentro de la app: elementos ilimitados, etiquetas propias, exportación Markdown y copia de seguridad, y compartir en familia. Nunca hay suscripción.",
-      "Exportación Markdown, para que tus datos sigan siendo tuyos"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "fr-FR": {
-     "added": [
-      "Ajoutez vos propres étiquettes si vous préférez votre logique (Pro)",
-      "Aucun compte. Aucun cloud. Aucune publicité. Aucun suivi. Vos éléments sont stockés uniquement sur votre appareil. Pour récupérer le titre et l'aperçu d'un lien, SaveTag se connecte à cette page web. Le classement s'appuie sur l'analyse de texte d'Apple exécutée sur l'appareil, qui lit vos contenus localement pour les ranger. Ce n'est pas un agent conversationnel et rien n'est rédigé à votre place.",
-      "Sans achat, vous avez les fonctions de base et vos 5 derniers éléments sont conservés. SaveTag Pro est un achat intégré unique : éléments illimités, étiquettes personnalisées, export Markdown et sauvegarde, partage familial. Jamais d'abonnement.",
-      "Un export Markdown : vos données restent les vôtres (Pro)"
-     ],
-     "dropped": [
-      "Ajoutez vos propres étiquettes si vous préférez votre logique",
-      "Aucun compte. Aucun cloud. Aucune publicité. Aucun suivi. Vos éléments ne quittent jamais l'appareil. Le classement s'appuie sur l'analyse de texte d'Apple exécutée sur l'appareil, qui lit vos contenus localement pour les ranger. Ce n'est pas un agent conversationnel et rien n'est rédigé à votre place.",
-      "Sans achat, vous avez toutes les fonctions avec vos 5 derniers éléments. SaveTag Pro est un achat intégré unique : éléments illimités, étiquettes personnalisées, export Markdown et sauvegarde, partage familial. Jamais d'abonnement.",
-      "Un export Markdown : vos données restent les vôtres"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "ja": {
-     "added": [
-      "自分なりの分け方をしたいときは、カスタムタグを追加できます(Pro)",
-      "アカウント不要。クラウドなし。広告なし。トラッキングなし。保存した内容は端末の中だけに保存されます。リンクのタイトルとプレビューを取得するときは、SaveTagがそのウェブページに接続します。自動タグ付けは Apple の端末内テキスト解析を使い、ローカルで内容を読み取って分類します。チャットボットではなく、文章を代わりに書くこともしません。データが外に出ないので、何を保存したかは私たちにも分かりません。",
-      "購入しなくても基本機能を使えて、最新 5 件を保存できます。SaveTag Pro は 1 回のアプリ内購入です。保存件数は無制限、カスタムタグ、Markdown 書き出しとバックアップ、ファミリー共有に対応。サブスクリプションは一切ありません。",
-      "Markdown 書き出しで、データは持ち出し自由(Pro)"
-     ],
-     "dropped": [
-      "自分なりの分け方をしたいときは、カスタムタグを追加できます",
-      "アカウント不要。クラウドなし。広告なし。トラッキングなし。保存した内容が端末の外に出ることはありません。自動タグ付けは Apple の端末内テキスト解析を使い、ローカルで内容を読み取って分類します。チャットボットではなく、文章を代わりに書くこともしません。データが外に出ないので、何を保存したかは私たちにも分かりません。",
-      "購入しなくてもすべての機能を使えて、最新 5 件を保存できます。SaveTag Pro は 1 回のアプリ内購入です。保存件数は無制限、カスタムタグ、Markdown 書き出しとバックアップ、ファミリー共有に対応。サブスクリプションは一切ありません。",
-      "Markdown 書き出しで、データは持ち出し自由"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "ko": {
-     "added": [
-      "나만의 분류 체계가 필요하면 사용자 태그를 더하면 됩니다 (Pro)",
-      "계정 없음. 클라우드 없음. 광고 없음. 추적 없음. 저장한 내용은 기기에만 저장됩니다. 링크의 제목과 미리보기를 가져오기 위해 SaveTag는 해당 웹페이지에 접속합니다. 자동 태그는 Apple의 온디바이스 텍스트 처리 기술로 내용을 기기 안에서 읽어 분류합니다. 챗봇이 아니며, 대신 글을 써 주지도 않습니다. 데이터가 밖으로 나가지 않으니 무엇을 담았는지 저희도 알 수 없습니다.",
-      "구매하지 않아도 기본 기능을 쓸 수 있고 최신 5개를 보관합니다. SaveTag Pro는 한 번의 인앱 구매입니다. 무제한 저장, 사용자 태그, Markdown 내보내기와 백업, 가족 공유까지 포함되고 구독은 없습니다.",
-      "언제든 데이터를 들고 나갈 수 있는 Markdown 내보내기 (Pro)"
-     ],
-     "dropped": [
-      "나만의 분류 체계가 필요하면 사용자 태그를 더하면 됩니다",
-      "계정 없음. 클라우드 없음. 광고 없음. 추적 없음. 저장한 내용은 기기를 떠나지 않습니다. 자동 태그는 Apple의 온디바이스 텍스트 처리 기술로 내용을 기기 안에서 읽어 분류합니다. 챗봇이 아니며, 대신 글을 써 주지도 않습니다. 데이터가 밖으로 나가지 않으니 무엇을 담았는지 저희도 알 수 없습니다.",
-      "구매하지 않아도 모든 기능을 쓸 수 있고 최신 5개를 보관합니다. SaveTag Pro는 한 번의 인앱 구매입니다. 무제한 저장, 사용자 태그, Markdown 내보내기와 백업, 가족 공유까지 포함되고 구독은 없습니다.",
-      "언제든 데이터를 들고 나갈 수 있는 Markdown 내보내기"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "pt-BR": {
-     "added": [
-      "Crie etiquetas próprias se você prefere o seu jeito de organizar (Pro)",
-      "Sem conta. Sem nuvem. Sem anúncios. Sem rastreamento. O que você salva fica guardado só no seu aparelho. Para buscar o título e a prévia de um link, o SaveTag se conecta a essa página da web. As etiquetas usam a análise de texto da Apple no próprio dispositivo, que lê o conteúdo localmente para organizar. Não é um robô de conversa e não escreve nada no seu lugar.",
-      "Sem comprar nada, você tem os recursos básicos e mantém os 5 itens mais recentes. O SaveTag Pro é uma compra única no app: itens ilimitados, etiquetas próprias, exportação Markdown e backup, além de compartilhamento familiar. Nunca tem assinatura.",
-      "Exportação Markdown, para os seus dados continuarem seus (Pro)"
-     ],
-     "dropped": [
-      "Crie etiquetas próprias se você prefere o seu jeito de organizar",
-      "Sem conta. Sem nuvem. Sem anúncios. Sem rastreamento. O que você salva não sai do aparelho. As etiquetas usam a análise de texto da Apple no próprio dispositivo, que lê o conteúdo localmente para organizar. Não é um robô de conversa e não escreve nada no seu lugar.",
-      "Sem comprar nada, você tem todos os recursos com os 5 itens mais recentes. O SaveTag Pro é uma compra única no app: itens ilimitados, etiquetas próprias, exportação Markdown e backup, além de compartilhamento familiar. Nunca tem assinatura.",
-      "Exportação Markdown, para os seus dados continuarem seus"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "zh-Hans": {
-     "added": [
-      "想要自己的一套体系,随时添加自定义标签(Pro)",
-      "无需注册、不上传云端、没有广告、不做追踪。你保存的内容只存放在这台设备上。为了获取链接的标题和预览,SaveTag 会连接到该网页。自动标签使用 Apple 的设备端文本智能,在本地读取内容完成分类;它不是聊天机器人,也不会替你生成任何内容。我们看不到你存了什么,因为这些数据根本没有传出去。",
-      "无需购买即可使用基本功能,保留最新 5 条收藏。SaveTag Pro 为一次性 App 内购买:无限收藏、自定义标签、Markdown 导出与备份,并支持家人共享。永远没有订阅,也不会每年再收一次费。",
-      "Markdown 导出,数据随时带走(Pro)",
-      "每一条都可以自己改主题,也可以加上自定义标签(Pro),下次就按你的方式归类。",
-      "基本功能都能用,保留最新 5 条收藏;无限收藏、自定义标签、Markdown 导出与备份属于 Pro。想长期积累再升级 Pro,一次性购买即可。"
-     ],
-     "dropped": [
-      "想要自己的一套体系,随时添加自定义标签",
-      "无需注册、不上传云端、没有广告、不做追踪。你保存的内容不会离开这台设备。自动标签使用 Apple 的设备端文本智能,在本地读取内容完成分类;它不是聊天机器人,也不会替你生成任何内容。我们看不到你存了什么,因为这些数据根本没有传出去。",
-      "无需购买即可使用全部功能,保留最新 5 条收藏。SaveTag Pro 为一次性 App 内购买:无限收藏、自定义标签、Markdown 导出与备份,并支持家人共享。永远没有订阅,也不会每年再收一次费。",
-      "Markdown 导出,数据随时带走",
-      "每一条都可以自己改主题,也可以加上自定义标签,下次就按你的方式归类。",
-      "功能完全一样,区别只在保留最新 5 条。想长期积累再升级 Pro,一次性购买即可。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "想要自己的一套分類,隨時加上自訂標籤(Pro)",
-      "不用註冊、不上雲端、沒有廣告、不做追蹤。你存的東西只存放在這台裝置上。為了取得連結的標題和預覽,SaveTag 會連線到該網頁。自動標籤使用 Apple 的裝置端文字智慧,在本機讀取內容來分類;它不是聊天機器人,也不會幫你生成任何內容。我們看不到你存了什麼,因為那些資料根本沒有傳出去。",
-      "無需購買即可使用基本功能,保留最新 5 筆收藏。SaveTag Pro 是一次性 App 內購買:無限收藏、自訂標籤、Markdown 匯出與備份,並支援家人共享。永遠沒有訂閱,也不會每年再跟你收一次。",
-      "Markdown 匯出,資料永遠帶得走(Pro)",
-      "每一筆都可以自己改主題,也可以加上自訂標籤(Pro),下次就照你的方式歸類。",
-      "基本功能都能用,保留最新 5 筆收藏;無限收藏、自訂標籤、Markdown 匯出與備份屬於 Pro。想長期累積再升級 Pro,一次性購買即可。"
-     ],
-     "dropped": [
-      "想要自己的一套分類,隨時加上自訂標籤",
-      "不用註冊、不上雲端、沒有廣告、不做追蹤。你存的東西不會離開這台裝置。自動標籤使用 Apple 的裝置端文字智慧,在本機讀取內容來分類;它不是聊天機器人,也不會幫你生成任何內容。我們看不到你存了什麼,因為那些資料根本沒有傳出去。",
-      "無需購買即可使用全部功能,保留最新 5 筆收藏。SaveTag Pro 是一次性 App 內購買:無限收藏、自訂標籤、Markdown 匯出與備份,並支援家人共享。永遠沒有訂閱,也不會每年再跟你收一次。",
-      "Markdown 匯出,資料永遠帶得走",
-      "每一筆都可以自己改主題,也可以加上自訂標籤,下次就照你的方式歸類。",
-      "功能完全一樣,差別只在保留最新 5 筆。想長期累積再升級 Pro,一次性購買即可。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-21",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "scanto": {
    "blocked_terms": [],
@@ -4929,117 +4750,77 @@
    "live_version": "1.0.23",
    "locales": {
     "de-DE": {
-     "added": [
-      "Verbessere und speichere jeden Tag kostenlos Fotos. Schalte Unblurry Pro einmalig frei und entferne Wasserzeichen, exportiere in voller Originalauflösung, nutze KI-Superauflösung, 4× Hochskalierung, Porträt- & Wiederherstellen-Modi, unbegrenzte tägliche Speicherungen und alle Premium-Themes — für immer deins, mit einem Kauf, ohne Abo."
-     ],
-     "dropped": [
-      "Verbessere und speichere jeden Tag kostenlos Fotos. Schalte Unblurry Pro einmalig frei und entferne Wasserzeichen, exportiere in voller Originalauflösung, nutze 4× Hochskalierung, Porträt- & Wiederherstellen-Modi, unbegrenzte tägliche Speicherungen und alle Premium-Themes — für immer deins, mit einem Kauf, ohne Abo."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "en-GB": {
-     "added": [
-      "Your photos stay private because processing happens locally on your device. No subscription, no ads, no tracking. Pay once to unlock Unblurry Pro, remove watermarks, export at full original resolution, and get AI Super Resolution, 4× upscaling plus the Portrait & Restore mode."
-     ],
-     "dropped": [
-      "Your photos stay private because processing happens locally on your device. No subscription, no ads, no tracking. Pay once to unlock Unblurry Pro, remove watermarks, export at full original resolution, and get 4× upscaling plus the Portrait & Restore mode."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "en-US": {
-     "added": [
-      "Enhance and save for free every day. Unlock Unblurry Pro a single time to remove watermarks, export at full original resolution, get AI Super Resolution, 4× upscaling, Portrait & Restore modes, unlimited daily saves and all premium themes — yours forever, one purchase, no subscription."
-     ],
-     "dropped": [
-      "Enhance and save for free every day. Unlock Unblurry Pro a single time to remove watermarks, export at full original resolution, get 4× upscaling, Portrait & Restore modes, unlimited daily saves and all premium themes — yours forever, one purchase, no subscription."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "es-ES": {
-     "added": [
-      "Mejora y guarda fotos gratis cada día. Desbloquea Unblurry Pro una sola vez para eliminar marcas de agua, exportar a la resolución original completa, obtener Superresolución IA, escalado 4×, modos Retrato y restauración, guardados diarios ilimitados y todos los temas premium: tuyos para siempre, con una única compra y sin suscripción."
-     ],
-     "dropped": [
-      "Mejora y guarda fotos gratis cada día. Desbloquea Unblurry Pro una sola vez para eliminar marcas de agua, exportar a la resolución original completa, obtener escalado 4×, modos Retrato y restauración, guardados diarios ilimitados y todos los temas premium: tuyos para siempre, con una única compra y sin suscripción."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "fr-FR": {
-     "added": [
-      "Améliorez et enregistrez des photos gratuitement chaque jour. Débloquez Unblurry Pro une seule fois pour supprimer les filigranes, exporter en pleine résolution d’origine, obtenir la Super-résolution IA, l’agrandissement 4×, les modes Portrait et restauration, les enregistrements quotidiens illimités et tous les thèmes premium — à vous pour toujours, avec un achat unique, sans abonnement."
-     ],
-     "dropped": [
-      "Améliorez et enregistrez des photos gratuitement chaque jour. Débloquez Unblurry Pro une seule fois pour supprimer les filigranes, exporter en pleine résolution d’origine, obtenir l’agrandissement 4×, les modes Portrait et restauration, les enregistrements quotidiens illimités et tous les thèmes premium — à vous pour toujours, avec un achat unique, sans abonnement."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "ja": {
-     "added": [
-      "毎日無料で写真を補正して保存できます。Unblurry Pro を一度購入すれば、ウォーターマークなし、元のフル解像度での書き出し、AI 超解像、4× アップスケール、ポートレート&復元モード、毎日の無制限保存、そしてすべてのプレミアムテーマが解放されます。買い切りで、ずっと使えて、サブスクは不要です。"
-     ],
-     "dropped": [
-      "毎日無料で写真を補正して保存できます。Unblurry Pro を一度購入すれば、ウォーターマークなし、元のフル解像度での書き出し、4× アップスケール、ポートレート&復元モード、毎日の無制限保存、そしてすべてのプレミアムテーマが解放されます。買い切りで、ずっと使えて、サブスクは不要です。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "ko": {
-     "added": [
-      "매일 무료로 사진을 향상하고 저장하세요. Unblurry Pro를 한 번만 잠금 해제하면 워터마크 제거, 원본 전체 해상도 내보내기, AI 초해상도, 4× 업스케일, 인물 & 복원 모드, 일일 무제한 저장, 모든 프리미엄 테마를 영구적으로 사용할 수 있습니다. 한 번의 구매, 영구 소장, 구독은 없습니다."
-     ],
-     "dropped": [
-      "매일 무료로 사진을 향상하고 저장하세요. Unblurry Pro를 한 번만 잠금 해제하면 워터마크 제거, 원본 전체 해상도 내보내기, 4× 업스케일, 인물 & 복원 모드, 일일 무제한 저장, 모든 프리미엄 테마를 영구적으로 사용할 수 있습니다. 한 번의 구매, 영구 소장, 구독은 없습니다."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "pt-BR": {
-     "added": [
-      "Melhore e salve fotos grátis todos os dias. Desbloqueie o Unblurry Pro uma única vez para remover marcas-d'água, exportar na resolução original completa, usar Super-resolução com IA, ampliação 4×, modos Retrato e restauração, salvamentos diários ilimitados e todos os temas premium — seu para sempre, em uma compra única, sem assinatura."
-     ],
-     "dropped": [
-      "Melhore e salve fotos grátis todos os dias. Desbloqueie o Unblurry Pro uma única vez para remover marcas-d'água, exportar na resolução original completa, usar ampliação 4×, modos Retrato e restauração, salvamentos diários ilimitados e todos os temas premium — seu para sempre, em uma compra única, sem assinatura."
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "zh-Hans": {
-     "added": [
-      "每天都能免费增强并保存照片。一次解锁 Unblurry Pro,即可去除水印、以完整原始分辨率导出、获得 AI 超分辨率、4× 放大、人像与修复模式、每日无限保存,以及所有高级主题 — 一次购买,永久拥有,没有订阅。"
-     ],
-     "dropped": [
-      "每天都能免费增强并保存照片。一次解锁 Unblurry Pro,即可去除水印、以完整原始分辨率导出、获得 4× 放大、人像与修复模式、每日无限保存,以及所有高级主题 — 一次购买,永久拥有,没有订阅。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     },
     "zh-Hant": {
-     "added": [
-      "每天都能免費強化並儲存照片。一次解鎖 Unblurry Pro,即可移除浮水印、以完整原始解析度匯出、使用 AI 超解析、4× 放大、人像與修復模式、享有每日不限次儲存,以及所有進階主題 — 一次購買,永久擁有,沒有訂閱。"
-     ],
-     "dropped": [
-      "每天都能免費強化並儲存照片。一次解鎖 Unblurry Pro,即可移除浮水印、以完整原始解析度匯出、使用 4× 放大、人像與修復模式、享有每日不限次儲存,以及所有進階主題 — 一次購買,永久擁有,沒有訂閱。"
-     ],
+     "added": [],
+     "dropped": [],
      "live_updated": "2026-12-18",
      "live_version": "1.0.23",
-     "same": false
+     "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "wifiaid": {
    "blocked_terms": [],
@@ -5465,11 +5246,11 @@
   "gb"
  ],
  "counts": {
-  "green": 53,
-  "red": 9,
+  "green": 62,
+  "red": 0,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-23T03:52:48Z",
+ "generated_at": "2026-12-23T16:25:16Z",
  "schema": "growth.store-copy-drift/v1"
 }

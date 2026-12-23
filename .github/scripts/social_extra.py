@@ -354,6 +354,8 @@ def todays_cards(day, channel):
     if uc:
         try:
             card = uc.pick(day)
+            if uc.held(card):
+                raise LookupError("app held")
             cap = uc.caption(card, day)
             app = uc.APPS[card["app"]]
             tags = SC.card_tags(card["app"], card["locale"]) or [f"#{app['name'].replace(' ', '')}"]

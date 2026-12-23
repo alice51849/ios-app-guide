@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T01:29:32Z",
+ "generated": "2026-12-23T10:14:55Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 156,
+  "ok_reply": 157,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 241,
-  "ok_store_only": 490,
+  "ok_backfilled_earlier": 243,
+  "ok_store_only": 488,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17962059588326648",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhRuwFhDv0l",
+   "date": "2026-12-23",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Starting my reset now instead of waiting for January. One small checklist for the rest of the year: drink water, a short walk, read before b",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18084416756421279",
@@ -3043,11 +3055,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUjm9iWXO",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi DoneStamp: Última vegada Recorda quan ho vas fer Fes-ho, toca i recordarem quan. Registra qualsevol esdeveniment ocasional o periòdic ",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18175547863473705",
+   "at": "2026-12-23T10:12:27Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3221,16 +3238,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUoaIleZZ",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag: Ingressos i despeses Projectes · Etiquetes Encàrrecs, una parada al mercat, un pis llogat, la caixa de l'escala: cadascun amb el s",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17923485945538592",
-   "at": "2026-12-23T01:27:02Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4540,11 +4552,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUeRaD_fa",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi: Llista bonica Organitza el dia amb calma La llista de tasques que t'agrada de debò. Acollidora, bufona i tan satisfactòria de marcar:",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18103479872678670",
+   "at": "2026-12-23T10:12:27Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5028,16 +5045,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUuQZjZRW",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper Quadern a mà, PDF i estudi Escriu en privat i sense connexió amb tauleta i llapis digital. Anota PDF, desa cad",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "17964687243326891",
-   "at": "2026-12-23T01:27:02Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

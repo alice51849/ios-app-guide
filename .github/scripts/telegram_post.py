@@ -631,7 +631,44 @@ def _one_line(value, label):
     return value.strip()
 
 
-def _load_intent_pool(live_apps):
+def split_live_apps(apps):
+    """({App id: reviewed App}, {ids set aside}) of the live linkset Apps.
+
+    An App the linkset marks as freeze-exempt that is not in the reviewed roster
+    yet is set aside, not posted, so it cannot stop the reviewed roster. Any
+    other difference between the linkset and the roster still fails.
+    """
+    live_apps = {app.app_id: app for app in apps}
+    set_aside = frozenset(
+        app_id for app_id, app in live_apps.items()
+        if app.freeze_exempt and app_id not in CURRENT_ROSTER_APP_IDS
+    )
+    reviewed = {
+        app_id: app for app_id, app in live_apps.items() if app_id not in set_aside
+    }
+    if set(reviewed) != CURRENT_ROSTER_APP_IDS:
+        raise ValueError("Telegram current source must match the pinned reviewed roster App IDs")
+    return reviewed, set_aside
+
+
+def current_catalog_matches_roster(catalog, set_aside):
+    """The catalog is the reviewed roster × exact50, plus only set-aside Apps in full."""
+    extra = {
+        app_id: sum(
+            str(record.get("app_store_id") or "") == app_id
+            for record in catalog.get("records") or []
+        )
+        for app_id in set_aside
+    }
+    listed = [count for count in extra.values() if count]
+    return (
+        all(count == len(OFFICIAL_SOCIAL_LOCALES) for count in listed)
+        and catalog.get("app_count") == len(CURRENT_ROSTER_APP_IDS) + len(listed)
+        and catalog.get("record_count") == CURRENT_ROSTER_LOCALE_RECORDS + sum(listed)
+    )
+
+
+def _load_intent_pool(live_apps, set_aside=frozenset()):
     with open(INTENT_CATALOG_PATH, encoding="utf-8") as catalog_file:
         catalog = json.load(catalog_file)
     with open(INTENT_I18N_PATH, encoding="utf-8") as i18n_file:
@@ -660,6 +697,8 @@ def _load_intent_pool(live_apps):
         if not isinstance(record, dict) or record.get("verified_live") is not True:
             raise ValueError("publisher intent record is not verified live")
         app_id = str(record.get("app_store_id") or "")
+        if app_id in set_aside:
+            continue
         locale = str(record.get("locale") or "")
         key = str(record.get("app_key") or "")
         pair = (app_id, locale)
@@ -724,12 +763,14 @@ def load_pool():
         static_pool = json.load(f)
     import portfolio_daily
 
-    live_apps = {
-        app.app_id: app for app in portfolio_daily.load_public_apps()
-    }
-    if set(live_apps) != CURRENT_ROSTER_APP_IDS:
-        raise ValueError("Telegram current source must match the pinned reviewed roster App IDs")
-    pool = _load_intent_pool(live_apps)
+    live_apps, set_aside = split_live_apps(portfolio_daily.load_public_apps())
+    if set_aside:
+        print(
+            "::warning::Telegram set aside freeze-exempt Apps that are not in the "
+            f"reviewed roster: {', '.join(sorted(set_aside))}",
+            file=sys.stderr,
+        )
+    pool = _load_intent_pool(live_apps, set_aside)
     for item in static_pool:
         app_id = str(item.get("app") or "")
         if app_id not in live_apps:
@@ -1013,10 +1054,10 @@ def production_context(now=None):
         raise ValueError("missing production workflow identity")
     with INTENT_CATALOG_PATH.open(encoding="utf-8") as source:
         catalog = json.load(source)
-    if (
-        catalog.get("app_count") != len(CURRENT_ROSTER_APP_IDS)
-        or catalog.get("record_count") != CURRENT_ROSTER_LOCALE_RECORDS
-    ):
+    import portfolio_daily
+
+    _, set_aside = split_live_apps(portfolio_daily.load_public_apps())
+    if not current_catalog_matches_roster(catalog, set_aside):
         raise ValueError("current publisher catalog is not the reviewed roster × exact50")
     return {
         "source_sha": source_sha, "slot": slot.isoformat(), "now": now,

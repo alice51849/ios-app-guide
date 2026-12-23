@@ -25,6 +25,7 @@ from official_locales import OFFICIAL_LOCALES
 from site_config import PUBLIC_SITE  # noqa: E402
 import android_play  # noqa: E402
 import market_surface_policy  # noqa: E402
+import new_url_freeze  # noqa: E402
 import paid_upfront_surfaces  # noqa: E402
 
 
@@ -3958,7 +3959,7 @@ def main() -> int:
         if args.github_models
         else None
     )
-    created = skipped = failed = 0
+    created = skipped = failed = frozen = 0
     print("Slugs:", flush=True)
     for slug in slugs:
         print(f"  {slug}", flush=True)
@@ -3976,6 +3977,14 @@ def main() -> int:
             if target.exists() and not args.force:
                 skipped += 1
                 print(f"skip existing {lang}/{slug}.html", flush=True)
+                continue
+            if not target.exists() and not new_url_freeze.allow_new_page(
+                f"{lang}/answers/{slug}.html", ROOT
+            ):
+                # 停新增網址（K1）：源頭不寫新頁，免得事後被刪、每天重複計進
+                # 被擋新網址數。既有頁（--force／--refresh）不受影響。
+                skipped += 1
+                frozen += 1
                 continue
             try:
                 partial_english: set[str] = set()
@@ -4059,9 +4068,12 @@ def main() -> int:
                 json.dumps(ordered, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"[{lang}] 待補譯字串 {len(ordered)} → _missing.{lang}.json", flush=True)
 
+    if frozen:
+        print(f"new-url-freeze[i18n]: {frozen} new localized pages not generated", flush=True)
     print(json.dumps({"created": created, "skipped": skipped, "failed": failed}, ensure_ascii=False), flush=True)
     # 產生新 i18n 頁後自動刷新答案 sitemap(涵蓋所有 */answers/*.html),避免漏索引。
-    if created and not args.defer_shared_refresh:
+    # 凍結擋下時也要跑：既有頁的 hreflang／網站地圖照舊刷新。
+    if (created or frozen) and not args.defer_shared_refresh:
         try:
             for slug in slugs:
                 reconcile_all_alternates(slug)

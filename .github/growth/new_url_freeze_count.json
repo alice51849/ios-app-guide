@@ -1,14 +1,14 @@
 {
-  "schema": 2,
-  "note": "geo-daily 停新增網址守門每場被擋新網址數（只有數字，不含網址）；來源 _engine/geo/new_url_freeze.py＋aeo_answers/aeo_pages 的 FROZEN 輸出；K1 讀 days[].blocked_total_max",
-  "updated_at": "2026-12-16T14:39:47Z",
+  "schema": 3,
+  "note": "geo-daily 停新增網址守門每場被擋新網址數（只有數字，不含網址）；來源 _engine/geo/new_url_freeze.py＋aeo_answers/aeo_pages 的 FROZEN 輸出；K1 名額轉移讀 days[].blocked_first_seen（同一頁只計第一次）；blocked_total_* 是每場毛數、含重試重複，只供停損查因",
+  "updated_at": "2026-12-23T19:22:00Z",
   "latest": {
-    "date": "2026-12-16",
-    "run_at": "2026-12-16T14:39:47Z",
+    "date": "2026-12-23",
+    "run_at": "2026-12-23T19:22:00Z",
     "status": "frozen",
     "blocked_new_urls": 0,
     "stripped_sitemap_url_count": 11,
-    "allowed_exception_count": 0,
+    "allowed_exception_count": 3,
     "stages": {
       "gen_link_hubs": {
         "blocked_new_urls": 0,
@@ -19,12 +19,14 @@
         "stripped_sitemap_urls": 0
       }
     },
-    "source_date": "2026-12-16",
-    "frozen_answer_pages": 0,
-    "frozen_alternative_pages": 0,
-    "frozen_new_pages": 0,
-    "blocked_total": 0,
-    "source_date_mismatch": false
+    "source_date": "2026-12-24",
+    "frozen_answer_pages": 19,
+    "frozen_alternative_pages": 4,
+    "frozen_new_pages": 23,
+    "blocked_total": 23,
+    "blocked_first_seen": 23,
+    "blocked_unidentified": 0,
+    "source_date_mismatch": true
   },
   "days": [
     {
@@ -250,6 +252,46 @@
       "status_last": "frozen",
       "last_run_at": "2026-12-16T14:39:47Z",
       "last_run_id": "49758330799"
+    },
+    {
+      "date": "2026-12-23",
+      "runs": 1,
+      "blocked_new_urls_max": 0,
+      "blocked_new_urls_last": 0,
+      "frozen_new_pages_max": 23,
+      "frozen_new_pages_last": 23,
+      "blocked_total_max": 23,
+      "blocked_total_last": 23,
+      "blocked_first_seen": 23,
+      "stripped_sitemap_url_count_last": 11,
+      "status_last": "frozen",
+      "last_run_at": "2026-12-23T19:22:00Z",
+      "last_run_id": "51362740437"
     }
+  ],
+  "counted": [
+    "0615bcf6de930aa1",
+    "073b0fc2e7c30b74",
+    "089765a3f8f3f4f2",
+    "0d425db2530d1161",
+    "1585039d5e9e478f",
+    "2666a828e86c2110",
+    "2e28528f88bfc84f",
+    "37a2593de2eb72fb",
+    "3ac3a5f29c59e8a6",
+    "45bfede19ae7892d",
+    "468972ab0e8a959c",
+    "4a88b33d07ea67b7",
+    "4da3c3a8e3515e90",
+    "5f7c9793efad7766",
+    "6865edad8f3cbe9f",
+    "77f98dee57640c3a",
+    "8893445e669cd346",
+    "93d7869a62452c9c",
+    "971e6636f6b0cb1b",
+    "97ff557b162e5fdd",
+    "c2b7c125a89ed97b",
+    "c6d8d678db1f3132",
+    "fc4ba7cb6d129729"
   ]
 }

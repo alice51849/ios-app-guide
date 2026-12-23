@@ -1,42 +1,42 @@
 [
   {
-    "locale": "en-US",
-    "pages": 2607,
+    "locale": "en-CA",
+    "pages": 2593,
     "measured": 40,
-    "coverage": 7.0,
+    "coverage": 5.8,
     "native_ratio": null,
-    "untranslated_pages": 34
+    "untranslated_pages": 39
+  },
+  {
+    "locale": "en-US",
+    "pages": 2593,
+    "measured": 40,
+    "coverage": 5.8,
+    "native_ratio": null,
+    "untranslated_pages": 38
   },
   {
     "locale": "en-AU",
-    "pages": 2607,
+    "pages": 2593,
     "measured": 40,
-    "coverage": 7.1,
+    "coverage": 5.9,
     "native_ratio": null,
-    "untranslated_pages": 35
-  },
-  {
-    "locale": "en-CA",
-    "pages": 2607,
-    "measured": 40,
-    "coverage": 7.1,
-    "native_ratio": null,
-    "untranslated_pages": 35
+    "untranslated_pages": 39
   },
   {
     "locale": "en-GB",
-    "pages": 2607,
+    "pages": 2593,
     "measured": 40,
-    "coverage": 7.8,
+    "coverage": 6.6,
     "native_ratio": null,
-    "untranslated_pages": 33
+    "untranslated_pages": 36
   },
   {
     "locale": "ja",
     "pages": 1831,
     "measured": 40,
     "coverage": 61.4,
-    "native_ratio": 53.5,
+    "native_ratio": 53.4,
     "untranslated_pages": 0
   },
   {
@@ -49,10 +49,10 @@
   },
   {
     "locale": "zh-Hant",
-    "pages": 2000,
+    "pages": 1986,
     "measured": 40,
-    "coverage": 68.5,
-    "native_ratio": 51.1,
+    "coverage": 67.0,
+    "native_ratio": 53.0,
     "untranslated_pages": 0
   },
   {
@@ -68,14 +68,14 @@
     "pages": 1633,
     "measured": 40,
     "coverage": 73.6,
-    "native_ratio": 64.4,
+    "native_ratio": 64.5,
     "untranslated_pages": 0
   },
   {
     "locale": "vi",
     "pages": 1639,
     "measured": 40,
-    "coverage": 74.6,
+    "coverage": 74.7,
     "native_ratio": null,
     "untranslated_pages": 0
   },
@@ -83,7 +83,7 @@
     "locale": "tr",
     "pages": 1622,
     "measured": 40,
-    "coverage": 75.3,
+    "coverage": 75.2,
     "native_ratio": null,
     "untranslated_pages": 0
   },
@@ -91,7 +91,7 @@
     "locale": "ms",
     "pages": 1629,
     "measured": 40,
-    "coverage": 75.4,
+    "coverage": 75.5,
     "native_ratio": null,
     "untranslated_pages": 0
   },
@@ -131,7 +131,7 @@
     "locale": "fr-FR",
     "pages": 1678,
     "measured": 40,
-    "coverage": 79.8,
+    "coverage": 79.9,
     "native_ratio": null,
     "untranslated_pages": 0
   },
@@ -153,10 +153,10 @@
   },
   {
     "locale": "zh-Hans",
-    "pages": 293,
+    "pages": 279,
     "measured": 40,
-    "coverage": 94.2,
-    "native_ratio": 73.1,
+    "coverage": 93.8,
+    "native_ratio": 69.7,
     "untranslated_pages": 0
   },
   {
@@ -208,6 +208,166 @@
     "untranslated_pages": 1
   },
   {
+    "locale": "sk",
+    "pages": 78,
+    "measured": 40,
+    "coverage": 96.4,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "he",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 96.6,
+    "native_ratio": 90.8,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "ur-PK",
+    "pages": 76,
+    "measured": 40,
+    "coverage": 96.6,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "te-IN",
+    "pages": 76,
+    "measured": 40,
+    "coverage": 96.7,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "gu-IN",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 96.8,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "pa-IN",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 96.8,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "mr-IN",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 96.9,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "no",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 96.9,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "or-IN",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 96.9,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "kn-IN",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.0,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "ca",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.1,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "da",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.1,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "cs",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.2,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "es-MX",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.3,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "fi",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.3,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "hr",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.3,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "ml-IN",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.3,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "sl-SI",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.3,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "hu",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.4,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
+    "locale": "ro",
+    "pages": 77,
+    "measured": 40,
+    "coverage": 97.4,
+    "native_ratio": null,
+    "untranslated_pages": 0
+  },
+  {
     "locale": "ru",
     "pages": 210,
     "measured": 40,
@@ -216,186 +376,26 @@
     "untranslated_pages": 1
   },
   {
-    "locale": "he",
-    "pages": 91,
+    "locale": "bn-BD",
+    "pages": 77,
     "measured": 40,
-    "coverage": 97.7,
-    "native_ratio": 93.3,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "gu-IN",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 97.8,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "mr-IN",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 97.8,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "no",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 97.8,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "pa-IN",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 97.8,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "kn-IN",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 97.9,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "or-IN",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 97.9,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "ca",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.0,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "da",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.0,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "te-IN",
-    "pages": 90,
-    "measured": 40,
-    "coverage": 98.0,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "ur-PK",
-    "pages": 90,
-    "measured": 40,
-    "coverage": 98.0,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "cs",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.1,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "es-MX",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.1,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "ml-IN",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.1,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "fi",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.2,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "hr",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.2,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "hu",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.2,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "ro",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.2,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "sk",
-    "pages": 92,
-    "measured": 40,
-    "coverage": 98.2,
-    "native_ratio": null,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "sl-SI",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.2,
+    "coverage": 97.5,
     "native_ratio": null,
     "untranslated_pages": 0
   },
   {
     "locale": "el",
-    "pages": 91,
+    "pages": 77,
     "measured": 40,
-    "coverage": 98.3,
-    "native_ratio": 95.1,
-    "untranslated_pages": 0
-  },
-  {
-    "locale": "bn-BD",
-    "pages": 91,
-    "measured": 40,
-    "coverage": 98.4,
-    "native_ratio": null,
+    "coverage": 97.5,
+    "native_ratio": 93.3,
     "untranslated_pages": 0
   },
   {
     "locale": "ta-IN",
-    "pages": 91,
+    "pages": 77,
     "measured": 40,
-    "coverage": 98.6,
+    "coverage": 97.8,
     "native_ratio": null,
     "untranslated_pages": 0
   }

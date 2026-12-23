@@ -1069,6 +1069,17 @@ HEAD_OVERRIDES = {
 }
 
 
+# 既有 App 頁「下載」段之前的手寫附加段（Android 直連等，6.2）。只加段，head 與其他正文不動；
+# 每段須附 Play 直連與頁段專屬碼、不寫價格數字。輸出頁上的人工段落會被重產洗掉，所以放在這裡。
+EXTRA_SECTIONS = {
+    ("keymochi", "ja"): (
+        '  <h2 id="android">Android のスマホ・折りたたみスマホでも</h2>\n'
+        '  <p>Android 版は Google Play にあります。かわいい着せ替えテーマ200種類とキー音20種類から選べます。キー音はアプリの設定でひとつずつ試聴できます。折りたたみスマホを開くと、キーボードを左右に分けて両手の親指の下に置けます。テーマ8種類とキー音2種類、システムのクリック音はそのまま使えて、残りのテーマとキー音は一度きりのアプリ内課金で使えるようになります。キー音は最初はオフなので、使うときはオンにしてください。</p>\n'
+        '  <p><a href="https://play.google.com/store/apps/details?id=com.alice51849.Keymochi&amp;hl=ja&amp;referrer=utm_source%3Dsup_keymochi_jp_1223%26utm_campaign%3Dkeymochi" rel="noopener">Google Play で Keymochi を見る</a></p>\n'
+    ),
+}
+
+
 def sanitize_description(key, locale, description):
     if not description:
         return description
@@ -1688,7 +1699,7 @@ def build_one(key, locale, all_locales, *, copy_by_locale=None):
   <h2>{e(ui["price"])}</h2>
   <p>{e(pricing_text)}</p>
 {faq_section}
-  <h2>{e(ui["dl"])}</h2>
+{EXTRA_SECTIONS.get((key, locale), "")}  <h2>{e(ui["dl"])}</h2>
   {store_block}
 </main>
 </body>

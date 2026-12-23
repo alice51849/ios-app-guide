@@ -190,6 +190,41 @@ class AeoPagesTest(SiteFixture):
             self.assertEqual(aeo_pages.listable_alternatives(), ["snap-vs-old.html"])
 
 
+class AeoPagesFrozenNamesTest(SiteFixture):
+    def test_main_prints_one_line_per_blocked_page(self):
+        # 計數步驟靠逐頁列名認出重複頁（指南站 .github/scripts/new_url_freeze_count.py）。
+        import contextlib
+        import io
+        import aeo_pages
+
+        sov = self.site / "sov.json"
+        sov.write_text(
+            '{"results": [{"key": "snap", "top_competitors": [["a", 1]], "gap_queries": []}]}',
+            encoding="utf-8",
+        )
+        out = io.StringIO()
+        with mock.patch.object(aeo_pages, "PAGES", str(self.site)), \
+             mock.patch.object(aeo_pages, "ALT", str(self.site / "alternatives")), \
+             mock.patch.object(aeo_pages, "SOV", str(sov)), \
+             mock.patch.object(aeo_pages, "APPS", {"snap": {"name": "Snap"}}), \
+             mock.patch.object(aeo_pages, "live_app_keys", return_value={"snap"}), \
+             mock.patch.object(aeo_pages, "generation_scope", return_value=(["snap"], set())), \
+             mock.patch.object(aeo_pages, "alt_page", return_value=("snap-vs-brandnew", "x")), \
+             mock.patch.object(aeo_pages, "hub_page", return_value=("snap-alternatives-new", "x")), \
+             mock.patch.object(aeo_pages, "prune_stale_pages", return_value=[]), \
+             mock.patch.object(aeo_pages, "build_index"), \
+             mock.patch.object(aeo_pages, "write_sitemap"), \
+             mock.patch.object(sys, "argv", ["aeo_pages.py", "--cached-live"]), \
+             contextlib.redirect_stdout(out):
+            aeo_pages.main()
+        lines = out.getvalue().splitlines()
+        self.assertIn("停新增網址：略過 2 個新比較頁（new_url_freeze）", lines)
+        self.assertEqual(
+            sorted(line for line in lines if line.startswith("停新增網址比較頁：")),
+            ["停新增網址比較頁：snap-alternatives-new.html", "停新增網址比較頁：snap-vs-brandnew.html"],
+        )
+
+
 class UnfrozenTest(SiteFixture):
     frozen = False
 

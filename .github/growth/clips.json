@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:28:20Z",
+  "updated_at": "2026-12-23T17:50:12Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
     "mochi/en": {
@@ -19843,6 +19843,731 @@
         }
       ],
       "hook_best": "c"
+    },
+    "dbhalo_b/en": {
+      "app": "dbhalo_b",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a083c1c69a.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6806826699?pt=118326163&ct=h7_dbhalo_b&mt=8",
+      "hook": "Too loud, or just me?",
+      "name": "dB Halo: Sound Meter",
+      "search": "dB Halo Sound Meter",
+      "tags": [
+        "#NoiseLevelMonitor",
+        "#Sound",
+        "#Frequency",
+        "#DBHaloSoundMeter"
+      ],
+      "keywords": [
+        "analyzer",
+        "frequency",
+        "snoring",
+        "hearing",
+        "exposure",
+        "osha"
+      ],
+      "keyline": "Decibel & Noise Level Monitor · Free dB meter; spectrum, dose, sleep log: 1 free use each, then one-time Pro",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "25e4498de3585ae5",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "dbhalo",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Too loud, or just me?",
+          "benefit": "See the loudest frequencies"
+        },
+        {
+          "id": "b",
+          "lead": "See the loudest frequencies",
+          "benefit": "Today's noise dose, estimated"
+        },
+        {
+          "id": "c",
+          "lead": "A sleep journal for night sounds",
+          "benefit": "See the loudest frequencies"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "dbhalo_b/zh-Hant": {
+      "app": "dbhalo_b",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/51c4f72cdd.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6806826699?pt=118326163&ct=h7_dbhalo_b&mt=8",
+      "hook": "是真的太吵，還是我太敏感？",
+      "name": "dB Halo：分貝計",
+      "search": "dB Halo 分貝計",
+      "tags": [
+        "#聲壓",
+        "#頻率分析",
+        "#即時分析儀",
+        "#聲譜圖",
+        "#dBHalo分貝計"
+      ],
+      "keywords": [
+        "噪音計",
+        "音量測試",
+        "環境音",
+        "聲壓",
+        "頻率分析",
+        "即時分析儀"
+      ],
+      "keyline": "噪音測量、頻譜與睡眠日誌 · 聲級測量永遠免費；頻譜、噪音劑量與睡眠日誌各可免費成功使用 1 次；Lifetime Pro 一次買斷",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "25e4498de3585ae5",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "dbhalo",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "是真的太吵，還是我太敏感？",
+          "benefit": "用頻譜看聲音落在哪個頻率"
+        },
+        {
+          "id": "b",
+          "lead": "用頻譜看聲音落在哪個頻率",
+          "benefit": "今天的噪音暴露量，估算給你看"
+        },
+        {
+          "id": "c",
+          "lead": "夜裡的聲音記進睡眠日誌",
+          "benefit": "用頻譜看聲音落在哪個頻率"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "dbhalo_b/ja": {
+      "app": "dbhalo_b",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/4e65ad8f9f.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6806826699?pt=118326163&ct=h7_dbhalo_b&mt=8",
+      "hook": "うるさいのは気のせい？",
+      "name": "dB Halo：デシベル測定",
+      "search": "dB Halo デシベル測定",
+      "tags": [
+        "#分析",
+        "#スペクトル",
+        "#スペクトログラム",
+        "#ばく露",
+        "#dBHaloデシベル測定"
+      ],
+      "keywords": [
+        "騒音計",
+        "音量",
+        "音圧レベル",
+        "分析",
+        "スペクトル",
+        "スペクトログラム"
+      ],
+      "keyline": "騒音・周波数解析・睡眠日記 · 音量測定は無料。スペクトル、騒音ばく露量、睡眠日記は各1回無料。Lifetime Proは買い切り",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "25e4498de3585ae5",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "dbhalo",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "うるさいのは、気のせい？",
+          "benefit": "周波数の山がひと目で"
+        },
+        {
+          "id": "b",
+          "lead": "周波数の山がひと目で",
+          "benefit": "今日の騒音ばく露を推定"
+        },
+        {
+          "id": "c",
+          "lead": "夜の音は睡眠日記に",
+          "benefit": "周波数の山がひと目で"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "dbhalo_b/ko": {
+      "app": "dbhalo_b",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6a6e63fa75.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6806826699?pt=118326163&ct=h7_dbhalo_b&mt=8",
+      "hook": "진짜 시끄러운 걸까, 내가 예민한 걸까?",
+      "name": "dB Halo: 소음 측정기",
+      "search": "dB Halo 소음 측정기",
+      "tags": [
+        "#노출량",
+        "#주파수",
+        "#소음계",
+        "#주파수분석",
+        "#dBHalo소음측정기"
+      ],
+      "keywords": [
+        "생활소음",
+        "데시벨",
+        "음량",
+        "노출량",
+        "주파수",
+        "소음계"
+      ],
+      "keyline": "층간소음 측정·기록, 수면 일지 · 소음 레벨 측정은 무료. 스펙트럼·소음 노출량·수면 일지는 각 1회 무료, Lifetime Pro는 한 번 구매로 제한 해제",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "25e4498de3585ae5",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "dbhalo",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "진짜 시끄러운 걸까, 내가 예민한 걸까?",
+          "benefit": "주파수별 소리를 한눈에"
+        },
+        {
+          "id": "b",
+          "lead": "주파수별 소리를 한눈에",
+          "benefit": "오늘의 소음 노출량 추정"
+        },
+        {
+          "id": "c",
+          "lead": "밤사이 소리는 수면 일지에",
+          "benefit": "주파수별 소리를 한눈에"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "easyam_b/en": {
+      "app": "easyam_b",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e5a4efc2a.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=h7_easyam_b&mt=8",
+      "hook": "Will it actually ring tomorrow?",
+      "name": "EasyAM: Holiday Alarm Clock",
+      "search": "EasyAM alarm clock",
+      "tags": [
+        "#RingsForWork",
+        "#SkipsDaysOff",
+        "#SmartSchedule",
+        "#EasyAMAlarmClock"
+      ],
+      "keywords": [
+        "workday",
+        "shift",
+        "public",
+        "calendar",
+        "weekday",
+        "vacation"
+      ],
+      "keyline": "Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "8bae076750ff2ab9",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "easyam",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Will it actually ring tomorrow?",
+          "benefit": "Sleeping in? One tap"
+        },
+        {
+          "id": "b",
+          "lead": "Sleeping in? One tap",
+          "benefit": "Holidays for 67 countries & regions"
+        },
+        {
+          "id": "c",
+          "lead": "Pick your clock face",
+          "benefit": "Sleeping in? One tap"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "easyam_b/zh-Hant": {
+      "app": "easyam_b",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/5e639146a3.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=h7_easyam_b&mt=8",
+      "hook": "明天鬧鐘到底會不會響？",
+      "name": "EasyAM: 國定假日、連假不響的智慧鬧鐘",
+      "search": "EasyAM 鬧鐘",
+      "tags": [
+        "#班表",
+        "#工作日",
+        "#休假",
+        "#補假",
+        "#EasyAM鬧鐘"
+      ],
+      "keywords": [
+        "假期",
+        "輪班",
+        "排班",
+        "班表",
+        "工作日",
+        "休假"
+      ],
+      "keyline": "明早要不要響？上班日、補班日照響，請假、特休自動跳過 · 101 款時鐘主題中的 100 款、多組智慧假期排程與輪班模式，以一次性 App 內購買解鎖",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "8bae076750ff2ab9",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "easyam",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "明天鬧鐘，到底會不會響？",
+          "benefit": "明天想晚起？按一下就好"
+        },
+        {
+          "id": "b",
+          "lead": "明天想晚起？按一下就好",
+          "benefit": "內建 67 個國家地區假日"
+        },
+        {
+          "id": "c",
+          "lead": "再挑一款喜歡的時鐘主題",
+          "benefit": "明天想晚起？按一下就好"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "easyam_b/ja": {
+      "app": "easyam_b",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a5c5ea4a79.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6821790092?pt=118326163&ct=h7_easyam_b&mt=8",
+      "hook": "明日のアラーム、鳴るんだっけ？",
+      "name": "EasyAM: 祝日は鳴らない目覚まし時計・シフトアラーム",
+      "search": "EasyAM 目覚まし",
+      "tags": [
+        "#振替",
+        "#有休",
+        "#休暇",
+        "#出勤",
+        "#EasyAM目覚まし"
+      ],
+      "keywords": [
+        "交代勤務",
+        "夜勤",
+        "休日",
+        "振替",
+        "有休",
+        "休暇"
+      ],
+      "keyline": "明日鳴るかは自動で判断。平日だけ鳴り、有給・連休はスキップ · 時計テーマ101種類のうち100種類と、複数のスマートスケジュール、シフトパターンは1回限りのApp内課金",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "8bae076750ff2ab9",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "easyam",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "明日のアラーム、鳴るんだっけ？",
+          "benefit": "朝寝坊したい日は1タップ"
+        },
+        {
+          "id": "b",
+          "lead": "朝寝坊したい日は1タップ",
+          "benefit": "67の国と地域の祝日データ内蔵"
+        },
+        {
+          "id": "c",
+          "lead": "文字盤はお好みで",
+          "benefit": "朝寝坊したい日は1タップ"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "easyam_b/ko": {
+      "app": "easyam_b",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2c009e3964.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6821790092?pt=118326163&ct=h7_easyam_b&mt=8",
+      "hook": "내일 알람, 울리긴 할까?",
+      "name": "EasyAM: 스마트 공휴일 알람 시계",
+      "search": "EasyAM 알람",
+      "tags": [
+        "#직장인",
+        "#모닝콜",
+        "#기상",
+        "#빨간날",
+        "#EasyAM알람"
+      ],
+      "keywords": [
+        "교대근무",
+        "평일",
+        "근무일",
+        "직장인",
+        "모닝콜",
+        "기상"
+      ],
+      "keyline": "내일 울릴지 고민 끝! 출근·연차·휴가 알아서 척척 · 시계 테마 101종 중 100종, 여러 스마트 일정, 교대근무 패턴은 한 번의 앱 내 구입으로 잠금 해제",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "8bae076750ff2ab9",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "easyam",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "내일 알람, 울리긴 할까?",
+          "benefit": "늦잠 자고 싶다면 한 번만 탭"
+        },
+        {
+          "id": "b",
+          "lead": "늦잠 자고 싶다면 한 번만 탭",
+          "benefit": "67개 국가·지역 공휴일 내장"
+        },
+        {
+          "id": "c",
+          "lead": "시계 테마도 취향대로",
+          "benefit": "늦잠 자고 싶다면 한 번만 탭"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "maskmyfile_b/en": {
+      "app": "maskmyfile_b",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/533b426ce1.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=h7_maskmyfile_b&mt=8",
+      "hook": "Phone number still showing?",
+      "name": "Mask My File: Remove Your Info",
+      "search": "Mask My File",
+      "tags": [
+        "#HideText",
+        "#PersonalData",
+        "#RedactPDF",
+        "#CensorImages",
+        "#MaskMyFile"
+      ],
+      "keywords": [
+        "anonymize",
+        "black out",
+        "hide text",
+        "personal data",
+        "privacy",
+        "metadata"
+      ],
+      "keyline": "Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "61b4ce82a1be188a",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "maskmyfile",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Phone number still showing?",
+          "benefit": "Check every email and number it finds"
+        },
+        {
+          "id": "b",
+          "lead": "Check every email and number it finds",
+          "benefit": "The new copy is verified"
+        },
+        {
+          "id": "c",
+          "lead": "Batch up to 100 files",
+          "benefit": "Check every email and number it finds"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "maskmyfile_b/zh-Hant": {
+      "app": "maskmyfile_b",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/68b065f78d.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6792850916?pt=118326163&ct=h7_maskmyfile_b&mt=8",
+      "hook": "檔案傳出去前電話遮了嗎？",
+      "name": "Mask My File：分享前移除個資",
+      "search": "Mask My File",
+      "tags": [
+        "#消除",
+        "#隱藏",
+        "#隱私資料保護",
+        "#檔案",
+        "#MaskMyFile"
+      ],
+      "keywords": [
+        "去識別化",
+        "塗黑",
+        "抹除",
+        "消除",
+        "隱藏",
+        "隱私資料保護"
+      ],
+      "keyline": "分享前移除個資 · 批次處理與無限次驗證輸出需一次性付費解鎖",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "61b4ce82a1be188a",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "maskmyfile",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "檔案傳出去前，電話遮了嗎？",
+          "benefit": "抓到的 Email、電話逐項確認"
+        },
+        {
+          "id": "b",
+          "lead": "抓到的 Email、電話逐項確認",
+          "benefit": "遮好的新副本再驗證一次"
+        },
+        {
+          "id": "c",
+          "lead": "一次最多處理 100 個檔案",
+          "benefit": "抓到的 Email、電話逐項確認"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "maskmyfile_b/ja": {
+      "app": "maskmyfile_b",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f68992b2fd.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6792850916?pt=118326163&ct=h7_maskmyfile_b&mt=8",
+      "hook": "その書類の電話番号、隠した？",
+      "name": "Mask My File：共有前に個人情報を削除",
+      "search": "Mask My File",
+      "tags": [
+        "#書類",
+        "#写真",
+        "#マイナンバー",
+        "#契約書",
+        "#MaskMyFile"
+      ],
+      "keywords": [
+        "マスキング",
+        "塗りつぶし",
+        "隠す",
+        "書類",
+        "写真",
+        "マイナンバー"
+      ],
+      "keyline": "共有前に個人情報を削除 · 出力ファイルの検証（無制限）と一括処理は、一度の購入でロック解除",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "61b4ce82a1be188a",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "maskmyfile",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "その書類の電話番号、隠した？",
+          "benefit": "見つけたメールと電話番号を確認"
+        },
+        {
+          "id": "b",
+          "lead": "見つけたメールと電話番号を確認",
+          "benefit": "新しいコピーを開き直して確認"
+        },
+        {
+          "id": "c",
+          "lead": "まとめて最大100ファイル",
+          "benefit": "見つけたメールと電話番号を確認"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "maskmyfile_b/ko": {
+      "app": "maskmyfile_b",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c5c5cb142a.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6792850916?pt=118326163&ct=h7_maskmyfile_b&mt=8",
+      "hook": "파일 속 전화번호, 가렸나요?",
+      "name": "Mask My File：공유 전 개인정보 삭제",
+      "search": "Mask My File",
+      "tags": [
+        "#문서",
+        "#사진",
+        "#이미지",
+        "#스크린샷",
+        "#MaskMyFile"
+      ],
+      "keywords": [
+        "마스킹",
+        "지우기",
+        "보안보호",
+        "문서",
+        "사진",
+        "이미지"
+      ],
+      "keyline": "공유 전 개인정보 삭제 · 일괄 처리와 결과물 무제한 검증은 한 번의 구매로 잠금 해제",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "61b4ce82a1be188a",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "maskmyfile",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "파일 속 전화번호, 가렸나요?",
+          "benefit": "찾아낸 이메일·전화번호 하나씩 확인"
+        },
+        {
+          "id": "b",
+          "lead": "찾아낸 이메일·전화번호 하나씩 확인",
+          "benefit": "새 사본을 다시 열어 검증"
+        },
+        {
+          "id": "c",
+          "lead": "한 번에 최대 100개 파일",
+          "benefit": "찾아낸 이메일·전화번호 하나씩 확인"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "studydown_b/en": {
+      "app": "studydown_b",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eb34bc4788.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6807335593?pt=118326163&ct=h7_studydown_b&mt=8",
+      "hook": "On your phone again?",
+      "name": "Studydown: Face-Down Timer",
+      "search": "Studydown",
+      "tags": [
+        "#FacedownActivityTimeLedger",
+        "#StudyTimer",
+        "#FocusTimer",
+        "#Studydown"
+      ],
+      "keywords": [
+        "study",
+        "focus",
+        "flip",
+        "productivity",
+        "hours",
+        "exam"
+      ],
+      "keyline": "Face-down activity time ledger · Free: 3 activities, 5 min total; Pro: one-time purchase",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "840055a1c77f31ba",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "studydown",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "On your phone again?",
+          "benefit": "Flip it face down to start timing"
+        },
+        {
+          "id": "b",
+          "lead": "Flip it face down to start timing",
+          "benefit": "Only focus time adds up"
+        },
+        {
+          "id": "c",
+          "lead": "See where your hours went",
+          "benefit": "Flip it face down to start timing"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "studydown_b/zh-Hant": {
+      "app": "studydown_b",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7bf0d0105b.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6807335593?pt=118326163&ct=h7_studydown_b&mt=8",
+      "hook": "讀書讀到一半又拿起手機？",
+      "name": "Studydown：翻面專注計時",
+      "search": "Studydown 專注計時",
+      "tags": [
+        "#時間管理",
+        "#閱讀",
+        "#習慣養成",
+        "#每週目標",
+        "#Studydown專注計時"
+      ],
+      "keywords": [
+        "讀書",
+        "唸書",
+        "自習",
+        "時間管理",
+        "閱讀",
+        "習慣養成"
+      ],
+      "keyline": "螢幕朝下蓋著放 · 免費版最多 3 個項目、累計可記錄 5 分鐘；一次購買 Pro 解鎖不限項目與時數",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "840055a1c77f31ba",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "studydown",
+      "variant": "a",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "讀書讀到一半，又拿起手機？",
+          "benefit": "螢幕朝下蓋著就開始計時"
+        },
+        {
+          "id": "b",
+          "lead": "螢幕朝下蓋著就開始計時",
+          "benefit": "只累積真正專注的時間"
+        },
+        {
+          "id": "c",
+          "lead": "時間花在哪，一眼看清",
+          "benefit": "螢幕朝下蓋著就開始計時"
+        }
+      ],
+      "hook_best": "b"
     }
   },
   "seo": {
@@ -25206,6 +25931,12 @@
     },
     {
       "date": "2026-12-23",
+      "slot": 18,
+      "channel": "telegram",
+      "clip": "dbhalo_b/en"
+    },
+    {
+      "date": "2026-12-23",
       "slot": 22,
       "channel": "telegram",
       "clip": "mochi_cleaning/ja",
@@ -25231,10 +25962,22 @@
     },
     {
       "date": "2026-12-24",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "studydown_b/en"
+    },
+    {
+      "date": "2026-12-24",
       "slot": 9,
       "channel": "telegram",
-      "clip": "notesstudio100/ru",
+      "clip": "caldaily/zh-Hant",
       "floor": true
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "maskmyfile_b/en"
     },
     {
       "date": "2026-12-24",
@@ -25311,7 +26054,7 @@
       "date": "2026-12-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/zh-Hant",
+      "clip": "countdaysnow_b/zh-Hant",
       "floor": true
     },
     {
@@ -25386,7 +26129,7 @@
       "date": "2026-12-27",
       "slot": 15,
       "channel": "telegram",
-      "clip": "lumimission_b/ar",
+      "clip": "notesstudio100/ru",
       "floor": true
     },
     {
@@ -25413,14 +26156,14 @@
       "date": "2026-12-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "countdaysnow_b/zh-Hant",
+      "clip": "cvdesk/ko",
       "floor": true
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "dbhalo_b/zh-Hant"
     },
     {
       "date": "2026-12-28",
@@ -25520,7 +26263,7 @@
       "date": "2026-12-30",
       "slot": 15,
       "channel": "threads",
-      "clip": "maskmyfile/en"
+      "clip": "studydown_b/en"
     },
     {
       "date": "2026-12-30",
@@ -25546,7 +26289,7 @@
       "date": "2026-12-31",
       "slot": 1,
       "channel": "telegram",
-      "clip": "aim990/zh-Hant"
+      "clip": "studydown_b/zh-Hant"
     },
     {
       "date": "2026-12-31",
@@ -25558,7 +26301,7 @@
       "date": "2026-12-31",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk/en"
+      "clip": "maskmyfile/en"
     },
     {
       "date": "2026-12-31",
@@ -25602,7 +26345,7 @@
       "date": "2027-01-01",
       "slot": 15,
       "channel": "threads",
-      "clip": "gmoneylite/en"
+      "clip": "dbhalo_b/en"
     },
     {
       "date": "2027-01-01",
@@ -25628,7 +26371,7 @@
       "date": "2027-01-02",
       "slot": 1,
       "channel": "telegram",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "maskmyfile_b/zh-Hant"
     },
     {
       "date": "2027-01-02",
@@ -25640,7 +26383,7 @@
       "date": "2027-01-02",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofopro/en"
+      "clip": "cvdesk/en"
     },
     {
       "date": "2027-01-02",
@@ -25666,7 +26409,7 @@
       "date": "2027-01-03",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily/zh-Hant"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2027-01-03",
@@ -25722,7 +26465,7 @@
       "date": "2027-01-04",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk_t10/en"
+      "clip": "maskmyfile_b/en"
     },
     {
       "date": "2027-01-04",
@@ -25742,19 +26485,19 @@
       "date": "2027-01-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ja"
+      "clip": "dbhalo_b/zh-Hant"
     },
     {
       "date": "2027-01-05",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumimission_b/zh-Hant"
+      "clip": "metrotimehelper/zh-Hant"
     },
     {
       "date": "2027-01-05",
       "slot": 1,
       "channel": "threads",
-      "clip": "maskmyfile/zh-Hant"
+      "clip": "dbhalo_b/zh-Hant"
     },
     {
       "date": "2027-01-05",
@@ -25785,6 +26528,12 @@
     {
       "date": "2027-01-06",
       "slot": 1,
+      "channel": "telegram",
+      "clip": "caldaily_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-06",
+      "slot": 1,
       "channel": "threads",
       "clip": "battai/zh-Hant"
     },
@@ -25792,7 +26541,7 @@
       "date": "2027-01-06",
       "slot": 15,
       "channel": "threads",
-      "clip": "gmoneylite_b/en"
+      "clip": "cvdesk_t10/en"
     },
     {
       "date": "2027-01-07",
@@ -25810,7 +26559,7 @@
       "date": "2027-01-07",
       "slot": 1,
       "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant"
+      "clip": "studydown_b/zh-Hant"
     },
     {
       "date": "2027-01-07",
@@ -25822,19 +26571,25 @@
       "date": "2027-01-07",
       "slot": 15,
       "channel": "threads",
-      "clip": "lockhour_b/en"
+      "clip": "gmoneylite/en"
     },
     {
       "date": "2027-01-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko"
+      "clip": "studydown_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-08",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "lumimission_b/zh-Hant"
     },
     {
       "date": "2027-01-08",
       "slot": 1,
       "channel": "threads",
-      "clip": "cvdesk/zh-Hant"
+      "clip": "maskmyfile/zh-Hant"
     },
     {
       "date": "2027-01-08",
@@ -25846,151 +26601,157 @@
       "date": "2027-01-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "maskmyfile/zh-Hant"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-09",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "countdaysnow_b/zh-Hant"
     },
     {
       "date": "2027-01-09",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumibopomofopro/en"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry/ko"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/ko"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "cvdesk/zh-Hant"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "gmoneylite_b/en"
+    },
+    {
+      "date": "2027-01-11",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry_b/ja"
+    },
+    {
+      "date": "2027-01-11",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "maskmyfile_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-11",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lockhour_b/en"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "maskmyfile_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumibopomofopro/zh-Hant"
+    },
+    {
+      "date": "2027-01-12",
       "slot": 15,
       "channel": "threads",
       "clip": "aim990/en"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-13",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ko"
+      "clip": "unblurry_t10b/ja"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-13",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/ko"
+      "clip": "unblurry_t10b/ja"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-13",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
-      "date": "2027-01-10",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "sereno/en"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "savetag/zh-Hant"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "aibriefpack/zh-Hant"
-    },
-    {
-      "date": "2027-01-11",
+      "date": "2027-01-13",
       "slot": 15,
       "channel": "threads",
       "clip": "shotinbox/en"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-14",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-14",
       "slot": 1,
       "channel": "threads",
-      "clip": "aim990/zh-Hant"
+      "clip": "lockhour/zh-Hant"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-14",
       "slot": 15,
       "channel": "threads",
       "clip": "ledmovingtext/en"
     },
     {
-      "date": "2027-01-13",
+      "date": "2027-01-15",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_t10b/ja"
+      "clip": "savetag/zh-Hant"
     },
     {
-      "date": "2027-01-13",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry_t10b/ja"
-    },
-    {
-      "date": "2027-01-13",
+      "date": "2027-01-15",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour_b/zh-Hant"
+      "clip": "aim990/zh-Hant"
     },
     {
-      "date": "2027-01-13",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "sereno_brown/en"
-    },
-    {
-      "date": "2027-01-14",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lockhour_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-14",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimathpro/zh-Hant"
-    },
-    {
-      "date": "2027-01-14",
+      "date": "2027-01-15",
       "slot": 15,
       "channel": "threads",
       "clip": "aibriefpack/en"
     },
     {
-      "date": "2027-01-15",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990_t10b/vi"
-    },
-    {
-      "date": "2027-01-15",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimissionpro/zh-Hant"
-    },
-    {
-      "date": "2027-01-15",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "photocream/en"
-    },
-    {
       "date": "2027-01-16",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
       "date": "2027-01-16",
       "slot": 1,
       "channel": "threads",
-      "clip": "sereno/zh-Hant"
+      "clip": "lumimathpro/zh-Hant"
     },
     {
       "date": "2027-01-16",
@@ -26002,49 +26763,49 @@
       "date": "2027-01-16",
       "slot": 15,
       "channel": "threads",
-      "clip": "hourstag/en"
+      "clip": "sereno_brown/en"
     },
     {
       "date": "2027-01-17",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/zh-Hant"
+      "clip": "lumibopomofopro_t10/ja"
     },
     {
       "date": "2027-01-17",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletterspro/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
       "date": "2027-01-17",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumimathpro/en"
-    },
-    {
-      "date": "2027-01-18",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990/zh-Hant"
-    },
-    {
-      "date": "2027-01-18",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "photocream/zh-Hant"
-    },
-    {
-      "date": "2027-01-18",
       "slot": 15,
       "channel": "threads",
       "clip": "lumimissionpro/en"
     },
     {
+      "date": "2027-01-18",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990_t10b/vi"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "aibriefpack/zh-Hant"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "photocream/en"
+    },
+    {
       "date": "2027-01-19",
       "slot": 1,
       "channel": "instagram",
-      "clip": "sereno/zh-Hant"
+      "clip": "lockhour/zh-Hant"
     },
     {
       "date": "2027-01-19",
@@ -26056,125 +26817,122 @@
       "date": "2027-01-19",
       "slot": 15,
       "channel": "threads",
-      "clip": "sereno_storm/en"
+      "clip": "sereno/en"
     },
     {
       "date": "2027-01-20",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext_b/ja"
+      "clip": "tripbeecute/zh-Hant"
     },
     {
       "date": "2027-01-20",
       "slot": 1,
       "channel": "threads",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "lumimissionpro/zh-Hant"
     },
     {
       "date": "2027-01-20",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimathpro/en"
+    },
+    {
+      "date": "2027-01-21",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/zh-Hant"
+    },
+    {
+      "date": "2027-01-21",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-21",
       "slot": 15,
       "channel": "threads",
       "clip": "lumiletterspro/en"
     },
     {
-      "date": "2027-01-21",
+      "date": "2027-01-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "photocream/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
-      "date": "2027-01-21",
+      "date": "2027-01-22",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "metrotimehelper/zh-Hant"
+    },
+    {
+      "date": "2027-01-22",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "sereno_storm/en"
+    },
+    {
+      "date": "2027-01-23",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "ledmovingtext_b/ja"
+    },
+    {
+      "date": "2027-01-23",
       "slot": 1,
       "channel": "threads",
       "clip": "dailymatelite/zh-Hant"
     },
     {
-      "date": "2027-01-21",
+      "date": "2027-01-23",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "hourstag/en"
+    },
+    {
+      "date": "2027-01-24",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-24",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumiletterspro/zh-Hant"
+    },
+    {
+      "date": "2027-01-24",
       "slot": 15,
       "channel": "threads",
       "clip": "tripplanet/en"
     },
     {
-      "date": "2027-01-22",
+      "date": "2027-01-25",
       "slot": 1,
       "channel": "instagram",
       "clip": "moneytag/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-01-22",
+      "date": "2027-01-25",
       "slot": 1,
       "channel": "threads",
       "clip": "lumiletters_t10/zh-Hant"
     },
     {
-      "date": "2027-01-22",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "mochidonestamp/en"
-    },
-    {
-      "date": "2027-01-23",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext/zh-Hant"
-    },
-    {
-      "date": "2027-01-23",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "caldaily/zh-Hant"
-    },
-    {
-      "date": "2027-01-23",
+      "date": "2027-01-25",
       "slot": 15,
       "channel": "threads",
       "clip": "metrotimehelper/en"
     },
     {
-      "date": "2027-01-24",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "metrotimehelper/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-24",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "tripplanet_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-24",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "dailymatelite/en"
-    },
-    {
-      "date": "2027-01-25",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lumimath/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-25",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumiletters/zh-Hant"
-    },
-    {
-      "date": "2027-01-25",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "notesstudio100/en"
-    },
-    {
       "date": "2027-01-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ja",
-      "variant_repost": true
+      "clip": "ledmovingtext/zh-Hant"
     },
     {
       "date": "2027-01-26",
@@ -26186,58 +26944,64 @@
       "date": "2027-01-26",
       "slot": 15,
       "channel": "threads",
-      "clip": "caldaily_b/en"
+      "clip": "dailymatelite/en"
     },
     {
       "date": "2027-01-27",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumimath/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-01-27",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "tripplanet_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-27",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "caldaily/en"
+    },
+    {
+      "date": "2027-01-28",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "metrotimehelper/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-01-28",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumiletters/zh-Hant"
+    },
+    {
+      "date": "2027-01-28",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "notesstudio100/en"
+    },
+    {
+      "date": "2027-01-29",
       "slot": 1,
       "channel": "instagram",
       "clip": "dailymatelite/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-01-27",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "tripplanet/zh-Hant"
-    },
-    {
-      "date": "2027-01-27",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumimission/en"
-    },
-    {
-      "date": "2027-01-28",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "caldaily/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-28",
+      "date": "2027-01-29",
       "slot": 1,
       "channel": "threads",
       "clip": "kumo/zh-Hant"
     },
     {
-      "date": "2027-01-28",
+      "date": "2027-01-29",
       "slot": 15,
       "channel": "threads",
-      "clip": "notesstudio100/zh-Hant"
-    },
-    {
-      "date": "2027-01-29",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "kumo/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-29",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "caldaily/en"
+      "clip": "mochidonestamp/en"
     },
     {
       "date": "2027-01-30",
@@ -26250,20 +27014,32 @@
       "date": "2027-01-30",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumimission_b/zh-Hant"
+      "clip": "tripplanet/zh-Hant"
     },
     {
       "date": "2027-01-30",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripplanet_b/en"
+      "clip": "caldaily_b/en"
     },
     {
       "date": "2027-01-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "cvdesk/ko",
+      "clip": "battai_t10/ko",
       "variant_repost": true
+    },
+    {
+      "date": "2027-01-31",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "notesstudio100/zh-Hant"
+    },
+    {
+      "date": "2027-01-31",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimission/en"
     },
     {
       "date": "2027-02-01",
@@ -26273,36 +27049,63 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-01",
+      "date": "2027-02-02",
       "slot": 1,
-      "channel": "threads",
-      "clip": "caldaily_b/zh-Hant"
+      "channel": "instagram",
+      "clip": "tripplanet_b/ja",
+      "variant_repost": true
     },
     {
       "date": "2027-02-02",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "caldaily/zh-Hant"
+    },
+    {
+      "date": "2027-02-02",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "tripplanet_b/en"
+    },
+    {
+      "date": "2027-02-03",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "caldaily/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-03",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/zh-Hant"
+    },
+    {
+      "date": "2027-02-04",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "kumo/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-05",
       "slot": 1,
       "channel": "instagram",
       "clip": "notesstudio100/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-02-02",
+      "date": "2027-02-05",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumimission/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
-      "date": "2027-02-03",
+      "date": "2027-02-06",
       "slot": 1,
       "channel": "instagram",
       "clip": "lumimission/ko",
       "variant_repost": true
-    },
-    {
-      "date": "2027-02-05",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission_b/en"
     },
     {
       "date": "2027-02-06",
@@ -26312,6 +27115,12 @@
       "variant_repost": true
     },
     {
+      "date": "2027-02-06",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission/zh-Hant"
+    },
+    {
       "date": "2027-02-08",
       "slot": 1,
       "channel": "telegram",
@@ -26319,143 +27128,156 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-14",
+      "date": "2027-02-09",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/en"
+    },
+    {
+      "date": "2027-02-11",
       "slot": 1,
       "channel": "telegram",
-      "clip": "aim990/ko",
+      "clip": "dbhalo_b/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-16",
       "slot": 1,
       "channel": "telegram",
-      "clip": "metrotimehelper/ja",
+      "clip": "maskmyfile_b/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-17",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily/ko",
+      "clip": "aim990/ko",
       "variant_repost": true
     },
     {
       "date": "2027-02-19",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/ja",
+      "clip": "dbhalo_b/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-19",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumimission/ja",
+      "clip": "metrotimehelper/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-22",
       "slot": 1,
-      "channel": "instagram",
-      "clip": "countdaysnow/ja",
+      "channel": "telegram",
+      "clip": "lumimission/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-23",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
       "date": "2027-02-25",
       "slot": 1,
       "channel": "instagram",
-      "clip": "savetag/ja",
+      "clip": "countdaysnow/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/ja",
+      "clip": "maskmyfile/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-03-02",
+      "date": "2027-03-01",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/ko",
+      "clip": "savetag/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-03",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-04",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990/ja",
+      "clip": "lumibopomofopro/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "sereno/ja",
+      "clip": "lockhour/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-06",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "tripbeecute/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "photocream/ko",
+      "clip": "aim990/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "moneytag/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-09",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext/ja",
+      "clip": "sereno/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "metrotimehelper/ko",
+      "clip": "photocream/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimath/ko",
+      "clip": "moneytag/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-12",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ko",
+      "clip": "ledmovingtext/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-13",
       "slot": 1,
       "channel": "instagram",
-      "clip": "dailymatelite/ko",
+      "clip": "lumimath/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-14",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ko",
+      "clip": "metrotimehelper/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-15",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "dailymatelite/ko",
       "variant_repost": true
     },
     {
@@ -26480,10 +27302,17 @@
       "variant_repost": true
     },
     {
+      "date": "2027-03-19",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "tripplanet_b/ko",
+      "variant_repost": true
+    },
+    {
       "date": "2027-03-20",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimission_b/ja",
+      "clip": "caldaily/ko",
       "variant_repost": true
     }
   ],
@@ -26497,14 +27326,11 @@
       "lumiweather",
       "zipbox",
       "onepageppt",
-      "dbhalo",
       "foldparty",
       "hourstaglite",
       "picclear",
       "qrcodehalo",
-      "studydown",
       "wifiaidlite",
-      "cvdesk",
       "moneytag",
       "scanto",
       "savetag",
@@ -26529,7 +27355,8 @@
       "lumiletters",
       "tripplanet",
       "mochidonestamp",
-      "kumo"
+      "kumo",
+      "lumimission"
     ]
   }
 }

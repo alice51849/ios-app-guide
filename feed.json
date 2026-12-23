@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-23",
- "generated_at": "2026-12-23T02:05:35Z",
+ "generated_at": "2026-12-23T07:56:32Z",
  "items": {
   "bluesky": [
    {
@@ -94,47 +94,68 @@
    },
    {
     "kind": "clip",
-    "key": "maskmyfile/en",
+    "key": "lockhour/en",
     "locale": "en",
-    "app": "maskmyfile",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jlfl4u.mp4",
-    "hook": "Missed one? Add it",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Missed one? Add it | Remove Your Info | Mask My File",
+    "app": "lockhour",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
+    "hook": "One tap locks your apps",
+    "name": "LockHour Pro: Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#RemoveYourInfo",
-     "#RedactPDF",
-     "#CensorImages",
-     "#BlackOut",
-     "#MaskMyFile"
+     "#BlockApps",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
+     "#LockHourProBlockApps"
     ],
-    "caption": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #MaskMyFile",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mask My File: Remove Your Info — Missed one? Add it — Saves a new copy, original untouched",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
+    "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
     },
     "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
+     "focus",
+     "timer",
+     "pomodoro",
+     "study",
+     "detox",
+     "phone"
     ],
-    "keyline": "Remove Your Info",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "7ad14c39c559a0db",
+     "board": "eb87d82d60b6ed9e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/ledger/moneytag/workshop/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261223.jpg",
+    "caption": "프로젝트 손익 계산 예시: 공방 클래스\n+ 참가비 9,000\n− 재료 키트 3,600\n− 장소 대여 2,000\n= 순액 3,400\n숫자는 계산 예시예요\n\nMoneyTag: 프로젝트마다 따로 계산되는 순액\nApp Store · Google Play에서 'MoneyTag' 검색\n\n#수입과지출 #장부 #손익",
+    "title": "프로젝트 손익 계산 예시: 공방 클래스",
+    "alt": "MoneyTag — 프로젝트 손익 계산 예시: 공방 클래스 — + 참가비 9,000 — − 재료 키트 3,600 — 프로젝트 · 태그 · 리포트",
+    "name": "MoneyTag",
+    "hook": "프로젝트 손익 계산 예시: 공방 클래스",
+    "tags": [
+     "#수입과지출",
+     "#장부",
+     "#손익",
+     "#순이익",
+     "#MoneyTag"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag"
    },
    {
     "kind": "card",
@@ -282,47 +303,68 @@
    },
    {
     "kind": "clip",
-    "key": "maskmyfile/en",
+    "key": "lockhour/en",
     "locale": "en",
-    "app": "maskmyfile",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jlfl4u.mp4",
-    "hook": "Missed one? Add it",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Missed one? Add it | Remove Your Info | Mask My File",
+    "app": "lockhour",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
+    "hook": "One tap locks your apps",
+    "name": "LockHour Pro: Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#RemoveYourInfo",
-     "#RedactPDF",
-     "#CensorImages",
-     "#BlackOut",
-     "#MaskMyFile"
+     "#BlockApps",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
+     "#LockHourProBlockApps"
     ],
-    "caption": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #CensorImages #BlackOut #MaskMyFile",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mask My File: Remove Your Info — Missed one? Add it — Saves a new copy, original untouched",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
+    "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
     },
     "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
+     "focus",
+     "timer",
+     "pomodoro",
+     "study",
+     "detox",
+     "phone"
     ],
-    "keyline": "Remove Your Info",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "7ad14c39c559a0db",
+     "board": "eb87d82d60b6ed9e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/ledger/moneytag/workshop/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261223.jpg",
+    "caption": "프로젝트 손익 계산 예시: 공방 클래스\n+ 참가비 9,000\n− 재료 키트 3,600\n− 장소 대여 2,000\n= 순액 3,400\n숫자는 계산 예시예요\n\nMoneyTag: 프로젝트마다 따로 계산되는 순액\nApp Store · Google Play에서 'MoneyTag' 검색\n\n#수입과지출 #장부 #손익 #순이익 #MoneyTag",
+    "title": "프로젝트 손익 계산 예시: 공방 클래스",
+    "alt": "MoneyTag — 프로젝트 손익 계산 예시: 공방 클래스 — + 참가비 9,000 — − 재료 키트 3,600 — 프로젝트 · 태그 · 리포트",
+    "name": "MoneyTag",
+    "hook": "프로젝트 손익 계산 예시: 공방 클래스",
+    "tags": [
+     "#수입과지출",
+     "#장부",
+     "#손익",
+     "#순이익",
+     "#MoneyTag"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag"
    }
   ],
   "youtube": [
@@ -445,62 +487,62 @@
    },
    {
     "kind": "clip",
-    "key": "maskmyfile/en",
+    "key": "lockhour/en",
     "locale": "en",
-    "app": "maskmyfile",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jlfl4u.mp4",
-    "hook": "Missed one? Add it",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Missed one? Add it | Remove Your Info | Mask My File",
+    "app": "lockhour",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
+    "hook": "One tap locks your apps",
+    "name": "LockHour Pro: Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#RemoveYourInfo",
-     "#RedactPDF",
-     "#CensorImages",
-     "#BlackOut",
-     "#MaskMyFile"
+     "#BlockApps",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
+     "#LockHourProBlockApps"
     ],
-    "caption": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #CensorImages #BlackOut #MaskMyFile",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mask My File: Remove Your Info — Missed one? Add it — Saves a new copy, original untouched",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
+    "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
     },
     "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
+     "focus",
+     "timer",
+     "pomodoro",
+     "study",
+     "detox",
+     "phone"
     ],
-    "keyline": "Remove Your Info",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "7ad14c39c559a0db",
+     "board": "eb87d82d60b6ed9e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Missed one? Add it | Mask My File #Shorts",
-     "description": "Missed one? Add it\nSaves a new copy, original untouched\nRemove Your Info\n\nMask My File: Remove Your Info\nApp Store: https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6792850916?action=write-review\n\nanonymize · black out · hide text · personal data · privacy · metadata\n\n#Shorts #RemoveYourInfo #MaskMyFile",
+     "title": "One tap locks your apps | LockHour Pro Block Apps #Shorts",
+     "description": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\n\nLockHour Pro: Block Apps\nApp Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6780107485?action=write-review\n\nfocus · timer · pomodoro · study · detox · phone\n\n#Shorts #BlockApps #LockHourProBlockApps",
      "tags": [
-      "anonymize",
-      "black out",
-      "hide text",
-      "personal data",
-      "privacy",
-      "metadata",
-      "RemoveYourInfo",
-      "RedactPDF",
-      "CensorImages",
-      "BlackOut",
-      "MaskMyFile",
-      "Mask My File"
+      "focus",
+      "timer",
+      "pomodoro",
+      "study",
+      "detox",
+      "phone",
+      "BlockApps",
+      "StudyLock",
+      "FocusLockTimer",
+      "FocusTimer",
+      "LockHourProBlockApps",
+      "LockHour Pro Block Apps"
      ]
     },
     "slot": 15
@@ -605,51 +647,76 @@
    },
    {
     "kind": "clip",
-    "key": "maskmyfile/en",
+    "key": "lockhour/en",
     "locale": "en",
-    "app": "maskmyfile",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jlfl4u.mp4",
-    "hook": "Missed one? Add it",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Missed one? Add it | Remove Your Info | Mask My File",
+    "app": "lockhour",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
+    "hook": "One tap locks your apps",
+    "name": "LockHour Pro: Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#RemoveYourInfo",
-     "#RedactPDF",
-     "#CensorImages",
-     "#BlackOut",
-     "#MaskMyFile"
+     "#BlockApps",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
+     "#LockHourProBlockApps"
     ],
-    "caption": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #CensorImages #BlackOut #MaskMyFile",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mask My File: Remove Your Info — Missed one? Add it — Saves a new copy, original untouched",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
+    "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
     },
     "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
+     "focus",
+     "timer",
+     "pomodoro",
+     "study",
+     "detox",
+     "phone"
     ],
-    "keyline": "Remove Your Info",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "7ad14c39c559a0db",
+     "board": "eb87d82d60b6ed9e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #CensorImages #BlackOut #MaskMyFile\n\nGet it on the App Store: https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-     "link": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8"
+     "description": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
+     "link": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "utility/ledger/moneytag/workshop/ko",
+    "locale": "ko",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/utility-cards/card-20261223.jpg",
+    "caption": "프로젝트 손익 계산 예시: 공방 클래스\n+ 참가비 9,000\n− 재료 키트 3,600\n− 장소 대여 2,000\n= 순액 3,400\n숫자는 계산 예시예요\n\nMoneyTag: 프로젝트마다 따로 계산되는 순액\nApp Store · Google Play에서 'MoneyTag' 검색\n\n#수입과지출 #장부 #손익 #순이익 #MoneyTag",
+    "title": "프로젝트 손익 계산 예시: 공방 클래스",
+    "alt": "MoneyTag — 프로젝트 손익 계산 예시: 공방 클래스 — + 참가비 9,000 — − 재료 키트 3,600 — 프로젝트 · 태그 · 리포트",
+    "name": "MoneyTag",
+    "hook": "프로젝트 손익 계산 예시: 공방 클래스",
+    "tags": [
+     "#수입과지출",
+     "#장부",
+     "#손익",
+     "#순이익",
+     "#MoneyTag"
+    ],
+    "button": "App Store에서 받기",
+    "store": "https://apps.apple.com/kr/app/id6801956402?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+    "pinterest": {
+     "description": "프로젝트 손익 계산 예시: 공방 클래스\n+ 참가비 9,000\n− 재료 키트 3,600\n− 장소 대여 2,000\n= 순액 3,400\n숫자는 계산 예시예요\n\nMoneyTag: 프로젝트마다 따로 계산되는 순액\nApp Store · Google Play에서 'MoneyTag' 검색\n\n#수입과지출 #장부 #손익 #순이익 #MoneyTag\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6801956402?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MoneyTag&referrer=utm_source%3Dsocial%26utm_campaign%3Dmoneytag",
+     "link": "https://apps.apple.com/kr/app/id6801956402?pt=118326163&ct=social&mt=8"
+    }
    }
   ],
   "tiktok": [
@@ -749,48 +816,48 @@
    },
    {
     "kind": "clip",
-    "key": "maskmyfile/en",
+    "key": "lockhour/en",
     "locale": "en",
-    "app": "maskmyfile",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/jlfl4u.mp4",
-    "hook": "Missed one? Add it",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Missed one? Add it | Remove Your Info | Mask My File",
+    "app": "lockhour",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/56px4s.mp4",
+    "hook": "One tap locks your apps",
+    "name": "LockHour Pro: Block Apps",
+    "title": "One tap locks your apps | Study Lock & Focus Lock Timer | LockHour Pro Block Apps",
     "tags": [
-     "#RemoveYourInfo",
-     "#RedactPDF",
-     "#CensorImages",
-     "#BlackOut",
-     "#MaskMyFile"
+     "#BlockApps",
+     "#StudyLock",
+     "#FocusLockTimer",
+     "#FocusTimer",
+     "#LockHourProBlockApps"
     ],
-    "caption": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #CensorImages #BlackOut #MaskMyFile",
+    "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mask My File: Remove Your Info — Missed one? Add it — Saves a new copy, original untouched",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
+    "alt": "LockHour Pro: Block Apps — One tap locks your apps — Unlocks when time's up — Study Lock & Focus Lock Timer",
+    "store": "https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
+     "url": "https://apps.apple.com/app/id6780107485?action=write-review"
     },
     "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
+     "focus",
+     "timer",
+     "pomodoro",
+     "study",
+     "detox",
+     "phone"
     ],
-    "keyline": "Remove Your Info",
+    "keyline": "Study Lock & Focus Lock Timer",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "7ad14c39c559a0db",
+     "board": "eb87d82d60b6ed9e",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Missed one? Add it\nSaves a new copy, original untouched\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#RemoveYourInfo #RedactPDF #CensorImages #BlackOut #MaskMyFile\n\nGet it on the App Store: https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile"
+     "caption": "One tap locks your apps\nUnlocks when time's up\nStudy Lock & Focus Lock Timer\nLockHour Pro: Block Apps\nSearch “LockHour Pro Block Apps” on the App Store\nAlso on Google Play\n\n#BlockApps #StudyLock #FocusLockTimer #FocusTimer #LockHourProBlockApps\n\nGet it on the App Store: https://apps.apple.com/us/app/id6780107485?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.focuslockpro.app&referrer=utm_source%3Dsocial%26utm_campaign%3Dlockhour"
     },
     "slot": 15
    }
@@ -1539,303 +1606,6 @@
      "rules": "2026-10-18"
     },
     "boost_rank": 5
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/en",
-    "locale": "en",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bzxdez.mp4",
-    "hook": "Tap to check it off",
-    "name": "Mochi: Cute Checklist",
-    "title": "Tap to check it off | Cozy To-Do List Widget, Chores | Mochi Cute Checklist",
-    "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
-    ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #MochiCuteChecklist",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
-    ],
-    "keyline": "Cozy To-Do List Widget, Chores",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/61xlzv.mp4",
-    "hook": "點一下就完成",
-    "name": "Mochi: 可愛待辦清單",
-    "title": "點一下就完成 | 待辦清單・待辦事項・療癒手帳 | Mochi 可愛待辦清單",
-    "tags": [
-     "#可愛待辦清單",
-     "#代辦事項",
-     "#任務清單",
-     "#日程",
-     "#Mochi可愛待辦清單"
-    ],
-    "caption": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\nMochi: 可愛待辦清單\n在 App Store 搜尋「Mochi 可愛待辦清單」\nAndroid 版在 Google Play\n\n#可愛待辦清單 #代辦事項 #Mochi可愛待辦清單",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "Mochi: 可愛待辦清單 — 點一下就完成 — 101 款可愛主題 — 待辦清單・待辦事項・療癒手帳",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "代辦事項",
-     "任務清單",
-     "日程",
-     "提醒",
-     "備忘錄",
-     "習慣"
-    ],
-    "keyline": "待辦清單・待辦事項・療癒手帳",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ja",
-    "locale": "ja",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/fpkl2v.mp4",
-    "hook": "ホーム画面でサッと確認",
-    "name": "Mochi: かわいいToDo",
-    "title": "ホーム画面でサッと確認 | ToDoリスト・やることリスト・チェックリスト | Mochi かわいいToDo",
-    "tags": [
-     "#かわいいToDoリストタスク管理",
-     "#リマインダー",
-     "#予定",
-     "#メモ",
-     "#MochiかわいいToDo"
-    ],
-    "caption": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #MochiかわいいToDo",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "Mochi: かわいいToDo — ホーム画面でサッと確認 — タップで完了 — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "リマインダー",
-     "予定",
-     "メモ",
-     "習慣",
-     "ルーティン",
-     "スケジュール"
-    ],
-    "keyline": "ToDoリスト・やることリスト・チェックリスト",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ko",
-    "locale": "ko",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s1fzkf.mp4",
-    "hook": "홈 화면에 바로",
-    "name": "Mochi: 귀여운 할 일 목록 & 체크리스트",
-    "title": "홈 화면에 바로 | 할 일 목록, 데일리 플래너, 위젯 | Mochi 귀여운 할 일",
-    "tags": [
-     "#귀여운투두리스트체크리스트",
-     "#할일",
-     "#할일목록",
-     "#할일관리",
-     "#Mochi귀여운할일"
-    ],
-    "caption": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store에서 'Mochi 귀여운 할 일' 검색\nAndroid는 Google Play에서\n\n#귀여운투두리스트체크리스트 #할일 #Mochi귀여운할일",
-    "button": "App Store에서 받기",
-    "variant": "c",
-    "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 홈 화면에 바로 — 톡 누르면 완료 — 할 일 목록, 데일리 플래너, 위젯",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "할일",
-     "할일목록",
-     "할일관리",
-     "투두",
-     "알림",
-     "메모"
-    ],
-    "keyline": "할 일 목록, 데일리 플래너, 위젯",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/pt-BR",
-    "locale": "pt-BR",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/e7aq6y.mp4",
-    "hook": "Um toque e pronto",
-    "name": "Mochi: Lista fofa",
-    "title": "Um toque e pronto | Lista de tarefas e checklist | Mochi Lista fofa",
-    "tags": [
-     "#ListaFofa",
-     "#ListaDeTarefas",
-     "#Checklist",
-     "#MochiListaFofa"
-    ],
-    "caption": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\nMochi: Lista fofa\nPesquise “lista de tarefas” na App Store\nTambém no Google Play\n\n#ListaFofa #ListaDeTarefas #MochiListafofa",
-    "button": "Baixar na App Store",
-    "variant": "b",
-    "alt": "Mochi: Lista fofa — Um toque e pronto — 101 temas fofos — Lista de tarefas e checklist",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "lembrete",
-     "afazeres",
-     "planner",
-     "notas",
-     "hábitos",
-     "rotina"
-    ],
-    "keyline": "Lista de tarefas e checklist",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/de",
-    "locale": "de",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bwf5d3.mp4",
-    "hook": "Antippen und abhaken",
-    "name": "Mochi: Süße To-do-Liste",
-    "title": "Antippen und abhaken | Aufgabenliste & Checkliste | Mochi Süße To-do-Liste",
-    "tags": [
-     "#SüßeTodoListe",
-     "#Gewohnheiten",
-     "#Aufgabenliste",
-     "#MochiSüßeTodoListe"
-    ],
-    "caption": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\nMochi: Süße To-do-Liste\nIm App Store nach „Mochi Süße To-do-Liste“ suchen\nAuch bei Google Play\n\n#SüßeTodoListe #Gewohnheiten #MochiSüßeTodoListe",
-    "button": "Im App Store laden",
-    "variant": "b",
-    "alt": "Mochi: Süße To-do-Liste — Antippen und abhaken — 101 süße Designs — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "aufgaben",
-     "erinnerung",
-     "planer",
-     "notizen",
-     "gewohnheiten"
-    ],
-    "keyline": "Aufgabenliste & Checkliste",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/fr",
-    "locale": "fr",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zfsbz8.mp4",
-    "hook": "Directement sur l’écran d’accueil",
-    "name": "Mochi: Liste toute mignonne",
-    "title": "Directement sur l’écran d’accueil | Liste de tâches kawaii | Mochi Liste toute mignonne",
-    "tags": [
-     "#ListeDeTâchesKawaii",
-     "#Checklist",
-     "#Rappels",
-     "#MochiListeTouteMignonne"
-    ],
-    "caption": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\nMochi: Liste toute mignonne\nRecherchez « Mochi Liste toute mignonne » sur l'App Store\nAussi sur Google Play\n\n#ListeDeTâchesKawaii #Checklist #MochiListetoutemignonne",
-    "button": "Télécharger sur l'App Store",
-    "variant": "c",
-    "alt": "Mochi: Liste toute mignonne — Directement sur l’écran d’accueil — Touche pour cocher — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_bs_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_bs_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "ménage",
-     "agenda",
-     "notes",
-     "habitudes",
-     "routine"
-    ],
-    "keyline": "Liste de tâches kawaii",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    }
    },
    {
     "kind": "clip",
@@ -3094,7 +2864,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #Aim990",
+    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #Aim990",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Aim990: 英語弱点コーチ — 模試で、スコアの目安も — 弱点に合わせた 30日プラン — TOEIC L&R 8分診断と弱点処方",
@@ -7659,7 +7429,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -8471,7 +8241,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #Zipbox解凍",
+    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — ZIP・RAR・7zなど 13形式に対応 — 中身を見て、それだけ取り出す — 圧縮・解凍ツール パスワード対応",
@@ -9324,7 +9094,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -9410,7 +9180,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #MochiかわいいToDo",
+    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Mochi: かわいいToDo — テーマで、自分らしく — 勉強も仕事も買い物も、ぜんぶ管理 — ToDoリスト・やることリスト・チェックリスト",
@@ -10819,7 +10589,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「電子告示牌」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -15838,17 +15608,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f553e4ea13.mp4",
     "hook": "So every set is made as a pair",
     "name": "Foldable Wallpaper Studio",
-    "title": "So every set is made as a pair | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "So every set is made as a pair | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #FoldableWallpaperStudio",
+    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -15863,7 +15633,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -15880,7 +15650,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7b950fb421.mp4",
     "hook": "Darum gibt es jedes Motiv als Paar",
     "name": "Foldable Hintergrundbilder",
-    "title": "Darum gibt es jedes Motiv als Paar | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Darum gibt es jedes Motiv als Paar | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -15888,10 +15658,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #FoldableHintergrundbilder",
+    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -15906,7 +15676,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -15923,7 +15693,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/82c0fe5362.mp4",
     "hook": "再换成，你的配色",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再换成，你的配色 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再换成，你的配色 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -15931,10 +15701,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #折叠屏壁纸",
+    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -15949,7 +15719,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -15966,17 +15736,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7cf3b8e4e3.mp4",
     "hook": "Your photos stay on your device",
     "name": "Foldable Wallpaper Studio",
-    "title": "Your photos stay on your device | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "Your photos stay on your device | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #FoldableWallpaperStudio",
+    "caption": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -15991,7 +15761,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -16051,7 +15821,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/53a74e062e.mp4",
     "hook": "Deine Fotos bleiben auf dem Gerät",
     "name": "Foldable Hintergrundbilder",
-    "title": "Deine Fotos bleiben auf dem Gerät | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Deine Fotos bleiben auf dem Gerät | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -16059,10 +15829,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #FoldableHintergrundbilder",
+    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -16077,7 +15847,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -16094,7 +15864,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8f6398c944.mp4",
     "hook": "再加，一行字",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再加，一行字 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再加，一行字 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -16102,10 +15872,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #折叠屏壁纸",
+    "caption": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -16120,7 +15890,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -17991,414 +17761,6 @@
    },
    {
     "kind": "clip",
-    "key": "mochi/en",
-    "locale": "en",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bzxdez.mp4",
-    "hook": "Tap to check it off",
-    "name": "Mochi: Cute Checklist",
-    "title": "Tap to check it off | Cozy To-Do List Widget, Chores | Mochi Cute Checklist",
-    "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
-    ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
-    ],
-    "keyline": "Cozy To-Do List Widget, Chores",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Tap to check it off | Mochi Cute Checklist #Shorts",
-     "description": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_host_us_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_us_yt_1223%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CuteChecklist #MochiCuteChecklist",
-     "tags": [
-      "planner",
-      "todo",
-      "aesthetic",
-      "daily",
-      "reminder",
-      "routine",
-      "CuteChecklist",
-      "CozyToDoListWidget",
-      "MochiCuteChecklist",
-      "Mochi Cute Checklist"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/61xlzv.mp4",
-    "hook": "點一下就完成",
-    "name": "Mochi: 可愛待辦清單",
-    "title": "點一下就完成 | 待辦清單・待辦事項・療癒手帳 | Mochi 可愛待辦清單",
-    "tags": [
-     "#可愛待辦清單",
-     "#代辦事項",
-     "#任務清單",
-     "#日程",
-     "#Mochi可愛待辦清單"
-    ],
-    "caption": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\nMochi: 可愛待辦清單\n在 App Store 搜尋「Mochi 可愛待辦清單」\nAndroid 版在 Google Play\n\n#可愛待辦清單 #代辦事項 #任務清單 #日程 #Mochi可愛待辦清單",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "Mochi: 可愛待辦清單 — 點一下就完成 — 101 款可愛主題 — 待辦清單・待辦事項・療癒手帳",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "代辦事項",
-     "任務清單",
-     "日程",
-     "提醒",
-     "備忘錄",
-     "習慣"
-    ],
-    "keyline": "待辦清單・待辦事項・療癒手帳",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "點一下就完成 | Mochi 可愛待辦清單 #Shorts",
-     "description": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\n\nMochi: 可愛待辦清單\nApp Store: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=ln_mochi_host_tw_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_tw_yt_1223%26utm_campaign%3Dmochi\n已經在用這款 App？可以到 App Store 評分或撰寫評論\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n代辦事項 · 任務清單 · 日程 · 提醒 · 備忘錄 · 習慣\n\n#Shorts #可愛待辦清單 #Mochi可愛待辦清單",
-     "tags": [
-      "代辦事項",
-      "任務清單",
-      "日程",
-      "提醒",
-      "備忘錄",
-      "習慣",
-      "可愛待辦清單",
-      "Mochi可愛待辦清單",
-      "Mochi 可愛待辦清單"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ja",
-    "locale": "ja",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/fpkl2v.mp4",
-    "hook": "ホーム画面でサッと確認",
-    "name": "Mochi: かわいいToDo",
-    "title": "ホーム画面でサッと確認 | ToDoリスト・やることリスト・チェックリスト | Mochi かわいいToDo",
-    "tags": [
-     "#かわいいToDoリストタスク管理",
-     "#リマインダー",
-     "#予定",
-     "#メモ",
-     "#MochiかわいいToDo"
-    ],
-    "caption": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "Mochi: かわいいToDo — ホーム画面でサッと確認 — タップで完了 — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "リマインダー",
-     "予定",
-     "メモ",
-     "習慣",
-     "ルーティン",
-     "スケジュール"
-    ],
-    "keyline": "ToDoリスト・やることリスト・チェックリスト",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "ホーム画面でサッと確認 | Mochi かわいいToDo #Shorts",
-     "description": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\n\nMochi: かわいいToDo\nApp Store: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=ln_mochi_host_jp_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_jp_yt_1223%26utm_campaign%3Dmochi\nこのアプリをお使いですか？App Store で評価・レビューできます\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nリマインダー · 予定 · メモ · 習慣 · ルーティン · スケジュール\n\n#Shorts #かわいいToDoリストタスク管理 #MochiかわいいToDo",
-     "tags": [
-      "リマインダー",
-      "予定",
-      "メモ",
-      "習慣",
-      "ルーティン",
-      "スケジュール",
-      "かわいいToDoリストタスク管理",
-      "MochiかわいいToDo",
-      "Mochi かわいいToDo"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ko",
-    "locale": "ko",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s1fzkf.mp4",
-    "hook": "홈 화면에 바로",
-    "name": "Mochi: 귀여운 할 일 목록 & 체크리스트",
-    "title": "홈 화면에 바로 | 할 일 목록, 데일리 플래너, 위젯 | Mochi 귀여운 할 일",
-    "tags": [
-     "#귀여운투두리스트체크리스트",
-     "#할일",
-     "#할일목록",
-     "#할일관리",
-     "#Mochi귀여운할일"
-    ],
-    "caption": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store에서 'Mochi 귀여운 할 일' 검색\nAndroid는 Google Play에서\n\n#귀여운투두리스트체크리스트 #할일 #할일목록 #할일관리 #Mochi귀여운할일",
-    "button": "App Store에서 받기",
-    "variant": "c",
-    "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 홈 화면에 바로 — 톡 누르면 완료 — 할 일 목록, 데일리 플래너, 위젯",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "할일",
-     "할일목록",
-     "할일관리",
-     "투두",
-     "알림",
-     "메모"
-    ],
-    "keyline": "할 일 목록, 데일리 플래너, 위젯",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "홈 화면에 바로 | Mochi 귀여운 할 일 #Shorts",
-     "description": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\n\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=ln_mochi_host_kr_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_kr_yt_1223%26utm_campaign%3Dmochi\n이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\n할일 · 할일목록 · 할일관리 · 투두 · 알림 · 메모\n\n#Shorts #귀여운투두리스트체크리스트 #Mochi귀여운할일",
-     "tags": [
-      "할일",
-      "할일목록",
-      "할일관리",
-      "투두",
-      "알림",
-      "메모",
-      "귀여운투두리스트체크리스트",
-      "Mochi귀여운할일",
-      "Mochi 귀여운 할 일"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/pt-BR",
-    "locale": "pt-BR",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/e7aq6y.mp4",
-    "hook": "Um toque e pronto",
-    "name": "Mochi: Lista fofa",
-    "title": "Um toque e pronto | Lista de tarefas e checklist | Mochi Lista fofa",
-    "tags": [
-     "#ListaFofa",
-     "#ListaDeTarefas",
-     "#Checklist",
-     "#MochiListaFofa"
-    ],
-    "caption": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\nMochi: Lista fofa\nPesquise “lista de tarefas” na App Store\nTambém no Google Play\n\n#ListaFofa #ListaDeTarefas #Checklist #MochiListaFofa",
-    "button": "Baixar na App Store",
-    "variant": "b",
-    "alt": "Mochi: Lista fofa — Um toque e pronto — 101 temas fofos — Lista de tarefas e checklist",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "lembrete",
-     "afazeres",
-     "planner",
-     "notas",
-     "hábitos",
-     "rotina"
-    ],
-    "keyline": "Lista de tarefas e checklist",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Um toque e pronto | Mochi Lista fofa #Shorts",
-     "description": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\n\nMochi: Lista fofa\nApp Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=ln_mochi_host_br_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_br_yt_1223%26utm_campaign%3Dmochi\nJá usa este app? Avalie ou escreva uma resenha na App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nlembrete · afazeres · planner · notas · hábitos · rotina\n\n#Shorts #ListaFofa #MochiListafofa",
-     "tags": [
-      "lembrete",
-      "afazeres",
-      "planner",
-      "notas",
-      "hábitos",
-      "rotina",
-      "ListaFofa",
-      "ListaDeTarefas",
-      "Checklist",
-      "MochiListaFofa",
-      "Mochi Lista fofa"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/de",
-    "locale": "de",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bwf5d3.mp4",
-    "hook": "Antippen und abhaken",
-    "name": "Mochi: Süße To-do-Liste",
-    "title": "Antippen und abhaken | Aufgabenliste & Checkliste | Mochi Süße To-do-Liste",
-    "tags": [
-     "#SüßeTodoListe",
-     "#Gewohnheiten",
-     "#Aufgabenliste",
-     "#MochiSüßeTodoListe"
-    ],
-    "caption": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\nMochi: Süße To-do-Liste\nIm App Store nach „Mochi Süße To-do-Liste“ suchen\nAuch bei Google Play\n\n#SüßeTodoListe #Gewohnheiten #Aufgabenliste #MochiSüßeTodoListe",
-    "button": "Im App Store laden",
-    "variant": "b",
-    "alt": "Mochi: Süße To-do-Liste — Antippen und abhaken — 101 süße Designs — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "aufgaben",
-     "erinnerung",
-     "planer",
-     "notizen",
-     "gewohnheiten"
-    ],
-    "keyline": "Aufgabenliste & Checkliste",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Antippen und abhaken | Mochi Süße To-do-Liste #Shorts",
-     "description": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\n\nMochi: Süße To-do-Liste\nApp Store: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=ln_mochi_host_de_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_de_yt_1223%26utm_campaign%3Dmochi\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · aufgaben · erinnerung · planer · notizen · gewohnheiten\n\n#Shorts #SüßeTodoListe #MochiSüßeTodoListe",
-     "tags": [
-      "todo",
-      "aufgaben",
-      "erinnerung",
-      "planer",
-      "notizen",
-      "gewohnheiten",
-      "SüßeTodoListe",
-      "Aufgabenliste",
-      "MochiSüßeTodoListe",
-      "Mochi Süße To-do-Liste"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/fr",
-    "locale": "fr",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zfsbz8.mp4",
-    "hook": "Directement sur l’écran d’accueil",
-    "name": "Mochi: Liste toute mignonne",
-    "title": "Directement sur l’écran d’accueil | Liste de tâches kawaii | Mochi Liste toute mignonne",
-    "tags": [
-     "#ListeDeTâchesKawaii",
-     "#Checklist",
-     "#Rappels",
-     "#MochiListeTouteMignonne"
-    ],
-    "caption": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\nMochi: Liste toute mignonne\nRecherchez « Mochi Liste toute mignonne » sur l'App Store\nAussi sur Google Play\n\n#ListeDeTâchesKawaii #Checklist #Rappels #MochiListeTouteMignonne",
-    "button": "Télécharger sur l'App Store",
-    "variant": "c",
-    "alt": "Mochi: Liste toute mignonne — Directement sur l’écran d’accueil — Touche pour cocher — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_yt_1223&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_yt_1223%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "ménage",
-     "agenda",
-     "notes",
-     "habitudes",
-     "routine"
-    ],
-    "keyline": "Liste de tâches kawaii",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Directement sur l’écran d’accueil | Mochi Liste toute mignonne #Shorts",
-     "description": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\n\nMochi: Liste toute mignonne\nApp Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=ln_mochi_host_fr_yt_1223&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_host_fr_yt_1223%26utm_campaign%3Dmochi\nVous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\ntodo · ménage · agenda · notes · habitudes · routine\n\n#Shorts #ListeDeTâchesKawaii #MochiListetoutemignonne",
-     "tags": [
-      "todo",
-      "ménage",
-      "agenda",
-      "notes",
-      "habitudes",
-      "routine",
-      "ListeDeTâchesKawaii",
-      "Checklist",
-      "Rappels",
-      "MochiListeTouteMignonne",
-      "Mochi Liste toute mignonne"
-     ]
-    }
-   },
-   {
-    "kind": "clip",
     "key": "countdaysnow/en",
     "locale": "en",
     "app": "countdaysnow",
@@ -20112,7 +19474,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
+    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Aim990: 英語弱点コーチ — 模試で、スコアの目安も — 弱点に合わせた 30日プラン — TOEIC L&R 8分診断と弱点処方",
@@ -26339,7 +25701,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -27449,7 +26811,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
+    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — ZIP・RAR・7zなど 13形式に対応 — 中身を見て、それだけ取り出す — 圧縮・解凍ツール パスワード対応",
@@ -28600,7 +27962,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -28718,7 +28080,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
+    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Mochi: かわいいToDo — テーマで、自分らしく — 勉強も仕事も買い物も、ぜんぶ管理 — ToDoリスト・やることリスト・チェックリスト",
@@ -30653,7 +30015,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「電子告示牌」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -37494,17 +36856,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f553e4ea13.mp4",
     "hook": "So every set is made as a pair",
     "name": "Foldable Wallpaper Studio",
-    "title": "So every set is made as a pair | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "So every set is made as a pair | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
+    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -37519,7 +36881,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -37529,7 +36891,7 @@
     },
     "youtube": {
      "title": "So every set is made as a pair | Foldable Wallpaper Studio #Shorts",
-     "description": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\n\nFoldable Wallpaper Studio\nApp Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfold · folding · inner · pair · pairs · outer\n\n#Shorts #DualScreenPairs #FoldableWallpaperStudio",
+     "description": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\n\nFoldable Wallpaper Studio\nApp Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfold · folding · inner · pair · pairs · outer\n\n#Shorts #DualScreenPairs #FoldableWallpaperStudio",
      "tags": [
       "fold",
       "folding",
@@ -37551,7 +36913,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7b950fb421.mp4",
     "hook": "Darum gibt es jedes Motiv als Paar",
     "name": "Foldable Hintergrundbilder",
-    "title": "Darum gibt es jedes Motiv als Paar | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Darum gibt es jedes Motiv als Paar | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -37559,10 +36921,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
+    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -37577,7 +36939,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -37587,7 +36949,7 @@
     },
     "youtube": {
      "title": "Darum gibt es jedes Motiv als Paar | Foldable Hintergrundbilder #Shorts",
-     "description": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\n\nFoldable Hintergrundbilder\nApp Store: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfaltbar · klapphandy · paar · außendisplay · innendisplay · sperrbildschirm\n\n#Shorts #Sperrbildschirm #FoldableHintergrundbilder",
+     "description": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\n\nFoldable Hintergrundbilder\nApp Store: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfaltbar · klapphandy · paar · außendisplay · innendisplay · sperrbildschirm\n\n#Shorts #Sperrbildschirm #FoldableHintergrundbilder",
      "tags": [
       "faltbar",
       "klapphandy",
@@ -37609,7 +36971,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/82c0fe5362.mp4",
     "hook": "再换成，你的配色",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再换成，你的配色 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再换成，你的配色 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -37617,10 +36979,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
+    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -37635,7 +36997,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -37645,7 +37007,7 @@
     },
     "youtube": {
      "title": "再换成，你的配色 | 折叠屏壁纸 #Shorts",
-     "description": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n\n折叠屏壁纸 - Foldable Wallpaper\nApp Store: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\n已经在用这款 App？可以在 App Store 评分或撰写评论\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\n唯美 · 可爱 · 简约 · 极简 · 纯色 · 质感\n\n#Shorts #极简 #折叠屏壁纸",
+     "description": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n\n折叠屏壁纸 - Foldable Wallpaper\nApp Store: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\n已经在用这款 App？可以在 App Store 评分或撰写评论\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\n唯美 · 可爱 · 简约 · 极简 · 纯色 · 质感\n\n#Shorts #极简 #折叠屏壁纸",
      "tags": [
       "唯美",
       "可爱",
@@ -37666,17 +37028,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7cf3b8e4e3.mp4",
     "hook": "Your photos stay on your device",
     "name": "Foldable Wallpaper Studio",
-    "title": "Your photos stay on your device | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "Your photos stay on your device | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
+    "caption": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -37691,7 +37053,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -37701,7 +37063,7 @@
     },
     "youtube": {
      "title": "Your photos stay on your device | Foldable Wallpaper Studio #Shorts",
-     "description": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\n\nFoldable Wallpaper Studio\nApp Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfold · folding · inner · pair · pairs · outer\n\n#Shorts #DualScreenPairs #FoldableWallpaperStudio",
+     "description": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\n\nFoldable Wallpaper Studio\nApp Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfold · folding · inner · pair · pairs · outer\n\n#Shorts #DualScreenPairs #FoldableWallpaperStudio",
      "tags": [
       "fold",
       "folding",
@@ -37780,7 +37142,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/53a74e062e.mp4",
     "hook": "Deine Fotos bleiben auf dem Gerät",
     "name": "Foldable Hintergrundbilder",
-    "title": "Deine Fotos bleiben auf dem Gerät | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Deine Fotos bleiben auf dem Gerät | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -37788,10 +37150,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
+    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -37806,7 +37168,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -37816,7 +37178,7 @@
     },
     "youtube": {
      "title": "Deine Fotos bleiben auf dem Gerät | Foldable Hintergrundbilder #Shorts",
-     "description": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\n\nFoldable Hintergrundbilder\nApp Store: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfaltbar · klapphandy · paar · außendisplay · innendisplay · sperrbildschirm\n\n#Shorts #Sperrbildschirm #FoldableHintergrundbilder",
+     "description": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\n\nFoldable Hintergrundbilder\nApp Store: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\nDu nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\nfaltbar · klapphandy · paar · außendisplay · innendisplay · sperrbildschirm\n\n#Shorts #Sperrbildschirm #FoldableHintergrundbilder",
      "tags": [
       "faltbar",
       "klapphandy",
@@ -37838,7 +37200,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8f6398c944.mp4",
     "hook": "再加，一行字",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再加，一行字 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再加，一行字 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -37846,10 +37208,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
+    "caption": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -37864,7 +37226,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -37874,7 +37236,7 @@
     },
     "youtube": {
      "title": "再加，一行字 | 折叠屏壁纸 #Shorts",
-     "description": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n\n折叠屏壁纸 - Foldable Wallpaper\nApp Store: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\n已经在用这款 App？可以在 App Store 评分或撰写评论\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\n唯美 · 可爱 · 简约 · 极简 · 纯色 · 质感\n\n#Shorts #极简 #折叠屏壁纸",
+     "description": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n\n折叠屏壁纸 - Foldable Wallpaper\nApp Store: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio\n已经在用这款 App？可以在 App Store 评分或撰写评论\nhttps://apps.apple.com/app/id6824946559?action=write-review\n\n唯美 · 可爱 · 简约 · 极简 · 纯色 · 质感\n\n#Shorts #极简 #折叠屏壁纸",
      "tags": [
       "唯美",
       "可爱",
@@ -39865,331 +39227,6 @@
    },
    {
     "kind": "clip",
-    "key": "mochi/en",
-    "locale": "en",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bzxdez.mp4",
-    "hook": "Tap to check it off",
-    "name": "Mochi: Cute Checklist",
-    "title": "Tap to check it off | Cozy To-Do List Widget, Chores | Mochi Cute Checklist",
-    "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
-    ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
-    ],
-    "keyline": "Cozy To-Do List Widget, Chores",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/61xlzv.mp4",
-    "hook": "點一下就完成",
-    "name": "Mochi: 可愛待辦清單",
-    "title": "點一下就完成 | 待辦清單・待辦事項・療癒手帳 | Mochi 可愛待辦清單",
-    "tags": [
-     "#可愛待辦清單",
-     "#代辦事項",
-     "#任務清單",
-     "#日程",
-     "#Mochi可愛待辦清單"
-    ],
-    "caption": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\nMochi: 可愛待辦清單\n在 App Store 搜尋「Mochi 可愛待辦清單」\nAndroid 版在 Google Play\n\n#可愛待辦清單 #代辦事項 #任務清單 #日程 #Mochi可愛待辦清單",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "Mochi: 可愛待辦清單 — 點一下就完成 — 101 款可愛主題 — 待辦清單・待辦事項・療癒手帳",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "代辦事項",
-     "任務清單",
-     "日程",
-     "提醒",
-     "備忘錄",
-     "習慣"
-    ],
-    "keyline": "待辦清單・待辦事項・療癒手帳",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\nMochi: 可愛待辦清單\n在 App Store 搜尋「Mochi 可愛待辦清單」\nAndroid 版在 Google Play\n\n#可愛待辦清單 #代辦事項 #任務清單 #日程 #Mochi可愛待辦清單\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ja",
-    "locale": "ja",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/fpkl2v.mp4",
-    "hook": "ホーム画面でサッと確認",
-    "name": "Mochi: かわいいToDo",
-    "title": "ホーム画面でサッと確認 | ToDoリスト・やることリスト・チェックリスト | Mochi かわいいToDo",
-    "tags": [
-     "#かわいいToDoリストタスク管理",
-     "#リマインダー",
-     "#予定",
-     "#メモ",
-     "#MochiかわいいToDo"
-    ],
-    "caption": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "Mochi: かわいいToDo — ホーム画面でサッと確認 — タップで完了 — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "リマインダー",
-     "予定",
-     "メモ",
-     "習慣",
-     "ルーティン",
-     "スケジュール"
-    ],
-    "keyline": "ToDoリスト・やることリスト・チェックリスト",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ko",
-    "locale": "ko",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s1fzkf.mp4",
-    "hook": "홈 화면에 바로",
-    "name": "Mochi: 귀여운 할 일 목록 & 체크리스트",
-    "title": "홈 화면에 바로 | 할 일 목록, 데일리 플래너, 위젯 | Mochi 귀여운 할 일",
-    "tags": [
-     "#귀여운투두리스트체크리스트",
-     "#할일",
-     "#할일목록",
-     "#할일관리",
-     "#Mochi귀여운할일"
-    ],
-    "caption": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store에서 'Mochi 귀여운 할 일' 검색\nAndroid는 Google Play에서\n\n#귀여운투두리스트체크리스트 #할일 #할일목록 #할일관리 #Mochi귀여운할일",
-    "button": "App Store에서 받기",
-    "variant": "c",
-    "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 홈 화면에 바로 — 톡 누르면 완료 — 할 일 목록, 데일리 플래너, 위젯",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "할일",
-     "할일목록",
-     "할일관리",
-     "투두",
-     "알림",
-     "메모"
-    ],
-    "keyline": "할 일 목록, 데일리 플래너, 위젯",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store에서 'Mochi 귀여운 할 일' 검색\nAndroid는 Google Play에서\n\n#귀여운투두리스트체크리스트 #할일 #할일목록 #할일관리 #Mochi귀여운할일\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/pt-BR",
-    "locale": "pt-BR",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/e7aq6y.mp4",
-    "hook": "Um toque e pronto",
-    "name": "Mochi: Lista fofa",
-    "title": "Um toque e pronto | Lista de tarefas e checklist | Mochi Lista fofa",
-    "tags": [
-     "#ListaFofa",
-     "#ListaDeTarefas",
-     "#Checklist",
-     "#MochiListaFofa"
-    ],
-    "caption": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\nMochi: Lista fofa\nPesquise “lista de tarefas” na App Store\nTambém no Google Play\n\n#ListaFofa #ListaDeTarefas #Checklist #MochiListaFofa",
-    "button": "Baixar na App Store",
-    "variant": "b",
-    "alt": "Mochi: Lista fofa — Um toque e pronto — 101 temas fofos — Lista de tarefas e checklist",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "lembrete",
-     "afazeres",
-     "planner",
-     "notas",
-     "hábitos",
-     "rotina"
-    ],
-    "keyline": "Lista de tarefas e checklist",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\nMochi: Lista fofa\nPesquise “lista de tarefas” na App Store\nTambém no Google Play\n\n#ListaFofa #ListaDeTarefas #Checklist #MochiListaFofa\n\nBaixar na App Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/de",
-    "locale": "de",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bwf5d3.mp4",
-    "hook": "Antippen und abhaken",
-    "name": "Mochi: Süße To-do-Liste",
-    "title": "Antippen und abhaken | Aufgabenliste & Checkliste | Mochi Süße To-do-Liste",
-    "tags": [
-     "#SüßeTodoListe",
-     "#Gewohnheiten",
-     "#Aufgabenliste",
-     "#MochiSüßeTodoListe"
-    ],
-    "caption": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\nMochi: Süße To-do-Liste\nIm App Store nach „Mochi Süße To-do-Liste“ suchen\nAuch bei Google Play\n\n#SüßeTodoListe #Gewohnheiten #Aufgabenliste #MochiSüßeTodoListe",
-    "button": "Im App Store laden",
-    "variant": "b",
-    "alt": "Mochi: Süße To-do-Liste — Antippen und abhaken — 101 süße Designs — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "aufgaben",
-     "erinnerung",
-     "planer",
-     "notizen",
-     "gewohnheiten"
-    ],
-    "keyline": "Aufgabenliste & Checkliste",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\nMochi: Süße To-do-Liste\nIm App Store nach „Mochi Süße To-do-Liste“ suchen\nAuch bei Google Play\n\n#SüßeTodoListe #Gewohnheiten #Aufgabenliste #MochiSüßeTodoListe\n\nIm App Store laden: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/fr",
-    "locale": "fr",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zfsbz8.mp4",
-    "hook": "Directement sur l’écran d’accueil",
-    "name": "Mochi: Liste toute mignonne",
-    "title": "Directement sur l’écran d’accueil | Liste de tâches kawaii | Mochi Liste toute mignonne",
-    "tags": [
-     "#ListeDeTâchesKawaii",
-     "#Checklist",
-     "#Rappels",
-     "#MochiListeTouteMignonne"
-    ],
-    "caption": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\nMochi: Liste toute mignonne\nRecherchez « Mochi Liste toute mignonne » sur l'App Store\nAussi sur Google Play\n\n#ListeDeTâchesKawaii #Checklist #Rappels #MochiListeTouteMignonne",
-    "button": "Télécharger sur l'App Store",
-    "variant": "c",
-    "alt": "Mochi: Liste toute mignonne — Directement sur l’écran d’accueil — Touche pour cocher — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "ménage",
-     "agenda",
-     "notes",
-     "habitudes",
-     "routine"
-    ],
-    "keyline": "Liste de tâches kawaii",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "pinterest": {
-     "description": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\nMochi: Liste toute mignonne\nRecherchez « Mochi Liste toute mignonne » sur l'App Store\nAussi sur Google Play\n\n#ListeDeTâchesKawaii #Checklist #Rappels #MochiListeTouteMignonne\n\nTélécharger sur l'App Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=social&mt=8"
-    }
-   },
-   {
-    "kind": "clip",
     "key": "countdaysnow/en",
     "locale": "en",
     "app": "countdaysnow",
@@ -41561,7 +40598,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
+    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Aim990: 英語弱点コーチ — 模試で、スコアの目安も — 弱点に合わせた 30日プラン — TOEIC L&R 8分診断と弱点処方",
@@ -41588,7 +40625,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
+     "description": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990",
      "link": "https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8"
     }
    },
@@ -46554,7 +45591,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -46581,7 +45618,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock",
+     "description": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock",
      "link": "https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8"
     }
    },
@@ -47442,7 +46479,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
+    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — ZIP・RAR・7zなど 13形式に対応 — 中身を見て、それだけ取り出す — 圧縮・解凍ツール パスワード対応",
@@ -47469,7 +46506,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox",
+     "description": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox",
      "link": "https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48375,7 +47412,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -48402,7 +47439,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -48469,7 +47506,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
+    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Mochi: かわいいToDo — テーマで、自分らしく — 勉強も仕事も買い物も、ぜんぶ管理 — ToDoリスト・やることリスト・チェックリスト",
@@ -48496,7 +47533,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+     "description": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
      "link": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8"
     }
    },
@@ -50010,7 +49047,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「電子告示牌」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -50037,7 +49074,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext",
+     "description": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「電子告示牌」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext",
      "link": "https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55501,17 +54538,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f553e4ea13.mp4",
     "hook": "So every set is made as a pair",
     "name": "Foldable Wallpaper Studio",
-    "title": "So every set is made as a pair | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "So every set is made as a pair | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
+    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -55526,7 +54563,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -55535,7 +54572,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55547,7 +54584,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7b950fb421.mp4",
     "hook": "Darum gibt es jedes Motiv als Paar",
     "name": "Foldable Hintergrundbilder",
-    "title": "Darum gibt es jedes Motiv als Paar | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Darum gibt es jedes Motiv als Paar | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -55555,10 +54592,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
+    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -55573,7 +54610,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -55582,7 +54619,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55594,7 +54631,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/82c0fe5362.mp4",
     "hook": "再换成，你的配色",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再换成，你的配色 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再换成，你的配色 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -55602,10 +54639,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
+    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -55620,7 +54657,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -55629,7 +54666,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55641,17 +54678,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7cf3b8e4e3.mp4",
     "hook": "Your photos stay on your device",
     "name": "Foldable Wallpaper Studio",
-    "title": "Your photos stay on your device | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "Your photos stay on your device | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
+    "caption": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -55666,7 +54703,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -55675,7 +54712,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55734,7 +54771,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/53a74e062e.mp4",
     "hook": "Deine Fotos bleiben auf dem Gerät",
     "name": "Foldable Hintergrundbilder",
-    "title": "Deine Fotos bleiben auf dem Gerät | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Deine Fotos bleiben auf dem Gerät | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -55742,10 +54779,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
+    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -55760,7 +54797,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -55769,7 +54806,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -55781,7 +54818,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8f6398c944.mp4",
     "hook": "再加，一行字",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再加，一行字 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再加，一行字 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -55789,10 +54826,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
+    "caption": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -55807,7 +54844,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -55816,7 +54853,7 @@
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
+     "description": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
      "link": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8"
     }
    },
@@ -57550,324 +56587,6 @@
    },
    {
     "kind": "clip",
-    "key": "mochi/en",
-    "locale": "en",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bzxdez.mp4",
-    "hook": "Tap to check it off",
-    "name": "Mochi: Cute Checklist",
-    "title": "Tap to check it off | Cozy To-Do List Widget, Chores | Mochi Cute Checklist",
-    "tags": [
-     "#CuteChecklist",
-     "#CozyToDoListWidget",
-     "#ToDo",
-     "#MochiCuteChecklist"
-    ],
-    "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Mochi: Cute Checklist — Tap to check it off — 101 cute themes — Cozy To-Do List Widget, Chores",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
-    ],
-    "keyline": "Cozy To-Do List Widget, Chores",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Tap to check it off\n101 cute themes\nCozy To-Do List Widget, Chores\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CuteChecklist #CozyToDoListWidget #ToDo #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/zh-Hant",
-    "locale": "zh-Hant",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/61xlzv.mp4",
-    "hook": "點一下就完成",
-    "name": "Mochi: 可愛待辦清單",
-    "title": "點一下就完成 | 待辦清單・待辦事項・療癒手帳 | Mochi 可愛待辦清單",
-    "tags": [
-     "#可愛待辦清單",
-     "#代辦事項",
-     "#任務清單",
-     "#日程",
-     "#Mochi可愛待辦清單"
-    ],
-    "caption": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\nMochi: 可愛待辦清單\n在 App Store 搜尋「Mochi 可愛待辦清單」\nAndroid 版在 Google Play\n\n#可愛待辦清單 #代辦事項 #任務清單 #日程 #Mochi可愛待辦清單",
-    "button": "在 App Store 下載",
-    "variant": "b",
-    "alt": "Mochi: 可愛待辦清單 — 點一下就完成 — 101 款可愛主題 — 待辦清單・待辦事項・療癒手帳",
-    "store": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "已經在用這款 App？可以到 App Store 評分或撰寫評論",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "代辦事項",
-     "任務清單",
-     "日程",
-     "提醒",
-     "備忘錄",
-     "習慣"
-    ],
-    "keyline": "待辦清單・待辦事項・療癒手帳",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "點一下就完成\n101 款可愛主題\n待辦清單・待辦事項・療癒手帳\nMochi: 可愛待辦清單\n在 App Store 搜尋「Mochi 可愛待辦清單」\nAndroid 版在 Google Play\n\n#可愛待辦清單 #代辦事項 #任務清單 #日程 #Mochi可愛待辦清單\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ja",
-    "locale": "ja",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/fpkl2v.mp4",
-    "hook": "ホーム画面でサッと確認",
-    "name": "Mochi: かわいいToDo",
-    "title": "ホーム画面でサッと確認 | ToDoリスト・やることリスト・チェックリスト | Mochi かわいいToDo",
-    "tags": [
-     "#かわいいToDoリストタスク管理",
-     "#リマインダー",
-     "#予定",
-     "#メモ",
-     "#MochiかわいいToDo"
-    ],
-    "caption": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo",
-    "button": "App Storeで入手",
-    "variant": "c",
-    "alt": "Mochi: かわいいToDo — ホーム画面でサッと確認 — タップで完了 — ToDoリスト・やることリスト・チェックリスト",
-    "store": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "このアプリをお使いですか？App Store で評価・レビューできます",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "リマインダー",
-     "予定",
-     "メモ",
-     "習慣",
-     "ルーティン",
-     "スケジュール"
-    ],
-    "keyline": "ToDoリスト・やることリスト・チェックリスト",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "ホーム画面でサッと確認\nタップで完了\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#かわいいToDoリストタスク管理 #リマインダー #予定 #メモ #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/ko",
-    "locale": "ko",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s1fzkf.mp4",
-    "hook": "홈 화면에 바로",
-    "name": "Mochi: 귀여운 할 일 목록 & 체크리스트",
-    "title": "홈 화면에 바로 | 할 일 목록, 데일리 플래너, 위젯 | Mochi 귀여운 할 일",
-    "tags": [
-     "#귀여운투두리스트체크리스트",
-     "#할일",
-     "#할일목록",
-     "#할일관리",
-     "#Mochi귀여운할일"
-    ],
-    "caption": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store에서 'Mochi 귀여운 할 일' 검색\nAndroid는 Google Play에서\n\n#귀여운투두리스트체크리스트 #할일 #할일목록 #할일관리 #Mochi귀여운할일",
-    "button": "App Store에서 받기",
-    "variant": "c",
-    "alt": "Mochi: 귀여운 할 일 목록 & 체크리스트 — 홈 화면에 바로 — 톡 누르면 완료 — 할 일 목록, 데일리 플래너, 위젯",
-    "store": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "이미 이 앱을 사용 중이신가요? App Store에서 평가하거나 리뷰를 작성할 수 있습니다",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "할일",
-     "할일목록",
-     "할일관리",
-     "투두",
-     "알림",
-     "메모"
-    ],
-    "keyline": "할 일 목록, 데일리 플래너, 위젯",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "홈 화면에 바로\n톡 누르면 완료\n할 일 목록, 데일리 플래너, 위젯\nMochi: 귀여운 할 일 목록 & 체크리스트\nApp Store에서 'Mochi 귀여운 할 일' 검색\nAndroid는 Google Play에서\n\n#귀여운투두리스트체크리스트 #할일 #할일목록 #할일관리 #Mochi귀여운할일\n\nApp Store에서 받기: https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/pt-BR",
-    "locale": "pt-BR",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/e7aq6y.mp4",
-    "hook": "Um toque e pronto",
-    "name": "Mochi: Lista fofa",
-    "title": "Um toque e pronto | Lista de tarefas e checklist | Mochi Lista fofa",
-    "tags": [
-     "#ListaFofa",
-     "#ListaDeTarefas",
-     "#Checklist",
-     "#MochiListaFofa"
-    ],
-    "caption": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\nMochi: Lista fofa\nPesquise “lista de tarefas” na App Store\nTambém no Google Play\n\n#ListaFofa #ListaDeTarefas #Checklist #MochiListaFofa",
-    "button": "Baixar na App Store",
-    "variant": "b",
-    "alt": "Mochi: Lista fofa — Um toque e pronto — 101 temas fofos — Lista de tarefas e checklist",
-    "store": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Já usa este app? Avalie ou escreva uma resenha na App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "lembrete",
-     "afazeres",
-     "planner",
-     "notas",
-     "hábitos",
-     "rotina"
-    ],
-    "keyline": "Lista de tarefas e checklist",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Um toque e pronto\n101 temas fofos\nLista de tarefas e checklist\nMochi: Lista fofa\nPesquise “lista de tarefas” na App Store\nTambém no Google Play\n\n#ListaFofa #ListaDeTarefas #Checklist #MochiListaFofa\n\nBaixar na App Store: https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/de",
-    "locale": "de",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bwf5d3.mp4",
-    "hook": "Antippen und abhaken",
-    "name": "Mochi: Süße To-do-Liste",
-    "title": "Antippen und abhaken | Aufgabenliste & Checkliste | Mochi Süße To-do-Liste",
-    "tags": [
-     "#SüßeTodoListe",
-     "#Gewohnheiten",
-     "#Aufgabenliste",
-     "#MochiSüßeTodoListe"
-    ],
-    "caption": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\nMochi: Süße To-do-Liste\nIm App Store nach „Mochi Süße To-do-Liste“ suchen\nAuch bei Google Play\n\n#SüßeTodoListe #Gewohnheiten #Aufgabenliste #MochiSüßeTodoListe",
-    "button": "Im App Store laden",
-    "variant": "b",
-    "alt": "Mochi: Süße To-do-Liste — Antippen und abhaken — 101 süße Designs — Aufgabenliste & Checkliste",
-    "store": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Du nutzt diese App schon? Bewerte sie oder schreib eine Rezension im App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "aufgaben",
-     "erinnerung",
-     "planer",
-     "notizen",
-     "gewohnheiten"
-    ],
-    "keyline": "Aufgabenliste & Checkliste",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Antippen und abhaken\n101 süße Designs\nAufgabenliste & Checkliste\nMochi: Süße To-do-Liste\nIm App Store nach „Mochi Süße To-do-Liste“ suchen\nAuch bei Google Play\n\n#SüßeTodoListe #Gewohnheiten #Aufgabenliste #MochiSüßeTodoListe\n\nIm App Store laden: https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
-    "key": "mochi/fr",
-    "locale": "fr",
-    "app": "mochi",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zfsbz8.mp4",
-    "hook": "Directement sur l’écran d’accueil",
-    "name": "Mochi: Liste toute mignonne",
-    "title": "Directement sur l’écran d’accueil | Liste de tâches kawaii | Mochi Liste toute mignonne",
-    "tags": [
-     "#ListeDeTâchesKawaii",
-     "#Checklist",
-     "#Rappels",
-     "#MochiListeTouteMignonne"
-    ],
-    "caption": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\nMochi: Liste toute mignonne\nRecherchez « Mochi Liste toute mignonne » sur l'App Store\nAussi sur Google Play\n\n#ListeDeTâchesKawaii #Checklist #Rappels #MochiListeTouteMignonne",
-    "button": "Télécharger sur l'App Store",
-    "variant": "c",
-    "alt": "Mochi: Liste toute mignonne — Directement sur l’écran d’accueil — Touche pour cocher — Liste de tâches kawaii",
-    "store": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-    "review": {
-     "label": "Vous utilisez déjà cette app ? Notez-la ou rédigez un avis sur l’App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
-    },
-    "keywords": [
-     "todo",
-     "ménage",
-     "agenda",
-     "notes",
-     "habitudes",
-     "routine"
-    ],
-    "keyline": "Liste de tâches kawaii",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "063389274bf4ea40",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Directement sur l’écran d’accueil\nTouche pour cocher\nListe de tâches kawaii\nMochi: Liste toute mignonne\nRecherchez « Mochi Liste toute mignonne » sur l'App Store\nAussi sur Google Play\n\n#ListeDeTâchesKawaii #Checklist #Rappels #MochiListeTouteMignonne\n\nTélécharger sur l'App Store: https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    }
-   },
-   {
-    "kind": "clip",
     "key": "countdaysnow/en",
     "locale": "en",
     "app": "countdaysnow",
@@ -59210,7 +57929,7 @@
      "#シャドーイング",
      "#Aim990"
     ],
-    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
+    "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Aim990: 英語弱点コーチ — 模試で、スコアの目安も — 弱点に合わせた 30日プラン — TOEIC L&R 8分診断と弱点処方",
@@ -59237,7 +57956,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 990 コーチ」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
+     "caption": "模試で、スコアの目安も\n弱点に合わせた 30日プラン\nTOEIC L&R 8分診断と弱点処方\nAim990: 英語弱点コーチ\nApp Storeで「toeic 弱点」を検索\nAndroidはGoogle Playで\n\n#英語弱点コーチ #リスニング #聞き取り #シャドーイング #Aim990\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6784974530?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.aim990&referrer=utm_source%3Dsocial%26utm_campaign%3Daim990"
     }
    },
    {
@@ -64096,7 +62815,7 @@
      "#Nachttischuhr",
      "#StayClock"
     ],
-    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
+    "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock",
     "button": "Im App Store laden",
     "variant": "b",
     "alt": "Stay Clock: Klapp-Tischuhr — Große Uhrzeit mit Monatskalender — Zifferblätter im Klapp-Look — Nachttischuhr & Wecker",
@@ -64123,7 +62842,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „Stay Clock“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock"
+     "caption": "Große Uhrzeit mit Monatskalender\nZifferblätter im Klapp-Look\nNachttischuhr & Wecker\nStay Clock: Klapp-Tischuhr\nIm App Store nach „nachttischuhr“ suchen\nAuch bei Google Play\n\n#KlappTischuhr #GroßeZiffern #Nachttischuhr #StayClock\n\nIm App Store laden: https://apps.apple.com/de/app/id6814035888?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.StayClock&referrer=utm_source%3Dsocial%26utm_campaign%3Dstayclock"
     }
    },
    {
@@ -64965,7 +63684,7 @@
      "#文字化け",
      "#Zipbox解凍"
     ],
-    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
+    "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Zipbox 解凍：ZIP RAR 7z対応 — ZIP・RAR・7zなど 13形式に対応 — 中身を見て、それだけ取り出す — 圧縮・解凍ツール パスワード対応",
@@ -64992,7 +63711,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「Zipbox 解凍」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox"
+     "caption": "ZIP・RAR・7zなど 13形式に対応\n中身を見て、それだけ取り出す\n圧縮・解凍ツール パスワード対応\nZipbox 解凍：ZIP RAR 7z対応\nApp Storeで「パスワード付きzip」を検索\nAndroidはGoogle Playで\n\n#パスワード付き #暗号化 #分割 #文字化け #Zipbox解凍\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6806776579?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Zipbox&referrer=utm_source%3Dsocial%26utm_campaign%3Dzipbox"
     }
    },
    {
@@ -65878,7 +64597,7 @@
      "#Cute",
      "#MochiCuteChecklist"
     ],
-    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
     "button": "Get it on the App Store",
     "variant": "b",
     "alt": "Mochi: Cute Checklist — Work, errands, groceries in one place — Tap the circle, feel the calm",
@@ -65905,7 +64624,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute todo list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "Work, errands, groceries in one place\nTap the circle, feel the calm\nMochi: Cute Checklist\nSearch “cute to do list” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -65970,7 +64689,7 @@
      "#買い物",
      "#MochiかわいいToDo"
     ],
-    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
+    "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo",
     "button": "App Storeで入手",
     "variant": "c",
     "alt": "Mochi: かわいいToDo — テーマで、自分らしく — 勉強も仕事も買い物も、ぜんぶ管理 — ToDoリスト・やることリスト・チェックリスト",
@@ -65997,7 +64716,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「Mochi かわいいToDo」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
+     "caption": "テーマで、自分らしく\n勉強も仕事も買い物も、ぜんぶ管理\nToDoリスト・やることリスト・チェックリスト\nMochi: かわいいToDo\nApp Storeで「かわいいtodoリスト」を検索\nAndroidはGoogle Playで\n\n#習慣 #ルーティン #スケジュール #買い物 #MochiかわいいToDo\n\nApp Storeで入手: https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
     }
    },
    {
@@ -67478,7 +66197,7 @@
      "#手燈",
      "#LEDMovingText"
     ],
-    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
+    "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「電子告示牌」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText",
     "button": "在 App Store 下載",
     "variant": "b",
     "alt": "LED Moving Text — 隔著人群，也看得清楚 — 邊打字，即時彩色預覽 — 演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕",
@@ -67505,7 +66224,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「跑馬燈」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext"
+     "caption": "隔著人群，也看得清楚\n邊打字，即時彩色預覽\n演唱會應援燈牌：手持字幕、接機舉牌、電子告示牌、跑馬燈字幕\nLED Moving Text\n在 App Store 搜尋「電子告示牌」\nAndroid 版在 Google Play\n\n#跑馬燈大字看板 #字幕機 #電子看板 #手燈 #LEDMovingText\n\n在 App Store 下載: https://apps.apple.com/tw/app/id6806639602?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.LEDMovingText&referrer=utm_source%3Dsocial%26utm_campaign%3Dledmovingtext"
     }
    },
    {
@@ -72851,17 +71570,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f553e4ea13.mp4",
     "hook": "So every set is made as a pair",
     "name": "Foldable Wallpaper Studio",
-    "title": "So every set is made as a pair | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "So every set is made as a pair | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
+    "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — So every set is made as a pair — Same artwork, cut for each screen — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -72876,7 +71595,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -72885,7 +71604,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "So every set is made as a pair\nSame artwork, cut for each screen\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -72896,7 +71615,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7b950fb421.mp4",
     "hook": "Darum gibt es jedes Motiv als Paar",
     "name": "Foldable Hintergrundbilder",
-    "title": "Darum gibt es jedes Motiv als Paar | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Darum gibt es jedes Motiv als Paar | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -72904,10 +71623,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
+    "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Darum gibt es jedes Motiv als Paar — Aus einem Motiv, für jedes Display — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -72922,7 +71641,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -72931,7 +71650,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "Darum gibt es jedes Motiv als Paar\nAus einem Motiv, für jedes Display\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -72942,7 +71661,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/82c0fe5362.mp4",
     "hook": "再换成，你的配色",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再换成，你的配色 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再换成，你的配色 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -72950,10 +71669,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
+    "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再换成，你的配色 — 所以每一组都，为两块屏构图 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -72968,7 +71687,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -72977,7 +71696,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "再换成，你的配色\n所以每一组都，为两块屏构图\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -72988,17 +71707,17 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7cf3b8e4e3.mp4",
     "hook": "Your photos stay on your device",
     "name": "Foldable Wallpaper Studio",
-    "title": "Your photos stay on your device | Dual Screen Pairs & Widgets | Foldable Wallpaper Studio",
+    "title": "Your photos stay on your device | fold · folding · inner | Foldable Wallpaper Studio",
     "tags": [
      "#DualScreenPairs",
      "#Folding",
      "#Outer",
      "#FoldableWallpaperStudio"
     ],
-    "caption": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
+    "caption": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — Dual Screen Pairs & Widgets",
+    "alt": "Foldable Wallpaper Studio — Your photos stay on your device — Saved as two images — fold · folding · inner",
     "store": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -73013,7 +71732,7 @@
      "pairs",
      "outer"
     ],
-    "keyline": "Dual Screen Pairs & Widgets",
+    "keyline": "fold · folding · inner",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -73022,7 +71741,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Your photos stay on your device\nSaved as two images\nDual Screen Pairs & Widgets\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "Your photos stay on your device\nSaved as two images\nfold · folding · inner\nSearch “Foldable Wallpaper Studio” on the App Store\nAlso on Google Play\n\n#DualScreenPairs #Folding #Outer #FoldableWallpaperStudio\n\nGet it on the App Store: https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -73079,7 +71798,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/53a74e062e.mp4",
     "hook": "Deine Fotos bleiben auf dem Gerät",
     "name": "Foldable Hintergrundbilder",
-    "title": "Deine Fotos bleiben auf dem Gerät | Fürs Klapphandy: außen & innen | Foldable Hintergrundbilder",
+    "title": "Deine Fotos bleiben auf dem Gerät | faltbar · klapphandy · paar | Foldable Hintergrundbilder",
     "tags": [
      "#Sperrbildschirm",
      "#FürsKlapphandy",
@@ -73087,10 +71806,10 @@
      "#Innendisplay",
      "#FoldableHintergrundbilder"
     ],
-    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
+    "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder",
     "button": "Im App Store laden",
     "variant": "b",
-    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — Fürs Klapphandy: außen & innen",
+    "alt": "Foldable Hintergrundbilder — Deine Fotos bleiben auf dem Gerät — Gespeichert als zwei Bilder — faltbar · klapphandy · paar",
     "store": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -73105,7 +71824,7 @@
      "innendisplay",
      "sperrbildschirm"
     ],
-    "keyline": "Fürs Klapphandy: außen & innen",
+    "keyline": "faltbar · klapphandy · paar",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -73114,7 +71833,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nFürs Klapphandy: außen & innen\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "Deine Fotos bleiben auf dem Gerät\nGespeichert als zwei Bilder\nfaltbar · klapphandy · paar\nIm App Store nach „Foldable Hintergrundbilder“ suchen\nAuch bei Google Play\n\n#Sperrbildschirm #FürsKlapphandy #Außendisplay #Innendisplay #FoldableHintergrundbilder\n\nIm App Store laden: https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -73125,7 +71844,7 @@
     "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8f6398c944.mp4",
     "hook": "再加，一行字",
     "name": "折叠屏壁纸 - Foldable Wallpaper",
-    "title": "再加，一行字 | 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件 | 折叠屏壁纸",
+    "title": "再加，一行字 | 唯美 · 可爱 · 简约 | 折叠屏壁纸",
     "tags": [
      "#极简",
      "#纯色",
@@ -73133,10 +71852,10 @@
      "#时钟",
      "#折叠屏壁纸"
     ],
-    "caption": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
+    "caption": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸",
     "button": "在 App Store 下载",
     "variant": "c",
-    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "alt": "折叠屏壁纸 - Foldable Wallpaper — 再加，一行字 — 你的照片，只留在你的设备上 — 唯美 · 可爱 · 简约",
     "store": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8",
     "play": "https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio",
     "review": {
@@ -73151,7 +71870,7 @@
      "纯色",
      "质感"
     ],
-    "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+    "keyline": "唯美 · 可爱 · 简约",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
@@ -73160,7 +71879,7 @@
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "再加，一行字\n你的照片，只留在你的设备上\n双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
+     "caption": "再加，一行字\n你的照片，只留在你的设备上\n唯美 · 可爱 · 简约\n折叠屏壁纸 - Foldable Wallpaper\n在 App Store 搜索“折叠屏壁纸”\n安卓版在 Google Play\n\n#极简 #纯色 #质感 #时钟 #折叠屏壁纸\n\n在 App Store 下载: https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DuoWallpaperStudio&referrer=utm_source%3Dsocial%26utm_campaign%3Dduowallpaperstudio"
     }
    },
    {
@@ -74189,9 +72908,9 @@
     "ko": {
      "hour": 22,
      "avg_views": 88.0,
-     "posts": 39,
+     "posts": 41,
      "hours": {
-      "1": 81.2,
+      "1": 74.3,
       "5": 0.0,
       "9": 65.5,
       "12": 41.4,
@@ -74254,6 +72973,6 @@
     }
    }
   },
-  "updated_at": "2026-12-22T06:32:57Z"
+  "updated_at": "2026-12-23T05:49:22Z"
  }
 }

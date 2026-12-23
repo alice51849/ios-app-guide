@@ -162,8 +162,9 @@ def priority_extra(ramp, name):
 
 
 def listing_of(clip_key):
-    """The listing a clip key promotes: "mochi_b/en" -> "mochi" (a hook variant counts as its listing)."""
-    return re.sub(r"_[a-z]$", "", str(clip_key or "").split("/")[0])
+    """The listing a clip key promotes: "mochi_b/en" and "mochi_cleaning/ko" -> "mochi" (every cut counts as its
+    listing; no listing key carries an underscore)."""
+    return str(clip_key or "").split("/")[0].split("_")[0]
 
 
 def room(ramp, name, day, posts, clip=None):

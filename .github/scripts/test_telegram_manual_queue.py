@@ -87,19 +87,21 @@ class ShippedManualQueueTests(unittest.TestCase):
         # 274-276 say published / 公表 / 공개 headways (support_push metro_travel_tg_1129); the coordinator
         # lifted the hold (00_GrowthEngine ops/handoff/rulings/2026-11-29_1907_extra.md row 1836). Metro is in
         # the roster and in neither the hold file nor the fail-closed fallback; an unreadable hold file still
-        # holds JellyDay and nothing else; no Metro row in the pool carries the old "official" wording.
+        # holds JellyDay and the two Snapport Apps (held 2026-12-23) and nothing else; no Metro row in the pool carries the old "official" wording.
         self.assertIn(METRO, telegram_post.CURRENT_ROSTER_APP_IDS)
         self.assertNotIn(METRO, self.data["hold_apps"])
         self.assertNotIn(METRO, telegram_post.held_apps())
         self.assertIn(JELLYDAY, self.data["hold_apps"])
         self.assertNotIn(METRO, telegram_post.UNREADABLE_HOLD_FALLBACK)
-        self.assertEqual({JELLYDAY}, set(telegram_post.UNREADABLE_HOLD_FALLBACK))
+        snapport = {"6780575828", "6792856304"}
+        self.assertLessEqual(snapport, set(self.data["hold_apps"]))
+        self.assertEqual({JELLYDAY} | snapport, set(telegram_post.UNREADABLE_HOLD_FALLBACK))
         with tempfile.TemporaryDirectory() as tmp:
             bad = os.path.join(tmp, "bad.json")
             with open(bad, "w", encoding="utf-8") as handle:
                 handle.write("{")
             with contextlib.redirect_stdout(io.StringIO()) as out:
-                self.assertEqual({JELLYDAY}, set(telegram_post.held_apps(bad)))
+                self.assertEqual({JELLYDAY} | snapport, set(telegram_post.held_apps(bad)))
             self.assertIn("::error::", out.getvalue())
         metro_rows = [item for item in self.pool if str(item.get("app")) == METRO]
         self.assertTrue(metro_rows)

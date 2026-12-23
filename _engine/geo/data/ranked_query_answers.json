@@ -10821,7 +10821,7 @@
    "paras": [
     "「這個案子入帳十萬」聽起來不錯，但扣掉找人分工的外包費、印刷與素材授權的材料費、來回客戶公司和場勘的交通費之後，剩下的可能只有一半多一點。生活帳和案子混在一起記，你看到的是「收到的錢」，不是「賺到的錢」，而報價是用賺到的錢去算的。",
     "做法只有兩個動作：一案一本帳，加上三個固定標籤。材料是印刷、素材、授權、耗材這類會隨案子結束的開銷；外包是你付給別人的分工費；交通是往返客戶、場勘、寄件。標籤要少，三個就夠，因為標籤一多就沒人每筆都貼。結案時先看淨額，再看三類各佔收入幾成，下次同類型的案子，把這三個比例先加回去再加上你要的利潤，報價才是真的。",
-    "MoneyTag 就是照這個方式設計的：一個專案一本帳，收入減支出就是這個案子的淨額；每一筆收支都能貼標籤，標籤頁會把同一個標籤在所有專案裡的收入、支出與淨額一次合計，哪一類成本長期吃掉利潤一眼看得出來。海外客戶付外幣也沒關係，每個專案保留一種基準幣別，用自動或手動匯率換算後儲存。免費開始，無限專案、標籤與報表一次購買、不訂閱。"
+    "MoneyTag 就是照這個方式設計的：一個專案一本帳，收入減支出就是這個案子的淨額；每一筆收支都能貼標籤，標籤頁會把同一個標籤在所有專案裡的收入、支出與淨額一次合計，哪一類成本長期吃掉利潤一眼看得出來。海外客戶付外幣也沒關係，每個專案保留一種基準幣別，用自動或手動匯率換算後儲存。免費開始，iPhone 與 iPad 版的無限專案、記錄與標籤一次購買、不訂閱。Android 版的上限與功能，請看 Google Play 的說明。"
    ],
    "look": [
     "能不能一個案子一本帳，而不是所有收支擠在同一個清單裡",
@@ -10866,7 +10866,7 @@
     ],
     [
      "MoneyTag 是訂閱制嗎？",
-     "不是。免費開始使用，無限專案、標籤與報表是一次購買，不需續購。"
+     "不是。免費開始使用，iPhone 與 iPad 版的無限專案、記錄與標籤是一次購買，不需續購。Android 版的上限與功能，請看 Google Play 的說明。"
     ]
    ]
   },
@@ -10879,7 +10879,7 @@
    "paras": [
     "A six-figure invoice feels good until you subtract the person you paid to share the work, the printing and licensed assets, and the trips to the client's office and the site. What remains can be little more than half. When living expenses and client work sit in the same ledger, you are looking at money received, not money earned, and quotes have to be built on money earned.",
     "The method is two moves: one ledger per job, and three fixed tags. Materials are costs that end with the job, such as printing, assets, licences and consumables. Subcontractor is anything you paid someone else to do. Travel is client visits, site checks and shipping. Keep the tag list at three, because a long list is the reason nobody tags consistently. When the job closes, read the net first, then check what share of income each tag took. On the next similar job, add those three shares back in before you add the margin you want.",
-    "MoneyTag is built for exactly this. Every project is its own ledger, and income minus expenses is that project's net. Any entry can carry a tag, and the Tags screen totals the same tag across all projects, so the cost type that keeps eating your margin is visible at once. Overseas clients paying in another currency are fine: each project keeps one base currency, and entries are converted with live or manual rates. Free to start; unlimited projects, tags and reports are a one-time purchase."
+    "MoneyTag is built for exactly this. Every project is its own ledger, and income minus expenses is that project's net. Any entry can carry a tag, and the Tags screen totals the same tag across all projects, so the cost type that keeps eating your margin is visible at once. Overseas clients paying in another currency are fine: each project keeps one base currency, and entries are converted with live or manual rates. Free to start; on iPhone and iPad, unlimited projects, entries and tags are a one-time purchase. For Android limits and features, see the Google Play description."
    ],
    "look": [
     "Whether each job can be its own ledger instead of one long shared list",
@@ -10924,7 +10924,7 @@
     ],
     [
      "Is MoneyTag a subscription?",
-     "No. Free to start; unlimited projects, tags and reports are a one-time purchase, no renewal."
+     "No. Free to start; on iPhone and iPad, unlimited projects, entries and tags are a one-time purchase, no renewal. No subscription. For Android limits and features, see the Google Play description."
     ]
    ]
   }
@@ -10945,7 +10945,7 @@
    "paras": [
     "Typischer Ablauf: Der Auftraggeber überweist aufs Privatkonto, das Material wird mit der Privatkarte bezahlt, die Fahrt dorthin zahlt man bar. Drei Monate später lässt sich nicht mehr sagen, welche Buchung zum Nebenjob gehörte und welche nicht. Das Problem ist nicht das gemeinsame Konto, sondern dass es kein eigenes Buch gibt, in dem die Nebenjob-Buchungen am selben Tag landen.",
     "Was reingehört: Bei jeder Einnahme Datum, Betrag, wer gezahlt hat und wie (Überweisung, bar, Zahlungsdienst). Bei Ausgaben eine einzige Frage: Wäre diese Ausgabe ohne den Nebenjob entstanden? Wenn nein, rein, mit Belegnummer in der Notiz. Dinge, die beides sind, etwa Handy oder Internet, bekommen einen eigenen Tag „Gemischt“ und werden nicht sofort aufgeteilt. Wie viel davon zum Nebenjob zählt, hängt von den geltenden Regeln und deiner Situation ab; das klärst du einmal im Monat anhand der amtlichen Vorgaben oder mit einer beratenden Person, nicht bei jeder Buchung.",
-    "In MoneyTag ist jeder Nebenjob ein eigenes Projekt mit eigenem Buch: Einnahmen minus Ausgaben ergeben sein Nettoergebnis, Privates kommt gar nicht erst hinein. Jede Buchung bekommt eine Notiz für Auftraggeber, Zahlungsweg und Belegnummer sowie Tags wie Material, Fahrt oder Gemischt; der Bereich Tags summiert denselben Tag über alle Projekte. Für die Abgabe exportierst du als CSV oder PDF. Die Daten bleiben im Gerätespeicher. Gratis zum Start, unbegrenzt Projekte, Tags und Berichte per Einmalkauf."
+    "In MoneyTag ist jeder Nebenjob ein eigenes Projekt mit eigenem Buch: Einnahmen minus Ausgaben ergeben sein Nettoergebnis, Privates kommt gar nicht erst hinein. Jede Buchung bekommt eine Notiz für Auftraggeber, Zahlungsweg und Belegnummer sowie Tags wie Material, Fahrt oder Gemischt; der Bereich Tags summiert denselben Tag über alle Projekte. Für die Abgabe exportierst du als CSV oder PDF. Die Daten bleiben im Gerätespeicher. Gratis zum Start, auf iPhone und iPad unbegrenzt viele Projekte, Einträge und Tags per Einmalkauf. Grenzen und Funktionen unter Android stehen in der Beschreibung bei Google Play."
    ],
    "look": [
     "Ob der Nebenjob ein eigenes Buch bekommt, getrennt vom Haushaltsbudget",
@@ -10990,7 +10990,7 @@
     ],
     [
      "Ist MoneyTag ein Abo?",
-     "Nein. Gratis zum Start; unbegrenzt Projekte, Tags und Berichte gibt es per Einmalkauf, ohne Verlängerung."
+     "Nein. Gratis zum Start; unbegrenzt viele Projekte, Einträge und Tags gibt es auf iPhone und iPad per Einmalkauf, ohne Verlängerung. Grenzen und Funktionen unter Android stehen in der Beschreibung bei Google Play."
     ]
    ]
   },
@@ -11003,7 +11003,7 @@
    "paras": [
     "The usual pattern: the client transfers to the personal account, materials go on the personal card, the trip there is paid in cash. Three months later nobody can tell which entries belonged to the side job. The shared account is not the problem. The problem is that there is no separate ledger where side-job entries land the same day.",
     "What belongs in it: for each payment, the date, the amount, who paid and by what route (transfer, cash, payment service). For expenses, one question only: would this exist without the side job? If not, it goes in, with the receipt number in the note. Things that are both, like the phone or the internet, get a tag called Mixed and are not split on the spot. How much of them counts toward the job depends on the applicable rules and your situation; sort that out once a month against the official guidance or with an adviser, not entry by entry.",
-    "In MoneyTag each side job is its own project with its own ledger: income minus expenses is its net, and private spending never enters. Every entry has a note for client, payment route and receipt number, plus tags such as Materials, Travel or Mixed; the Tags screen totals the same tag across all projects. For handing over, export as CSV or PDF. Data stays in on-device storage. Free to start; unlimited projects, tags and reports are a one-time purchase."
+    "In MoneyTag each side job is its own project with its own ledger: income minus expenses is its net, and private spending never enters. Every entry has a note for client, payment route and receipt number, plus tags such as Materials, Travel or Mixed; the Tags screen totals the same tag across all projects. For handing over, export as CSV or PDF. Data stays in on-device storage. Free to start; on iPhone and iPad, unlimited projects, entries and tags are a one-time purchase. For Android limits and features, see the Google Play description."
    ],
    "look": [
     "Whether the side job gets its own ledger, separate from the household budget",
@@ -11048,7 +11048,7 @@
     ],
     [
      "Is MoneyTag a subscription?",
-     "No. Free to start; unlimited projects, tags and reports are a one-time purchase, no renewal."
+     "No. Free to start; on iPhone and iPad, unlimited projects, entries and tags are a one-time purchase, no renewal. No subscription. For Android limits and features, see the Google Play description."
     ]
    ]
   }
@@ -11069,7 +11069,7 @@
    "paras": [
     "O erro mais comum do freela é olhar o valor que o cliente pagou e chamar isso de ganho. Só que, para entregar, você pagou um colega para dividir o trabalho, comprou material ou licença de imagem, foi e voltou de Uber para reunião e visita. Somando tudo, sobrou bem menos da metade. Quando conta pessoal e projeto ficam no mesmo lugar, você enxerga o que recebeu, não o que lucrou, e orçamento se faz com o que lucrou.",
     "O método tem dois movimentos: um livro por projeto e três etiquetas fixas. Material é tudo que acaba quando o projeto acaba: impressão, insumo, licença, assinatura usada só ali. Terceiros é o que você pagou para alguém fazer parte do trabalho. Deslocamento é reunião, visita, envio. Não crie uma quarta etiqueta, porque lista longa é o motivo de ninguém etiquetar direito. No fechamento, olhe primeiro o líquido e depois quanto cada etiqueta comeu da receita; no próximo orçamento parecido, some essas três fatias antes de colocar a sua margem.",
-    "O MoneyTag funciona exatamente assim: cada projeto é um livro próprio, e receita menos despesa é o resultado líquido daquele projeto. Qualquer lançamento recebe etiqueta, e a tela de Etiquetas soma a mesma etiqueta em todos os projetos de uma vez, então o tipo de custo que vive comendo a sua margem aparece na hora. Cliente de fora pagando em dólar não atrapalha: cada projeto mantém uma moeda-base e o lançamento é convertido com taxa automática ou manual. Grátis para começar; projetos, etiquetas e relatórios ilimitados numa compra única."
+    "O MoneyTag funciona exatamente assim: cada projeto é um livro próprio, e receita menos despesa é o resultado líquido daquele projeto. Qualquer lançamento recebe etiqueta, e a tela de Etiquetas soma a mesma etiqueta em todos os projetos de uma vez, então o tipo de custo que vive comendo a sua margem aparece na hora. Cliente de fora pagando em dólar não atrapalha: cada projeto mantém uma moeda-base e o lançamento é convertido com taxa automática ou manual. Grátis para começar; no iPhone e no iPad, projetos, lançamentos e etiquetas ilimitados numa compra única. Para os limites e recursos no Android, veja a descrição no Google Play."
    ],
    "look": [
     "Se cada projeto pode ter o próprio livro em vez de tudo ficar numa lista só",
@@ -11114,7 +11114,7 @@
     ],
     [
      "O MoneyTag é assinatura?",
-     "Não. Grátis para começar; projetos, etiquetas e relatórios ilimitados são uma compra única, sem renovação."
+     "Não. Grátis para começar; no iPhone e no iPad, projetos, lançamentos e etiquetas ilimitados são uma compra única, sem renovação. Para os limites e recursos no Android, veja a descrição no Google Play."
     ]
    ]
   },
@@ -11127,7 +11127,7 @@
    "paras": [
     "The commonest freelance mistake is reading what the client paid and calling it earnings. To deliver, you paid a colleague to take part of the work, bought materials or an image licence, and took rides to meetings and site visits. Add it up and well under half remains. When personal spending and project money share one place, you see what you received, not what you earned, and quotes are built on what you earned.",
     "The method is two moves: one ledger per project, and three fixed tags. Materials is anything that ends when the project ends: printing, supplies, licences, a subscription used only there. Subcontractor is what you paid someone else to do part of the work. Travel is meetings, visits, shipping. Do not add a fourth tag, because a long list is why nobody tags properly. At closing, read the net first, then how much of the income each tag took; on the next similar quote, add those three shares in before your margin.",
-    "MoneyTag works exactly this way: every project is its own ledger, and income minus expenses is that project's net. Any entry takes a tag, and the Tags screen totals the same tag across all projects at once, so the cost type that keeps eating your margin shows up immediately. A foreign client paying in another currency is no problem: each project keeps one base currency and the entry is converted with a live or manual rate. Free to start; unlimited projects, tags and reports in a one-time purchase."
+    "MoneyTag works exactly this way: every project is its own ledger, and income minus expenses is that project's net. Any entry takes a tag, and the Tags screen totals the same tag across all projects at once, so the cost type that keeps eating your margin shows up immediately. A foreign client paying in another currency is no problem: each project keeps one base currency and the entry is converted with a live or manual rate. Free to start; on iPhone and iPad, unlimited projects, entries and tags in a one-time purchase. For Android limits and features, see the Google Play description."
    ],
    "look": [
     "Whether each project can have its own ledger instead of one shared list",
@@ -11172,7 +11172,7 @@
     ],
     [
      "Is MoneyTag a subscription?",
-     "No. Free to start; unlimited projects, tags and reports are a one-time purchase, no renewal."
+     "No. Free to start; on iPhone and iPad, unlimited projects, entries and tags are a one-time purchase, no renewal. No subscription. For Android limits and features, see the Google Play description."
     ]
    ]
   }

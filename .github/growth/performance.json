@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22T06:32:57Z",
+  "updated_at": "2026-12-23T05:49:22Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 33 posts",
-    "threads": "ok: 8 posts"
+    "instagram": "ok: 32 posts",
+    "threads": "ok: 7 posts"
   },
   "boost": [
     "mochi_suneung",
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 5.5,
+        "median_views": 6.0,
         "keep_slot": 1,
         "daily": 2
       },
@@ -136,9 +136,9 @@
       "ko": {
         "hour": 22,
         "avg_views": 88.0,
-        "posts": 39,
+        "posts": 41,
         "hours": {
-          "1": 81.2,
+          "1": 74.3,
           "5": 0.0,
           "9": 65.5,
           "12": 41.4,
@@ -261,14 +261,6 @@
         "avg_score": 52.0
       },
       {
-        "key": "keymochi",
-        "posts": 2,
-        "views": 103,
-        "engagement": 0,
-        "score": 103,
-        "avg_score": 51.5
-      },
-      {
         "key": "cyca_t10",
         "posts": 1,
         "views": 51,
@@ -339,6 +331,14 @@
         "engagement": 0,
         "score": 183,
         "avg_score": 36.6
+      },
+      {
+        "key": "keymochi",
+        "posts": 3,
+        "views": 108,
+        "engagement": 0,
+        "score": 108,
+        "avg_score": 36.0
       },
       {
         "key": "sononote",
@@ -717,20 +717,20 @@
         "avg_score": 4.7
       },
       {
-        "key": "moneytag",
-        "posts": 8,
-        "views": 32,
-        "engagement": 1,
-        "score": 37,
-        "avg_score": 4.6
-      },
-      {
         "key": "aim990",
         "posts": 7,
         "views": 27,
         "engagement": 1,
         "score": 32,
         "avg_score": 4.6
+      },
+      {
+        "key": "moneytag",
+        "posts": 9,
+        "views": 32,
+        "engagement": 1,
+        "score": 37,
+        "avg_score": 4.1
       },
       {
         "key": "caldaily_b",
@@ -871,20 +871,20 @@
         "avg_score": 58.0
       },
       {
-        "key": "ko",
-        "posts": 40,
-        "views": 2039,
-        "engagement": 2,
-        "score": 2047,
-        "avg_score": 51.2
-      },
-      {
         "key": "sk",
         "posts": 1,
         "views": 51,
         "engagement": 0,
         "score": 51,
         "avg_score": 51.0
+      },
+      {
+        "key": "ko",
+        "posts": 42,
+        "views": 2044,
+        "engagement": 2,
+        "score": 2052,
+        "avg_score": 48.9
       },
       {
         "key": "id",
@@ -3095,6 +3095,16 @@
         "avg_score": 5.0
       },
       {
+        "app": "keymochi",
+        "locale": "ko",
+        "hook": "내 언어에도 귀여운 키보드",
+        "posts": 1,
+        "views": 5,
+        "engagement": 0,
+        "score": 5,
+        "avg_score": 5.0
+      },
+      {
         "app": "maskmyfile",
         "locale": "zh-Hant",
         "hook": "分享前遮蔽個資與私密資訊。",
@@ -4038,7 +4048,7 @@
         "app": "moneytag",
         "locale": "ko",
         "hook": "",
-        "posts": 1,
+        "posts": 2,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4504,11 +4514,11 @@
       },
       {
         "key": "a",
-        "posts": 91,
-        "views": 1299,
+        "posts": 92,
+        "views": 1304,
         "engagement": 4,
-        "score": 1311,
-        "avg_score": 14.4
+        "score": 1316,
+        "avg_score": 14.3
       }
     ]
   },
@@ -12601,6 +12611,48 @@
       "locale": "ko",
       "hook": "",
       "clip": "utility/bedtime/lumimission/bedtime_plush/ko",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "18222072571361030",
+      "link": "https://www.instagram.com/reel/DhRdCR3zS1j/",
+      "posted_at": "2026-12-23T01:31:55",
+      "app": "keymochi",
+      "locale": "ko",
+      "hook": "내 언어에도 귀여운 키보드",
+      "clip": "keymochi/ko",
+      "kind": "clip",
+      "variant": "a",
+      "metrics": {
+        "views": 5,
+        "reach": 4,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 5
+    },
+    {
+      "channel": "instagram",
+      "id": "17921819349560694",
+      "link": "https://www.instagram.com/p/DhR3fpNFvZd/",
+      "posted_at": "2026-12-23T05:22:55",
+      "app": "moneytag",
+      "locale": "ko",
+      "hook": "",
+      "clip": "utility/ledger/moneytag/workshop/ko",
       "kind": "utility",
       "variant": null,
       "metrics": {

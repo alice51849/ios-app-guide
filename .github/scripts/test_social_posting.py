@@ -7,6 +7,7 @@ _os_reserved.environ["THREADS_RESERVED_WINDOWS"] = "off"  # threads_cap.RESERVED
 import base64
 import contextlib
 import datetime as dt
+import dataclasses
 import io
 import json
 import os
@@ -1394,6 +1395,8 @@ class DailyPortfolioCoverageTests(unittest.TestCase):
             selected_ids,
             {app.app_id for app in portfolio_daily.load_public_apps()},
         )
+        # Marked freeze-exempt Apps outside the reviewed roster are set aside.
+        selected_ids = set(telegram_post.split_live_apps(self.apps)[0])
         pool = telegram_post.load_pool()
         self.assertEqual(
             selected_ids,
@@ -1418,7 +1421,7 @@ class DailyPortfolioCoverageTests(unittest.TestCase):
             for item in telegram_post.load_pool()
             if item.get("source") == "publisher_intent_catalog"
         ]
-        selected_ids = {app.app_id for app in self.apps}
+        selected_ids = set(telegram_post.split_live_apps(self.apps)[0])
         expected = {
             (app_id, locale)
             for app_id in selected_ids
@@ -1463,6 +1466,100 @@ class DailyPortfolioCoverageTests(unittest.TestCase):
         self.assertEqual("Brand New App", by_id["7000000002"].name)
         self.assertEqual("other", by_id["7000000002"].category)
         self.assertEqual("brand-new", by_id["7000000002"].key)
+
+    @staticmethod
+    def _freeze(payload, *slugs, mark=("exempt",)):
+        for slug in slugs:
+            old = f"{portfolio_daily.SITE_URL}/guides/{slug}.html"
+            new = f"{portfolio_daily.SITE_URL}/en-US/{slug}.html"
+            for entry in payload["linkset"]:
+                if entry["anchor"] == old:
+                    entry["anchor"] = new
+            for item in payload["linkset"][0]["item"]:
+                if item["href"] == old:
+                    item["href"] = new
+                    if mark is not None:
+                        item["new-url-freeze"] = (
+                            list(mark) if isinstance(mark, tuple) else mark
+                        )
+        return payload
+
+    def test_only_a_marked_item_may_use_the_en_us_anchor(self):
+        apps = [(f"app{n}", f"App {n}", f"700000000{n}") for n in range(1, 5)]
+        parse = lambda payload: portfolio_daily.parse_public_apps(payload, apps={}, appstore={})
+        selected = parse(self._freeze(linkset_payload(*apps), "app1", "app2"))
+        self.assertEqual(
+            {"app1": True, "app2": True, "app3": False, "app4": False},
+            {app.key: app.freeze_exempt for app in selected},
+        )
+        marked_guide = linkset_payload(*apps)
+        marked_guide["linkset"][0]["item"][0]["new-url-freeze"] = ["exempt"]
+        other_locale = json.loads(json.dumps(
+            self._freeze(linkset_payload(*apps), "app1")
+        ).replace("/en-US/", "/ja/"))
+        for payload, error in (
+            (self._freeze(linkset_payload(*apps), "app1", mark=None), "Invalid live guide URL"),
+            (self._freeze(linkset_payload(*apps), "app1", mark=True), "Invalid new-URL freeze mark"),
+            (self._freeze(linkset_payload(*apps), "app1", mark=()), "Invalid new-URL freeze mark"),
+            (self._freeze(linkset_payload(*apps), "app1", mark=("other",)), "Invalid new-URL freeze mark"),
+            (self._freeze(linkset_payload(*apps), "app1", "app2", "app3"), "more than 2"),
+            (marked_guide, "Invalid live guide URL"),
+            (other_locale, "Invalid live guide URL"),
+        ):
+            with self.subTest(error=error), self.assertRaisesRegex(
+                portfolio_daily.CoverageError, error
+            ):
+                parse(payload)
+
+    def test_unreviewed_freeze_exempt_app_is_set_aside_without_stopping_telegram(self):
+        reviewed = [app for app in self.apps if app.app_id in telegram_post.CURRENT_ROSTER_APP_IDS]
+        new = portfolio_daily.PublicApp("newapp", "7999999999", "New App", "other", True)
+        with open(telegram_post.INTENT_CATALOG_PATH, encoding="utf-8") as handle:
+            catalog = json.load(handle)
+        catalog["records"] = [
+            record for record in catalog["records"]
+            if record["app_store_id"] in telegram_post.CURRENT_ROSTER_APP_IDS
+        ]
+        rows = [
+            dict(record, app_key="newapp", app_store_id=new.app_id)
+            for record in catalog["records"] if record["app_key"] == "mochi"
+        ]
+        with_new = dict(
+            catalog, records=catalog["records"] + rows,
+            app_count=len(reviewed) + 1, record_count=len(catalog["records"]) + 50,
+        )
+        without = dict(
+            catalog, app_count=len(reviewed), record_count=len(catalog["records"]),
+        )
+        live = lambda *extra: mock.patch.object(
+            portfolio_daily, "load_public_apps", return_value=reviewed + list(extra)
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp, "catalog.json")
+            with mock.patch.object(telegram_post, "INTENT_CATALOG_PATH", path):
+                path.write_text(json.dumps(without), encoding="utf-8")
+                with live():
+                    before = telegram_post.load_pool()
+                for document in (without, with_new):
+                    path.write_text(json.dumps(document), encoding="utf-8")
+                    with live(new), mock.patch("sys.stderr", new_callable=io.StringIO) as err:
+                        self.assertEqual(before, telegram_post.load_pool())
+                    self.assertIn(new.app_id, err.getvalue())
+                # In the catalog only, or live without the mark: still refused.
+                with live(), self.assertRaisesRegex(ValueError, "invalid publisher intent"):
+                    telegram_post.load_pool()
+        unmarked = dataclasses.replace(new, freeze_exempt=False)
+        for apps in (reviewed + [unmarked], reviewed[1:], reviewed[1:] + [new]):
+            with self.assertRaisesRegex(ValueError, "pinned reviewed roster"):
+                telegram_post.split_live_apps(apps)
+        _, aside = telegram_post.split_live_apps(reviewed + [new])
+        matches = telegram_post.current_catalog_matches_roster
+        self.assertTrue(matches(without, aside))
+        self.assertTrue(matches(with_new, aside))
+        self.assertTrue(matches(without, frozenset()))
+        self.assertFalse(matches(with_new, frozenset()))
+        self.assertFalse(matches(dict(with_new, records=with_new["records"][:-1]), aside))
+        self.assertFalse(matches(dict(without, app_count=len(reviewed) + 1), aside))
 
     def test_live_app_without_a_unique_context_fails_loudly(self):
         payload = linkset_payload(("known", "Known", "7000000001"))

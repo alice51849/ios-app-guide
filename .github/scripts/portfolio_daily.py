@@ -140,6 +140,14 @@ DISPLAY_CATEGORY_OVERRIDES = {
 }
 
 
+# While new Guide URLs are frozen, a new App has no guides/<key>.html page.
+# _engine/geo/gen_linkset.py then lists it by its existing en-US page and marks
+# the root item with this attribute; only a marked item may use that path.
+FREEZE_ITEM_ATTRIBUTE = "new-url-freeze"
+FREEZE_ITEM_VALUE = ["exempt"]
+FREEZE_LIMIT = 2
+
+
 class CoverageError(RuntimeError):
     """Raised when a daily digest cannot prove complete public-app coverage."""
 
@@ -150,6 +158,8 @@ class PublicApp:
     app_id: str
     name: str
     category: str
+    # Listed by its en-US page because of the new-URL freeze.
+    freeze_exempt: bool = False
 
     def appstore_url(self, campaign=None):
         canonical = canonical_app_store_url(
@@ -189,9 +199,9 @@ def _title(item):
     return values[0]
 
 
-def _guide_slug(href):
+def _guide_slug(href, freeze_exempt=False):
     parsed = urllib.parse.urlsplit(href) if isinstance(href, str) else None
-    prefix = "/ios-app-guide/guides/"
+    prefix = f"/ios-app-guide/{'en-US' if freeze_exempt else 'guides'}/"
     if (
         not parsed
         or parsed.scheme != "https"
@@ -261,7 +271,10 @@ def parse_public_apps(payload, apps=APPS, appstore=APPSTORE):
     seen_ids = set()
     for item in roots[0]["item"]:
         href = item.get("href") if isinstance(item, dict) else None
-        slug = _guide_slug(href)
+        freeze_exempt = isinstance(item, dict) and FREEZE_ITEM_ATTRIBUTE in item
+        if freeze_exempt and item[FREEZE_ITEM_ATTRIBUTE] != FREEZE_ITEM_VALUE:
+            raise CoverageError(f"Invalid new-URL freeze mark: {href}")
+        slug = _guide_slug(href, freeze_exempt)
         if slug in seen_slugs:
             raise CoverageError(f"Duplicate live guide slug: {slug}")
         matches = guide_entries[href]
@@ -282,12 +295,17 @@ def parse_public_apps(payload, apps=APPS, appstore=APPSTORE):
                 app_id=app_id,
                 name=_title(item),
                 category=str(metadata.get("category") or "other"),
+                freeze_exempt=freeze_exempt,
             )
         )
         seen_slugs.add(slug)
         seen_ids.add(app_id)
     if not selected:
         raise CoverageError("linkset.json contains no live apps")
+    if sum(app.freeze_exempt for app in selected) > FREEZE_LIMIT:
+        raise CoverageError(
+            f"linkset.json marks more than {FREEZE_LIMIT} freeze-exempt apps"
+        )
     return sorted(
         selected,
         key=lambda app: (

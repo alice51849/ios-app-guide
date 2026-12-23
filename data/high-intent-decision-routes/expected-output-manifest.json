@@ -5,7 +5,7 @@
   "creative_count": 61,
   "current_inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "72637c481e7f65248c67a4182e6f320efe0e8b30b25471244606849ce13817e7",
+    "copy_sha256": "e3e44e3bc0fab06524592b031b216703147827131cc0a179614f5f03fbe39290",
     "missing_route_app_keys": [],
     "missing_route_app_keys_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "public_apps": 61
@@ -14,7 +14,7 @@
   "deployment_state": "generated_not_deployed",
   "expected_outputs": [
     {
-      "generated_sha256": "8badec10b5c7e6bcb94e64b18db81e6302e10fc80903d67a1aa4d7050901dcb7",
+      "generated_sha256": "efcbdc21db57cd76c18295e3a041425f187e3449dee7b62804264d8fc23dab87",
       "kind": "conversion_contracts",
       "relative_path": "data/high-intent-decision-routes/conversion-contracts.json"
     },
@@ -24,12 +24,12 @@
       "relative_path": "data/high-intent-decision-routes/conversion-contracts.schema.json"
     },
     {
-      "generated_sha256": "4cda9c6229b853aaac8c618e08beddd0120ea73a688eafd58cb22e4f22bd7d3f",
+      "generated_sha256": "5484812f3053691092e423295ffd275cf1dc924d79c6af501f1d93110735cb81",
       "kind": "coverage_report",
       "relative_path": "data/high-intent-decision-routes/coverage.json"
     },
     {
-      "generated_sha256": "3e613de478feae3e770db12814fcc48be83db2baf5d708f8917a713d21efaf3e",
+      "generated_sha256": "6d2b8683356089d3d105bbfdaa6225012bdb50e64bbb09733569a8993729b189",
       "kind": "json_feed",
       "relative_path": "data/high-intent-decision-routes/feed.json"
     },
@@ -209,7 +209,7 @@
       "relative_path": "en-US/decide/metrotimehelper/what-time-to-enter-a-taipei-mrt-station-to-arrive-on-time.html"
     },
     {
-      "generated_sha256": "13315acdac8b62f19813e2ac6d8e55d2bc77816231038be871d887703ade4606",
+      "generated_sha256": "312b51a383c0fa1707ddaebc202cfa5486f81225690a7e81c3ea60ed34846d4e",
       "kind": "route_html",
       "relative_path": "en-US/decide/mochi/cozy-checklist-without-project-overhead.html"
     },
@@ -219,7 +219,7 @@
       "relative_path": "en-US/decide/mochidonestamp/remember-when-household-task-was-done.html"
     },
     {
-      "generated_sha256": "f21afb91a74ddf03d3d051caf3f7a66bf973e5956deb1f5fce70a4bef2f5725d",
+      "generated_sha256": "8a680ce8de153559c20fe40cc04b95d9a621b68ae7679b94db6d4377ec821f8f",
       "kind": "route_html",
       "relative_path": "en-US/decide/moneytag/measure-profit-by-freelance-project.html"
     },
@@ -429,7 +429,7 @@
       "relative_path": "zh-Hant/decide/metrotimehelper/what-time-to-enter-a-taipei-mrt-station-to-arrive-on-time.html"
     },
     {
-      "generated_sha256": "f5dcca1c93f32a4c2a9aa2fd13cb8c8afec8844c6e81b810e8aba390ebddaa5a",
+      "generated_sha256": "d1f7b9392b3a065dcee2199e78589fc8c720530ed21ebc457f85ab2609be45dd",
       "kind": "route_html",
       "relative_path": "zh-Hant/decide/mochi/cozy-checklist-without-project-overhead.html"
     },
@@ -457,14 +457,14 @@
   "fallback_records": 0,
   "inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "72637c481e7f65248c67a4182e6f320efe0e8b30b25471244606849ce13817e7",
+    "copy_sha256": "e3e44e3bc0fab06524592b031b216703147827131cc0a179614f5f03fbe39290",
     "official_locales_sha256": "e26dabf9370286ad8fd12034270cfcade92b2db4f4a0eecc19324203ce84d5bd",
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
   },
-  "manifest_digest": "17c4d8139c71ef8e76aa0639d1d51091fdd98d4ddd025439f2dadafc775a9638",
+  "manifest_digest": "132fc2f04c5a71a35465c1c8ae5337644bf96fbdf1debf327e287561b836a6c3",
   "owner": "high_intent_decision_routes",
-  "release_contract_digest": "a77902d772c74379797d51ec00d5efd75ea10eb74b0904a793048ff56ea1d754",
+  "release_contract_digest": "710516b3d99ca6076ccc4668815442b868e4d33c48bf7c690714f6573d6743d9",
   "release_state": "exact",
   "route_count": 83,
   "routes": [
@@ -1073,8 +1073,8 @@
       "creative_id": "mochi:cozy-checklist-without-project-overhead:alternative",
       "intent_type": "alternative",
       "locale": "en-US",
-      "output_sha256": "13315acdac8b62f19813e2ac6d8e55d2bc77816231038be871d887703ade4606",
-      "record_digest": "db402e296761d25bec0a06e6a054b011a2f7501f52a652ef968a10e1203e550d",
+      "output_sha256": "312b51a383c0fa1707ddaebc202cfa5486f81225690a7e81c3ea60ed34846d4e",
+      "record_digest": "2ade771ecbfc9aba83cb620c0c635813273cc0e5a59a6ac2b4bc4dd1ebf15e42",
       "relative_path": "en-US/decide/mochi/cozy-checklist-without-project-overhead.html",
       "route_id": "en-US:mochi:cozy-checklist-without-project-overhead",
       "route_slug": "cozy-checklist-without-project-overhead",
@@ -1107,8 +1107,8 @@
       "creative_id": "moneytag:measure-profit-by-freelance-project:workflow",
       "intent_type": "workflow",
       "locale": "en-US",
-      "output_sha256": "f21afb91a74ddf03d3d051caf3f7a66bf973e5956deb1f5fce70a4bef2f5725d",
-      "record_digest": "d122ae76688fb41f19501ae417dfe244282c1095253e8e0f021bc8ec55f834c4",
+      "output_sha256": "8a680ce8de153559c20fe40cc04b95d9a621b68ae7679b94db6d4377ec821f8f",
+      "record_digest": "c0309705595289ca47f14c05961eded9404e272b11fc45a413121072ccbacf6d",
       "relative_path": "en-US/decide/moneytag/measure-profit-by-freelance-project.html",
       "route_id": "en-US:moneytag:measure-profit-by-freelance-project",
       "route_slug": "measure-profit-by-freelance-project",
@@ -1804,8 +1804,8 @@
       "creative_id": "mochi:cozy-checklist-without-project-overhead:alternative",
       "intent_type": "alternative",
       "locale": "zh-Hant",
-      "output_sha256": "f5dcca1c93f32a4c2a9aa2fd13cb8c8afec8844c6e81b810e8aba390ebddaa5a",
-      "record_digest": "e6fcbb765c696cfffc8a18b274a14bf8b52ff48c555e780e10b72f1ffb155626",
+      "output_sha256": "d1f7b9392b3a065dcee2199e78589fc8c720530ed21ebc457f85ab2609be45dd",
+      "record_digest": "7076c36d9dd38fcc8256970065402ffa772a41a08c603055daa769003d974d94",
       "relative_path": "zh-Hant/decide/mochi/cozy-checklist-without-project-overhead.html",
       "route_id": "zh-Hant:mochi:cozy-checklist-without-project-overhead",
       "route_slug": "cozy-checklist-without-project-overhead",
@@ -1882,5 +1882,5 @@
   ],
   "schema_version": 2,
   "site": "https://open.cait518.cc/ios-app-guide",
-  "source_contract_digest": "3aa3f810d8c4745cfe35af274179fb1813b87e3d255449ca2b7ca35c06e2ea4c"
+  "source_contract_digest": "bc92efae978d6258b3c2fc322f769aa54fc872515d63f74d037cccaac22ec86e"
 }

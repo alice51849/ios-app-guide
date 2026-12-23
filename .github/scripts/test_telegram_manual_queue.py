@@ -114,10 +114,10 @@ class ShippedManualQueueTests(unittest.TestCase):
                     self.assertIsNone(telegram_post.MANUAL_BANNED_COPY[item["app"]].search(item["text"]))
         self.assertEqual(SNAPPORT_APPS, set(telegram_post.MANUAL_BANNED_COPY))
 
-    def test_thirty_days_never_exceed_the_daily_cap_and_never_repeat_a_row(self):
+    def test_six_weeks_never_exceed_the_daily_cap_and_never_repeat_a_row(self):
         ledger, sends = {"receipts": {}, "intents": {}}, []
         start = dt.date(2026, 11, 22)
-        for offset in range(30):
+        for offset in range(42):  # to 2027-01-02, the last day of tg_mochi_us_goals27 (12-29..01-02)
             for hour in telegram_post.SLOT_HOURS:
                 slot = dt.datetime.combine(start + dt.timedelta(days=offset), dt.time(hour), tzinfo=dt.timezone.utc)
                 now = slot + dt.timedelta(minutes=14)

@@ -78,13 +78,21 @@ def _published_at(article):
     return timestamp.astimezone(_dt.timezone.utc)
 
 
+def pool_titles_of(article):
+    """The current title plus any retired titles: a rewritten article that already went out under its old
+    title must still count as published, or it would be posted a second time."""
+    legacy = article.get("legacy_titles", [])
+    titles = [article.get("title", "")] + (list(legacy) if isinstance(legacy, (list, tuple)) else [])
+    return {title.strip() for title in titles if title.strip()}
+
+
 def next_unpublished(pool, published):
     done = {
         article.get("title", "").strip()
         for article in published
     }
     return next(
-        (article for article in pool if article["title"].strip() not in done),
+        (article for article in pool if not (pool_titles_of(article) & done)),
         None,
     )
 
@@ -120,7 +128,7 @@ def next_publishable(pool, published):
         for article in published
     }
     for article in pool:
-        if article["title"].strip() in done:
+        if pool_titles_of(article) & done:
             continue
         problems = article_link_problems(article)
         if problems:
@@ -143,7 +151,7 @@ def next_publishable(pool, published):
 
 
 def latest_pool_publication(pool, published):
-    pool_titles = {article["title"].strip() for article in pool}
+    pool_titles = set().union(*(pool_titles_of(article) for article in pool)) if pool else set()
     matches = [
         article
         for article in published

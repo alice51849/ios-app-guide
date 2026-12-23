@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-23T00:59:25+0800",
+ "source_generated": "2026-12-23T06:25:08+0800",
  "count": 62,
- "content_sha256": "dff2fc45054785e2100a22943a97b66218fdd0e9a022e1f28189bc8989c71aae",
+ "content_sha256": "d6c0f30b4fdcd11cc554e3384d9ec5062124cbad9e8b485d5e023bacdbc71a95",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -140,7 +140,7 @@
     },
     "zh-TW": {
      "title": "CV Desk ATS 履歷製作：履歷範本",
-     "short_description": "履歷製作 App：ATS 即時評分與關鍵字建議，打造 ATS 友善履歷"
+     "short_description": "履歷製作 App：ATS 即時評分與關鍵字建議，打造 ATS 友善履歷，履歷表範本與 PDF 匯出"
     }
    }
   },
@@ -203,7 +203,7 @@
     },
     "zh-TW": {
      "title": "DailyMate Lite：開口練習",
-     "short_description": "開口練習：出國點餐、問路、出差都用得上，50 種語言情境會話與口說練習"
+     "short_description": "開口練習：出國點餐、問路、出差都用得上，英文、日語、韓語等 50 種語言的情境會話與口說練習"
     }
    }
   },
@@ -220,7 +220,7 @@
    "copy": {
     "en-US": {
      "title": "dB Halo: Decibel Sound Meter",
-     "short_description": "Decibel meter & sound detector: live dB, noise log, PDF report, sleep journal"
+     "short_description": "Decibel meter & sound detector: live dB, spectrum, noise log, sleep journal, PDF"
     },
     "zh-TW": {
      "title": "dB Halo：分貝計與聲級計",
@@ -265,8 +265,7 @@
      "short_description": "Holiday alarm clock: rings on workdays, skips public holidays and your days off"
     },
     "zh-TW": {
-     "title": "EasyAM: 國定假日、連假不響的智慧鬧鐘",
-     "short_description": "國定假日、連假不響的上班鬧鐘：補班日照響，請假設成休假也不響，7 天預覽"
+     "title": "EasyAM: 國定假日、連假不響的智慧鬧鐘"
     }
    }
   },
@@ -308,7 +307,7 @@
     },
     "zh-TW": {
      "title": "GBAGo 掌機模擬器：視覺存檔",
-     "short_description": "懷舊掌機模擬器（支援 .gba 檔）：復原地圖、自動快照、視覺存檔、金手指、快轉，遊戲檔案需自備"
+     "short_description": "懷舊掌機模擬器（支援 .gba 檔）：復原地圖、即時存檔縮圖、自動快照、視覺存檔，金手指、快轉、手把都支援，遊戲檔案需自備"
     }
    }
   },
@@ -367,11 +366,11 @@
    "copy": {
     "en-US": {
      "title": "HoursTag: Stop Impulse Buying",
-     "short_description": "Hourly wage calculator & expense tracker: see every price in hours of work"
+     "short_description": "Stop impulse buying: expense tracker & wage calculator, prices in hours of work"
     },
     "zh-TW": {
      "title": "HoursTag：記帳・時薪換算",
-     "short_description": "時薪換算與花費記帳：把價格換成工作時數，衝動購物前先算一下"
+     "short_description": "時薪換算與花費記帳 App：設定時薪，把價格換算成工作時數，標記必要、想要或衝動，衝動購物前先算一下，花得清楚"
     }
    }
   },
@@ -388,11 +387,11 @@
    "copy": {
     "en-US": {
      "title": "HoursTag Lite: Impulse Buying",
-     "short_description": "Price in work hours: stop impulse buying and stick to your budget"
+     "short_description": "Stop impulse buying: see any price in work hours, then tag Need, Want or Impulse"
     },
     "zh-TW": {
      "title": "HoursTag Lite：價格換工時・時薪計算",
-     "short_description": "買前先算工時：把價格換成工作時數，衝動購物一眼現形"
+     "short_description": "買東西前先算工時，換算要工作幾小時；把價格換成工作時數，標記必要、想要或衝動，衝動購物一眼現形，花得清楚，存錢也更有方向"
     }
    }
   },
@@ -411,8 +410,7 @@
      "title": "JellyDay: Visual Daily Planner"
     },
     "zh-TW": {
-     "title": "JellyDay：視覺化日程規劃表",
-     "short_description": "粉彩果凍色塊排日程，現在與下一件一眼看懂"
+     "title": "JellyDay：視覺化日程規劃表"
     }
    }
   },
@@ -496,7 +494,7 @@
     },
     "zh-TW": {
      "title": "LockHour Pro：專注鎖 App 戒手機",
-     "short_description": "專注時段自動封鎖分心的 App，讀書、工作、睡前都能幫你戒手機"
+     "short_description": "番茄鐘專注計時：專注時段自動封鎖分心的 App，讀書、工作、睡前都能幫你戒手機"
     }
    }
   },
@@ -874,7 +872,7 @@
     },
     "zh-TW": {
      "title": "PicClear Pro：照片清理與重複刪除",
-     "short_description": "清理重複照片、舊截圖與模糊照片，手機空間不足時幫你騰出儲存空間"
+     "short_description": "清理重複照片、相似照片、舊截圖與模糊照片，手機空間不足時幫你騰出儲存空間"
     }
    }
   },
@@ -958,7 +956,7 @@
     },
     "zh-TW": {
      "title": "Sereno: 睡眠音效・白噪音",
-     "short_description": "白噪音、褐噪音與雨聲即時生成不循環，陪你入睡、專注與放鬆"
+     "short_description": "助眠白噪音、褐噪音與雨聲等平靜的自然與環境聲，陪你入睡、專注與放鬆"
     }
    }
   },
@@ -1042,7 +1040,7 @@
     },
     "zh-TW": {
      "title": "Sono Note：語音轉文字筆記",
-     "short_description": "語音轉文字的錄音筆記：說完自動整理出逐字稿、摘要、重點與待辦事項"
+     "short_description": "語音轉文字的錄音筆記：說完自動整理出逐字稿、摘要、重點與待辦事項，上課錄音、靈感隨手記"
     }
    }
   },
@@ -1079,7 +1077,7 @@
    "copy": {
     "en-US": {
      "title": "Studydown: Face-Down Timer",
-     "short_description": "Face-down study timer and focus tracker: put the phone down, see hours add up"
+     "short_description": "Can't stop picking up your phone? Face-down study timer that logs focus hours"
     },
     "zh-TW": {
      "title": "Studydown 讀書計時器：翻面專注計時",
@@ -1209,7 +1207,7 @@
     },
     "zh-TW": {
      "title": "WiFi Aid：網路診斷",
-     "short_description": "一鍵診斷 Wi-Fi、DNS 與網路連線，找出網路變慢的原因"
+     "short_description": "一鍵診斷 Wi-Fi、DNS 與網路連線，找出網路變慢的原因：分享器、DNS 還是電信業者"
     }
    }
   },
@@ -1293,7 +1291,7 @@
     },
     "zh-TW": {
      "title": "Zipbox 解壓縮：RAR ZIP 7z",
-     "short_description": "開啟有密碼保護的 ZIP、RAR、7z 壓縮檔，先預覽再取出"
+     "short_description": "解壓縮 App：開啟有密碼保護的 ZIP、RAR、7z 壓縮檔，先預覽再取出"
     }
    }
   }

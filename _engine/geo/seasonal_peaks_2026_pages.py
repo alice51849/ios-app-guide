@@ -616,7 +616,7 @@ PAGE_SPECS += [
                 "Keep your list private and on your phone, with no account to create.",
             ]),
             ("A simple system for the holiday season", [
-                "From now until Black Friday, save every idea the moment you see it. Do not decide anything yet. Add a custom tag for each person, such as Mom, Alex or Office Swap, so that later you can open one tag and see only their ideas.",
+                "From now until Black Friday, save every idea the moment you see it. Do not decide anything yet. Add a custom tag for each person (custom tags come with the one-time in-app purchase), such as Mom, Alex or Office Swap, so that later you can open one tag and see only their ideas.",
                 "The week before Black Friday, go through each person's tag and pick one or two gifts. This is where the list pays off: you buy what you planned instead of whatever is on the front page of the sale. Product screenshots count too; if you tend to screenshot items instead of saving links, let a screenshot app sort them into a shopping category and search the text inside.",
                 "After the holidays, the same list becomes next year's starting point. Ideas you did not buy this time are still there, tagged and searchable.",
             ], []),
@@ -624,19 +624,19 @@ PAGE_SPECS += [
         "steps_title": "Start your gift list today",
         "steps": [
             "When you see a gift idea in any app, tap Share and choose SaveTag; or copy a link and quick-save it from the clipboard.",
-            "Let SaveTag tag it automatically, then add a custom tag with the person's name.",
+            "Let SaveTag tag it automatically, then add a custom tag with the person's name (custom tags come with the one-time in-app purchase).",
             "When you remember an idea but not the name, search for what you meant; search runs across titles, notes, tags and sources.",
             "If you saved products as screenshots, let ShotInbox sort them into Shopping and search the text in them.",
             "The week before Black Friday, open each person's tag and choose what to buy.",
         ],
         "cards": [
-            ("savetag", "SaveTag gives every link you save one home and does the filing for you. Share any link from any app with a share sheet or quick-save from the clipboard; title, site and preview are pulled in. Every save is tagged on your device into precise topics such as shopping, style, home, gaming and more, and you can add custom tags. Search understands what you meant across titles, notes, tags and sources, and Rediscover brings back a few unread saves each day. No account, no cloud, no ads and no tracking."),
+            ("savetag", "SaveTag gives every link you save one home and does the filing for you. Share any link from any app with a share sheet or quick-save from the clipboard; title, site and preview are pulled in. Every save is tagged on your device into precise topics such as shopping, style, home, gaming and more, and a one-time in-app purchase adds your own custom tags. Search understands what you meant across titles, notes, tags and sources, and Rediscover brings back a few unread saves each day. No account, no cloud, no ads and no tracking."),
             ("shotinbox", "Saved gift ideas as screenshots? ShotInbox sorts screenshots into Shopping, Receipts, Travel, Tickets and more, searches the text inside them, and can open links, track packages or add reminders. Apple Vision and Natural Language run on-device; nothing is uploaded and nothing is auto-deleted."),
         ],
         "faqs": [
             ("Can I save gift ideas from a social app or a shop app?", "SaveTag works from any app with a share sheet, so you can share a link from social apps, browsers, chats or shops. You can also copy a link and quick-save it from the clipboard."),
-            ("Can I keep a separate list for each person?", "Yes. Add your own custom tags, such as one per person, alongside the automatic topic tags."),
-            ("Do I need an account?", "No. SaveTag has no account, no cloud, no ads and no tracking; your saves never leave your device."),
+            ("Can I keep a separate list for each person?", "Yes. With the one-time in-app purchase you can add your own custom tags, such as one per person, alongside the automatic topic tags."),
+            ("Do I need an account?", "No. SaveTag has no account, no cloud, no ads and no tracking. Your saves are stored only on your device; to pull in a link's title and preview, SaveTag connects to that web page."),
             ("I mostly take screenshots of products. Does that work?", "Use ShotInbox for screenshots: it sorts them into categories like Shopping and Receipts and lets you search the text inside them, all on-device."),
         ],
         "related": [("en-US/savetag.html", "SaveTag: full overview"), ("en-US/shotinbox.html", "ShotInbox: full overview"),

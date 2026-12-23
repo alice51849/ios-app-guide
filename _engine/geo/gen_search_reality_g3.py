@@ -552,15 +552,15 @@ PAGE_SPECS: list[dict] = [
         "steps": [
             "Add SaveTag to the top of your share sheet so saving is one tap from any app.",
             "Save everything you mean to come back to: articles, videos, posts, recipes, products.",
-            "Let the automatic tags sort each save, and add a custom tag only when you need your own system.",
+            "Let the automatic tags sort each save, and add a custom tag only when you need your own system (custom tags come with the one-time in-app purchase).",
             "Open Rediscover once a day and clear the small handful of saves it shows you.",
             "Use search with whatever you remember, such as \"that pasta from last week\".",
         ],
         "cards": [
-            ("savetag", "SaveTag gives every link one home and does the filing for you. Share any link into SaveTag from any app, or quick-save from the clipboard; the title, site and preview are pulled in. Every save is tagged on your device the moment it lands, search runs across titles, notes, tags and sources, and Rediscover surfaces a small handful of unread saves each day with a goal ring and a streak. No account, no cloud, no ads, no tracking: your saves never leave your device. Unlimited saves, custom tags, Markdown export and backup come with a one-time in-app purchase. No subscription, ever."),
+            ("savetag", "SaveTag gives every link one home and does the filing for you. Share any link into SaveTag from any app, or quick-save from the clipboard; the title, site and preview are pulled in. Every save is tagged on your device the moment it lands, search runs across titles, notes, tags and sources, and Rediscover surfaces a small handful of unread saves each day with a goal ring and a streak. No account, no cloud, no ads, no tracking. Your saves are stored only on your device; to pull in a link's title and preview, SaveTag connects to that web page. Without a purchase you get the core features and keep your latest 5 saves. Unlimited saves, custom tags, Markdown export and backup come with a one-time in-app purchase. No subscription, ever."),
         ],
         "faqs": [
-            ("Do I need an account?", "No. SaveTag has no account and no cloud, and your saves never leave your device."),
+            ("Do I need an account?", "No. SaveTag has no account and no cloud. Your saves are stored only on your device; to pull in a link's title and preview, SaveTag connects to that web page."),
             ("Is SaveTag an AI chatbot?", "No. Tagging runs on Apple's on-device text intelligence to file your saves. It is not a chatbot and it never writes content for you."),
             ("Can I get my saves out later?", "Yes. Markdown export and backup are part of the one-time purchase, so your saves are never locked in."),
             ("Is there a subscription?", "No subscription, ever. SaveTag uses a one-time in-app purchase."),

@@ -3,7 +3,7 @@
 > Structured information about each iOS app — features, pricing and FAQs.
 
 locale: en-GB
-apps: 61
+apps: 62
 - Apps directory: https://open.cait518.cc/ios-app-guide/en-GB/tools/private-pay-once-iphone-app-finder.html
 - Apps directory · PWA: https://open.cait518.cc/ios-app-guide/en-GB/tools/private-pay-once-iphone-app-finder.webmanifest
 - Schema.org OfferCatalog: https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/en-GB.jsonld
@@ -28,7 +28,7 @@ apps: 61
 - Apps directory · Gemini CLI: gemini mcp add --scope user lumi-app-finder npx -y https://github.com/alice51849/lumi-mcp/releases/download/v1.3.0/lumi-app-finder-npx.tgz
 
 - [100 Notes Studio: Pen & Paper](https://open.cait518.cc/ios-app-guide/en-GB/notesstudio100.html) — Note Taking, Handwriting & PDF
-  - Handwrite, type, mark up PDFs and record lectures on the same page, all offline. Revise with flashcards. No account; notes stay on your device.
+  - Revising for January exams? Handwrite with 29 pens and brushes, mark up lecture PDFs, keep the recording on the page, then revise with flashcards. No account, no ads.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6798813048?pt=118326163&ct=geo_pick&mt=8
 - [AI Brief: AI Prompt from Files](https://open.cait518.cc/ios-app-guide/en-GB/aibriefpack.html) — Prompt Builder for Files & PDF
@@ -103,6 +103,10 @@ apps: 61
   - Busy holiday week? See each day as pastel blocks, taller for longer tasks, and push the rest of today back 15 minutes when you run late. No account, no ads.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6835673714?pt=118326163&ct=geo_pick&mt=8
+- [Keymochi: Foldable Keyboard](https://open.cait518.cc/ios-app-guide/en-GB/keymochi.html) — 40+ Languages, 200 Cute Themes
+  - Type Korean, Arabic, Hindi, Thai, Greek and more on their native layouts, 40+ languages in all. Then dress the keyboard in 200 cute themes.
+  - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
+  - App Store: https://apps.apple.com/gb/app/id6840740260?pt=118326163&ct=geo_pick&mt=8
 - [Kumo: Weight & GLP-1 Tracker](https://open.cait518.cc/ios-app-guide/en-GB/kumo.html) — Injection Log & Fasting Timer
   - Log your weight in 10 seconds, see your 7-day average and grow a cute cloud. Track injections, fasting, water or protein, GLP-1 or not. No account, no ads, iCloud sync.
   - Pricing: Pricing and unlock options may vary by App Store region; see the current listing for details.
@@ -111,7 +115,7 @@ apps: 61
   - Free forever, no sign-up: unlimited messages, full screen, all 108 text colours. One-time unlock adds 100+ fonts, 20 effects, 59 boards and watermark-free GIF/MP4.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6806639602?pt=118326163&ct=geo_pick&mt=8
-- [LockHour Pro: Block Apps](https://open.cait518.cc/ios-app-guide/en-GB/lockhour.html) — App Blocker & Screen Time
+- [LockHour Pro: Block Apps](https://open.cait518.cc/ios-app-guide/en-GB/lockhour.html) — Study Lock & Focus Lock Timer
   - Revising for mocks? Lock distracting apps and websites until your timer ends. Study Mode runs Pomodoro-style cycles, and Hard Mode stops impulse quitting. No ads.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6780107485?pt=118326163&ct=geo_pick&mt=8
@@ -168,7 +172,7 @@ apps: 61
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6790800323?pt=118326163&ct=geo_pick&mt=8
 - [Mochi: To-Do List & Checklist](https://open.cait518.cc/ios-app-guide/en-GB/mochi.html) — Kawaii Planner & Reminders
-  - Cute to-do list & checklist for study, work and shopping, with widgets and Apple Watch. Premium, an in-app purchase, unlocks unlimited lists, tasks and all 101 themes.
+  - Cute to-do list & checklist for study, work and shopping, with widgets and Apple Watch. Premium, a one-time in-app purchase, unlocks unlimited lists and all 131 themes.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6785004775?pt=118326163&ct=geo_pick&mt=8
 - [MoneyTag: Income & Expenses](https://open.cait518.cc/ios-app-guide/en-GB/moneytag.html) — Projects · Tags · Report
@@ -191,12 +195,12 @@ apps: 61
   - Scan and it's done: links open, Wi-Fi codes raise the iOS Join prompt, and calls and emails are ready. Each saved scan gets an on-device Security Check in History.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6806779853?pt=118326163&ct=geo_pick&mt=8
-- [SaveTag: AI Social Bookmarks](https://open.cait518.cc/ios-app-guide/en-GB/savetag.html) — Link Saver: Watch & Read Later
+- [SaveTag: AI Social Bookmarks](https://open.cait518.cc/ios-app-guide/en-GB/savetag.html) — Save Links, Read & Watch Later
   - Save any link from any app in one tap. SaveTag sorts it by topic on your device, finds it by meaning and brings unread saves back every day. No account, no cloud.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6802505528?pt=118326163&ct=geo_pick&mt=8
-- [ScanTo Pro: Offline PDF OCR](https://open.cait518.cc/ios-app-guide/en-GB/scanto.html) — Private Document & ID Scanner
-  - Scan once, find it forever. Crisp PDFs, searchable OCR text, password PDFs and app lock, fully offline with no account. Scans stay on your device.
+- [ScanTo Pro: Offline PDF OCR](https://open.cait518.cc/ios-app-guide/en-GB/scanto.html) — Receipt & ID Card Scanner
+  - Receipt and ID card scanner that works offline: crisp PDFs, searchable on-device OCR, password PDFs and Face ID lock. No account. Scans stay on your device.
   - Pricing: Free to download with a one-time purchase to unlock everything. No subscription traps.
   - App Store: https://apps.apple.com/gb/app/id6779977651?pt=118326163&ct=geo_pick&mt=8
 - [Sereno: Sleep & Relax](https://open.cait518.cc/ios-app-guide/en-GB/sereno.html) — White Noise, Rain & Fan Sounds

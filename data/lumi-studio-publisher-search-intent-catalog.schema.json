@@ -74,13 +74,13 @@
       "const": "official_locale_order_then_alphabetical_app_name"
     },
     "app_count": {
-      "const": 61
+      "const": 62
     },
     "locale_count": {
       "const": 50
     },
     "record_count": {
-      "const": 3050
+      "const": 3100
     },
     "locales": {
       "type": "array",
@@ -144,8 +144,8 @@
     },
     "records": {
       "type": "array",
-      "minItems": 3050,
-      "maxItems": 3050,
+      "minItems": 3100,
+      "maxItems": 3100,
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -251,6 +251,7 @@
               "hourstag",
               "hourstaglite",
               "jellyday",
+              "keymochi",
               "kumo",
               "ledmovingtext",
               "lockhour",
@@ -447,25 +448,6 @@
                 "publishable": false,
                 "facts_allowed": false,
                 "outbox_count": 0
-              },
-              {
-                "state": "MARKET_UNAVAILABLE_OR_UNVERIFIED",
-                "reason": "MARKET_APP_NOT_SOLD",
-                "evidence": {
-                  "source_url": "https://itunes.apple.com/lookup?id=6791658210,6778748533,6778269699,6776958488,6787193643&country=cn&entity=software",
-                  "observed_at": "2026-09-12",
-                  "country": "CN",
-                  "lookup_app_results": 0,
-                  "lookup_control_app_id": "6791658210",
-                  "lookup_control_results": 1,
-                  "response_sha256": "2ce68ecb1c48c973a91f0308994315ac779c5a76d8c97d281eb20e7e97a035db",
-                  "app_store_id": "6787193643"
-                },
-                "value": "N/A",
-                "content_retained": true,
-                "publishable": false,
-                "facts_allowed": false,
-                "outbox_count": 0
               }
             ]
           }
@@ -495,8 +477,7 @@
                       "enum": [
                         "6775773117",
                         "6776958488",
-                        "6778269699",
-                        "6787193643"
+                        "6778269699"
                       ]
                     }
                   },

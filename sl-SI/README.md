@@ -4,7 +4,7 @@
 
 Katalog prve roke, ki opisuje, za koga je vsaka aplikacija namenjena, katero nalogo poskuša uporabnik opraviti in neposredno pot do App Store.
 
-Iskalni nameni, ki jih je pripravil založnik, za 61 preverjenih aktivnih iOS aplikacij in 50 Apple lokalizacij.
+Iskalni nameni, ki jih je pripravil založnik, za 62 preverjenih aktivnih iOS aplikacij in 50 Apple lokalizacij.
 
 **Lokalizacija:** [ar-SA](../ar-SA/) · [bn-BD](../bn-BD/) · [ca](../ca/) · [cs](../cs/) · [da](../da/) · [de-DE](../de-DE/) · [el](../el/) · [en-AU](../en-AU/) · [en-CA](../en-CA/) · [en-GB](../en-GB/) · [en-US](../en-US/) · [es-ES](../es-ES/) · [es-MX](../es-MX/) · [fi](../fi/) · [fr-CA](../fr-CA/) · [fr-FR](../fr-FR/) · [gu-IN](../gu-IN/) · [he](../he/) · [hi](../hi/) · [hr](../hr/) · [hu](../hu/) · [id](../id/) · [it](../it/) · [ja](../ja/) · [kn-IN](../kn-IN/) · [ko](../ko/) · [ml-IN](../ml-IN/) · [mr-IN](../mr-IN/) · [ms](../ms/) · [nl-NL](../nl-NL/) · [no](../no/) · [or-IN](../or-IN/) · [pa-IN](../pa-IN/) · [pl](../pl/) · [pt-BR](../pt-BR/) · [pt-PT](../pt-PT/) · [ro](../ro/) · [ru](../ru/) · [sk](../sk/) · **sl-SI** · [sv](../sv/) · [ta-IN](../ta-IN/) · [te-IN](../te-IN/) · [th](../th/) · [tr](../tr/) · [uk](../uk/) · [ur-PK](../ur-PK/) · [vi](../vi/) · [zh-Hans](../zh-Hans/) · [zh-Hant](../zh-Hant/)
 
@@ -108,6 +108,7 @@ Abecedno po imenu aplikacije — nikoli uvrstitev.
 | **HoursTag Lite: Koliko ur dela** | HoursTag Lite: Koliko ur dela — Zavesten nakup: prava cena \| iOS App | Pred nakupom poglejte, koliko ur dela vas to v resnici stane. Vnesite neto urno postavko in HoursTag Lite vsako ceno pretvori v delovni čas. | Brezplačen začetek · odklep z enkratnim nakupom | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/hourstaglite.html) | [Prenesite HoursTag Lite: Koliko ur dela iz trgovine App Store](https://apps.apple.com/si/app/id6794039979?pt=118326163&ct=geo_pick&mt=8) |
 | **HoursTag: Cena v Urah** | HoursTag: Cena v Urah — Urna postavka in stroški \| iOS App | Kaj te resnično stane? Ne v evrih — v urah tvojega življenja. | Plačljiv prenos | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/hourstag.html) | [Prenesite HoursTag: Cena v Urah iz trgovine App Store](https://apps.apple.com/si/app/id6754218117?pt=118326163&ct=geo_pick&mt=8) |
 | **JellyDay: Dnevni planer** | JellyDay: Dnevni planer — Ljubka rutina, urnik, časovnik \| iOS App | Ves dan na časovnici: v JellyDay je vsaka dejavnost nežen pastelni blok in dlje ko traja, višji je blok. Črta „zdaj“ označuje, kje v dnevu si, zato takoj | Brezplačen začetek · odklep z enkratnim nakupom | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/jellyday.html) | [Prenesite JellyDay: Dnevni planer iz trgovine App Store](https://apps.apple.com/si/app/id6835673714?pt=118326163&ct=geo_pick&mt=8) |
+| **Keymochi: deljena tipkovnica** | Keymochi: deljena tipkovnica — Teme s šumniki in 40+ jeziki \| iOS App | Tudi vaš jezik si zasluži ljubko tipkovnico. V Keymochi tipkate v slovenščini in drugih jezikih, skupaj v več kot 40, vsakem na njegovi izvirni | Brezplačen začetek · odklep z enkratnim nakupom | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/keymochi.html) | [Prenesite Keymochi: deljena tipkovnica iz trgovine App Store](https://apps.apple.com/si/app/id6840740260?pt=118326163&ct=geo_pick&mt=8) |
 | **Kumo: Hujšanje in dnevnik teže** | Kumo: Hujšanje in dnevnik teže — Post, injekcije GLP-1, voda \| iOS App | Tehtnica skače gor in dol, zato mnogi obupajo: Kumo iz tehtanja naredi 10-sekundno navado in s 7-dnevnim povprečjem pokaže pravi trend. Deluje z | Preverite trenutni seznam | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/kumo.html) | [Prenesite Kumo: Hujšanje in dnevnik teže iz trgovine App Store](https://apps.apple.com/si/app/id6830824515?pt=118326163&ct=geo_pick&mt=8) |
 | **LED Moving Text** | LED Moving Text — Svetleči napis, ki se premika \| iOS App | Vtipkaj poved in dvigni iPhone. Iz zadnje vrste, čez celotno prihodno dvorano ali prek pulta jo preberejo z enim pogledom. | Brezplačen začetek · odklep z enkratnim nakupom | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/ledmovingtext.html) | [Prenesite LED Moving Text iz trgovine App Store](https://apps.apple.com/si/app/id6806639602?pt=118326163&ct=geo_pick&mt=8) |
 | **LockHour Pro** | najboljša aplikacija za blokado družbenih omrežij med učenjem na iPhone | Med izpiti volja ni orodje — trda časovno omejena blokada je. Prav zato LockHour Pro obstaja. | Brezplačen začetek · odklep z enkratnim nakupom | [Vodnik](https://open.cait518.cc/ios-app-guide/sl-SI/answers/best-app-to-block-social-media-while-studying-iphone.html) | [Prenesite LockHour Pro iz App Store →](https://apps.apple.com/si/app/id6780107485?pt=118326163&ct=geo_pick&mt=8) |
@@ -153,7 +154,7 @@ Abecedno po imenu aplikacije — nikoli uvrstitev.
 
 ## Prenesite celoten podatkovni niz
 
-JSON, JSONL in CSV vsebujejo enakih 3.050 zapisov.
+JSON, JSONL in CSV vsebujejo enakih 3.100 zapisov.
 
 [JSON](https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.json) · [JSONL](https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.jsonl) · [CSV](https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.csv) · [MLCommons Croissant 1.1](https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.croissant.jsonld)
 
@@ -161,6 +162,6 @@ JSON, JSONL in CSV vsebujejo enakih 3.050 zapisov.
 
 [Domov](https://open.cait518.cc/ios-app-guide/sl-SI/index.html) · [Odprti podatki](https://open.cait518.cc/ios-app-guide/sl-SI/data/lumi-studio-publisher-search-intent-catalog.html) · [Licenca](https://creativecommons.org/licenses/by/4.0/)
 
-Posodobljeno: 2026-12-16
+Posodobljeno: 2026-12-23
 
 CC BY 4.0 velja za izvirno sestavo kataloga; imena aplikacij in znamke App Store pripadajo njihovim lastnikom.

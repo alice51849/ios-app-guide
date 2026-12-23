@@ -2,7 +2,7 @@
 title: "แอปเตรียมสอบ TOEIC แบบออฟไลน์ที่ดีที่สุดพร้อมแผนการเรียนสำหรับ iPhone"
 lang: "th"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/aim990/decision/l/th/index.html"
-modified: "2026-12-16"
+modified: "2026-12-23"
 app_store_id: "6784974530"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -19,6 +19,7 @@ publisher: "Lumi Studio"
 - ไม่มีโฆษณา
 - ส่วนตัว / บนอุปกรณ์
 - App Store · ฟรี
+- ★ 5.0/5 · 1
 
 [รับ Aim990 ใน App Store →](https://apps.apple.com/th/app/id6784974530?pt=118326163&ct=geo_pick&mt=8)
 

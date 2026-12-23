@@ -180,7 +180,7 @@
     "@id": "https://open.cait518.cc/ios-app-guide/#organization"
   },
   "datePublished": "2026-07-19",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-23",
   "version": "1.0.0",
   "sdVersion": "1.0.0",
   "isLiveDataset": false,
@@ -261,29 +261,29 @@
       "name": "lumi-studio-publisher-search-intent-catalog.csv",
       "description": "Canonical UTF-8 table loaded by the publisher_intents RecordSet.",
       "contentUrl": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.csv",
-      "contentSize": "3253796 B",
+      "contentSize": "3298702 B",
       "encodingFormat": "text/csv",
-      "sha256": "60b304fc78e62a016e511f9f0daba1ebdd52d07f8bc052c09653f1add51307e9"
+      "sha256": "871a096e4f7a9fb94d788b9e8476b8eca1a0cfff417a739abbb51128567a8228"
     },
     {
       "@type": "cr:FileObject",
       "@id": "lumi-studio-publisher-search-intent-catalog.jsonl",
       "name": "lumi-studio-publisher-search-intent-catalog.jsonl",
-      "description": "The same 3,050 records serialized as newline-delimited JSON.",
+      "description": "The same 3,100 records serialized as newline-delimited JSON.",
       "contentUrl": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.jsonl",
-      "contentSize": "4524409 B",
+      "contentSize": "4590672 B",
       "encodingFormat": "application/x-ndjson",
-      "sha256": "122a71a67e53304510067e75fcfea598b522d41a5b30a1d2a8a5c991ee81a584"
+      "sha256": "97bb61a281975f46eb8f2b4ccdce1f8d17e9b26f79a4df543b0f85c9dd3951c4"
     },
     {
       "@type": "cr:FileObject",
       "@id": "lumi-studio-publisher-search-intent-catalog.json",
       "name": "lumi-studio-publisher-search-intent-catalog.json",
-      "description": "Dataset envelope with provenance, coverage and all 3,050 records.",
+      "description": "Dataset envelope with provenance, coverage and all 3,100 records.",
       "contentUrl": "https://open.cait518.cc/ios-app-guide/data/lumi-studio-publisher-search-intent-catalog.json",
-      "contentSize": "5033638 B",
+      "contentSize": "5108001 B",
       "encodingFormat": "application/json",
-      "sha256": "14ce7cb3826f640dcbbb415afc063d8284dec7034b8f83841fe97f7f700d398a"
+      "sha256": "5268095902a7b44593ae797246c6a86d591afbb77d1a04ceaad358ccbc325548"
     }
   ],
   "recordSet": [

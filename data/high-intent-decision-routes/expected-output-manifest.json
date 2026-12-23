@@ -4,11 +4,13 @@
   "candidate_app_locale_pairs": 3050,
   "creative_count": 61,
   "current_inventory": {
-    "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "e3e44e3bc0fab06524592b031b216703147827131cc0a179614f5f03fbe39290",
-    "missing_route_app_keys": [],
-    "missing_route_app_keys_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "public_apps": 61
+    "app_keys_sha256": "e3744ee6b93274a435fd1e29b7d2fe6e165eabd786b5e7626ad3bdb4befacc91",
+    "copy_sha256": "f723f0fcbee4ad189ceb29f004ee05af99883ba03116766e2f2845f8fefc9d76",
+    "missing_route_app_keys": [
+      "keymochi"
+    ],
+    "missing_route_app_keys_sha256": "73b41850cf3249c06ee291340131b1d4da5f0501dc81f3262f87ffc2d2206ed6",
+    "public_apps": 62
   },
   "dataset": "Lumi Studio High-Intent Decision Routes",
   "deployment_state": "generated_not_deployed",
@@ -24,7 +26,7 @@
       "relative_path": "data/high-intent-decision-routes/conversion-contracts.schema.json"
     },
     {
-      "generated_sha256": "5484812f3053691092e423295ffd275cf1dc924d79c6af501f1d93110735cb81",
+      "generated_sha256": "0256dd817fcd1cee1e7e360154bd2fdd552d9caad73b0cea565f2c93224c754a",
       "kind": "coverage_report",
       "relative_path": "data/high-intent-decision-routes/coverage.json"
     },
@@ -462,10 +464,10 @@
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
   },
-  "manifest_digest": "132fc2f04c5a71a35465c1c8ae5337644bf96fbdf1debf327e287561b836a6c3",
+  "manifest_digest": "c3951d49bec202475ef66ba0806b9d9248aed7b5343224991ebc09e695ce0e48",
   "owner": "high_intent_decision_routes",
   "release_contract_digest": "710516b3d99ca6076ccc4668815442b868e4d33c48bf7c690714f6573d6743d9",
-  "release_state": "exact",
+  "release_state": "degraded_missing_route_copy",
   "route_count": 83,
   "routes": [
     {

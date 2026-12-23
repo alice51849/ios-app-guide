@@ -1,353 +1,7 @@
 {
-  "updated_at": "2026-12-22T10:39:41Z",
+  "updated_at": "2026-12-23T06:25:35Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
-    "mochi/en": {
-      "app": "mochi",
-      "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bzxdez.mp4",
-      "store_url": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "Your to-do list, but make it cute",
-      "name": "Mochi: Cute Checklist",
-      "search": "Mochi Cute Checklist",
-      "tags": [
-        "#CuteChecklist",
-        "#CozyToDoListWidget",
-        "#ToDo",
-        "#MochiCuteChecklist"
-      ],
-      "keywords": [
-        "planner",
-        "todo",
-        "aesthetic",
-        "daily",
-        "reminder",
-        "routine"
-      ],
-      "keyline": "Cozy To-Do List Widget, Chores",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Your to-do list, but make it cute",
-          "benefit": "Tap to check it off"
-        },
-        {
-          "id": "b",
-          "lead": "Tap to check it off",
-          "benefit": "101 cute themes"
-        },
-        {
-          "id": "c",
-          "lead": "Right on your Home Screen",
-          "benefit": "Tap to check it off"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "mochi/zh-Hant": {
-      "app": "mochi",
-      "locale": "zh-Hant",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/61xlzv.mp4",
-      "store_url": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "待辦清單 也可以這麼可愛",
-      "name": "Mochi: 可愛待辦清單",
-      "search": "Mochi 可愛待辦清單",
-      "tags": [
-        "#可愛待辦清單",
-        "#代辦事項",
-        "#任務清單",
-        "#日程",
-        "#Mochi可愛待辦清單"
-      ],
-      "keywords": [
-        "代辦事項",
-        "任務清單",
-        "日程",
-        "提醒",
-        "備忘錄",
-        "習慣"
-      ],
-      "keyline": "待辦清單・待辦事項・療癒手帳",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "待辦清單，也可以這麼可愛",
-          "benefit": "點一下就完成"
-        },
-        {
-          "id": "b",
-          "lead": "點一下就完成",
-          "benefit": "101 款可愛主題"
-        },
-        {
-          "id": "c",
-          "lead": "直接放在主畫面",
-          "benefit": "點一下就完成"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "mochi/ja": {
-      "app": "mochi",
-      "locale": "ja",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/fpkl2v.mp4",
-      "store_url": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "ToDoリストが こんなにかわいい",
-      "name": "Mochi: かわいいToDo",
-      "search": "Mochi かわいいToDo",
-      "tags": [
-        "#かわいいToDoリストタスク管理",
-        "#リマインダー",
-        "#予定",
-        "#メモ",
-        "#MochiかわいいToDo"
-      ],
-      "keywords": [
-        "リマインダー",
-        "予定",
-        "メモ",
-        "習慣",
-        "ルーティン",
-        "スケジュール"
-      ],
-      "keyline": "ToDoリスト・やることリスト・チェックリスト",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "ToDoリストが、こんなにかわいい",
-          "benefit": "タップで完了"
-        },
-        {
-          "id": "b",
-          "lead": "タップで完了",
-          "benefit": "かわいいテーマ101種"
-        },
-        {
-          "id": "c",
-          "lead": "ホーム画面でサッと確認",
-          "benefit": "タップで完了"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "mochi/ko": {
-      "app": "mochi",
-      "locale": "ko",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/s1fzkf.mp4",
-      "store_url": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "할 일 목록이 이렇게 귀여워도 돼?",
-      "name": "Mochi: 귀여운 할 일 목록 & 체크리스트",
-      "search": "Mochi 귀여운 할 일",
-      "tags": [
-        "#귀여운투두리스트체크리스트",
-        "#할일",
-        "#할일목록",
-        "#할일관리",
-        "#Mochi귀여운할일"
-      ],
-      "keywords": [
-        "할일",
-        "할일목록",
-        "할일관리",
-        "투두",
-        "알림",
-        "메모"
-      ],
-      "keyline": "할 일 목록, 데일리 플래너, 위젯",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "할 일 목록이 이렇게 귀여워도 돼?",
-          "benefit": "톡 누르면 완료"
-        },
-        {
-          "id": "b",
-          "lead": "톡 누르면 완료",
-          "benefit": "귀여운 테마 101가지"
-        },
-        {
-          "id": "c",
-          "lead": "홈 화면에 바로",
-          "benefit": "톡 누르면 완료"
-        }
-      ],
-      "hook_best": "c"
-    },
-    "mochi/pt-BR": {
-      "app": "mochi",
-      "locale": "pt-BR",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/e7aq6y.mp4",
-      "store_url": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "Sua lista de tarefas versão fofa",
-      "name": "Mochi: Lista fofa",
-      "search": "Mochi Lista fofa",
-      "tags": [
-        "#ListaFofa",
-        "#ListaDeTarefas",
-        "#Checklist",
-        "#MochiListaFofa"
-      ],
-      "keywords": [
-        "lembrete",
-        "afazeres",
-        "planner",
-        "notas",
-        "hábitos",
-        "rotina"
-      ],
-      "keyline": "Lista de tarefas e checklist",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Sua lista de tarefas versão fofa",
-          "benefit": "Um toque e pronto"
-        },
-        {
-          "id": "b",
-          "lead": "Um toque e pronto",
-          "benefit": "101 temas fofos"
-        },
-        {
-          "id": "c",
-          "lead": "Direto na Tela de Início",
-          "benefit": "Um toque e pronto"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "mochi/de": {
-      "app": "mochi",
-      "locale": "de",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bwf5d3.mp4",
-      "store_url": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "Deine To-do-Liste, nur viel süßer",
-      "name": "Mochi: Süße To-do-Liste",
-      "search": "Mochi Süße To-do-Liste",
-      "tags": [
-        "#SüßeTodoListe",
-        "#Gewohnheiten",
-        "#Aufgabenliste",
-        "#MochiSüßeTodoListe"
-      ],
-      "keywords": [
-        "todo",
-        "aufgaben",
-        "erinnerung",
-        "planer",
-        "notizen",
-        "gewohnheiten"
-      ],
-      "keyline": "Aufgabenliste & Checkliste",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Deine To-do-Liste, nur viel süßer",
-          "benefit": "Antippen und abhaken"
-        },
-        {
-          "id": "b",
-          "lead": "Antippen und abhaken",
-          "benefit": "101 süße Designs"
-        },
-        {
-          "id": "c",
-          "lead": "Direkt auf dem Home-Bildschirm",
-          "benefit": "Antippen und abhaken"
-        }
-      ],
-      "hook_best": "b"
-    },
-    "mochi/fr": {
-      "app": "mochi",
-      "locale": "fr",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/zfsbz8.mp4",
-      "store_url": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
-      "hook": "Ta liste de tâches, mais en mignon",
-      "name": "Mochi: Liste toute mignonne",
-      "search": "Mochi Liste toute mignonne",
-      "tags": [
-        "#ListeDeTâchesKawaii",
-        "#Checklist",
-        "#Rappels",
-        "#MochiListeTouteMignonne"
-      ],
-      "keywords": [
-        "todo",
-        "ménage",
-        "agenda",
-        "notes",
-        "habitudes",
-        "routine"
-      ],
-      "keyline": "Liste de tâches kawaii",
-      "compliance": {
-        "store_claims_ok": true,
-        "screen_text_ok": true,
-        "board": "063389274bf4ea40",
-        "real_recording": false,
-        "rules": "2026-10-18"
-      },
-      "hooks": [
-        {
-          "id": "a",
-          "lead": "Ta liste de tâches, mais en mignon",
-          "benefit": "Touche pour cocher"
-        },
-        {
-          "id": "b",
-          "lead": "Touche pour cocher",
-          "benefit": "101 thèmes mignons"
-        },
-        {
-          "id": "c",
-          "lead": "Directement sur l’écran d’accueil",
-          "benefit": "Touche pour cocher"
-        }
-      ],
-      "hook_best": "c"
-    },
     "countdaysnow/en": {
       "app": "countdaysnow",
       "locale": "en",
@@ -17514,7 +17168,7 @@
         "pairs",
         "outer"
       ],
-      "keyline": "Dual Screen Pairs & Widgets",
+      "keyline": "fold · folding · inner",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17566,7 +17220,7 @@
         "innendisplay",
         "sperrbildschirm"
       ],
-      "keyline": "Fürs Klapphandy: außen & innen",
+      "keyline": "faltbar · klapphandy · paar",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17618,7 +17272,7 @@
         "纯色",
         "质感"
       ],
-      "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+      "keyline": "唯美 · 可爱 · 简约",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17669,7 +17323,7 @@
         "pairs",
         "outer"
       ],
-      "keyline": "Dual Screen Pairs & Widgets",
+      "keyline": "fold · folding · inner",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17773,7 +17427,7 @@
         "innendisplay",
         "sperrbildschirm"
       ],
-      "keyline": "Fürs Klapphandy: außen & innen",
+      "keyline": "faltbar · klapphandy · paar",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17825,7 +17479,7 @@
         "纯色",
         "质感"
       ],
-      "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
+      "keyline": "唯美 · 可爱 · 简约",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -19009,7 +18663,7 @@
           "pairs",
           "outer"
         ],
-        "keyline": "Dual Screen Pairs & Widgets",
+        "keyline": "fold · folding · inner",
         "tags": [
           "#DualScreenPairs",
           "#Foldable",
@@ -19026,7 +18680,7 @@
           "插畫",
           "星空"
         ],
-        "keyline": "高畫質・外螢幕特寫・內螢幕全景・鎖定畫面小工具",
+        "keyline": "雙螢幕成對桌布",
         "tags": [
           "#雙螢幕成對桌布",
           "#折疊",
@@ -19062,7 +18716,7 @@
           "폰꾸미기",
           "일러스트"
         ],
-        "keyline": "폴더블폰을 접으면 클로즈업, 펼치면 전경",
+        "keyline": "커버·메인 세트",
         "tags": [
           "#커버메인세트",
           "#폴더블폰",
@@ -19141,6 +18795,79 @@
           "#다이어리",
           "#스케줄",
           "#스케줄러"
+        ]
+      }
+    },
+    "mochi": {
+      "en": {
+        "keywords": [
+          "planner",
+          "todo",
+          "aesthetic",
+          "daily",
+          "reminder",
+          "routine"
+        ],
+        "keyline": "Cute Checklist",
+        "tags": [
+          "#CuteChecklist",
+          "#CozyToDoListWidget",
+          "#ToDo",
+          "#MochiCuteChecklist"
+        ]
+      },
+      "zh-Hant": {
+        "keywords": [
+          "代辦事項",
+          "任務清單",
+          "日程",
+          "提醒",
+          "備忘錄",
+          "習慣"
+        ],
+        "keyline": "可愛待辦清單",
+        "tags": [
+          "#可愛待辦清單",
+          "#代辦事項",
+          "#任務清單",
+          "#日程",
+          "#Mochi可愛待辦清單"
+        ]
+      },
+      "ja": {
+        "keywords": [
+          "リマインダー",
+          "予定",
+          "メモ",
+          "習慣",
+          "ルーティン",
+          "スケジュール"
+        ],
+        "keyline": "ToDoリスト・やることリスト・チェックリスト",
+        "tags": [
+          "#かわいいToDoリストタスク管理",
+          "#リマインダー",
+          "#予定",
+          "#メモ",
+          "#MochiかわいいToDo"
+        ]
+      },
+      "ko": {
+        "keywords": [
+          "할일",
+          "할일목록",
+          "할일관리",
+          "투두",
+          "알림",
+          "메모"
+        ],
+        "keyline": "귀여운 투두리스트 & 체크리스트",
+        "tags": [
+          "#귀여운투두리스트체크리스트",
+          "#할일",
+          "#할일목록",
+          "#할일관리",
+          "#Mochi귀여운할일"
         ]
       }
     },
@@ -24312,16 +24039,22 @@
     },
     {
       "date": "2026-12-23",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "unblurry/da"
+    },
+    {
+      "date": "2026-12-23",
       "slot": 9,
       "channel": "telegram",
-      "clip": "lumimission_b/ar",
+      "clip": "gmoneylite/ko",
       "floor": true
     },
     {
       "date": "2026-12-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "maskmyfile/en",
+      "clip": "lockhour/en",
       "floor": true
     },
     {
@@ -24342,8 +24075,7 @@
       "date": "2026-12-24",
       "slot": 1,
       "channel": "threads",
-      "clip": "ledmovingtext/en",
-      "floor": true
+      "clip": "lumibopomofo_b/zh-Hant"
     },
     {
       "date": "2026-12-24",
@@ -24355,32 +24087,35 @@
       "date": "2026-12-24",
       "slot": 15,
       "channel": "threads",
-      "clip": "dbhalo/en"
+      "clip": "shotinbox/en",
+      "floor": true
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "instagram",
-      "clip": "moneytag/ja",
+      "clip": "maskmyfile/zh-Hant",
       "floor": true
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry_b/ja"
+      "clip": "lumimission_b/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "threads",
-      "clip": "gbago/zh-Hant"
+      "clip": "lumimathpro/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-25",
       "slot": 9,
       "channel": "telegram",
-      "clip": "aim990_t10b/vi"
+      "clip": "metrotimehelper/de"
     },
     {
       "date": "2026-12-25",
@@ -24392,33 +24127,32 @@
       "date": "2026-12-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "sereno/en",
-      "floor": true
+      "clip": "dbhalo/en"
     },
     {
       "date": "2026-12-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant",
+      "clip": "scanto/ja",
       "floor": true
     },
     {
       "date": "2026-12-26",
       "slot": 1,
       "channel": "telegram",
-      "clip": "battai/ko"
+      "clip": "unblurry_b/ja"
     },
     {
       "date": "2026-12-26",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_c/zh-Hant"
+      "clip": "gbago/zh-Hant"
     },
     {
       "date": "2026-12-26",
-      "slot": 9,
+      "slot": 8,
       "channel": "telegram",
-      "clip": "metrotimehelper/de"
+      "clip": "battai/en"
     },
     {
       "date": "2026-12-26",
@@ -24430,13 +24164,14 @@
       "date": "2026-12-26",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimissionpro/en"
+      "clip": "sereno/en",
+      "floor": true
     },
     {
       "date": "2026-12-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/zh-Hant",
+      "clip": "tripbeecute/zh-Hant",
       "floor": true
     },
     {
@@ -24449,8 +24184,7 @@
       "date": "2026-12-27",
       "slot": 1,
       "channel": "threads",
-      "clip": "shotinbox/en",
-      "floor": true
+      "clip": "lumibopomofo_c/zh-Hant"
     },
     {
       "date": "2026-12-27",
@@ -24462,26 +24196,27 @@
       "date": "2026-12-27",
       "slot": 15,
       "channel": "threads",
-      "clip": "onepageppt/en"
+      "clip": "maskmyfile/en"
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "savetag/zh-Hant",
+      "clip": "moneytag/ja",
       "floor": true
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/ja"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry/zh-Hant"
+      "clip": "aibriefpack/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-28",
@@ -24493,37 +24228,39 @@
       "date": "2026-12-28",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk/en"
+      "clip": "onepageppt/en"
     },
     {
       "date": "2026-12-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai/zh-Hant"
+      "clip": "savetag/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-29",
       "slot": 1,
       "channel": "telegram",
-      "clip": "aim990/zh-Hant"
+      "clip": "unblurry/ja"
     },
     {
       "date": "2026-12-29",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_t10/zh-Hant"
+      "clip": "ledmovingtext/en",
+      "floor": true
     },
     {
       "date": "2026-12-29",
-      "slot": 8,
+      "slot": 9,
       "channel": "telegram",
-      "clip": "battai/en"
+      "clip": "battai/ko"
     },
     {
       "date": "2026-12-29",
       "slot": 15,
       "channel": "threads",
-      "clip": "gmoneylite/en"
+      "clip": "cvdesk/en"
     },
     {
       "date": "2026-12-30",
@@ -24541,13 +24278,13 @@
       "date": "2026-12-30",
       "slot": 1,
       "channel": "threads",
-      "clip": "battai/zh-Hant"
+      "clip": "lumibopomofo_t10/zh-Hant"
     },
     {
       "date": "2026-12-30",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofopro/en"
+      "clip": "gmoneylite/en"
     },
     {
       "date": "2026-12-31",
@@ -24559,25 +24296,19 @@
       "date": "2026-12-31",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry_b/zh-Hant"
+      "clip": "stayclock/ja"
     },
     {
       "date": "2026-12-31",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry_b/zh-Hant"
-    },
-    {
-      "date": "2026-12-31",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "stayclock/ja"
+      "clip": "battai/zh-Hant"
     },
     {
       "date": "2026-12-31",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk_t10/en"
+      "clip": "lumibopomofopro/en"
     },
     {
       "date": "2027-01-01",
@@ -24589,45 +24320,45 @@
       "date": "2027-01-01",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2027-01-01",
       "slot": 1,
       "channel": "threads",
-      "clip": "stayclock/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2027-01-01",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "cvdesk_t10/en"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry_b/ja"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "caldaily/zh-Hant"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "stayclock/zh-Hant"
+    },
+    {
+      "date": "2027-01-02",
       "slot": 15,
       "channel": "threads",
       "clip": "lumibopomofo_b/en"
     },
     {
-      "date": "2027-01-02",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "gbago/ko"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "lumimission_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimissionpro/zh-Hant"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "gmoneylite_b/en"
-    },
-    {
       "date": "2027-01-03",
       "slot": 1,
       "channel": "instagram",
@@ -24636,26 +24367,20 @@
     {
       "date": "2027-01-03",
       "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry/zh-Hant"
-    },
-    {
-      "date": "2027-01-03",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-03",
-      "slot": 9,
       "channel": "telegram",
       "clip": "stayclock/zh-Hant"
     },
     {
       "date": "2027-01-03",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "maskmyfile/zh-Hant"
+    },
+    {
+      "date": "2027-01-03",
       "slot": 15,
       "channel": "threads",
-      "clip": "battai/en"
+      "clip": "gmoneylite_b/en"
     },
     {
       "date": "2027-01-04",
@@ -24666,32 +24391,44 @@
     {
       "date": "2027-01-04",
       "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/zh-Hant"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 1,
       "channel": "threads",
-      "clip": "cvdesk/zh-Hant"
+      "clip": "countdaysnow_b/zh-Hant"
     },
     {
       "date": "2027-01-04",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumibopomofo_c/en"
+      "clip": "unblurry/en"
     },
     {
       "date": "2027-01-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "gbago/ko"
+    },
+    {
+      "date": "2027-01-05",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "aim990_t10b/vi"
     },
     {
       "date": "2027-01-05",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "cvdesk/zh-Hant"
     },
     {
       "date": "2027-01-05",
       "slot": 15,
       "channel": "threads",
-      "clip": "lockhour/en"
+      "clip": "lumibopomofo_c/en"
     },
     {
       "date": "2027-01-06",
@@ -24703,19 +24440,13 @@
       "date": "2027-01-06",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry_b/ko"
+      "clip": "stayclock/ko"
     },
     {
       "date": "2027-01-06",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry/en"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": 9,
-      "channel": "telegram",
-      "clip": "stayclock/ko"
+      "clip": "lumibopomofopro/zh-Hant"
     },
     {
       "date": "2027-01-06",
@@ -24727,13 +24458,19 @@
       "date": "2027-01-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko"
+      "clip": "lumibopomofopro/zh-Hant"
+    },
+    {
+      "date": "2027-01-07",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_b/ko"
     },
     {
       "date": "2027-01-07",
       "slot": 1,
       "channel": "threads",
-      "clip": "maskmyfile/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
       "date": "2027-01-07",
@@ -24745,30 +24482,24 @@
       "date": "2027-01-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "battai/zh-Hant"
     },
     {
       "date": "2027-01-08",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour_b/zh-Hant"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-08",
       "slot": 15,
       "channel": "threads",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "battai/en"
     },
     {
       "date": "2027-01-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ko"
-    },
-    {
-      "date": "2027-01-09",
-      "slot": 1,
-      "channel": "telegram",
       "clip": "unblurry/ko"
     },
     {
@@ -24781,19 +24512,25 @@
       "date": "2027-01-09",
       "slot": 15,
       "channel": "threads",
-      "clip": "onepageppt/zh-Hant"
+      "clip": "unblurry/zh-Hant"
     },
     {
       "date": "2027-01-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ja"
+      "clip": "lumibopomofopro_t10/ja"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/ko"
     },
     {
       "date": "2027-01-10",
       "slot": 1,
       "channel": "threads",
-      "clip": "aibriefpack/zh-Hant"
+      "clip": "lockhour/zh-Hant"
     },
     {
       "date": "2027-01-10",
@@ -24805,115 +24542,115 @@
       "date": "2027-01-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/zh-Hant"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lockhour/zh-Hant"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumimathpro/en"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry_t10b/ja"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry_t10b/ja"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "photocream/zh-Hant"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "hourstag/en"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": 1,
-      "channel": "instagram",
       "clip": "lockhour_b/zh-Hant"
     },
     {
-      "date": "2027-01-13",
+      "date": "2027-01-11",
       "slot": 1,
       "channel": "threads",
-      "clip": "sereno/zh-Hant"
+      "clip": "onepageppt/zh-Hant"
     },
     {
-      "date": "2027-01-13",
+      "date": "2027-01-11",
       "slot": 15,
       "channel": "threads",
       "clip": "aibriefpack/en"
     },
     {
-      "date": "2027-01-14",
+      "date": "2027-01-12",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990_t10b/vi"
+      "clip": "unblurry_t10b/ja"
     },
     {
-      "date": "2027-01-14",
+      "date": "2027-01-12",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumimathpro/zh-Hant"
+      "clip": "lumimissionpro/zh-Hant"
     },
     {
-      "date": "2027-01-14",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lockhour_b/en"
-    },
-    {
-      "date": "2027-01-15",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "sereno/zh-Hant"
-    },
-    {
-      "date": "2027-01-15",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "hourstag/zh-Hant"
-    },
-    {
-      "date": "2027-01-15",
-      "slot": 15,
-      "channel": "telegram",
-      "clip": "unblurry_t10/pt-BR"
-    },
-    {
-      "date": "2027-01-15",
+      "date": "2027-01-12",
       "slot": 15,
       "channel": "threads",
       "clip": "photocream/en"
     },
     {
-      "date": "2027-01-16",
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990_t10b/vi"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_t10b/ja"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "sereno/zh-Hant"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lockhour_b/en"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lockhour/zh-Hant"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "hourstag/zh-Hant"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimathpro/en"
+    },
+    {
+      "date": "2027-01-15",
       "slot": 1,
       "channel": "instagram",
       "clip": "stayclock_t10/ja"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimissionpro/en"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2027-01-16",
       "slot": 1,
       "channel": "threads",
       "clip": "lumiletterspro/zh-Hant"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "unblurry_t10/pt-BR"
     },
     {
       "date": "2027-01-16",
@@ -24925,7 +24662,7 @@
       "date": "2027-01-17",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
       "date": "2027-01-17",
@@ -24937,7 +24674,7 @@
       "date": "2027-01-17",
       "slot": 15,
       "channel": "threads",
-      "clip": "dailymatelite/en"
+      "clip": "hourstag/en"
     },
     {
       "date": "2027-01-18",
@@ -24949,7 +24686,7 @@
       "date": "2027-01-18",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletters_t10/zh-Hant"
+      "clip": "dailymatelite/zh-Hant"
     },
     {
       "date": "2027-01-18",
@@ -24967,7 +24704,7 @@
       "date": "2027-01-19",
       "slot": 1,
       "channel": "threads",
-      "clip": "mochidonestamp/zh-Hant"
+      "clip": "lumiletters_t10/zh-Hant"
     },
     {
       "date": "2027-01-19",
@@ -24986,7 +24723,7 @@
       "date": "2027-01-20",
       "slot": 1,
       "channel": "threads",
-      "clip": "dailymatelite/zh-Hant"
+      "clip": "mochidonestamp/zh-Hant"
     },
     {
       "date": "2027-01-20",
@@ -25004,32 +24741,32 @@
       "date": "2027-01-21",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletters/zh-Hant"
+      "clip": "tripplanet_b/zh-Hant"
     },
     {
       "date": "2027-01-21",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripplanet_b/en"
+      "clip": "dailymatelite/en"
     },
     {
       "date": "2027-01-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ja",
+      "clip": "unblurry/ja",
       "variant_repost": true
     },
     {
       "date": "2027-01-22",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily/zh-Hant"
+      "clip": "lumiletters/zh-Hant"
     },
     {
       "date": "2027-01-22",
       "slot": 15,
       "channel": "threads",
-      "clip": "mochidonestamp/en"
+      "clip": "caldaily/en"
     },
     {
       "date": "2027-01-23",
@@ -25048,7 +24785,7 @@
       "date": "2027-01-23",
       "slot": 15,
       "channel": "threads",
-      "clip": "notesstudio100/en"
+      "clip": "mochidonestamp/en"
     },
     {
       "date": "2027-01-24",
@@ -25067,7 +24804,7 @@
       "date": "2027-01-24",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimission/en"
+      "clip": "notesstudio100/en"
     },
     {
       "date": "2027-01-25",
@@ -25083,17 +24820,17 @@
       "clip": "caldaily_b/zh-Hant"
     },
     {
+      "date": "2027-01-25",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimission/en"
+    },
+    {
       "date": "2027-01-26",
       "slot": 1,
       "channel": "instagram",
       "clip": "notesstudio100/ko",
       "variant_repost": true
-    },
-    {
-      "date": "2027-01-26",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "notesstudio100/zh-Hant"
     },
     {
       "date": "2027-01-27",
@@ -25106,13 +24843,13 @@
       "date": "2027-01-27",
       "slot": 1,
       "channel": "threads",
-      "clip": "tripplanet_b/zh-Hant"
+      "clip": "notesstudio100/zh-Hant"
     },
     {
       "date": "2027-01-27",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimission_b/en"
+      "clip": "tripplanet_b/en"
     },
     {
       "date": "2027-01-28",
@@ -25125,7 +24862,13 @@
       "date": "2027-01-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily/en"
+      "clip": "caldaily/zh-Hant"
+    },
+    {
+      "date": "2027-01-28",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimission_b/en"
     },
     {
       "date": "2027-01-29",
@@ -25138,14 +24881,8 @@
       "date": "2027-01-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "scanto/ja",
+      "clip": "battai_t10/ko",
       "variant_repost": true
-    },
-    {
-      "date": "2027-01-30",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission/zh-Hant"
     },
     {
       "date": "2027-01-31",
@@ -25158,6 +24895,12 @@
       "date": "2027-01-31",
       "slot": 1,
       "channel": "threads",
+      "clip": "lumimission/zh-Hant"
+    },
+    {
+      "date": "2027-01-31",
+      "slot": 15,
+      "channel": "threads",
       "clip": "caldaily_b/en"
     },
     {
@@ -25168,16 +24911,16 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-02",
+      "date": "2027-02-03",
       "slot": 1,
       "channel": "threads",
       "clip": "lumimission_b/zh-Hant"
     },
     {
-      "date": "2027-02-04",
+      "date": "2027-02-05",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/da",
+      "clip": "battai_t10b/zh-Hant",
       "variant_repost": true
     },
     {
@@ -25188,7 +24931,7 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-12",
+      "date": "2027-02-11",
       "slot": 1,
       "channel": "telegram",
       "clip": "aim990/ko",
@@ -25202,73 +24945,73 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-15",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "caldaily/ko",
-      "variant_repost": true
-    },
-    {
       "date": "2027-02-16",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "countdaysnow/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-16",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "lumimission/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-21",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "tripbeecute/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-22",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lumibopomofopro/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-24",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "savetag/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-25",
       "slot": 1,
       "channel": "instagram",
       "clip": "maskmyfile/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-03-01",
+      "date": "2027-02-16",
       "slot": 1,
-      "channel": "instagram",
-      "clip": "sereno/ja",
+      "channel": "telegram",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-03-02",
+      "date": "2027-02-19",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "countdaysnow/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-19",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "lumimission/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-22",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "savetag/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-24",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumibopomofopro/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-28",
       "slot": 1,
       "channel": "instagram",
       "clip": "lockhour/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-03-03",
+      "date": "2027-03-01",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "tripbeecute/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-02",
       "slot": 1,
       "channel": "instagram",
       "clip": "aim990/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-03",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "sereno/ja",
       "variant_repost": true
     },
     {
@@ -25356,15 +25099,15 @@
       "variant_repost": true
     },
     {
-      "date": "2027-03-21",
+      "date": "2027-03-22",
       "slot": 1,
       "channel": "telegram",
-      "clip": "gmoneylite/ko",
+      "clip": "gmoneylite_b/ko",
       "variant_repost": true
     }
   ],
   "bluesky_floor": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "days": 7,
     "apps": [
       "wordmate",
@@ -25378,13 +25121,12 @@
       "qrcodehalo",
       "studydown",
       "wifiaidlite",
-      "tripbeelite",
-      "dailymate",
       "tripbee",
+      "tripbeelite",
       "sononote",
       "wordmatelite",
-      "aibriefpack",
-      "lumimathpro",
+      "dailymate",
+      "lumimissionpro",
       "photocream",
       "hourstag",
       "lumimath",

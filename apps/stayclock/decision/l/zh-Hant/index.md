@@ -23,7 +23,7 @@ Stay Clock 把你的 iPhone 或 iPad 變成一座全天候桌鐘，充電時保�
 - 主畫面小工具
 - Apple Watch
 - App Store · 免費
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [在 App Store 取得 Stay Clock:翻頁桌鐘](https://apps.apple.com/tw/app/id6814035888?pt=118326163&ct=geo_pick&mt=8)
 

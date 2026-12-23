@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T10:14:55Z",
+ "generated": "2026-12-23T19:06:03Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 157,
+  "ok_reply": 158,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 243,
-  "ok_store_only": 488,
+  "ok_backfilled_earlier": 245,
+  "ok_store_only": 486,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -24,6 +24,18 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "17939438010148076",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhTE8ViCbma",
+   "date": "2026-12-23",
+   "app": "savetag",
+   "status": "ok_reply",
+   "text": "稍后阅读・链接整理・自动标签。 先存下来,而且这次真的会看完。从任何 App 分享链接进来,自动贴上美食、旅行、穿搭、购物等主题标签。 SaveTag:AI 链接收藏",
+   "why": "brand",
+   "ios_id": "6802505528",
+   "locale": "ja"
   },
   {
    "channel": "threads",
@@ -3055,16 +3067,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUjm9iWXO",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: Última vegada Recorda quan ho vas fer Fes-ho, toca i recordarem quan. Registra qualsevol esdeveniment ocasional o periòdic ",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18175547863473705",
-   "at": "2026-12-23T10:12:27Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4256,11 +4263,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctURETkdzT",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "G+Money Lite: Diners de viatge Despeses, pressupost i canvi Dinero de viatge, fet senzill · Gratis: canvi, pressupost i resum · 1 viatge · 3",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18135774313692249",
+   "at": "2026-12-23T19:03:33Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4552,16 +4564,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUeRaD_fa",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: Llista bonica Organitza el dia amb calma La llista de tasques que t'agrada de debò. Acollidora, bufona i tan satisfactòria de marcar:",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18103479872678670",
-   "at": "2026-12-23T10:12:27Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4927,11 +4934,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUYwoiKE_",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: Esborra dades Oculta dades abans d'enviar Amaga dades privades al dispositiu abans de compartir. Cada còpia es torna a obrir i",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18121248536165757",
+   "at": "2026-12-23T19:03:33Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

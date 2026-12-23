@@ -1,7 +1,353 @@
 {
-  "updated_at": "2026-12-23T10:11:39Z",
+  "updated_at": "2026-12-23T17:28:20Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
+    "mochi/en": {
+      "app": "mochi",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/d3bc328ce1.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "Your to-do list, but make it cute",
+      "name": "Mochi: Cute Checklist",
+      "search": "Mochi Cute Checklist",
+      "tags": [
+        "#CuteChecklist",
+        "#CozyToDoListWidget",
+        "#ToDo",
+        "#MochiCuteChecklist"
+      ],
+      "keywords": [
+        "planner",
+        "todo",
+        "aesthetic",
+        "daily",
+        "reminder",
+        "routine"
+      ],
+      "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Your to-do list, but make it cute",
+          "benefit": "Tap to check it off"
+        },
+        {
+          "id": "b",
+          "lead": "Tap to check it off",
+          "benefit": "131 cute themes"
+        },
+        {
+          "id": "c",
+          "lead": "Right on your Home Screen",
+          "benefit": "Tap to check it off"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi/zh-Hant": {
+      "app": "mochi",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e89af6ca5.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "待辦清單也可以這麼可愛",
+      "name": "Mochi: 可愛待辦清單",
+      "search": "Mochi 可愛待辦清單",
+      "tags": [
+        "#可愛待辦清單",
+        "#代辦事項",
+        "#任務清單",
+        "#日程",
+        "#Mochi可愛待辦清單"
+      ],
+      "keywords": [
+        "代辦事項",
+        "任務清單",
+        "日程",
+        "提醒",
+        "備忘錄",
+        "習慣"
+      ],
+      "keyline": "待辦清單・待辦事項・療癒手帳 · 131 款主題外觀（5 款免費、126 款需進階版）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "待辦清單，也可以這麼可愛",
+          "benefit": "點一下就完成"
+        },
+        {
+          "id": "b",
+          "lead": "點一下就完成",
+          "benefit": "131 款可愛主題"
+        },
+        {
+          "id": "c",
+          "lead": "直接放在主畫面",
+          "benefit": "點一下就完成"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi/ja": {
+      "app": "mochi",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bea7decd18.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "ToDoリストがこんなにかわいい",
+      "name": "Mochi: かわいいToDoリスト・タスク管理",
+      "search": "Mochi かわいいToDo",
+      "tags": [
+        "#かわいいToDoリストタスク管理",
+        "#リマインダー",
+        "#予定",
+        "#メモ",
+        "#MochiかわいいToDo"
+      ],
+      "keywords": [
+        "リマインダー",
+        "予定",
+        "メモ",
+        "習慣",
+        "ルーティン",
+        "スケジュール"
+      ],
+      "keyline": "ToDoリスト・やることリスト・チェックリスト · 131種類のテーマ（5種類は無料、126種類はプレミアム）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "ToDoリストが、こんなにかわいい",
+          "benefit": "タップで完了"
+        },
+        {
+          "id": "b",
+          "lead": "タップで完了",
+          "benefit": "かわいいテーマ131種"
+        },
+        {
+          "id": "c",
+          "lead": "ホーム画面でサッと確認",
+          "benefit": "タップで完了"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi/ko": {
+      "app": "mochi",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/cb8715d5b3.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "할 일 목록이 이렇게 귀여워도 돼?",
+      "name": "Mochi: 귀여운 투두리스트 & 체크리스트",
+      "search": "Mochi 귀여운 투두리스트",
+      "tags": [
+        "#귀여운투두리스트체크리스트",
+        "#할일",
+        "#할일목록",
+        "#할일관리",
+        "#Mochi귀여운투두리스트"
+      ],
+      "keywords": [
+        "할일",
+        "할일목록",
+        "할일관리",
+        "투두",
+        "알림",
+        "메모"
+      ],
+      "keyline": "할 일 목록, 데일리 플래너, 위젯 · 131가지 테마(5가지는 무료, 126가지는 프리미엄)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "할 일 목록이 이렇게 귀여워도 돼?",
+          "benefit": "톡 누르면 완료"
+        },
+        {
+          "id": "b",
+          "lead": "톡 누르면 완료",
+          "benefit": "귀여운 테마 131가지"
+        },
+        {
+          "id": "c",
+          "lead": "홈 화면에 바로",
+          "benefit": "톡 누르면 완료"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi/pt-BR": {
+      "app": "mochi",
+      "locale": "pt-BR",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/fbea151e78.mp4",
+      "store_url": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "Sua lista de tarefas versão fofa",
+      "name": "Mochi: Lista fofa",
+      "search": "Mochi Lista fofa",
+      "tags": [
+        "#ListaFofa",
+        "#ListaDeTarefas",
+        "#Checklist",
+        "#MochiListaFofa"
+      ],
+      "keywords": [
+        "lembrete",
+        "afazeres",
+        "planner",
+        "notas",
+        "hábitos",
+        "rotina"
+      ],
+      "keyline": "Lista de tarefas e checklist · 131 temas (5 grátis, 126 com Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Sua lista de tarefas versão fofa",
+          "benefit": "Um toque e pronto"
+        },
+        {
+          "id": "b",
+          "lead": "Um toque e pronto",
+          "benefit": "131 temas fofos"
+        },
+        {
+          "id": "c",
+          "lead": "Direto na Tela de Início",
+          "benefit": "Um toque e pronto"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi/de": {
+      "app": "mochi",
+      "locale": "de",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/549a4b3356.mp4",
+      "store_url": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "Deine To-do-Liste, nur viel süßer",
+      "name": "Mochi: Süße To-do-Liste",
+      "search": "Mochi Süße To-do-Liste",
+      "tags": [
+        "#SüßeTodoListe",
+        "#Gewohnheiten",
+        "#Aufgabenliste",
+        "#MochiSüßeTodoListe"
+      ],
+      "keywords": [
+        "todo",
+        "aufgaben",
+        "erinnerung",
+        "planer",
+        "notizen",
+        "gewohnheiten"
+      ],
+      "keyline": "Aufgabenliste & Checkliste · 131 Designs (5 gratis, 126 mit Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Deine To-do-Liste, nur viel süßer",
+          "benefit": "Antippen und abhaken"
+        },
+        {
+          "id": "b",
+          "lead": "Antippen und abhaken",
+          "benefit": "131 süße Designs"
+        },
+        {
+          "id": "c",
+          "lead": "Direkt auf dem Home-Bildschirm",
+          "benefit": "Antippen und abhaken"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi/fr": {
+      "app": "mochi",
+      "locale": "fr",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9c6a7276b7.mp4",
+      "store_url": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=h7_mochi&mt=8",
+      "hook": "Ta liste de tâches, mais en mignon",
+      "name": "Mochi: Liste de tâches kawaii",
+      "search": "Mochi liste de tâches",
+      "tags": [
+        "#ListeDeTâchesKawaii",
+        "#Checklist",
+        "#Rappels",
+        "#MochiListeDeTâches"
+      ],
+      "keywords": [
+        "todo",
+        "ménage",
+        "agenda",
+        "notes",
+        "habitudes",
+        "routine"
+      ],
+      "keyline": "Liste de tâches kawaii · 131 thèmes (5 gratuits, 126 avec Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3aaf30866f847f2e",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Ta liste de tâches, mais en mignon",
+          "benefit": "Touche pour cocher"
+        },
+        {
+          "id": "b",
+          "lead": "Touche pour cocher",
+          "benefit": "131 thèmes mignons"
+        },
+        {
+          "id": "c",
+          "lead": "Directement sur l’écran d’accueil",
+          "benefit": "Touche pour cocher"
+        }
+      ],
+      "hook_best": "c"
+    },
     "countdaysnow/en": {
       "app": "countdaysnow",
       "locale": "en",
@@ -9462,7 +9808,7 @@
         "reminder",
         "routine"
       ],
-      "keyline": "Cute Checklist",
+      "keyline": "Cute Checklist · 131 themes (5 free, 126 with Premium)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -9514,7 +9860,7 @@
         "備忘錄",
         "習慣"
       ],
-      "keyline": "可愛待辦清單",
+      "keyline": "可愛待辦清單 · 131 款主題外觀（5 款免費、126 款需進階版）",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -9566,7 +9912,7 @@
         "ルーティン",
         "スケジュール"
       ],
-      "keyline": "ToDoリスト・やることリスト・チェックリスト",
+      "keyline": "ToDoリスト・やることリスト・チェックリスト · 131種類のテーマ（5種類は無料、126種類はプレミアム）",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -9618,7 +9964,7 @@
         "알림",
         "메모"
       ],
-      "keyline": "귀여운 투두리스트 & 체크리스트",
+      "keyline": "귀여운 투두리스트 & 체크리스트 · 131가지 테마(5가지는 무료, 126가지는 프리미엄)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -9669,7 +10015,7 @@
         "hábitos",
         "rotina"
       ],
-      "keyline": "Lista fofa",
+      "keyline": "Lista fofa · 131 temas (5 grátis, 126 com Premium)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -9720,7 +10066,7 @@
         "notizen",
         "gewohnheiten"
       ],
-      "keyline": "Aufgabenliste & Checkliste",
+      "keyline": "Aufgabenliste & Checkliste · 131 Designs (5 gratis, 126 mit Premium)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -9771,7 +10117,7 @@
         "habitudes",
         "routine"
       ],
-      "keyline": "Liste de tâches kawaii",
+      "keyline": "Liste de tâches kawaii · 131 thèmes (5 gratuits, 126 avec Premium)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17530,7 +17876,7 @@
         "reminder",
         "routine"
       ],
-      "keyline": "Cozy To-Do List Widget, Chores",
+      "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17581,7 +17927,7 @@
         "hábitos",
         "rotina"
       ],
-      "keyline": "Lista fofa",
+      "keyline": "Lista fofa · 131 temas (5 grátis, 126 com Premium)",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18356,7 +18702,7 @@
         "keycap",
         "typewriter"
       ],
-      "keyline": "Cute Themes for 40+ Languages",
+      "keyline": "Cute Themes for 40+ Languages · 8 themes included; the other 192 themes are unlocked with a one-time in-app purchase",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18406,7 +18752,7 @@
         "皮膚",
         "美化"
       ],
-      "keyline": "注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效",
+      "keyline": "注音倉頡速成都能打・40多國語言・鍵盤背景桌布＋按鍵音效 · 含 8 款主題；其餘 192 款主題以一次性 App 內購買解鎖",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18456,7 +18802,7 @@
         "パステル",
         "ネオン"
       ],
-      "keyline": "かわいいテーマ200種とキー音・日本語も韓国語も40言語以上",
+      "keyline": "かわいいテーマ200種とキー音・日本語も韓国語も40言語以上 · テーマ8種類が含まれます。残りの192種類のテーマは一度きりのApp内課金で使えるようになります",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18506,7 +18852,7 @@
         "젤리",
         "글래스"
       ],
-      "keyline": "귀여운 감성 200종·키소리·한글 등 40여 개 언어",
+      "keyline": "귀여운 감성 200종·키소리·한글 등 40여 개 언어 · 테마 8가지가 함께 들어 있어요. 나머지 192가지 테마는 1회성 앱 내 구입으로 잠금 해제돼요",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18555,7 +18901,7 @@
         "falthandy",
         "einhändig"
       ],
-      "keyline": "Süße Themes für 40+ Sprachen",
+      "keyline": "Süße Themes für 40+ Sprachen · 8 Designs stehen allen zur Verfügung; die übrigen 192 Designs werden mit einem einmaligen In-App-Kauf freigeschaltet",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18604,7 +18950,7 @@
         "cuqui",
         "estético"
       ],
-      "keyline": "Temas bonitos en 40+ idiomas",
+      "keyline": "Temas bonitos en 40+ idiomas · 8 temas incluidos para todos; los otros 192 temas se desbloquean con una compra única dentro de la app",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -18627,6 +18973,873 @@
           "id": "c",
           "lead": "Modo una mano a izquierda o derecha",
           "benefit": "Cambia de idioma con una tecla"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "lumibopomofo_d/zh-Hant": {
+      "app": "lumibopomofo_d",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/c48e68fd52.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=h7_lumibopomofo_d&mt=8",
+      "hook": "注音都認得卻拼不出音？",
+      "name": "Lumi注音星球：學注音符號",
+      "search": "Lumi注音星球",
+      "tags": [
+        "#台灣注音",
+        "#注音拼音",
+        "#拼音練習",
+        "#聲調",
+        "#Lumi注音星球"
+      ],
+      "keywords": [
+        "注音符號",
+        "學注音",
+        "注音練習",
+        "台灣注音",
+        "注音拼音",
+        "拼音練習"
+      ],
+      "keyline": "注音遊戲：聽音、描寫、拼音",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "59dc4c2924a7df69",
+        "real_recording": true,
+        "rules": "2026-10-18"
+      },
+      "base": "lumibopomofo",
+      "variant": "d",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "注音都認得，卻拼不出音？",
+          "benefit": "聲母、介音、韻母，串成一個音"
+        },
+        {
+          "id": "b",
+          "lead": "聲母、介音、韻母，串成一個音",
+          "benefit": "跟著筆順，一筆一畫描"
+        },
+        {
+          "id": "c",
+          "lead": "聽聲音，選對注音",
+          "benefit": "聲母、介音、韻母，串成一個音"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "lumibopomofo_e/ja": {
+      "app": "lumibopomofo_e",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/007e3d0ec9.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6773017109?pt=118326163&ct=h7_lumibopomofo_e&mt=8",
+      "hook": "注音符号の書き順、あいまいなまま？",
+      "name": "Lumi ボポモフォ",
+      "search": "Lumi ボポモフォ",
+      "tags": [
+        "#台湾",
+        "#声調",
+        "#書き順",
+        "#なぞり書き",
+        "#Lumiボポモフォ"
+      ],
+      "keywords": [
+        "台湾華語",
+        "華語",
+        "北京語",
+        "台湾",
+        "声調",
+        "書き順"
+      ],
+      "keyline": "注音符号で中国語の発音あそび",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "4d36d03d1e2b256b",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "lumibopomofo",
+      "variant": "e",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "注音符号の書き順、あいまいなまま？",
+          "benefit": "指で一画ずつ、なぞって覚える"
+        },
+        {
+          "id": "b",
+          "lead": "指で一画ずつ、なぞって覚える",
+          "benefit": "まず音を聞いて、合う記号をえらぶ"
+        },
+        {
+          "id": "c",
+          "lead": "声母・介音・韻母を、つないで音節に",
+          "benefit": "指で一画ずつ、なぞって覚える"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_c/en": {
+      "app": "mochi_c",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eebab35bfc.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=h7_mochi_c&mt=8",
+      "hook": "Ignoring your boring to-do list?",
+      "name": "Mochi: Cute Checklist",
+      "search": "Mochi Cute Checklist",
+      "tags": [
+        "#CozyToDoListWidget",
+        "#Chores",
+        "#Cute",
+        "#MochiCuteChecklist"
+      ],
+      "keywords": [
+        "planner",
+        "todo",
+        "aesthetic",
+        "daily",
+        "reminder",
+        "routine"
+      ],
+      "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "d18d6ecb0cbb3db2",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "c",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Ignoring your boring to-do list?",
+          "benefit": "Every task gets its own emoji"
+        },
+        {
+          "id": "b",
+          "lead": "Every task gets its own emoji",
+          "benefit": "Reminders keep you on track"
+        },
+        {
+          "id": "c",
+          "lead": "Switch between cute themes",
+          "benefit": "Every task gets its own emoji"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_cleaning/zh-Hant": {
+      "app": "mochi_cleaning",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/5609567e7b.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=h7_mochi_cleaning&mt=8",
+      "hook": "年末大掃除待辦事項一次列好",
+      "name": "Mochi: 可愛待辦清單",
+      "search": "Mochi 可愛待辦清單",
+      "tags": [
+        "#提醒",
+        "#備忘錄",
+        "#習慣",
+        "#計畫",
+        "#Mochi可愛待辦清單"
+      ],
+      "keywords": [
+        "代辦事項",
+        "任務清單",
+        "日程",
+        "提醒",
+        "備忘錄",
+        "習慣"
+      ],
+      "keyline": "待辦清單・待辦事項・療癒手帳 · 131 款主題外觀（5 款免費、126 款需進階版）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "074add1dac814ed6",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-10",
+        "to": "2026-12-31"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "年末大掃除，待辦事項一次列好",
+          "benefit": "廚房、衣櫃、窗戶…點一下就完成"
+        },
+        {
+          "id": "b",
+          "lead": "廚房、衣櫃、窗戶…點一下就完成",
+          "benefit": "131 款可愛主題"
+        },
+        {
+          "id": "c",
+          "lead": "直接放在主畫面",
+          "benefit": "廚房、衣櫃、窗戶…點一下就完成"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_cleaning/ja": {
+      "app": "mochi_cleaning",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/5f07b56493.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=h7_mochi_cleaning&mt=8",
+      "hook": "年末の大掃除やることリスト",
+      "name": "Mochi: かわいいToDoリスト・タスク管理",
+      "search": "Mochi かわいいToDo",
+      "tags": [
+        "#習慣",
+        "#ルーティン",
+        "#スケジュール",
+        "#買い物",
+        "#MochiかわいいToDo"
+      ],
+      "keywords": [
+        "リマインダー",
+        "予定",
+        "メモ",
+        "習慣",
+        "ルーティン",
+        "スケジュール"
+      ],
+      "keyline": "ToDoリスト・やることリスト・チェックリスト · 131種類のテーマ（5種類は無料、126種類はプレミアム）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "074add1dac814ed6",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-10",
+        "to": "2026-12-31"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "年末の大掃除、やることリスト",
+          "benefit": "キッチン、窓、玄関…タップで完了"
+        },
+        {
+          "id": "b",
+          "lead": "キッチン、窓、玄関…タップで完了",
+          "benefit": "かわいいテーマ131種"
+        },
+        {
+          "id": "c",
+          "lead": "ホーム画面でサッと確認",
+          "benefit": "キッチン、窓、玄関…タップで完了"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_cleaning/ko": {
+      "app": "mochi_cleaning",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a9610c9e47.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=h7_mochi_cleaning&mt=8",
+      "hook": "연말 대청소 체크리스트",
+      "name": "Mochi: 귀여운 투두리스트 & 체크리스트",
+      "search": "Mochi 귀여운 투두리스트",
+      "tags": [
+        "#투두",
+        "#알림",
+        "#메모",
+        "#습관",
+        "#Mochi귀여운투두리스트"
+      ],
+      "keywords": [
+        "할일",
+        "할일목록",
+        "할일관리",
+        "투두",
+        "알림",
+        "메모"
+      ],
+      "keyline": "귀여운 투두리스트 & 체크리스트 · 131가지 테마(5가지는 무료, 126가지는 프리미엄)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "074add1dac814ed6",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-10",
+        "to": "2026-12-31"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "연말 대청소 체크리스트",
+          "benefit": "주방, 옷장, 창문…톡 누르면 완료"
+        },
+        {
+          "id": "b",
+          "lead": "주방, 옷장, 창문…톡 누르면 완료",
+          "benefit": "귀여운 테마 131가지"
+        },
+        {
+          "id": "c",
+          "lead": "홈 화면에 바로",
+          "benefit": "주방, 옷장, 창문…톡 누르면 완료"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_d/ja": {
+      "app": "mochi_d",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6f2bf9ca04.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=h7_mochi_d&mt=8",
+      "hook": "ToDoアプリ、また三日坊主？",
+      "name": "Mochi: かわいいToDoリスト・タスク管理",
+      "search": "Mochi かわいいToDo",
+      "tags": [
+        "#習慣",
+        "#ルーティン",
+        "#スケジュール",
+        "#買い物",
+        "#MochiかわいいToDo"
+      ],
+      "keywords": [
+        "リマインダー",
+        "予定",
+        "メモ",
+        "習慣",
+        "ルーティン",
+        "スケジュール"
+      ],
+      "keyline": "ToDoリスト・やることリスト・チェックリスト · 131種類のテーマ（5種類は無料、126種類はプレミアム）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "3c82cc05f30efe84",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "d",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "ToDoアプリ、また三日坊主？",
+          "benefit": "丸をタップするたび、気持ちが軽くなる"
+        },
+        {
+          "id": "b",
+          "lead": "丸をタップするたび、気持ちが軽くなる",
+          "benefit": "タスクごとに、絵文字をそえて"
+        },
+        {
+          "id": "c",
+          "lead": "気分に合わせて、テーマを着せ替え",
+          "benefit": "丸をタップするたび、気持ちが軽くなる"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_newyear/en": {
+      "app": "mochi_newyear",
+      "locale": "en",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f8ca35c7d7.mp4",
+      "store_url": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "New Year goals? Cute to do list",
+      "name": "Mochi: Cute Checklist",
+      "search": "Mochi Cute Checklist",
+      "tags": [
+        "#CozyToDoListWidget",
+        "#Chores",
+        "#Cute",
+        "#MochiCuteChecklist"
+      ],
+      "keywords": [
+        "planner",
+        "todo",
+        "aesthetic",
+        "daily",
+        "reminder",
+        "routine"
+      ],
+      "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "New Year goals? Cute to do list",
+          "benefit": "Habits and routines, tap to check off"
+        },
+        {
+          "id": "b",
+          "lead": "Habits and routines, tap to check off",
+          "benefit": "131 cute themes"
+        },
+        {
+          "id": "c",
+          "lead": "Right on your Home Screen",
+          "benefit": "Habits and routines, tap to check off"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_newyear/zh-Hant": {
+      "app": "mochi_newyear",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/1a41041bed.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "新年新計畫放進可愛待辦",
+      "name": "Mochi: 可愛待辦清單",
+      "search": "Mochi 可愛待辦清單",
+      "tags": [
+        "#提醒",
+        "#備忘錄",
+        "#習慣",
+        "#計畫",
+        "#Mochi可愛待辦清單"
+      ],
+      "keywords": [
+        "代辦事項",
+        "任務清單",
+        "日程",
+        "提醒",
+        "備忘錄",
+        "習慣"
+      ],
+      "keyline": "待辦清單・待辦事項・療癒手帳 · 131 款主題外觀（5 款免費、126 款需進階版）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "新年新計畫，放進可愛待辦",
+          "benefit": "習慣和日常，點一下就打勾"
+        },
+        {
+          "id": "b",
+          "lead": "習慣和日常，點一下就打勾",
+          "benefit": "131 款可愛主題"
+        },
+        {
+          "id": "c",
+          "lead": "直接放在主畫面",
+          "benefit": "習慣和日常，點一下就打勾"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_newyear/ja": {
+      "app": "mochi_newyear",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/03895b4df8.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "新年の目標を todoリストに",
+      "name": "Mochi: かわいいToDoリスト・タスク管理",
+      "search": "Mochi かわいいToDo",
+      "tags": [
+        "#習慣",
+        "#ルーティン",
+        "#スケジュール",
+        "#買い物",
+        "#MochiかわいいToDo"
+      ],
+      "keywords": [
+        "リマインダー",
+        "予定",
+        "メモ",
+        "習慣",
+        "ルーティン",
+        "スケジュール"
+      ],
+      "keyline": "ToDoリスト・やることリスト・チェックリスト · 131種類のテーマ（5種類は無料、126種類はプレミアム）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "新年の目標を todoリストに",
+          "benefit": "習慣もルーティンも、タップでチェック"
+        },
+        {
+          "id": "b",
+          "lead": "習慣もルーティンも、タップでチェック",
+          "benefit": "かわいいテーマ131種"
+        },
+        {
+          "id": "c",
+          "lead": "ホーム画面でサッと確認",
+          "benefit": "習慣もルーティンも、タップでチェック"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_newyear/ko": {
+      "app": "mochi_newyear",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7c1f1e109c.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "새해 목표는 귀여운 플래너에",
+      "name": "Mochi: 귀여운 투두리스트 & 체크리스트",
+      "search": "Mochi 귀여운 투두리스트",
+      "tags": [
+        "#투두",
+        "#알림",
+        "#메모",
+        "#습관",
+        "#Mochi귀여운투두리스트"
+      ],
+      "keywords": [
+        "할일",
+        "할일목록",
+        "할일관리",
+        "투두",
+        "알림",
+        "메모"
+      ],
+      "keyline": "할 일 목록, 데일리 플래너, 위젯 · 131가지 테마(5가지는 무료, 126가지는 프리미엄)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "새해 목표는 귀여운 플래너에",
+          "benefit": "습관도 루틴도 톡 누르면 체크"
+        },
+        {
+          "id": "b",
+          "lead": "습관도 루틴도 톡 누르면 체크",
+          "benefit": "귀여운 테마 131가지"
+        },
+        {
+          "id": "c",
+          "lead": "홈 화면에 바로",
+          "benefit": "습관도 루틴도 톡 누르면 체크"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_newyear/pt-BR": {
+      "app": "mochi_newyear",
+      "locale": "pt-BR",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/640c627fe2.mp4",
+      "store_url": "https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "Metas de Ano Novo na lista de tarefas",
+      "name": "Mochi: Lista fofa",
+      "search": "Mochi Lista fofa",
+      "tags": [
+        "#ListaDeTarefas",
+        "#Fofa",
+        "#Lembrete",
+        "#MochiListaFofa"
+      ],
+      "keywords": [
+        "lembrete",
+        "afazeres",
+        "planner",
+        "notas",
+        "hábitos",
+        "rotina"
+      ],
+      "keyline": "Lista de tarefas e checklist · 131 temas (5 grátis, 126 com Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Metas de Ano Novo na lista de tarefas",
+          "benefit": "Hábitos e rotinas: um toque e pronto"
+        },
+        {
+          "id": "b",
+          "lead": "Hábitos e rotinas: um toque e pronto",
+          "benefit": "131 temas fofos"
+        },
+        {
+          "id": "c",
+          "lead": "Direto na Tela de Início",
+          "benefit": "Hábitos e rotinas: um toque e pronto"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_newyear/de": {
+      "app": "mochi_newyear",
+      "locale": "de",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/4994827365.mp4",
+      "store_url": "https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "Neujahrsvorsätze auf deiner To-do-Liste",
+      "name": "Mochi: Süße To-do-Liste",
+      "search": "Mochi Süße To-do-Liste",
+      "tags": [
+        "#Gewohnheiten",
+        "#TodoListe",
+        "#Aufgaben",
+        "#MochiSüßeTodoListe"
+      ],
+      "keywords": [
+        "todo",
+        "aufgaben",
+        "erinnerung",
+        "planer",
+        "notizen",
+        "gewohnheiten"
+      ],
+      "keyline": "Aufgabenliste & Checkliste · 131 Designs (5 gratis, 126 mit Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Neujahrsvorsätze auf deiner To-do-Liste",
+          "benefit": "Gewohnheiten und Routinen antippen und abhaken"
+        },
+        {
+          "id": "b",
+          "lead": "Gewohnheiten und Routinen antippen und abhaken",
+          "benefit": "131 süße Designs"
+        },
+        {
+          "id": "c",
+          "lead": "Direkt auf dem Home-Bildschirm",
+          "benefit": "Gewohnheiten und Routinen antippen und abhaken"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_newyear/fr": {
+      "app": "mochi_newyear",
+      "locale": "fr",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/355fb6bb37.mp4",
+      "store_url": "https://apps.apple.com/fr/app/id6785004775?pt=118326163&ct=h7_mochi_newyear&mt=8",
+      "hook": "Tes résolutions sur ta liste de tâches",
+      "name": "Mochi: Liste de tâches kawaii",
+      "search": "Mochi liste de tâches",
+      "tags": [
+        "#Liste",
+        "#Tâches",
+        "#Kawaii",
+        "#MochiListeDeTâches"
+      ],
+      "keywords": [
+        "todo",
+        "ménage",
+        "agenda",
+        "notes",
+        "habitudes",
+        "routine"
+      ],
+      "keyline": "Liste de tâches kawaii · 131 thèmes (5 gratuits, 126 avec Premium)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "c43a10ad25248d24",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "season",
+      "window": {
+        "from": "2026-12-26",
+        "to": "2027-01-15"
+      },
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "Tes résolutions sur ta liste de tâches",
+          "benefit": "Habitudes et routines : touche pour cocher"
+        },
+        {
+          "id": "b",
+          "lead": "Habitudes et routines : touche pour cocher",
+          "benefit": "131 thèmes mignons"
+        },
+        {
+          "id": "c",
+          "lead": "Directement sur l’écran d’accueil",
+          "benefit": "Habitudes et routines : touche pour cocher"
+        }
+      ],
+      "hook_best": "c"
+    },
+    "mochi_e/zh-Hant": {
+      "app": "mochi_e",
+      "locale": "zh-Hant",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/3671db7bf4.mp4",
+      "store_url": "https://apps.apple.com/tw/app/id6785004775?pt=118326163&ct=h7_mochi_e&mt=8",
+      "hook": "去超市老是漏買一樣？",
+      "name": "Mochi: 可愛待辦清單",
+      "search": "Mochi 可愛待辦清單",
+      "tags": [
+        "#提醒",
+        "#備忘錄",
+        "#習慣",
+        "#計畫",
+        "#Mochi可愛待辦清單"
+      ],
+      "keywords": [
+        "代辦事項",
+        "任務清單",
+        "日程",
+        "提醒",
+        "備忘錄",
+        "習慣"
+      ],
+      "keyline": "待辦清單・待辦事項・療癒手帳 · 131 款主題外觀（5 款免費、126 款需進階版）",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "f1803530a43636d6",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "e",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "去超市，老是漏買一樣？",
+          "benefit": "購物清單，買到就輕點打勾"
+        },
+        {
+          "id": "b",
+          "lead": "購物清單，買到就輕點打勾",
+          "benefit": "清單放上主畫面，出門前看一眼"
+        },
+        {
+          "id": "c",
+          "lead": "還有提醒，幫你記著",
+          "benefit": "購物清單，買到就輕點打勾"
+        }
+      ],
+      "hook_best": "b"
+    },
+    "mochi_f/ko": {
+      "app": "mochi_f",
+      "locale": "ko",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/b41db18d13.mp4",
+      "store_url": "https://apps.apple.com/kr/app/id6785004775?pt=118326163&ct=h7_mochi_f&mt=8",
+      "hook": "아침 루틴, 자꾸 빼먹나요?",
+      "name": "Mochi: 귀여운 투두리스트 & 체크리스트",
+      "search": "Mochi 귀여운 투두리스트",
+      "tags": [
+        "#투두",
+        "#알림",
+        "#메모",
+        "#습관",
+        "#Mochi귀여운투두리스트"
+      ],
+      "keywords": [
+        "할일",
+        "할일목록",
+        "할일관리",
+        "투두",
+        "알림",
+        "메모"
+      ],
+      "keyline": "귀여운 투두리스트 & 체크리스트 · 131가지 테마(5가지는 무료, 126가지는 프리미엄)",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "17b2a6758e34b684",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "mochi",
+      "variant": "f",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "아침 루틴, 자꾸 빼먹나요?",
+          "benefit": "할 일마다 작은 이모지를"
+        },
+        {
+          "id": "b",
+          "lead": "할 일마다 작은 이모지를",
+          "benefit": "중요한 일은 알림으로"
+        },
+        {
+          "id": "c",
+          "lead": "테마를 바꿔 가며 귀엽게",
+          "benefit": "할 일마다 작은 이모지를"
         }
       ],
       "hook_best": "c"
@@ -18795,79 +20008,6 @@
           "#다이어리",
           "#스케줄",
           "#스케줄러"
-        ]
-      }
-    },
-    "mochi": {
-      "en": {
-        "keywords": [
-          "planner",
-          "todo",
-          "aesthetic",
-          "daily",
-          "reminder",
-          "routine"
-        ],
-        "keyline": "Cute Checklist",
-        "tags": [
-          "#CuteChecklist",
-          "#CozyToDoListWidget",
-          "#ToDo",
-          "#MochiCuteChecklist"
-        ]
-      },
-      "zh-Hant": {
-        "keywords": [
-          "代辦事項",
-          "任務清單",
-          "日程",
-          "提醒",
-          "備忘錄",
-          "習慣"
-        ],
-        "keyline": "可愛待辦清單",
-        "tags": [
-          "#可愛待辦清單",
-          "#代辦事項",
-          "#任務清單",
-          "#日程",
-          "#Mochi可愛待辦清單"
-        ]
-      },
-      "ja": {
-        "keywords": [
-          "リマインダー",
-          "予定",
-          "メモ",
-          "習慣",
-          "ルーティン",
-          "スケジュール"
-        ],
-        "keyline": "ToDoリスト・やることリスト・チェックリスト",
-        "tags": [
-          "#かわいいToDoリストタスク管理",
-          "#リマインダー",
-          "#予定",
-          "#メモ",
-          "#MochiかわいいToDo"
-        ]
-      },
-      "ko": {
-        "keywords": [
-          "할일",
-          "할일목록",
-          "할일관리",
-          "투두",
-          "알림",
-          "메모"
-        ],
-        "keyline": "귀여운 투두리스트 & 체크리스트",
-        "tags": [
-          "#귀여운투두리스트체크리스트",
-          "#할일",
-          "#할일목록",
-          "#할일관리",
-          "#Mochi귀여운할일"
         ]
       }
     },
@@ -24058,18 +25198,30 @@
       "floor": true
     },
     {
+      "date": "2026-12-23",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_cleaning/ja",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-23",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_cleaning/ja",
+      "daily_extra": true
+    },
+    {
       "date": "2026-12-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/zh-Hant",
-      "floor": true
+      "clip": "lumibopomofo_d/zh-Hant"
     },
     {
       "date": "2026-12-24",
       "slot": 1,
       "channel": "telegram",
-      "clip": "gmoneylite_b/ko",
-      "floor": true
+      "clip": "lumibopomofo_d/zh-Hant"
     },
     {
       "date": "2026-12-24",
@@ -24081,42 +25233,53 @@
       "date": "2026-12-24",
       "slot": 9,
       "channel": "telegram",
-      "clip": "caldaily/zh-Hant",
+      "clip": "notesstudio100/ru",
       "floor": true
     },
     {
       "date": "2026-12-24",
       "slot": 15,
       "channel": "threads",
-      "clip": "shotinbox/en",
-      "floor": true
+      "clip": "mochi_c/en"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_cleaning/ko",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_cleaning/ko",
+      "daily_extra": true
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "instagram",
-      "clip": "countdaysnow_b/zh-Hant",
-      "floor": true
+      "clip": "gbago/ko"
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "gmoneylite_b/ko",
+      "floor": true
     },
     {
       "date": "2026-12-25",
       "slot": 1,
       "channel": "threads",
-      "clip": "aibriefpack/zh-Hant",
-      "floor": true
+      "clip": "onepageppt/zh-Hant"
     },
     {
       "date": "2026-12-25",
       "slot": 9,
       "channel": "telegram",
-      "clip": "notesstudio100/ru",
-      "floor": true
+      "clip": "lumibopomofopro_t10/ja"
     },
     {
       "date": "2026-12-25",
@@ -24128,13 +25291,27 @@
       "date": "2026-12-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "dbhalo/en"
+      "clip": "unblurry/en"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_cleaning/zh-Hant",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-25",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_cleaning/zh-Hant",
+      "daily_extra": true
     },
     {
       "date": "2026-12-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "scanto/ja",
+      "clip": "maskmyfile/zh-Hant",
       "floor": true
     },
     {
@@ -24153,34 +25330,39 @@
       "date": "2026-12-26",
       "slot": 9,
       "channel": "telegram",
-      "clip": "metrotimehelper/de"
-    },
-    {
-      "date": "2026-12-26",
-      "slot": 15,
-      "channel": "telegram",
-      "clip": "lumimission_b/ar",
-      "floor": true
+      "clip": "aim990_t10b/vi"
     },
     {
       "date": "2026-12-26",
       "slot": 15,
       "channel": "threads",
-      "clip": "sereno/en",
-      "floor": true
+      "clip": "mochi_newyear/en"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/en",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_newyear/en",
+      "daily_extra": true
     },
     {
       "date": "2026-12-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant",
-      "floor": true
+      "clip": "lumibopomofo_e/ja"
     },
     {
       "date": "2026-12-27",
       "slot": 1,
       "channel": "telegram",
-      "clip": "battai/ko"
+      "clip": "lumibopomofo_e/ja"
     },
     {
       "date": "2026-12-27",
@@ -24190,41 +25372,67 @@
     },
     {
       "date": "2026-12-27",
+      "slot": 8,
+      "channel": "telegram",
+      "clip": "battai/en"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "metrotimehelper/de"
+    },
+    {
+      "date": "2026-12-27",
       "slot": 15,
       "channel": "telegram",
-      "clip": "keymochi/es"
+      "clip": "lumimission_b/ar",
+      "floor": true
     },
     {
       "date": "2026-12-27",
       "slot": 15,
       "channel": "threads",
-      "clip": "maskmyfile/en"
+      "clip": "battai/en"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/pt-BR",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_newyear/pt-BR",
+      "daily_extra": true
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "moneytag/ja",
+      "clip": "countdaysnow_b/zh-Hant",
       "floor": true
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "telegram",
-      "clip": "aim990/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "ledmovingtext/en",
-      "floor": true
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2026-12-28",
-      "slot": 15,
+      "slot": 8,
       "channel": "telegram",
-      "clip": "stayclock/ar"
+      "clip": "keymochi/es"
     },
     {
       "date": "2026-12-28",
@@ -24233,11 +25441,24 @@
       "clip": "onepageppt/en"
     },
     {
+      "date": "2026-12-28",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/de",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-28",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_newyear/de",
+      "daily_extra": true
+    },
+    {
       "date": "2026-12-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "savetag/zh-Hant",
-      "floor": true
+      "clip": "unblurry/ja"
     },
     {
       "date": "2026-12-29",
@@ -24249,409 +25470,527 @@
       "date": "2026-12-29",
       "slot": 1,
       "channel": "threads",
-      "clip": "unblurry/zh-Hant"
+      "clip": "mochi_e/zh-Hant"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": 15,
+      "channel": "telegram",
+      "clip": "stayclock/ar"
     },
     {
       "date": "2026-12-29",
       "slot": 15,
       "channel": "threads",
-      "clip": "cvdesk/en"
+      "clip": "dbhalo/en"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/fr",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-29",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_newyear/fr",
+      "daily_extra": true
     },
     {
       "date": "2026-12-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock/ko"
+      "clip": "stayclock_t10/ja"
     },
     {
       "date": "2026-12-30",
       "slot": 1,
       "channel": "telegram",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "battai/ko"
     },
     {
       "date": "2026-12-30",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumibopomofo_t10/zh-Hant"
+      "clip": "lumibopomofo_d/zh-Hant"
     },
     {
       "date": "2026-12-30",
-      "slot": 8,
+      "slot": 15,
+      "channel": "threads",
+      "clip": "maskmyfile/en"
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/ja",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-30",
+      "slot": 22,
       "channel": "telegram",
-      "clip": "battai/en"
+      "clip": "mochi_newyear/ja",
+      "daily_extra": true
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "battai/zh-Hant"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "aim990/zh-Hant"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "unblurry/zh-Hant"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "cvdesk/en"
+    },
+    {
+      "date": "2026-12-31",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/ko",
+      "daily_extra": true
+    },
+    {
+      "date": "2026-12-31",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_newyear/ko",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-01",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "mochi_newyear/zh-Hant"
+    },
+    {
+      "date": "2027-01-01",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "stayclock/ja"
+    },
+    {
+      "date": "2027-01-01",
       "slot": 15,
       "channel": "threads",
       "clip": "gmoneylite/en"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_newyear/zh-Hant",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-01",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_newyear/zh-Hant",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-02",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/zh-Hant"
+      "clip": "stayclock/ko"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "slot": 1,
       "channel": "telegram",
-      "clip": "stayclock/ja"
+      "clip": "metrotimehelper/zh-Hant"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "slot": 1,
       "channel": "threads",
-      "clip": "battai/zh-Hant"
+      "clip": "lumibopomofo_t10/zh-Hant"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "slot": 15,
       "channel": "threads",
       "clip": "lumibopomofopro/en"
     },
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_c/en",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_c/en",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-03",
       "slot": 1,
       "channel": "instagram",
       "clip": "battai_t10b/zh-Hant"
     },
     {
-      "date": "2027-01-01",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-01",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "unblurry_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-01",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "cvdesk_t10/en"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry_b/ja"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "caldaily_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "stayclock/zh-Hant"
-    },
-    {
-      "date": "2027-01-02",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumibopomofo_b/en"
-    },
-    {
-      "date": "2027-01-03",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry/zh-Hant"
-    },
-    {
       "date": "2027-01-03",
       "slot": 1,
       "channel": "telegram",
-      "clip": "stayclock/zh-Hant"
+      "clip": "caldaily/zh-Hant"
     },
     {
       "date": "2027-01-03",
       "slot": 1,
       "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-03",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "gmoneylite_b/en"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "battai/ko"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry/zh-Hant"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "maskmyfile/zh-Hant"
-    },
-    {
-      "date": "2027-01-04",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "unblurry/en"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "gbago/ko"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "stayclock_t10/ja"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "cvdesk/zh-Hant"
-    },
-    {
-      "date": "2027-01-05",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "lumibopomofo_c/en"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry_b/ko"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "stayclock/ko"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumibopomofopro/zh-Hant"
-    },
-    {
-      "date": "2027-01-06",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "aim990/en"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "unblurry_b/ko"
-    },
-    {
-      "date": "2027-01-07",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lockhour_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-07",
       "slot": 15,
       "channel": "threads",
       "clip": "unblurry_b/en"
     },
     {
-      "date": "2027-01-08",
-      "slot": 1,
+      "date": "2027-01-03",
+      "slot": 18,
       "channel": "instagram",
-      "clip": "battai/zh-Hant"
+      "clip": "mochi_d/ja",
+      "daily_extra": true
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-03",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_d/ja",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry/zh-Hant"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/zh-Hant"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "stayclock/zh-Hant"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "stayclock/zh-Hant"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "cvdesk_t10/en"
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_f/ko",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-04",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_f/ko",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-05",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry_b/ja"
+    },
+    {
+      "date": "2027-01-05",
       "slot": 1,
       "channel": "telegram",
       "clip": "lumimission_b/zh-Hant"
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-05",
       "slot": 1,
       "channel": "threads",
-      "clip": "onepageppt/zh-Hant"
+      "clip": "maskmyfile/zh-Hant"
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-05",
       "slot": 15,
       "channel": "threads",
-      "clip": "battai/en"
+      "clip": "lumibopomofo_b/en"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-05",
+      "slot": 18,
+      "channel": "instagram",
+      "clip": "mochi_e/zh-Hant",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-05",
+      "slot": 22,
+      "channel": "telegram",
+      "clip": "mochi_e/zh-Hant",
+      "daily_extra": true
+    },
+    {
+      "date": "2027-01-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ko"
+      "clip": "battai/ko"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-06",
       "slot": 1,
       "channel": "threads",
-      "clip": "aim990/zh-Hant"
+      "clip": "battai/zh-Hant"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-06",
       "slot": 15,
       "channel": "threads",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "gmoneylite_b/en"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "unblurry_b/ko"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-07",
       "slot": 1,
       "channel": "telegram",
-      "clip": "unblurry/ko"
+      "clip": "unblurry_b/ko"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-07",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour/zh-Hant"
+      "clip": "countdaysnow_b/zh-Hant"
     },
     {
-      "date": "2027-01-10",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "sereno_brown/en"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lockhour_b/zh-Hant"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimathpro/zh-Hant"
-    },
-    {
-      "date": "2027-01-11",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "aibriefpack/en"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry_t10b/ja"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimissionpro/zh-Hant"
-    },
-    {
-      "date": "2027-01-12",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "photocream/en"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990_t10b/vi"
-    },
-    {
-      "date": "2027-01-13",
-      "slot": 1,
+      "date": "2027-01-07",
+      "slot": 9,
       "channel": "telegram",
-      "clip": "unblurry_t10b/ja"
+      "clip": "stayclock/ko"
     },
     {
-      "date": "2027-01-13",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "sereno/zh-Hant"
-    },
-    {
-      "date": "2027-01-13",
+      "date": "2027-01-07",
       "slot": 15,
       "channel": "threads",
       "clip": "lockhour_b/en"
     },
     {
-      "date": "2027-01-14",
+      "date": "2027-01-08",
       "slot": 1,
       "channel": "instagram",
+      "clip": "battai_t10/ko"
+    },
+    {
+      "date": "2027-01-08",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "cvdesk/zh-Hant"
+    },
+    {
+      "date": "2027-01-08",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumibopomofo_c/en"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumibopomofopro/zh-Hant"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumibopomofopro/zh-Hant"
+    },
+    {
+      "date": "2027-01-09",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "aim990/en"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry/ko"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry/ko"
+    },
+    {
+      "date": "2027-01-10",
+      "slot": 1,
+      "channel": "threads",
       "clip": "lockhour/zh-Hant"
     },
     {
-      "date": "2027-01-14",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "hourstag/zh-Hant"
-    },
-    {
-      "date": "2027-01-14",
+      "date": "2027-01-10",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimathpro/en"
+      "clip": "sereno/en"
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock_t10/ja"
+      "clip": "savetag/zh-Hant"
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-11",
       "slot": 1,
       "channel": "threads",
-      "clip": "photocream/zh-Hant"
+      "clip": "aibriefpack/zh-Hant"
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-11",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimissionpro/en"
+      "clip": "shotinbox/en"
     },
     {
-      "date": "2027-01-16",
+      "date": "2027-01-12",
       "slot": 1,
       "channel": "instagram",
+      "clip": "lumibopomofopro_t10/ja"
+    },
+    {
+      "date": "2027-01-12",
+      "slot": 1,
+      "channel": "threads",
       "clip": "aim990/zh-Hant"
     },
     {
+      "date": "2027-01-12",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "ledmovingtext/en"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "unblurry_t10b/ja"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "unblurry_t10b/ja"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lockhour_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-13",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "sereno_brown/en"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lockhour_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimathpro/zh-Hant"
+    },
+    {
+      "date": "2027-01-14",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "aibriefpack/en"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990_t10b/vi"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimissionpro/zh-Hant"
+    },
+    {
+      "date": "2027-01-15",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "photocream/en"
+    },
+    {
+      "date": "2027-01-16",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "tripbeecute/zh-Hant"
+    },
+    {
       "date": "2027-01-16",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumiletterspro/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
       "date": "2027-01-16",
@@ -24663,155 +26002,153 @@
       "date": "2027-01-16",
       "slot": 15,
       "channel": "threads",
-      "clip": "sereno_storm/en"
+      "clip": "hourstag/en"
     },
     {
       "date": "2027-01-17",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lockhour/zh-Hant"
+    },
+    {
+      "date": "2027-01-17",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumiletterspro/zh-Hant"
+    },
+    {
+      "date": "2027-01-17",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimathpro/en"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/zh-Hant"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-18",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "lumimissionpro/en"
+    },
+    {
+      "date": "2027-01-19",
       "slot": 1,
       "channel": "instagram",
       "clip": "sereno/zh-Hant"
     },
     {
-      "date": "2027-01-17",
+      "date": "2027-01-19",
       "slot": 1,
       "channel": "threads",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "hourstag/zh-Hant"
     },
     {
-      "date": "2027-01-17",
+      "date": "2027-01-19",
       "slot": 15,
       "channel": "threads",
-      "clip": "hourstag/en"
+      "clip": "sereno_storm/en"
     },
     {
-      "date": "2027-01-18",
+      "date": "2027-01-20",
       "slot": 1,
       "channel": "instagram",
       "clip": "ledmovingtext_b/ja"
     },
     {
-      "date": "2027-01-18",
+      "date": "2027-01-20",
       "slot": 1,
       "channel": "threads",
-      "clip": "dailymatelite/zh-Hant"
+      "clip": "metrotimehelper/zh-Hant"
     },
     {
-      "date": "2027-01-18",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "tripplanet/en"
-    },
-    {
-      "date": "2027-01-19",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "photocream/zh-Hant"
-    },
-    {
-      "date": "2027-01-19",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumiletters_t10/zh-Hant"
-    },
-    {
-      "date": "2027-01-19",
+      "date": "2027-01-20",
       "slot": 15,
       "channel": "threads",
       "clip": "lumiletterspro/en"
     },
     {
-      "date": "2027-01-20",
+      "date": "2027-01-21",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "photocream/zh-Hant"
+    },
+    {
+      "date": "2027-01-21",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "dailymatelite/zh-Hant"
+    },
+    {
+      "date": "2027-01-21",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "tripplanet/en"
+    },
+    {
+      "date": "2027-01-22",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "moneytag/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-01-22",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumiletters_t10/zh-Hant"
+    },
+    {
+      "date": "2027-01-22",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "mochidonestamp/en"
+    },
+    {
+      "date": "2027-01-23",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "ledmovingtext/zh-Hant"
+    },
+    {
+      "date": "2027-01-23",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "caldaily/zh-Hant"
+    },
+    {
+      "date": "2027-01-23",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "metrotimehelper/en"
+    },
+    {
+      "date": "2027-01-24",
       "slot": 1,
       "channel": "instagram",
       "clip": "metrotimehelper/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-01-20",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "mochidonestamp/zh-Hant"
-    },
-    {
-      "date": "2027-01-20",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "metrotimehelper/en"
-    },
-    {
-      "date": "2027-01-21",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "ledmovingtext/zh-Hant"
-    },
-    {
-      "date": "2027-01-21",
+      "date": "2027-01-24",
       "slot": 1,
       "channel": "threads",
       "clip": "tripplanet_b/zh-Hant"
     },
     {
-      "date": "2027-01-21",
+      "date": "2027-01-24",
       "slot": 15,
       "channel": "threads",
       "clip": "dailymatelite/en"
-    },
-    {
-      "date": "2027-01-22",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "unblurry/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-22",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumiletters/zh-Hant"
-    },
-    {
-      "date": "2027-01-22",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "caldaily/en"
-    },
-    {
-      "date": "2027-01-23",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "tripplanet_b/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-23",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "kumo/zh-Hant"
-    },
-    {
-      "date": "2027-01-23",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "mochidonestamp/en"
-    },
-    {
-      "date": "2027-01-24",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "caldaily/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-01-24",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "tripplanet/zh-Hant"
-    },
-    {
-      "date": "2027-01-24",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "notesstudio100/en"
     },
     {
       "date": "2027-01-25",
@@ -24824,20 +26161,32 @@
       "date": "2027-01-25",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "lumiletters/zh-Hant"
     },
     {
       "date": "2027-01-25",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimission/en"
+      "clip": "notesstudio100/en"
     },
     {
       "date": "2027-01-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "notesstudio100/ko",
+      "clip": "tripplanet_b/ja",
       "variant_repost": true
+    },
+    {
+      "date": "2027-01-26",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "mochidonestamp/zh-Hant"
+    },
+    {
+      "date": "2027-01-26",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "caldaily_b/en"
     },
     {
       "date": "2027-01-27",
@@ -24850,32 +26199,32 @@
       "date": "2027-01-27",
       "slot": 1,
       "channel": "threads",
-      "clip": "notesstudio100/zh-Hant"
+      "clip": "tripplanet/zh-Hant"
     },
     {
       "date": "2027-01-27",
       "slot": 15,
       "channel": "threads",
-      "clip": "tripplanet_b/en"
+      "clip": "lumimission/en"
     },
     {
       "date": "2027-01-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimission/ko",
+      "clip": "caldaily/ja",
       "variant_repost": true
     },
     {
       "date": "2027-01-28",
       "slot": 1,
       "channel": "threads",
-      "clip": "caldaily/zh-Hant"
+      "clip": "kumo/zh-Hant"
     },
     {
       "date": "2027-01-28",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimission_b/en"
+      "clip": "notesstudio100/zh-Hant"
     },
     {
       "date": "2027-01-29",
@@ -24885,11 +26234,29 @@
       "variant_repost": true
     },
     {
+      "date": "2027-01-29",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "caldaily/en"
+    },
+    {
       "date": "2027-01-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko",
+      "clip": "scanto/ja",
       "variant_repost": true
+    },
+    {
+      "date": "2027-01-30",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/zh-Hant"
+    },
+    {
+      "date": "2027-01-30",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "tripplanet_b/en"
     },
     {
       "date": "2027-01-31",
@@ -24899,18 +26266,6 @@
       "variant_repost": true
     },
     {
-      "date": "2027-01-31",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "lumimission/zh-Hant"
-    },
-    {
-      "date": "2027-01-31",
-      "slot": 15,
-      "channel": "threads",
-      "clip": "caldaily_b/en"
-    },
-    {
       "date": "2027-02-01",
       "slot": 1,
       "channel": "instagram",
@@ -24918,16 +26273,42 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-03",
+      "date": "2027-02-01",
       "slot": 1,
       "channel": "threads",
-      "clip": "lumimission_b/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
+    },
+    {
+      "date": "2027-02-02",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "notesstudio100/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-02",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission/zh-Hant"
+    },
+    {
+      "date": "2027-02-03",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumimission/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-05",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "lumimission_b/en"
     },
     {
       "date": "2027-02-06",
       "slot": 1,
       "channel": "telegram",
-      "clip": "battai_t10b/zh-Hant",
+      "clip": "stayclock_t10/ja",
       "variant_repost": true
     },
     {
@@ -24938,24 +26319,24 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-11",
+      "date": "2027-02-14",
       "slot": 1,
       "channel": "telegram",
       "clip": "aim990/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-02-13",
+      "date": "2027-02-16",
       "slot": 1,
       "channel": "telegram",
       "clip": "metrotimehelper/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-16",
+      "date": "2027-02-17",
       "slot": 1,
-      "channel": "instagram",
-      "clip": "countdaysnow/ja",
+      "channel": "telegram",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
@@ -24969,77 +26350,63 @@
       "date": "2027-02-19",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily/ko",
+      "clip": "lumimission/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-22",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "countdaysnow/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-25",
       "slot": 1,
       "channel": "instagram",
       "clip": "savetag/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-22",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "lumimission/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-24",
+      "date": "2027-02-26",
       "slot": 1,
       "channel": "instagram",
       "clip": "lumibopomofopro/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-28",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lockhour/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-01",
+      "date": "2027-03-02",
       "slot": 1,
       "channel": "instagram",
       "clip": "tripbeecute/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-03-02",
+      "date": "2027-03-03",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lockhour/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-04",
       "slot": 1,
       "channel": "instagram",
       "clip": "aim990/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-03-03",
+      "date": "2027-03-05",
       "slot": 1,
       "channel": "instagram",
       "clip": "sereno/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-03-05",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "photocream/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-06",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "metrotimehelper/ko",
-      "variant_repost": true
-    },
-    {
       "date": "2027-03-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext/ja",
+      "clip": "photocream/ko",
       "variant_repost": true
     },
     {
@@ -25053,14 +26420,14 @@
       "date": "2027-03-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripplanet_b/ko",
+      "clip": "ledmovingtext/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ko",
+      "clip": "metrotimehelper/ko",
       "variant_repost": true
     },
     {
@@ -25068,6 +26435,13 @@
       "slot": 1,
       "channel": "instagram",
       "clip": "lumimath/ko",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-12",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "tripplanet_b/ko",
       "variant_repost": true
     },
     {
@@ -25081,7 +26455,7 @@
       "date": "2027-03-14",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimission_b/ja",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
@@ -25104,6 +26478,13 @@
       "channel": "instagram",
       "clip": "gmoneylite_b/ja",
       "variant_repost": true
+    },
+    {
+      "date": "2027-03-20",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumimission_b/ja",
+      "variant_repost": true
     }
   ],
   "bluesky_floor": {
@@ -25115,16 +26496,28 @@
       "cyca",
       "lumiweather",
       "zipbox",
+      "onepageppt",
+      "dbhalo",
       "foldparty",
       "hourstaglite",
       "picclear",
       "qrcodehalo",
       "studydown",
       "wifiaidlite",
+      "cvdesk",
+      "moneytag",
+      "scanto",
+      "savetag",
       "tripbee",
       "tripbeelite",
+      "lockhour",
+      "tripbeecute",
       "sononote",
+      "sereno",
+      "shotinbox",
+      "ledmovingtext",
       "wordmatelite",
+      "aibriefpack",
       "dailymate",
       "lumimathpro",
       "lumimissionpro",

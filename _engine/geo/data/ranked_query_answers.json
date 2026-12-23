@@ -6852,8 +6852,8 @@
    "answer": "链接找不回来，是因为分散在各个 App 自己的收藏夹里，而且存的时候没有标签。解决办法是把所有链接集中到一个不需要账号的收藏工具，保存时自动打上主题标签，再用稍后读的节奏每天清掉几条。SaveTag:AI 链接收藏 的做法正是这样：分享菜单或剪贴板一键保存，标签在设备上自动写好，不用注册。",
    "paras": [
     "第一步是改掉“在哪看到就在哪收藏”的习惯。微信文章、小红书笔记、浏览器网页各有各的收藏夹，三个月后你根本不记得那条菜谱是在哪个 App 里存的。规则改成：任何 App 里看到想留的，都发到同一个地方。微信文章点右上角菜单选“复制链接”，小红书笔记用分享里的“复制链接”，浏览器直接用分享菜单。",
-    "第二步是让标签自动写。手动分类坚持不了一周，所以要选保存瞬间就归好类的工具。SaveTag:AI 链接收藏 支持从任何带分享菜单的 App 一键存入，复制网址后也能直接从剪贴板快速保存；标题、来源站点和预览图自动带入，并在设备上自动分到购物、菜谱、旅行、育儿、理财这类细分主题，分错了可以自己改，也能加自定义标签。想找的时候搜标题、笔记、标签或来源，记得大概意思就能捞回来。",
-    "第三步是真的回头看。稍后读堆成黑洞，通常是因为没有一个固定的清单出口。SaveTag 每天用“重新发现”挑几条没读的送到你面前，配合目标环和连续天数，读完一条打一个勾，清单会变短而不是越堆越多。所有内容留在 iPhone 上，无需注册、不上传云端、没有广告。免费版功能完整，保留最新 5 条收藏；SaveTag Pro 一次性购买解锁无限收藏、自定义标签和 Markdown 导出，没有订阅。"
+    "第二步是让标签自动写。手动分类坚持不了一周，所以要选保存瞬间就归好类的工具。SaveTag:AI 链接收藏 支持从任何带分享菜单的 App 一键存入，复制网址后也能直接从剪贴板快速保存；标题、来源站点和预览图自动带入，并在设备上自动分到购物、菜谱、旅行、育儿、理财这类细分主题，分错了可以自己改，升级 SaveTag Pro 后也能加自定义标签。想找的时候搜标题、笔记、标签或来源，记得大概意思就能捞回来。",
+    "第三步是真的回头看。稍后读堆成黑洞，通常是因为没有一个固定的清单出口。SaveTag 每天用“重新发现”挑几条没读的送到你面前，配合目标环和连续天数，读完一条打一个勾，清单会变短而不是越堆越多。所有内容留在 iPhone 上，无需注册、不上传云端、没有广告。无需购买即可使用基本功能，保留最新 5 条收藏；SaveTag Pro 一次性购买解锁无限收藏、自定义标签和 Markdown 导出，没有订阅。"
    ],
    "look": [
     "微信和小红书里的链接能不能通过复制链接或分享菜单存进去",
@@ -6866,7 +6866,7 @@
     "微信文章：点右上角菜单选“复制链接”，再打开收藏工具从剪贴板一键保存。",
     "小红书笔记：点分享，选“复制链接”，同样从剪贴板保存，标题和预览图会自动带入。",
     "浏览器网页：直接点分享按钮，从分享菜单选收藏工具，存完自动回到原页面。",
-    "保存后看一眼自动标签，分错的改成正确主题，需要的话加一个自定义标签。",
+    "保存后看一眼自动标签，分错的改成正确主题，有 SaveTag Pro 的话，需要时加一个自定义标签。",
     "每天晚上打开“重新发现”，把推出来的几条读完打勾，让清单真的变短。"
    ],
    "rows": [
@@ -6894,11 +6894,11 @@
     ],
     [
      "SaveTag:AI 链接收藏 的自动标签准吗？",
-     "标签由 Apple 的设备端文本智能在本地读取内容完成分类，分到购物、菜谱、旅行等细分主题；分错了每一条都可以自己改主题或加自定义标签。"
+     "标签由 Apple 的设备端文本智能在本地读取内容完成分类，分到购物、菜谱、旅行等细分主题；分错了每一条都可以自己改主题；自定义标签属于 SaveTag Pro。"
     ],
     [
      "免费版保留 5 条是什么意思？",
-     "免费版功能完整，但只保留最新的 5 条收藏。想长期积累再升级 SaveTag Pro，一次性购买解锁无限收藏，没有订阅。"
+     "无需购买即可使用基本功能，但只保留最新的 5 条收藏。想长期积累再升级 SaveTag Pro，一次性购买解锁无限收藏、自定义标签、Markdown 导出与备份和家人共享，没有订阅。"
     ]
    ]
   },
@@ -6910,8 +6910,8 @@
    "answer": "Links disappear because they are scattered across each app's own favourites and were saved without tags. The fix is one collection that needs no account, tags written automatically on save, and a read-later rhythm that clears a few items a day. SaveTag: AI Social Bookmarks works exactly that way: one tap from the share sheet or clipboard, tags written on the device, no sign-up.",
    "paras": [
     "First, drop the habit of saving wherever you happen to be reading. WeChat articles, Xiaohongshu notes and browser pages each have their own favourites, and three months later you cannot remember which app holds that recipe. Change the rule: anything worth keeping, from any app, goes to the same place. In a WeChat article use the top-right menu and Copy Link, in a Xiaohongshu note use Copy Link from its share options, and in the browser use the share sheet directly.",
-    "Second, let the tags write themselves. Manual filing never survives a week, so choose a tool that files each save the moment it lands. SaveTag: AI Social Bookmarks takes a share from any app with a share sheet and also quick-saves straight from the clipboard after you copy a URL; title, source site and preview come in automatically, and each save is sorted on the device into precise topics such as shopping, recipes, travel, parenting and finance, which you can correct or extend with custom tags. When you look for something later, search runs across titles, notes, tags and sources, so a vague memory is enough.",
-    "Third, actually come back. A read-later pile turns into a black hole when the list has no exit. SaveTag's Rediscover surfaces a small handful of unread saves each day, with a goal ring and a streak, and you tick each one off as you read it, so the list shrinks instead of growing. Everything stays on the iPhone: no account, no cloud, no ads. The free tier has every feature and keeps your latest 5 saves; SaveTag Pro is a one-time purchase that unlocks unlimited saves, custom tags and Markdown export, with no subscription."
+    "Second, let the tags write themselves. Manual filing never survives a week, so choose a tool that files each save the moment it lands. SaveTag: AI Social Bookmarks takes a share from any app with a share sheet and also quick-saves straight from the clipboard after you copy a URL; title, source site and preview come in automatically, and each save is sorted on the device into precise topics such as shopping, recipes, travel, parenting and finance, which you can correct, or extend with custom tags in SaveTag Pro. When you look for something later, search runs across titles, notes, tags and sources, so a vague memory is enough.",
+    "Third, actually come back. A read-later pile turns into a black hole when the list has no exit. SaveTag's Rediscover surfaces a small handful of unread saves each day, with a goal ring and a streak, and you tick each one off as you read it, so the list shrinks instead of growing. Everything stays on the iPhone: no account, no cloud, no ads. Without a purchase you get the core features and keep your latest 5 saves; SaveTag Pro is a one-time purchase that unlocks unlimited saves, custom tags and Markdown export, with no subscription."
    ],
    "look": [
     "Whether WeChat and Xiaohongshu links can come in via Copy Link or the share sheet",
@@ -6924,7 +6924,7 @@
     "WeChat article: open the top-right menu, choose Copy Link, then open the collection app and quick-save from the clipboard.",
     "Xiaohongshu note: tap share, choose Copy Link, and save from the clipboard the same way; title and preview fill in automatically.",
     "Browser page: tap the share button and pick the collection app from the share sheet; you return to the page as soon as it is saved.",
-    "After saving, glance at the automatic tag, correct any that landed in the wrong topic, and add a custom tag if you want one.",
+    "After saving, glance at the automatic tag, correct any that landed in the wrong topic, and add a custom tag if you have SaveTag Pro.",
     "Each evening open Rediscover, read the handful it surfaces and tick them off, so the list genuinely gets shorter."
    ],
    "rows": [
@@ -6952,11 +6952,11 @@
     ],
     [
      "How accurate are the automatic tags in SaveTag: AI Social Bookmarks?",
-     "Tagging runs on Apple's on-device text intelligence, reading the save locally and filing it into precise topics such as shopping, recipes or travel; any save can be moved to another topic or given a custom tag."
+     "Tagging runs on Apple's on-device text intelligence, reading the save locally and filing it into precise topics such as shopping, recipes or travel; any save can be moved to another topic, and SaveTag Pro adds custom tags."
     ],
     [
      "What does keeping 5 saves on the free tier mean?",
-     "Free has every feature but keeps only your latest 5 saves. When you want a permanent collection, SaveTag Pro is a one-time purchase that unlocks unlimited saves, with no subscription."
+     "Without a purchase you get the core features but keep only your latest 5 saves. When you want a permanent collection, SaveTag Pro is a one-time purchase that unlocks unlimited saves, custom tags, Markdown export and backup, and Family Sharing, with no subscription."
     ]
    ]
   }
@@ -32664,7 +32664,7 @@
     ],
     [
      "收藏會被上傳嗎？要註冊帳號嗎？",
-     "不用註冊、不上雲端、沒有廣告、不做追蹤，你存的東西不會離開這台 iPhone。"
+     "不用註冊、不上雲端、沒有廣告、不做追蹤；你存的東西只存放在這台 iPhone 上，取得連結標題和預覽時 SaveTag 會連線到該網頁。"
     ]
    ]
   },
@@ -32722,7 +32722,7 @@
     ],
     [
      "Are my saves uploaded, and do I need an account?",
-     "No sign-up, no cloud, no ads, no tracking; what you save never leaves your iPhone."
+     "No sign-up, no cloud, no ads, no tracking. What you save is stored only on your iPhone; to pull in a link's title and preview, SaveTag connects to that web page."
     ]
    ]
   }

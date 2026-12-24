@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T19:06:03Z",
+ "generated": "2026-12-24T01:33:56Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 158,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 245,
-  "ok_store_only": 486,
+  "ok_backfilled_earlier": 247,
+  "ok_store_only": 484,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3139,11 +3139,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUGYIgFRo",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate: frases quotidianes 47 idiomes per a la vida real Deixa enrere els mots solts. Aprèn 8.400 frases en 47 idiomes, escolta-les amb v",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18667211827013702",
+   "at": "2026-12-24T01:31:13Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4263,16 +4268,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctURETkdzT",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money Lite: Diners de viatge Despeses, pressupost i canvi Dinero de viatge, fet senzill · Gratis: canvi, pressupost i resum · 1 viatge · 3",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18135774313692249",
-   "at": "2026-12-23T19:03:33Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4814,11 +4814,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctULdnDD4p",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate Lite: Parla avui 50 idiomes, diàlegs reals Practica frases i respostes naturals en 50 idiomes. Prova gratis el tema de viatges ini",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18109548986401862",
+   "at": "2026-12-24T01:31:13Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4934,16 +4939,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUYwoiKE_",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mask My File: Esborra dades Oculta dades abans d'enviar Amaga dades privades al dispositiu abans de compartir. Cada còpia es torna a obrir i",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18121248536165757",
-   "at": "2026-12-23T19:03:33Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

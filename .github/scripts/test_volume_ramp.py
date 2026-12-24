@@ -132,6 +132,25 @@ class PostedTest(unittest.TestCase):
         r["priority_extra"]["per_day"] = "x"
         self.assertEqual(R.priority_extra(r, "instagram"), ((), 0))
 
+    def test_a_named_season_cut_is_the_same_listing_as_its_app(self):
+        """12-23 18:33Z: mochi_cleaning/ja was refused as a second Reel because only one-letter suffixes were known."""
+        for key, listing in (("mochi/en", "mochi"), ("mochi_b/en", "mochi"), ("mochi_cleaning/ja", "mochi"),
+                             ("mochi_newyear/pt-BR", "mochi"), ("aim990_t10b/vi", "aim990"), ("keymochi/ko", "keymochi"),
+                             ("mochidonestamp/en", "mochidonestamp"), ("", ""), (None, "")):
+            self.assertEqual(listing, R.listing_of(key), key)
+        r = ramp(instagram={"stages": [1], "slots": [1, 18]})
+        r["priority_extra"] = {"apps": ["mochi"], "channels": ["instagram"], "per_day": 1}
+        day = dt.date(2026, 12, 23)
+        posts = [{"channel": "instagram", "clip": "keymochi/ko", "posted_at": "2026-12-23T01:32:02Z"}]
+        self.assertEqual(R.room(r, "instagram", day, posts, clip="mochi_cleaning/ja"), (1, 1, 1))
+        for other in ("keymochi/ja", "keymochi_b/ja", "mochidonestamp/en", "mochidonestamp_b/en"):
+            self.assertEqual(R.room(r, "instagram", day, posts, clip=other)[2], 0, other)
+        posts.append({"channel": "instagram", "clip": "mochi_cleaning/ja", "posted_at": "2026-12-23T18:21:00Z"})
+        for second in ("mochi_newyear/en", "mochi_b/en", "mochi/en", "keymochi/ja"):
+            self.assertEqual(R.room(r, "instagram", day, posts, clip=second)[2], 0, second)
+        # The extra post uses its own place: the stage's one post is still open when Mochi went first.
+        self.assertEqual(R.room(r, "instagram", day, posts[1:], clip="keymochi/ko")[2], 1)
+
     def test_the_account_cap_counts_every_kind_of_post_and_a_throttle_slows_every_channel_on_it(self):
         day = dt.date(2026, 10, 29)
         posts = [{"channel": "instagram", "clip": f"c{i}/en", "posted_at": "2026-10-29T01:21:00Z"} for i in range(5)]

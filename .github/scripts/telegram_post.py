@@ -668,6 +668,27 @@ def current_catalog_matches_roster(catalog, set_aside):
     )
 
 
+def _plain_cta(value):
+    return " ".join(str(value or "").replace("\u2190", " ").replace("\u2192", " ").split()).casefold()
+
+
+def intent_headline(record, english):
+    """(first line, reason it may not be posted automatically) of one catalog record. `english` is the same App's
+    en-US record. A raw "best ..." search phrase is never the title (the live App name is); a non-English post whose
+    search phrase or CTA was never translated is not posted at all (6.1: one language per post)."""
+    query = str(record.get("publisher_query") or "").strip()
+    blocked = None
+    if not str(record.get("locale") or "").startswith("en") and english:
+        cta = _plain_cta(record.get("app_store_cta_label"))
+        if query.casefold() == str(english.get("publisher_query") or "").strip().casefold():
+            blocked = "search phrase is untranslated English"
+        elif cta.startswith("get ") or cta == _plain_cta(english.get("app_store_cta_label")):
+            blocked = "download line is untranslated English"
+    if re.match(r"(?i)best\b", query):
+        return str(record.get("app_name") or "").strip(), blocked
+    return query, blocked
+
+
 def _load_intent_pool(live_apps, set_aside=frozenset()):
     with open(INTENT_CATALOG_PATH, encoding="utf-8") as catalog_file:
         catalog = json.load(catalog_file)
@@ -693,6 +714,11 @@ def _load_intent_pool(live_apps, set_aside=frozenset()):
     }
     observed = set()
     pool = []
+    english_records = {
+        str(record.get("app_store_id") or ""): record
+        for record in records
+        if isinstance(record, dict) and record.get("locale") == "en-US"
+    }
     for record in records:
         if not isinstance(record, dict) or record.get("verified_live") is not True:
             raise ValueError("publisher intent record is not verified live")
@@ -736,16 +762,21 @@ def _load_intent_pool(live_apps, set_aside=frozenset()):
             record.get("app_store_cta_label"),
             f"App Store CTA {pair}",
         )
+        headline, blocked = intent_headline(record, english_records.get(app_id))
+        headline = _one_line(headline, f"headline {pair}")
         pool.append(
             {
                 "lang": locale,
                 "app": app_id,
                 "app_key": key,
-                "text": f"{query}\n{cta}",
+                "text": f"{headline}\n{cta}",
                 "url": canonical,
                 "image_url": image_url,
                 "footer": f"— Lumi Studio · {publisher_label}",
                 "source": "publisher_intent_catalog",
+                **({"auto_blocked": blocked} if blocked else {}),
+                # what went out before the headline rule, so replay protection still recognises it
+                **({"legacy_text": f"{query}\n{cta}"} if headline != query else {}),
             }
         )
     if observed != expected:
@@ -1150,9 +1181,13 @@ def _sent_digests(item):
     Google Play line, with the older Play referrer shape, before the review line (review_links.json), with the
     shared soc_tg_guide token, or with a per-app / per-locale token as ct (before the channel-level campaign), and
     with or without the iPhone Duo line (so adding it never re-sends a text that went out without it)."""
+    versions = [item]
+    if item.get("legacy_text"):
+        versions.append({**item, "text": item["legacy_text"]})
     return {
-        _digest(compose_text(item, android=android, review=review, ct=ct, legacy_play=legacy,
+        _digest(compose_text(version, android=android, review=review, ct=ct, legacy_play=legacy,
                              channel_level=channel_level, duo=duo))
+        for version in versions
         for ct in dict.fromkeys((telegram_campaign(item), telegram_campaign(item, True), LEGACY_TG_CT))
         for android, legacy in ((True, False), (True, True), (False, False))
         for review in (True, False)
@@ -1324,6 +1359,7 @@ def choose_unpublished(pool, ledger, now, slot=None, skip_apps=frozenset()):
         and str(item.get("app")) not in blocked_apps
         and str(item.get("app")) not in skip_apps
         and not routed_away(item)
+        and not item.get("auto_blocked")
         and not _sent_digests(item) & used
     ]
     eligible = paid_market_first(eligible, zone, scheduled.date())

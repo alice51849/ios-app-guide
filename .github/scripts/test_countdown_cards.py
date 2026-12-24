@@ -339,5 +339,17 @@ class CountdownOnceADayTest(unittest.TestCase):
         self.assertIn("sleep $((i * 5))", keep)
 
 
+
+class SingularDayTest(unittest.TestCase):
+    def test_one_day_left_is_singular_in_every_event(self):
+        import datetime as dt
+        for e in C.EVENTS:
+            day = dt.date.fromisoformat(e["date"]) - dt.timedelta(days=1)
+            head = C.caption(e, 1, day).split("\n")[0]
+            self.assertNotRegex(head, r"\b1 (days|Tage|días|jours|dias|giorni)\b", e["id"])
+            if e["locale"] == "en":
+                self.assertEqual(f"{e['title']} 1 day to go", head)
+                self.assertEqual(f"{e['title']} 2 days to go", C.caption(e, 2, day).split("\n")[0])
+
 if __name__ == "__main__":
     unittest.main()

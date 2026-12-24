@@ -1,0 +1,55 @@
+name: Telegram text fix
+
+# Ruling 2026-12-24 21:07 card 8: correct (not delete) two posts of t.me/LumiApps2026.
+# .github/scripts/telegram_text_fix.py edits only messages 1267 and 1269 (editMessageMedia,
+# new picture each, same link buttons), only while each still reads as recorded. Manual only; nothing is scheduled.
+#   mode=dry-run  public preview only, no secrets: prints current and new text and the digest.
+#   mode=apply    needs confirm = that digest; edits and reads back.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run (read only) or apply (edit 1267 and 1269)"
+        type: choice
+        options:
+          - dry-run
+          - apply
+        default: "dry-run"
+      confirm:
+        description: "apply only: the digest the dry run printed"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-text-fix
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            .github
+          sparse-checkout-cone-mode: true
+      - name: Test
+        run: |
+          cd .github/scripts
+          python3 -m unittest test_telegram_text_fix
+      - name: Dry run
+        if: inputs.mode == 'dry-run'
+        run: python3 .github/scripts/telegram_text_fix.py dry-run
+      - name: Apply
+        if: inputs.mode == 'apply'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CONFIRM: ${{ inputs.confirm }}
+        run: python3 .github/scripts/telegram_text_fix.py apply --confirm "$CONFIRM"

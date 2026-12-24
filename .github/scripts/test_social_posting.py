@@ -3699,5 +3699,27 @@ class TelegramManualQueueTests(unittest.TestCase):
         self.assertIs(later, self.choose([later], 15, day=dt.date(2026, 11, 25)))
 
 
+
+class TelegramHeadlineLanguageTest(unittest.TestCase):
+    ENGLISH = {"locale": "en-US", "app_name": "AI Brief", "publisher_query": "best private app to organize screenshots",
+               "app_store_cta_label": "Get AI Brief on the App Store \u2192"}
+
+    def test_best_search_phrase_is_never_the_title(self):
+        self.assertEqual(("AI Brief", None), telegram_post.intent_headline(self.ENGLISH, self.ENGLISH))
+
+    def test_untranslated_english_is_not_posted_in_another_language(self):
+        german = {**self.ENGLISH, "locale": "de-DE", "app_store_cta_label": "AI Brief im App Store laden \u2192"}
+        self.assertTrue(telegram_post.intent_headline(german, self.ENGLISH)[1])
+        english_cta = {**german, "publisher_query": "Screenshots ordnen",
+                       "app_store_cta_label": "Get AI Brief on the App Store \u2190"}
+        self.assertTrue(telegram_post.intent_headline(english_cta, self.ENGLISH)[1])
+        native = {**german, "publisher_query": "Screenshots ordnen"}
+        self.assertEqual(("Screenshots ordnen", None), telegram_post.intent_headline(native, self.ENGLISH))
+
+    def test_no_automatic_catalog_post_is_titled_best_or_mixes_languages(self):
+        for item in telegram_post.load_pool():
+            if item.get("source") == "publisher_intent_catalog" and not item.get("auto_blocked"):
+                self.assertNotRegex(item["text"], r"(?i)^best\b", (item["app"], item["lang"]))
+
 if __name__ == "__main__":
     unittest.main()

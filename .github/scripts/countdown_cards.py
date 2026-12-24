@@ -80,7 +80,7 @@ EVENTS = [
      "colors": ("#0f2027", "#2c5364", "#7ee8fa")},
     # US Thanksgiving = fourth Thursday of November (36 U.S.C. 6103); 2026-11-26 checked with datetime (Thu).
     {"id": "thanksgiving2026", "date": "2026-11-26", "locale": "en", "window": 21,
-     "title": "Thanksgiving", "count": "{n} days to go", "today": "Happy Thanksgiving!", "when": "November 26 (Thu)",
+     "title": "Thanksgiving", "count": "{n} days to go", "count_one": "{n} day to go", "today": "Happy Thanksgiving!", "when": "November 26 (Thu)",
      "lines": ["Book the trip home early", "Plan the menu backwards", "Count down together"],
      "colors": ("#7c2d12", "#c2410c", "#fde68a")},
     # JLPT 2026 second session 2026-12-06 (Sun): jlpt.jp top page, read 2026-11-16 ("2026年12月6日（日）（第2回）").
@@ -89,12 +89,12 @@ EVENTS = [
      "lines": ["把剩下的天數變成讀書計畫", "單字、文法、聽解一天一點", "穩住節奏到考場"],
      "colors": ("#1e3a5f", "#3b6ea5", "#ffd166")},
     {"id": "christmas2026", "date": "2026-12-25", "locale": "en", "window": 30,
-     "title": "Christmas", "count": "{n} days to go", "today": "Merry Christmas!", "when": "December 25",
+     "title": "Christmas", "count": "{n} days to go", "count_one": "{n} day to go", "today": "Merry Christmas!", "when": "December 25",
      "lines": ["Plan the gifts backwards", "Order early, relax later", "Cards, cake, travel: on track"],
      "colors": ("#7f1d1d", "#b91c1c", "#fde68a")},
     # 2027-01-01 is a Friday (Gregorian calendar, fixed date; checked with datetime.date(2027, 1, 1).weekday()).
     {"id": "newyear2027", "date": "2027-01-01", "locale": "en", "window": 30,
-     "title": "New Year 2027", "count": "{n} days to go", "today": "Happy New Year!", "when": "January 1, 2027 (Fri)",
+     "title": "New Year 2027", "count": "{n} days to go", "count_one": "{n} day to go", "today": "Happy New Year!", "when": "January 1, 2027 (Fri)",
      "lines": ["Close the year on your terms", "Set three goals for 2027", "Count down together"],
      "colors": ("#0f172a", "#1e3a8a", "#facc15")},
     {"id": "shogatsu2027", "date": "2027-01-01", "locale": "ja", "window": 30,
@@ -214,6 +214,11 @@ def due(day):
     return active[day.toordinal() % len(active)]
 
 
+def count_label(e, n):
+    """The countdown line for n days left ("1 day to go", not "1 days to go")."""
+    return (e.get("count_one", e["count"]) if n == 1 else e["count"]).format(n=n)
+
+
 def campaign(channel):
     """One CountDaysNow campaign per platform (cd_<platform>): per-event tokens split the same downloads
     into rows Apple never reveals (it shows a campaign only past 5 first-time downloads)."""
@@ -246,7 +251,7 @@ def link_lines(e, channel):
 
 def caption(e, n, day):
     t = TEXT[e["locale"]]
-    head = e["today"].replace("\n", " ") if n == 0 else f"{e['title']} {e['count'].format(n=n)}"
+    head = e["today"].replace("\n", " ") if n == 0 else f"{e['title']} {count_label(e, n)}"
     line = e["lines"][day.toordinal() % len(e["lines"])]
     store = t["both"] if play_store_url(APP_ID, "cd") else t["search"]
     return f"{head}\n{line}\n\n{store}"
@@ -280,7 +285,7 @@ def make(out, day):
 
     t = TEXT[e["locale"]]
     center(e["title"], 80, 64, (255, 255, 255))
-    big = e["today"] if n == 0 else e["count"].format(n=n)
+    big = e["today"] if n == 0 else count_label(e, n)
     y = center(big, 175, 190 if n else 104, accent)
     y = center(e["when"], max(y + 20, 430), 46, (255, 255, 255))
     center(e["lines"][day.toordinal() % len(e["lines"])], y + 14, 50, (255, 255, 255))

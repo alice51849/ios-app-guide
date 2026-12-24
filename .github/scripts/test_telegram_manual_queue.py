@@ -159,7 +159,7 @@ class ShippedManualQueueTests(unittest.TestCase):
     def test_six_weeks_never_exceed_the_daily_cap_and_never_repeat_a_row(self):
         ledger, sends = {"receipts": {}, "intents": {}}, []
         start = dt.date(2026, 11, 22)
-        for offset in range(42):  # to 2027-01-02, the last day of tg_mochi_us_goals27 (12-29..01-02)
+        for offset in range(52):  # to 2027-01-12, the last day of tg_duowallpaperstudio_au_r30 (12-30..01-12)
             for hour in telegram_post.SLOT_HOURS:
                 slot = dt.datetime.combine(start + dt.timedelta(days=offset), dt.time(hour), tzinfo=dt.timezone.utc)
                 now = slot + dt.timedelta(minutes=14)
@@ -192,6 +192,12 @@ class ShippedManualQueueTests(unittest.TestCase):
                 day = next(day for day, row in sends if row == item["manual_id"])
                 self.assertGreaterEqual(day.isoformat(), item["not_before"])
         self.assertEqual(sorted(item["manual_id"] for item in self.items), sorted(row for _day, row in sends))
+        # 12-24: the longer run must not hide a late row. A dated row goes out by its own last day; an undated row
+        # still goes out by 2027-01-02, the previous end of this run.
+        sent_on = {row: day for day, row in sends}
+        for item in self.items:
+            last = item.get("expires") or "2027-01-02"
+            self.assertLessEqual(sent_on[item["manual_id"]].isoformat(), last, item["manual_id"])
 
 
 MOCHI = "6785004775"

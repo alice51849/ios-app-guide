@@ -320,19 +320,6 @@
       }
     },
     {
-      "id": "tg_mochi_us_goals27",
-      "lang": "en-US",
-      "app": "6785004775",
-      "text": "New Year, short list. Pick four goals to finish by January 11, put them in one list in Mochi, the cute to-do app we make, and tap the little circle as you finish each one.\n\nThe free version covers it: 2 lists with up to 4 tasks each, so the second list can hold the errands that pile up in January.",
-      "not_before": "2026-12-29",
-      "expires": "2027-01-02",
-      "review": {
-        "receipt": "00_GrowthEngine ops/handoff/support_push/mochi_newyear_event/REVIEW.md（306b975410；2.7＋美國在地審改後通過，用一般商店頁）",
-        "reviewed_on": "2026-12-23",
-        "text_sha256": "e074030f6360c2db910183a9ccd03247207d09fe41c367c4fe410b93756b8cae"
-      }
-    },
-    {
       "id": "tg_bopomofo_tw_m23",
       "lang": "zh-Hant",
       "app": "6773017109",
@@ -411,6 +398,19 @@
       }
     },
     {
+      "id": "tg_unblurry_jp_ny27",
+      "lang": "ja",
+      "app": "6782275018",
+      "text": "年末、今年の写真を見返したら手ブレとピンボケばかり。\n台湾の個人開発者です。UnblurryはぼやけをiPhone上で補正します。オートクリア、シャープ、ノイズ除去、ローライト。長押しで元画像と見比べられます。写真はスマホの外に出ず、アカウント不要。すべて直るわけではありませんが、軽い手ブレならかなり変わります。毎日無料で補正・保存（ウォーターマーク入り）、買い切りで元のフル解像度での書き出し・4×アップスケール・ポートレート＆復元（古い写真をよみがえらせます）。",
+      "expires": "2026-12-31",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "7e1c6f056bb919267357613a0ca116820e8267a32a521c23d338c6725d98172a"
+      },
+      "not_before": "2026-12-28"
+    },
+    {
       "id": "tg_picclear_gb_m23",
       "lang": "en-GB",
       "app": "6780223070",
@@ -421,6 +421,19 @@
         "receipt": "00_GrowthEngine ops/handoff/support_push/threads-autopilot/floor_1223_d/REVIEW.md",
         "reviewed_on": "2026-12-23",
         "text_sha256": "24de4534b80d236e4441affb13dc8f4ce09be9ddc9daf5408467cb9aeb36cfa7"
+      }
+    },
+    {
+      "id": "tg_mochi_us_goals27",
+      "lang": "en-US",
+      "app": "6785004775",
+      "text": "New Year, short list. Pick four goals to finish by January 11, put them in one list in Mochi, the cute to-do app we make, and tap the little circle as you finish each one.\n\nThe free version covers it: 2 lists with up to 4 tasks each, so the second list can hold the errands that pile up in January.",
+      "not_before": "2026-12-29",
+      "expires": "2027-01-02",
+      "review": {
+        "receipt": "00_GrowthEngine ops/handoff/support_push/mochi_newyear_event/REVIEW.md（306b975410；2.7＋美國在地審改後通過，用一般商店頁）",
+        "reviewed_on": "2026-12-23",
+        "text_sha256": "e074030f6360c2db910183a9ccd03247207d09fe41c367c4fe410b93756b8cae"
       }
     },
     {
@@ -450,19 +463,6 @@
       }
     },
     {
-      "id": "tg_claudeusagemini_us_cf3",
-      "lang": "en-US",
-      "app": "6818607603",
-      "text": "Work account, personal account, Pro and Max? UsageNow keeps them side by side: flip through all your accounts right on the widget, tap to refresh when you want fresh numbers, and sort by 5-hour reset, weekly reset or highest usage. On iPhone, Home Screen and Lock Screen widgets come in every size, plus Apple Watch complications. Extra accounts, widgets and Apple Watch come with UsageNow Pro, a one-time in-app purchase with no subscription. UsageNow is an independent app and is not affiliated with Anthropic, OpenAI, GitHub, Microsoft or Google.",
-      "not_before": "2026-12-06",
-      "expires": "2027-01-10",
-      "review": {
-        "receipt": "00_GrowthEngine ops/handoff/support_push/ios-app-guide/telegram_pro_disclosure_1205/REVIEW_27_opus.md",
-        "reviewed_on": "2026-12-05",
-        "text_sha256": "a70969021d80a037c1fb822e5a4730d9e8e514696f0b7ce12b612f1f22f0bd88"
-      }
-    },
-    {
       "id": "tg_countdaysnow_us_m23",
       "lang": "en-US",
       "app": "6807079789",
@@ -487,6 +487,97 @@
         "reviewed_on": "2026-12-23",
         "text_sha256": "83d44112b1cc525e10899d71dd1d8b839caf784700c694fdaadf472f013ea2f3"
       }
+    },
+    {
+      "id": "tg_zipbox_jp_ny27",
+      "lang": "ja",
+      "app": "6806776579",
+      "text": "年末に、今年の写真や書類をひとつにまとめておきたい。\nZipboxなら、AES-256暗号化のZIPや7zの圧縮ファイルを作成できます。届いたZIP・RAR/RAR5・7zも端末内だけで展開し、パスワード付きにも対応。展開する前に写真・テキスト・コードをプレビューして、必要なファイルだけを取り出せます。iPhone版は分割ファイルの展開と分割保存、動画・PDFのプレビューにも対応。通信を行わず、アカウントもログインも不要。Zipboxは有料アプリで、1回の購入ですべての機能を利用でき、アプリ内課金・サブスクリプション・広告はありません。",
+      "expires": "2026-12-31",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "19fd750d4efe3a4e589c2c313ea06eea45163c7dc6fd52d8cb0a45fd8e1d4552"
+      },
+      "not_before": "2026-12-28"
+    },
+    {
+      "id": "tg_claudeusagemini_us_cf3",
+      "lang": "en-US",
+      "app": "6818607603",
+      "text": "Work account, personal account, Pro and Max? UsageNow keeps them side by side: flip through all your accounts right on the widget, tap to refresh when you want fresh numbers, and sort by 5-hour reset, weekly reset or highest usage. On iPhone, Home Screen and Lock Screen widgets come in every size, plus Apple Watch complications. Extra accounts, widgets and Apple Watch come with UsageNow Pro, a one-time in-app purchase with no subscription. UsageNow is an independent app and is not affiliated with Anthropic, OpenAI, GitHub, Microsoft or Google.",
+      "not_before": "2026-12-06",
+      "expires": "2027-01-10",
+      "review": {
+        "receipt": "00_GrowthEngine ops/handoff/support_push/ios-app-guide/telegram_pro_disclosure_1205/REVIEW_27_opus.md",
+        "reviewed_on": "2026-12-05",
+        "text_sha256": "a70969021d80a037c1fb822e5a4730d9e8e514696f0b7ce12b612f1f22f0bd88"
+      }
+    },
+    {
+      "id": "tg_tripbeelite_jp_ny27",
+      "lang": "ja",
+      "app": "6791299610",
+      "text": "年末年始の旅行、予定がスクショとメモとチャットに散らばっていませんか。\nTripBee Liteは、旅行の毎日を1本のタイムラインにまとめる旅程アプリです。フライト・ホテル・予定を1日ごとに時間順で並べ、チケット情報やメモもその日にまとめて。無料版は一度に1件の旅を保存でき、次の旅への入れ替えはいつでもできます。iPhone版は出発前のカウントダウンと旅先の天気も確認できます。アカウント登録不要、広告もトラッキングもなし。",
+      "expires": "2027-01-05",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "975f6e979e9a42eadbd12edf9c2b67eaf4434c144627dd2f4be7406313840605"
+      },
+      "not_before": "2026-12-31"
+    },
+    {
+      "id": "tg_wordmatelite_tw_ny27",
+      "lang": "zh-Hant",
+      "app": "6797601720",
+      "text": "新年想學一種新語言，但每次都卡在「先把單字卡做好」這一步？\nWordmate Lite 想拿掉的，就是這一步：一次五個字，每個字都能聽發音，學完列出今天學會的五個字。44 種學習語言、14 個生活主題，離線也能學。免費就能使用：選定一種語言、一條生活主題，練入門難度的前 10 個字；一次購買即可解鎖全部 44 種語言、14 個主題與所有難度，沒有訂閱。",
+      "expires": "2027-01-05",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "e47dcc874b581bee1ddbbac0bbedfbe272537f2e5573aeb900ff2eac348333ac"
+      },
+      "not_before": "2026-12-31"
+    },
+    {
+      "id": "tg_tripbeecute_us_ny27",
+      "lang": "en-US",
+      "app": "6826987407",
+      "text": "Planning your first trip of 2027?\nTripBee Cute turns it into one cute illustrated booklet: a countdown to departure, boarding-pass style flight cards, day plans you can decorate with stickers, and a packing list. If it rains, switch to your rainy-day plan. No account, no ads, no tracking.",
+      "expires": "2027-01-05",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "3e1426fb5f33b24a3b07bfe883eef25b1f7abe50ddcad57d0a0beac57b6ab39f"
+      },
+      "not_before": "2026-12-31"
+    },
+    {
+      "id": "tg_tripplanet_us_ny27",
+      "lang": "en-US",
+      "app": "6787193643",
+      "text": "Winter break trip with the kids?\nCreate a trip, pick Mission Packs for flight days, hotels and food, and your child finishes small real-world missions along the way, with a passport stamp at the end. On iPhone, two parents can share one trip, each from their own device. No ads, no third-party tracking.",
+      "expires": "2027-01-05",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "2529e5a5244a5f64edd19d3eb901a53d209b301be161d13b15585ba8e4527f51"
+      },
+      "not_before": "2026-12-31"
+    },
+    {
+      "id": "tg_wordmate_us_ny27",
+      "lang": "en-US",
+      "app": "6789917808",
+      "text": "New year, new language?\nWordmate puts vocabulary where you already look: on iPhone, a Home Screen widget to view the next word or save it, and an Apple Watch app to study and hear pronunciation. 44 learning languages, 14 topics, 84 units. One purchase, no subscription or in-app purchases. Also in the series: Wordmate Lite (no widget or Watch).",
+      "expires": "2027-01-05",
+      "review": {
+        "receipt": "00_GrowthEngine reports/squads/F/review_2.7_2026-11-29_xmas_rows.md",
+        "reviewed_on": "2026-11-29",
+        "text_sha256": "b4184c6918ff98a1a6ae9847fb6d40ce34a71c5d4c1d69a245e2e8b7b7d96d6e"
+      },
+      "not_before": "2026-12-31"
     },
     {
       "id": "tg_cyca_us_cf2",

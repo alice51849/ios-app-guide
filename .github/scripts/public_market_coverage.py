@@ -35,6 +35,9 @@ DEPLOYMENT_SCHEMA_VERSION = 4
 DEPLOYMENT_ID_PREFIX = "github-pages:high-intent:v1"
 EXPECTED_APPS = None
 EXPECTED_LOCALES = 50
+# Upper bound only for the pre-catalog floor; mirrors the producer's
+# FROZEN_ROUTE_EXEMPT_LIMIT, which decides the actual exempt Apps.
+ROUTE_EXEMPT_CEILING = 2
 MAX_RESPONSE_BYTES = 8 * 1024 * 1024
 GIT_OBJECT_ID_RE = re.compile(r"^[0-9a-f]{40}(?:[0-9a-f]{24})?$")
 HEX_64_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -578,6 +581,19 @@ def _validate_feed(
     return result, native_cells, not_applicable_cells
 
 
+def frozen_exempt_app_keys(app_keys: set[str]) -> list[str]:
+    """Apps the reviewed decision-route contract may omit while new URLs are frozen.
+
+    The producer's own rule (at most ``FROZEN_ROUTE_EXEMPT_LIMIT`` apps, outside
+    the contract, freeze on, no decision page tracked in HEAD); nothing is
+    named or re-implemented here.
+    """
+    import high_intent_decision_routes as routes  # noqa: PLC0415
+
+    contracted = routes.release_expectations(routes.load_route_source())["app_keys"]
+    return routes.frozen_route_exempt_keys(REPO_ROOT, app_keys, contracted)
+
+
 def audit_public_market_coverage(
     *,
     site: str = DEFAULT_SITE,
@@ -587,6 +603,7 @@ def audit_public_market_coverage(
     official_locales: frozenset[str] = OFFICIAL_LOCALE_SET,
     fetcher: Callable[[str], dict[str, Any]] | None = None,
     workers: int = 10,
+    frozen_exempt: Callable[[set[str]], list[str]] = frozen_exempt_app_keys,
 ) -> dict[str, Any]:
     site = site.rstrip("/")
     _site_identity(site)
@@ -597,9 +614,12 @@ def audit_public_market_coverage(
         expected_apps = len(reviewed_ids)
     if len(reviewed_ids) < expected_apps:
         raise CoverageError("reviewed App manifest fell below SLA floor")
+    # The deployment manifest counts decision-route Apps, so it may trail the
+    # catalog by the freeze-exempt Apps only; the exact equality is checked
+    # below once the catalog names the Apps.
     lineage = _validate_deployment(
         deployment,
-        expected_apps=expected_apps,
+        expected_apps=expected_apps - ROUTE_EXEMPT_CEILING,
         expected_locales=expected_locales,
     )
     source_commit = lineage["source_commit"]
@@ -615,11 +635,6 @@ def audit_public_market_coverage(
         raise CoverageError(
             "deployed App denominator differs from reviewed App manifest"
         )
-    if lineage["app_count"] != observed_apps:
-        raise CoverageError(
-            "deployment manifest App denominator differs from the catalog"
-        )
-
     def load_pair(row: dict[str, str]) -> tuple[str, dict[str, Any], dict[str, Any]]:
         return (
             row["locale"],
@@ -667,6 +682,14 @@ def audit_public_market_coverage(
             english_copy = feed
         native_cells += locale_native_cells
         not_applicable_cells += locale_not_applicable_cells
+
+    exempt: list[str] = []
+    if lineage["app_count"] != observed_apps and baseline_keys is not None:
+        exempt = frozen_exempt(set(baseline_keys))
+    if lineage["app_count"] + len(exempt) != observed_apps:
+        raise CoverageError(
+            "deployment manifest App denominator differs from the catalog"
+        )
 
     if english_copy is None:
         raise CoverageError("en-US native-copy baseline is missing")
@@ -716,6 +739,7 @@ def audit_public_market_coverage(
         "route_manifest_digest": lineage["route_manifest_digest"],
         "content_digest": digest,
         "apps": observed_apps,
+        "frozen_route_exempt_app_keys": sorted(exempt),
         "minimum_apps": expected_apps,
         "locales": expected_locales,
         "native_public_cells": native_cells,

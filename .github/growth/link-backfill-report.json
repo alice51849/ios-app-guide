@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T01:33:56Z",
+ "generated": "2026-12-24T10:31:57Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 158,
+  "ok_reply": 159,
   "unknown_app": 53,
-  "ok_backfilled_earlier": 247,
-  "ok_store_only": 484,
+  "ok_backfilled_earlier": 249,
+  "ok_store_only": 482,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17924130627531690",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhUNiwFldAj",
+   "date": "2026-12-24",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "ENEM chegando e meu cronograma de estudos era um caos. Agora cada matéria virou uma lista fofa no iPhone: redação, matemática, revisão de na",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "pt-BR"
+  },
   {
    "channel": "threads",
    "id": "17962059588326648",
@@ -3139,16 +3151,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUGYIgFRo",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate: frases quotidianes 47 idiomes per a la vida real Deixa enrere els mots solts. Aprèn 8.400 frases en 47 idiomes, escolta-les amb v",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18667211827013702",
-   "at": "2026-12-24T01:31:13Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -3742,11 +3749,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUBJCCINZ",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "CalDaily: calculadora i temes Widget, eines i historial Cada resultat que desis pot tenir nom i tipus, i el retrobes quan vulguis. Vuit eine",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18053153819826190",
+   "at": "2026-12-24T10:29:27Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3992,11 +4004,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctT03GEx3Z",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Aim990 Ddomina el TOEIC L&R Millora la teva puntuació TOEIC amb Aim990! Pla destudi personalitzat de 30 dies, sense anuncis i amb opció de c",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "other"
+   "locale": "other",
+   "own_replies": [],
+   "comment_id": "18365973847219266",
+   "at": "2026-12-24T10:29:27Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4814,16 +4831,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctULdnDD4p",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate Lite: Parla avui 50 idiomes, diàlegs reals Practica frases i respostes naturals en 50 idiomes. Prova gratis el tema de viatges ini",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18109548986401862",
-   "at": "2026-12-24T01:31:13Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",

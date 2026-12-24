@@ -3,11 +3,13 @@
 
 from __future__ import annotations
 
+import contextlib
 import copy
 import json
 import sys
 from pathlib import Path
 import unittest
+from unittest import mock
 
 
 HERE = Path(__file__).resolve().parent
@@ -645,6 +647,43 @@ class PublicMarketCoverageTests(unittest.TestCase):
         self.assertEqual(
             coverage.ROUTE_EXEMPT_CEILING, routes.FROZEN_ROUTE_EXEMPT_LIMIT
         )
+
+    def _audit_with_contract(self, contracted):
+        documents = fixture()
+        return coverage.audit_public_market_coverage(
+            site=SITE,
+            expected_apps=2,
+            expected_locales=2,
+            reviewed_app_ids=frozenset({"1234567", "7654321"}),
+            official_locales=frozenset({"en-US", "zh-Hant"}),
+            fetcher=lambda url: copy.deepcopy(documents[url]),
+            contracted_keys=lambda: set(contracted),
+        )
+
+    def test_contracted_apps_all_present_passes_with_equal_counts(self):
+        self.assertEqual(self._audit_with_contract({"notes", "files"})["apps"], 2)
+
+    def test_contracted_app_missing_fails_even_with_equal_counts(self):
+        with self.assertRaisesRegex(coverage.CoverageError, "missing contracted route Apps: gone"):
+            self._audit_with_contract({"notes", "gone"})
+
+    def test_command_line_run_checks_the_real_contract(self):
+        seen = {}
+
+        def fake(**kwargs):
+            seen.update(kwargs)
+            raise coverage.CoverageError("stop")
+
+        original = coverage.audit_public_market_coverage
+        coverage.audit_public_market_coverage = fake
+        try:
+            with mock.patch.object(sys, "argv", ["public_market_coverage.py"]):
+                with contextlib.suppress(Exception, SystemExit):
+                    coverage.main()
+        finally:
+            coverage.audit_public_market_coverage = original
+        self.assertIs(seen.get("contracted_keys"), coverage.contracted_route_app_keys)
+        self.assertTrue(coverage.contracted_route_app_keys())
 
     def test_short_lineage_commit_fails_closed(self):
         documents = fixture()

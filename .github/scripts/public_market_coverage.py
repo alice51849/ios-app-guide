@@ -594,6 +594,15 @@ def frozen_exempt_app_keys(app_keys: set[str]) -> list[str]:
     return routes.frozen_route_exempt_keys(REPO_ROOT, app_keys, contracted)
 
 
+def contracted_route_app_keys() -> set[str]:
+    """Apps the reviewed decision-route contract names."""
+    import high_intent_decision_routes as routes  # noqa: PLC0415
+
+    return set(
+        routes.release_expectations(routes.load_route_source())["app_keys"]
+    )
+
+
 def audit_public_market_coverage(
     *,
     site: str = DEFAULT_SITE,
@@ -604,6 +613,7 @@ def audit_public_market_coverage(
     fetcher: Callable[[str], dict[str, Any]] | None = None,
     workers: int = 10,
     frozen_exempt: Callable[[set[str]], list[str]] = frozen_exempt_app_keys,
+    contracted_keys: Callable[[], set[str]] | None = None,
 ) -> dict[str, Any]:
     site = site.rstrip("/")
     _site_identity(site)
@@ -682,6 +692,15 @@ def audit_public_market_coverage(
             english_copy = feed
         native_cells += locale_native_cells
         not_applicable_cells += locale_not_applicable_cells
+
+    # Equal counts alone cannot show that a contracted App left the catalog
+    # while another App took its place in the total.
+    if contracted_keys is not None:
+        missing = sorted(set(contracted_keys()) - set(baseline_keys or ()))
+        if missing:
+            raise CoverageError(
+                "catalog is missing contracted route Apps: " + ", ".join(missing)
+            )
 
     exempt: list[str] = []
     if lineage["app_count"] != observed_apps and baseline_keys is not None:
@@ -786,6 +805,7 @@ def main() -> int:
     report = audit_public_market_coverage(
         site=args.site,
         expected_apps=args.expected_apps,
+        contracted_keys=contracted_route_app_keys,
         expected_locales=args.expected_locales,
         reviewed_app_ids=load_reviewed_app_ids(args.apps_manifest),
         workers=args.workers,

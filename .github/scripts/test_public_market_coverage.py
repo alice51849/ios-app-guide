@@ -611,6 +611,41 @@ class PublicMarketCoverageTests(unittest.TestCase):
         ):
             self.audit(documents)
 
+    def _audit_with_trailing_manifest(self, app_count, exempt):
+        documents = fixture()
+        documents[f"{SITE}/.well-known/deployment.json"] = deployment_manifest(
+            app_count=app_count
+        )
+        return coverage.audit_public_market_coverage(
+            site=SITE,
+            expected_apps=2,
+            expected_locales=2,
+            reviewed_app_ids=frozenset({"1234567", "7654321"}),
+            official_locales=frozenset({"en-US", "zh-Hant"}),
+            fetcher=lambda url: copy.deepcopy(documents[url]),
+            frozen_exempt=lambda keys: exempt,
+        )
+
+    def test_freeze_exempt_app_explains_trailing_manifest(self):
+        report = self._audit_with_trailing_manifest(1, ["files"])
+        self.assertEqual(report["apps"], 2)
+        self.assertEqual(report["frozen_route_exempt_app_keys"], ["files"])
+
+    def test_trailing_manifest_without_exemption_fails_closed(self):
+        with self.assertRaisesRegex(coverage.CoverageError, "differs from the catalog"):
+            self._audit_with_trailing_manifest(1, [])
+
+    def test_exemption_must_close_the_gap_exactly(self):
+        with self.assertRaisesRegex(coverage.CoverageError, "differs from the catalog"):
+            self._audit_with_trailing_manifest(1, ["files", "notes"])
+
+    def test_ceiling_mirrors_producer_limit(self):
+        import high_intent_decision_routes as routes
+
+        self.assertEqual(
+            coverage.ROUTE_EXEMPT_CEILING, routes.FROZEN_ROUTE_EXEMPT_LIMIT
+        )
+
     def test_short_lineage_commit_fails_closed(self):
         documents = fixture()
         manifest = documents[f"{SITE}/.well-known/deployment.json"]

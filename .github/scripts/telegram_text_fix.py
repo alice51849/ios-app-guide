@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Correct the wording of two public-channel posts, 1267 and 1269, and nothing else (ruling 2026-12-24 21:07 card 8).
 
-- 1267 (AI Brief, sent 2026-12-24): an English "best ..." search phrase titled a German post. editMessageCaption
-  replaces that line with German copy; every link, campaign token and line below it stays as sent.
+- 1267 (AI Brief, sent 2026-12-24): an English "best ..." search phrase titled a German post, over an English
+  picture with a cut-off sentence. editMessageMedia replaces the picture (telegram-text-fix/1267.jpg, German) and
+  the caption; the line is German copy, every link, campaign token and line below it stays as sent.
 - 1269 (CountDaysNow, sent 2026-12-24): "1 days to go", in the caption and in the picture. editMessageMedia
   replaces the picture (.github/growth/telegram-text-fix/1269.jpg) and the caption in one call; the two link
   buttons are sent again unchanged (an edit without reply_markup would drop them).
@@ -28,7 +29,8 @@ import urllib.error
 import urllib.request
 
 CHANNEL = "LumiApps2026"
-IMAGE_1269 = Path(__file__).resolve().parents[1] / "growth" / "telegram-text-fix" / "1269.jpg"
+IMAGES = Path(__file__).resolve().parents[1] / "growth" / "telegram-text-fix"
+IMAGE_1267, IMAGE_1269 = IMAGES / "1267.jpg", IMAGES / "1269.jpg"
 UA = "Mozilla/5.0 (compatible; lumi-telegram-text-fix/1.0)"
 
 _TAIL_1267 = """AI Brief im App Store laden →
@@ -50,12 +52,12 @@ Google Play: {_PLAY_1269}"""
 
 TARGETS = {
     1267: {
-        "method": "editMessageCaption",
+        "method": "editMessageMedia",
         "old": "best private app to organize screenshots and documents into context before using AI\n" + _TAIL_1267,
         "new": ("Führe Screenshots, Dokumente und Notizen zusammen. Behalte die Fakten. Überprüfe private Details.\n"
                 + _TAIL_1267),
         "buttons": [],
-        "image": None,
+        "image": IMAGE_1267,
     },
     1269: {
         "method": "editMessageMedia",
@@ -75,7 +77,7 @@ class Refused(RuntimeError):
 def digest(targets=None):
     rows = []
     for mid, t in sorted((targets or TARGETS).items()):
-        image = hashlib.sha256(t["image"].read_bytes()).hexdigest() if t["image"] else None
+        image = hashlib.sha256(t["image"].read_bytes()).hexdigest()
         rows.append([mid, t["method"], t["old"], t["new"], t["buttons"], image])
     return hashlib.sha256(json.dumps(rows, ensure_ascii=False).encode()).hexdigest()
 
@@ -138,18 +140,14 @@ def request_of(chat, mid, target):
     fields = {"chat_id": chat, "message_id": str(mid)}
     if target["buttons"]:
         fields["reply_markup"] = json.dumps({"inline_keyboard": [target["buttons"]]}, ensure_ascii=False)
-    if target["method"] == "editMessageCaption":
-        fields["caption"] = target["new"]
-    else:
-        fields["media"] = json.dumps({"type": "photo", "media": "attach://card", "caption": target["new"]},
-                                     ensure_ascii=False)
+    fields["media"] = json.dumps({"type": "photo", "media": "attach://card", "caption": target["new"]},
+                                 ensure_ascii=False)
     boundary = "lumitextfix"
     body = bytearray()
     for name, value in fields.items():
         body += f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n'.encode()
-    if target["image"]:
-        body += (f'--{boundary}\r\nContent-Disposition: form-data; name="card"; filename="card.jpg"\r\n'
-                 "Content-Type: image/jpeg\r\n\r\n").encode() + target["image"].read_bytes() + b"\r\n"
+    body += (f'--{boundary}\r\nContent-Disposition: form-data; name="card"; filename="card.jpg"\r\n'
+             "Content-Type: image/jpeg\r\n\r\n").encode() + target["image"].read_bytes() + b"\r\n"
     body += f"--{boundary}--\r\n".encode()
     return bytes(body), f"multipart/form-data; boundary={boundary}"
 

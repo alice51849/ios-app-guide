@@ -44,20 +44,28 @@ class TextFixTests(unittest.TestCase):
             self.assertEqual(t["old"].split("\n")[1:], t["new"].split("\n")[1:])
             self.assertNotRegex(t["new"], r"(?i)^best\b|\b1 days\b")
             self.assertLessEqual(len(t["new"]), 1024)
-        self.assertTrue(F.IMAGE_1269.read_bytes().startswith(b"\xff\xd8"))
+        for image in (F.IMAGE_1267, F.IMAGE_1269):
+            self.assertTrue(image.read_bytes().startswith(b"\xff\xd8"), image.name)
 
     def test_dry_run_calls_nothing(self):
         api = Api()
         self.assertEqual({1267: "edit", 1269: "edit"}, run("dry-run", api, confirm=""))
         self.assertEqual([], api.calls)
 
-    def test_apply_edits_each_by_its_type_and_keeps_the_buttons(self):
+    def test_apply_replaces_picture_and_caption_and_keeps_the_buttons(self):
         api = Api()
         self.assertEqual({1267: "edited", 1269: "edited"}, run("apply", api))
-        self.assertEqual(["getChat", "editMessageCaption", "editMessageMedia"], [m for m, _ in api.calls])
+        self.assertEqual(["getChat", "editMessageMedia", "editMessageMedia"], [m for m, _ in api.calls])
         self.assertNotIn(b"reply_markup", api.calls[1][1])
         self.assertIn(b"reply_markup", api.calls[2][1])
-        self.assertIn(b"attach://card", api.calls[2][1])
+        for (_, body), image in zip(api.calls[1:], (F.IMAGE_1267, F.IMAGE_1269)):
+            self.assertIn(b"attach://card", body)
+            self.assertIn(image.read_bytes(), body)
+
+    def test_digest_covers_each_picture(self):
+        for mid, t in F.TARGETS.items():
+            other = F.IMAGE_1269 if mid == 1267 else F.IMAGE_1267
+            self.assertNotEqual(F.digest(), F.digest({**F.TARGETS, mid: {**t, "image": other}}), mid)
 
     def test_refuses_wrong_digest_wrong_chat_and_changed_posts_before_any_edit(self):
         for api, kwargs in (

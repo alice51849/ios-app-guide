@@ -1,8 +1,8 @@
 name: Telegram text fix
 
 # Ruling 2026-12-24 21:07 card 8: correct (not delete) two posts of t.me/LumiApps2026.
-# .github/scripts/telegram_text_fix.py edits only message 1267 (editMessageCaption) and 1269 (editMessageMedia,
-# new picture, same link buttons), only while each still reads as recorded. Manual only; nothing is scheduled.
+# .github/scripts/telegram_text_fix.py edits only messages 1267 and 1269 (editMessageMedia,
+# new picture each, same link buttons), only while each still reads as recorded. Manual only; nothing is scheduled.
 #   mode=dry-run  public preview only, no secrets: prints current and new text and the digest.
 #   mode=apply    needs confirm = that digest; edits and reads back.
 on:

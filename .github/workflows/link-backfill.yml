@@ -12,6 +12,9 @@ name: Download link backfill
 # Dev.to articles can be edited, so there the text itself gets the link block (devto_link_fix.py).
 # The schedule is the self-healing sweeper (detect a failure, fix it): it runs `apply` with a small
 # max_new, and only once .github/growth/link-backfill.auto exists (the owner's switch for the sweeper).
+# Apps on hold: link_backfill.py reads app_holds.json of the private threads-autopilot repo (checked out below
+# with the read-only deploy key in the THREADS_AUTOPILOT_DEPLOY_KEY secret). Without it nothing is added under
+# any Threads post (fail closed).
 # Report: .github/growth/link-backfill-report.json; receipts: .github/growth/link-backfill.json.
 on:
   schedule:
@@ -77,6 +80,24 @@ jobs:
           python3 .github/scripts/test_download_links.py -q
           python3 .github/scripts/test_link_backfill.py -q
           python3 .github/scripts/test_devto_link_fix.py -q
+      - name: Check out the app hold list (threads-autopilot app_holds.json)
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true   # no list = link_backfill.py itself stops the run with the reason
+        uses: actions/checkout@v4
+        with:
+          repository: alice51849/threads-autopilot
+          ssh-key: ${{ secrets.THREADS_AUTOPILOT_DEPLOY_KEY }}
+          persist-credentials: false
+          path: .ta-holds
+          sparse-checkout: |
+            app_holds.json
+          sparse-checkout-cone-mode: false
+      - name: Keep only the hold list, outside the repo
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          # this repo is public: nothing of the private checkout stays in the working tree
+          cp .ta-holds/app_holds.json "$RUNNER_TEMP/app_holds.json" 2>/dev/null || echo "::warning::app_holds.json was not fetched"
+          rm -rf .ta-holds
       - name: Audit / add the links
         id: sweep
         if: steps.gate.outputs.run == 'true'
@@ -87,6 +108,7 @@ jobs:
           MAX_NEW: ${{ inputs.max_new || '2' }}
           ONLY: ${{ inputs.only }}
           CHANNELS: ${{ inputs.channels || 'instagram threads devto' }}
+          APP_HOLDS_PATH: ${{ runner.temp }}/app_holds.json
         run: |
           # the dispatch inputs are typed by a person: only numbers and the known channel names go further
           case "$MODE" in audit|apply|diag) ;; *) echo "::error::unknown mode"; exit 2;; esac

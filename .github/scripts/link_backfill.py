@@ -30,6 +30,13 @@ Safety, because the Threads account was limited once for posting many linked pos
 Only the token owner's media is ever listed or written to (own_posts.py clients). Tokens are read from the
 environment and never printed or written.
 
+Apps on hold (owner / coordinator): the list is threads-autopilot's app_holds.json (holds.<app>.all_outlets). That
+file is the only source - no copy is kept here (the workflow checks it out; APP_HOLDS_PATH names the file). A post
+that owes a link gets none, the Play-only round included, when its app or any app it (or a reply of ours under it)
+links to is on hold: status "app_held", nothing written, no link fetched. audit and apply stop before reading a
+platform when the file is missing, unreadable or malformed, or names an app this repo does not know (fail closed).
+The hold reasons are private and this repo is public: they are never printed or written.
+
     python3 link_backfill.py audit                          # report only
     python3 link_backfill.py apply --max-new 3 --only 17995101140842399
     python3 link_backfill.py apply --max-new 10 --channels instagram threads
@@ -56,6 +63,9 @@ from social_post_common import android_apps, campaign_app_store_url, play_store_
 GROWTH = OP.GROWTH
 STATE = GROWTH / "link-backfill.json"
 REPORT = GROWTH / "link-backfill-report.json"
+HOLDS_PATH = Path(__file__).resolve().parents[2] / ".ta-holds" / "app_holds.json"   # APP_HOLDS_PATH overrides
+HOLD_FIELDS = frozenset({"reason", "since", "lift_when", "source"})   # as threads-autopilot seal_holds.py checks them
+APP_HELD = "app_held"
 CT = {"instagram": "bf_ig", "threads": "bf_th"}   # reply-style attribution, one token per channel
 GAP = 20          # seconds between two writes
 READ_GAP = 1.0    # seconds between two comment reads
@@ -144,6 +154,43 @@ def list_media(client, pages=PAGES, limit=50):
         if not after or not (resp.get("paging") or {}).get("next"):
             break
     return out
+
+
+# ---------------------------------------------------------------- apps on hold
+
+class HoldsError(ValueError):
+    """The hold list cannot be trusted: nothing may be added."""
+
+
+def load_holds(path=None):
+    """App keys stopped on every outlet (holds.<app>.all_outlets), from threads-autopilot's app_holds.json.
+    Missing, unreadable or malformed raises HoldsError; an error text never carries a hold reason."""
+    path = Path(path or os.environ.get("APP_HOLDS_PATH") or HOLDS_PATH)
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise HoldsError(f"{path.name} is missing or unreadable ({type(exc).__name__})") from None
+    if (not isinstance(value, dict) or set(value) != {"version", "kind", "holds"} or value.get("version") != 1
+            or value.get("kind") != "standing-app-holds" or not isinstance(value.get("holds"), dict)):
+        raise HoldsError(f"{path.name} is malformed")
+    for key, entry in value["holds"].items():
+        if (not re.fullmatch(r"[a-z0-9-]+", key) or not isinstance(entry, dict)
+                or set(entry) - {"all_outlets"} != HOLD_FIELDS or entry.get("all_outlets", True) is not True
+                or not all(isinstance(entry[f], str) and entry[f].strip() for f in HOLD_FIELDS)
+                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry["since"])):
+            raise HoldsError(f"{path.name} has an invalid hold: {key!r}")
+    return frozenset(key for key, entry in value["holds"].items() if entry.get("all_outlets"))
+
+
+def held_app_ids(finder, holds):
+    """The iOS ids of the held apps. A held key no app of ours carries cannot be gated: HoldsError."""
+    plain = lambda key: re.sub(r"[-_]", "", str(key).casefold())
+    known = [(plain(key), str(ios)) for _name, key, ios in finder.catalog.apps if ios]
+    known += [(plain(key), ios) for ios, (key, _name) in finder.by_id.items()]
+    missing = sorted(h for h in holds if not any(k == plain(h) for k, _ios in known))
+    if missing:
+        raise HoldsError(f"held app(s) not in this repo's catalog: {', '.join(missing)}")
+    return frozenset(ios for k, ios in known if k in {plain(h) for h in holds})
 
 
 # ---------------------------------------------------------------- which app does a post promote
@@ -565,7 +612,22 @@ def _short(text, n):
     return " ".join((text or "").split())[:n]
 
 
-def classify(client, media, finder, state, reads=None, read_gap=0, sleeper=time.sleep):
+def classify(client, media, finder, state, reads=None, read_gap=0, sleeper=time.sleep, held=frozenset()):
+    """One (row, todo) of _classify, with no link for an app on hold (`held`: iOS ids). A reply bumps the whole
+    thread, so a held app linked next to another one holds the post too."""
+    row, todo = _classify(client, media, finder, state, reads, read_gap=read_gap, sleeper=sleeper)
+    if todo:
+        seen = todo.pop("seen")
+        stopped = sorted(i for i in held if i == row["ios_id"] or i in DL.store_ids_in(seen)
+                         or DL.has_play_link(seen, play_store_url(i, CT[client.channel])))
+        if stopped:
+            row["status"] = APP_HELD
+            row.pop("own_replies", None)
+            return row, None
+    return row, todo
+
+
+def _classify(client, media, finder, state, reads=None, read_gap=0, sleeper=time.sleep):
     """One audit row: what this post promotes and whether it already carries the link.
     `reads` = {"n": comment reads so far, "max": budget}; a read that would exceed it leaves the post unchecked.
     On a PLAY_ONLY_CHANNELS channel a post with the App Store link but no Play link of an Android-live app is
@@ -672,7 +734,7 @@ def classify(client, media, finder, state, reads=None, read_gap=0, sleeper=time.
     row["status"] = "missing_play" if DL.has_app_store_link(seen, store) else "missing"
     row["own_replies"] = [_short(c.get("text", ""), 100) for c in mine][:3]
     return row, {"store": store, "play": play, "missing_store": not DL.has_app_store_link(seen, store),
-                 "missing_play": bool(play) and not DL.has_play_link(seen, play), "note": note}
+                 "missing_play": bool(play) and not DL.has_play_link(seen, play), "note": note, "seen": seen}
 
 
 def by_window(media, channel, now):
@@ -684,7 +746,7 @@ def by_window(media, channel, now):
 
 
 def run(client, catalog, state, *, apply=False, max_new=5, only=None, sleeper=time.sleep, gap=GAP, read_gap=0,
-        log=print, pages=PAGES, now=None, max_reads=None, save=None):
+        log=print, pages=PAGES, now=None, max_reads=None, save=None, holds=frozenset()):
     """Audit (and with apply=True fix) one channel. Returns the report rows (none for an apply run on a NO_WRITE
     channel: it is not even read)."""
     channel = client.channel
@@ -693,6 +755,7 @@ def run(client, catalog, state, *, apply=False, max_new=5, only=None, sleeper=ti
         return []
     now = now or dt.datetime.now(dt.timezone.utc)
     finder = catalog if isinstance(catalog, AppFinder) else AppFinder(catalog)
+    held = held_app_ids(finder, holds)
     reads = {"n": 0, "max": max_reads if max_reads is not None else (APPLY_READS if apply else AUDIT_READS)}
 
     def persist():
@@ -728,7 +791,7 @@ def run(client, catalog, state, *, apply=False, max_new=5, only=None, sleeper=ti
         if apply and attempts >= allowed:
             break  # the batch is used up: the rest keeps its previous status
         try:
-            row, todo = classify(client, m, finder, state, reads, read_gap=read_gap, sleeper=sleeper)
+            row, todo = classify(client, m, finder, state, reads, read_gap=read_gap, sleeper=sleeper, held=held)
         except Exception as exc:
             if is_throttle(exc):
                 pause_play(state, channel, exc, now, log)
@@ -928,6 +991,12 @@ def main(argv=None):
             if tokens[channel]:
                 diag(clients[channel](tokens[channel]).me(), state, args.only or [], finder=finder)
         return 0
+    try:   # before any platform is read: no trustworthy hold list, no link
+        holds = load_holds()
+        held_app_ids(finder, holds)
+    except HoldsError as exc:
+        print(f"::error::link_backfill: the app hold list cannot be used, nothing is read or added: {exc}")
+        return 1
     rows = []
     for channel in args.channels:
         if not tokens[channel]:
@@ -935,7 +1004,7 @@ def main(argv=None):
             continue
         rows += run(clients[channel](tokens[channel]), finder, state, apply=apply, max_new=args.max_new,
                     only=set(args.only) if args.only else None, pages=args.pages, max_reads=args.max_reads,
-                    read_gap=READ_GAP, save=save_state if apply else None)
+                    read_gap=READ_GAP, save=save_state if apply else None, holds=holds)
     full_scan = not apply and not args.only and set(args.channels) == {"instagram", "threads"}
     previous = (OP.load_json(args.report, {}) or {}).get("rows", [])
     merged = rows if full_scan else merge_rows(previous, rows)

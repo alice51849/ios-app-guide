@@ -4,6 +4,7 @@ import contextlib
 import copy
 import datetime as dt
 import io
+import json
 import os
 import sys
 import tempfile
@@ -545,6 +546,87 @@ class BackfillTest(unittest.TestCase):
         B.diag(client, state, ["100"], finder=B.AppFinder(catalog()), out=lines.append)
         self.assertTrue(any("token owner" in line for line in lines))
         self.assertEqual(len(client.writes), before)
+
+
+def hold_file(folder, *apps, body=None):
+    entry = {"reason": "secret reason", "since": "2026-12-23", "lift_when": "later", "source": "s", "all_outlets": True}
+    path = Path(folder) / "app_holds.json"
+    path.write_text(body if body is not None else json.dumps(
+        {"version": 1, "kind": "standing-app-holds", "holds": {a: entry for a in apps}}), encoding="utf-8")
+    return path
+
+
+class AppHoldTest(unittest.TestCase):
+    def setUp(self):
+        self.cat = catalog()
+        self.dir = tempfile.TemporaryDirectory()
+        self.addCleanup(self.dir.cleanup)
+
+    def apply(self, client, holds, state=None):
+        state = state if state is not None else {"done": {}, "checked": {}, "failed": {}}
+        with mock.patch.object(B, "URL_CHECK", side_effect=AssertionError("no link is fetched")):
+            rows = B.run(client, self.cat, state, apply=True, holds=holds, sleeper=lambda s: None, gap=0,
+                         log=lambda m: None)
+        self.assertEqual(client.writes, [])
+        self.assertEqual(state["done"].get("threads", {}), {})
+        return rows
+
+    def media(self, pid, text):
+        return {"id": pid, "text": text, "caption": text, "timestamp": "2026-12-20T01:00:00+0000",
+                "permalink": f"https://www.threads.com/@b/post/{pid}"}
+
+    def test_a_held_app_gets_no_link(self):
+        client = FakeClient("threads", [self.media("200", "Task list too boring?")])
+        rows = self.apply(client, frozenset({"mochi"}))
+        self.assertEqual([r["status"] for r in rows], [B.APP_HELD])
+
+    def test_a_held_app_gets_no_play_only_reply_either(self):
+        post = self.media("200", f"Task list too boring? https://apps.apple.com/app/id{MOCHI}")
+        rows = self.apply(FakeClient("threads", [post]), frozenset({"mochi"}))
+        self.assertEqual([r["status"] for r in rows], [B.APP_HELD])
+
+    def test_a_held_app_in_our_own_reply_holds_the_thread(self):
+        play = B.play_store_url(MOCHI, "x")
+        # an App Store link of another app is already refused as a conflict; a Play link alone only the hold catches
+        for link, want in ((f"https://apps.apple.com/app/id{MOCHI}", "unknown_app"), (play, B.APP_HELD)):
+            finder = B.AppFinder(self.cat)
+            post = self.media("300", "one more")
+            finder.pinned = {"threads": {"300": {"app": "plainpro", "locale": "en", "ios_id": PLAIN, "note": ""}}}
+            client = FakeClient("threads", [post], comments={"300": [{"id": "c9", "text": link, "own": True}]})
+            row, todo = B.classify(client, post, finder, {"done": {}, "checked": {}, "failed": {}},
+                                   held=B.held_app_ids(finder, {"mochi"}))
+            self.assertIsNone(todo, link)
+            self.assertEqual(row["status"], want, link)
+
+    def test_another_app_is_not_held(self):
+        client = FakeClient("threads", [self.media("200", "Task list too boring?")])
+        rows = B.run(client, self.cat, {"done": {}, "checked": {}, "failed": {}}, apply=True,
+                     holds=frozenset({"plainpro"}), sleeper=lambda s: None, gap=0, log=lambda m: None)
+        self.assertEqual(len(client.writes), 1, rows)
+
+    def test_the_list_is_read_as_written(self):
+        self.assertEqual(B.load_holds(hold_file(self.dir.name, "mochi")), frozenset({"mochi"}))
+        self.assertEqual(B.load_holds(hold_file(self.dir.name)), frozenset())
+
+    def test_an_unknown_held_app_is_refused(self):
+        with self.assertRaises(B.HoldsError):
+            B.held_app_ids(B.AppFinder(self.cat), {"nosuchapp"})
+
+    def test_a_bad_list_stops_the_run_before_any_platform_call(self):
+        missing = Path(self.dir.name) / "none.json"
+        bodies = ("{", "[]", '{"version": 1, "kind": "standing-app-holds", "holds": {"mochi": {}}}')
+        for body in (None,) + bodies:
+            path = missing if body is None else hold_file(self.dir.name, body=body)
+            for mode in ("audit", "apply"):
+                out = io.StringIO()
+                with mock.patch.dict(os.environ, {"APP_HOLDS_PATH": str(path), "THREADS_TOKEN": "t"}), \
+                        mock.patch.object(B.OP, "ThreadsClient", side_effect=AssertionError("read")), \
+                        mock.patch.object(B.OP, "Catalog", return_value=self.cat), \
+                        mock.patch.object(B, "android_apps", return_value={"x": 1}), \
+                        mock.patch.object(B, "save_state", side_effect=AssertionError("write")), \
+                        contextlib.redirect_stdout(out):
+                    self.assertEqual(B.main([mode]), 1, (mode, body))
+                self.assertIn("hold list", out.getvalue())
 
 
 class UrlOkTest(unittest.TestCase):

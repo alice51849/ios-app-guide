@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-24",
- "generated_at": "2026-12-24T07:56:35Z",
+ "generated_at": "2026-12-24T16:05:58Z",
  "items": {
   "bluesky": [
    {
@@ -94,90 +94,67 @@
    },
    {
     "kind": "clip",
-    "key": "mochi_c/en",
+    "key": "easyam_b/en",
     "locale": "en",
-    "app": "mochi_c",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eebab35bfc.mp4",
-    "hook": "Ignoring your boring to-do list?",
-    "name": "Mochi: Cute Checklist",
-    "title": "Ignoring your boring to-do list? | Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Pr…",
+    "app": "easyam_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e5a4efc2a.mp4",
+    "hook": "Will it actually ring tomorrow?",
+    "name": "EasyAM: Holiday Alarm Clock",
+    "title": "Will it actually ring tomorrow? | Rings for work, skips days off · Shift patterns and 100 of 101 cl…",
     "tags": [
-     "#CozyToDoListWidget",
-     "#Chores",
-     "#Cute",
-     "#MochiCuteChecklist"
+     "#RingsForWork",
+     "#SkipsDaysOff",
+     "#SmartSchedule",
+     "#EasyAMAlarmClock"
     ],
-    "caption": "Ignoring your boring to-do list?\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nEvery task gets its own emoji\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #MochiCuteChecklist",
+    "caption": "Will it actually ring tomorrow?\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nSleeping in? One tap\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #EasyAMalarmclock",
     "button": "Get it on the App Store",
     "variant": "a",
-    "alt": "Mochi: Cute Checklist — Ignoring your boring to-do list? — Every task gets its own emoji — Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_kids_us_bs_1224&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_kids_us_bs_1224%26utm_campaign%3Dmochi",
+    "alt": "EasyAM: Holiday Alarm Clock — Will it actually ring tomorrow? — Sleeping in? One tap — Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
+    "store": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
+     "url": "https://apps.apple.com/app/id6821790092?action=write-review"
     },
     "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
+     "workday",
+     "shift",
+     "public",
+     "calendar",
+     "weekday",
+     "vacation"
     ],
-    "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+    "keyline": "Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "d18d6ecb0cbb3db2",
+     "board": "8bae076750ff2ab9",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "maskmyfile_b/en",
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-24",
     "locale": "en",
-    "app": "maskmyfile_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/533b426ce1.mp4",
-    "hook": "Batch up to 100 files",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Batch up to 100 files | Remove Your Info · Batch processing and unlimited verified outputs need a o…",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261224.jpg",
+    "caption": "Christmas 1 day to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards",
+    "title": "Christmas 1 day to go",
+    "alt": "CountDaysNow — Christmas 1 day to go — Plan the gifts backwards — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 1 day to go",
     "tags": [
-     "#HideText",
-     "#PersonalData",
-     "#RedactPDF",
-     "#CensorImages",
-     "#MaskMyFile"
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
     ],
-    "caption": "Batch up to 100 files\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nCheck every email and number it finds\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #MaskMyFile",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "Mask My File: Remove Your Info — Batch up to 100 files — Check every email and number it finds — Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
-    },
-    "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
-    ],
-    "keyline": "Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "61b4ce82a1be188a",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -346,90 +323,67 @@
    },
    {
     "kind": "clip",
-    "key": "mochi_c/en",
+    "key": "easyam_b/en",
     "locale": "en",
-    "app": "mochi_c",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eebab35bfc.mp4",
-    "hook": "Ignoring your boring to-do list?",
-    "name": "Mochi: Cute Checklist",
-    "title": "Ignoring your boring to-do list? | Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Pr…",
+    "app": "easyam_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e5a4efc2a.mp4",
+    "hook": "Will it actually ring tomorrow?",
+    "name": "EasyAM: Holiday Alarm Clock",
+    "title": "Will it actually ring tomorrow? | Rings for work, skips days off · Shift patterns and 100 of 101 cl…",
     "tags": [
-     "#CozyToDoListWidget",
-     "#Chores",
-     "#Cute",
-     "#MochiCuteChecklist"
+     "#RingsForWork",
+     "#SkipsDaysOff",
+     "#SmartSchedule",
+     "#EasyAMAlarmClock"
     ],
-    "caption": "Ignoring your boring to-do list?\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nEvery task gets its own emoji\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Will it actually ring tomorrow?\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nSleeping in? One tap\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #SmartSchedule #EasyAMAlarmClock",
     "button": "Get it on the App Store",
     "variant": "a",
-    "alt": "Mochi: Cute Checklist — Ignoring your boring to-do list? — Every task gets its own emoji — Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+    "alt": "EasyAM: Holiday Alarm Clock — Will it actually ring tomorrow? — Sleeping in? One tap — Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
+    "store": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
+     "url": "https://apps.apple.com/app/id6821790092?action=write-review"
     },
     "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
+     "workday",
+     "shift",
+     "public",
+     "calendar",
+     "weekday",
+     "vacation"
     ],
-    "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+    "keyline": "Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "d18d6ecb0cbb3db2",
+     "board": "8bae076750ff2ab9",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "maskmyfile_b/en",
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-24",
     "locale": "en",
-    "app": "maskmyfile_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/533b426ce1.mp4",
-    "hook": "Batch up to 100 files",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Batch up to 100 files | Remove Your Info · Batch processing and unlimited verified outputs need a o…",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261224.jpg",
+    "caption": "Christmas 1 day to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "Christmas 1 day to go",
+    "alt": "CountDaysNow — Christmas 1 day to go — Plan the gifts backwards — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 1 day to go",
     "tags": [
-     "#HideText",
-     "#PersonalData",
-     "#RedactPDF",
-     "#CensorImages",
-     "#MaskMyFile"
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
     ],
-    "caption": "Batch up to 100 files\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nCheck every email and number it finds\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #RedactPDF #CensorImages #MaskMyFile",
     "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "Mask My File: Remove Your Info — Batch up to 100 files — Check every email and number it finds — Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
-    },
-    "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
-    ],
-    "keyline": "Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "61b4ce82a1be188a",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "slot": 15
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -572,122 +526,60 @@
    },
    {
     "kind": "clip",
-    "key": "mochi_c/en",
+    "key": "easyam_b/en",
     "locale": "en",
-    "app": "mochi_c",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eebab35bfc.mp4",
-    "hook": "Every task gets its own emoji",
-    "name": "Mochi: Cute Checklist",
-    "title": "Every task gets its own emoji | Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premi…",
+    "app": "easyam_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e5a4efc2a.mp4",
+    "hook": "Sleeping in? One tap",
+    "name": "EasyAM: Holiday Alarm Clock",
+    "title": "Sleeping in? One tap | Rings for work, skips days off · Shift patterns and 100 of 101 clock themes…",
     "tags": [
-     "#CozyToDoListWidget",
-     "#Chores",
-     "#Cute",
-     "#MochiCuteChecklist"
+     "#RingsForWork",
+     "#SkipsDaysOff",
+     "#SmartSchedule",
+     "#EasyAMAlarmClock"
     ],
-    "caption": "Every task gets its own emoji\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nReminders keep you on track\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Sleeping in? One tap\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nHolidays for 67 countries & regions\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #SmartSchedule #EasyAMAlarmClock",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mochi: Cute Checklist — Every task gets its own emoji — Reminders keep you on track — Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_kids_us_yt_1224&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_kids_us_yt_1224%26utm_campaign%3Dmochi",
+    "alt": "EasyAM: Holiday Alarm Clock — Sleeping in? One tap — Holidays for 67 countries & regions — Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
+    "store": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
+     "url": "https://apps.apple.com/app/id6821790092?action=write-review"
     },
     "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
+     "workday",
+     "shift",
+     "public",
+     "calendar",
+     "weekday",
+     "vacation"
     ],
-    "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+    "keyline": "Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "d18d6ecb0cbb3db2",
+     "board": "8bae076750ff2ab9",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "Every task gets its own emoji | Mochi Cute Checklist #Shorts",
-     "description": "Every task gets its own emoji\nReminders keep you on track\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\n\nMochi: Cute Checklist\nApp Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=ln_mochi_kids_us_yt_1224&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dln_mochi_kids_us_yt_1224%26utm_campaign%3Dmochi\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6785004775?action=write-review\n\nplanner · todo · aesthetic · daily · reminder · routine\n\n#Shorts #CozyToDoListWidget #MochiCuteChecklist",
+     "title": "Sleeping in? One tap | EasyAM alarm clock #Shorts",
+     "description": "Sleeping in? One tap\nHolidays for 67 countries & regions\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\n\nEasyAM: Holiday Alarm Clock\nApp Store: https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6821790092?action=write-review\n\nworkday · shift · public · calendar · weekday · vacation\n\n#Shorts #RingsForWork #EasyAMalarmclock",
      "tags": [
-      "planner",
-      "todo",
-      "aesthetic",
-      "daily",
-      "reminder",
-      "routine",
-      "CozyToDoListWidget",
-      "Chores",
-      "Cute",
-      "MochiCuteChecklist",
-      "Mochi Cute Checklist"
-     ]
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "maskmyfile_b/en",
-    "locale": "en",
-    "app": "maskmyfile_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/533b426ce1.mp4",
-    "hook": "Check every email and number it finds",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Check every email and number it finds | Remove Your Info · Batch processing and unlimited verified…",
-    "tags": [
-     "#HideText",
-     "#PersonalData",
-     "#RedactPDF",
-     "#CensorImages",
-     "#MaskMyFile"
-    ],
-    "caption": "Check every email and number it finds\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nThe new copy is verified\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #RedactPDF #CensorImages #MaskMyFile",
-    "button": "Get it on the App Store",
-    "variant": "b",
-    "alt": "Mask My File: Remove Your Info — Check every email and number it finds — The new copy is verified — Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
-    },
-    "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
-    ],
-    "keyline": "Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "61b4ce82a1be188a",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "youtube": {
-     "title": "Check every email and number it finds | Mask My File #Shorts",
-     "description": "Check every email and number it finds\nThe new copy is verified\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\n\nMask My File: Remove Your Info\nApp Store: https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6792850916?action=write-review\n\nanonymize · black out · hide text · personal data · privacy · metadata\n\n#Shorts #HideText #MaskMyFile",
-     "tags": [
-      "anonymize",
-      "black out",
-      "hide text",
-      "personal data",
-      "privacy",
-      "metadata",
-      "HideText",
-      "PersonalData",
-      "RedactPDF",
-      "CensorImages",
-      "MaskMyFile",
-      "Mask My File"
+      "workday",
+      "shift",
+      "public",
+      "calendar",
+      "weekday",
+      "vacation",
+      "RingsForWork",
+      "SkipsDaysOff",
+      "SmartSchedule",
+      "EasyAMAlarmClock",
+      "EasyAM alarm clock"
      ]
     },
     "slot": 15
@@ -792,98 +684,75 @@
    },
    {
     "kind": "clip",
-    "key": "mochi_c/en",
+    "key": "easyam_b/en",
     "locale": "en",
-    "app": "mochi_c",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eebab35bfc.mp4",
-    "hook": "Every task gets its own emoji",
-    "name": "Mochi: Cute Checklist",
-    "title": "Every task gets its own emoji | Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premi…",
+    "app": "easyam_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e5a4efc2a.mp4",
+    "hook": "Sleeping in? One tap",
+    "name": "EasyAM: Holiday Alarm Clock",
+    "title": "Sleeping in? One tap | Rings for work, skips days off · Shift patterns and 100 of 101 clock themes…",
     "tags": [
-     "#CozyToDoListWidget",
-     "#Chores",
-     "#Cute",
-     "#MochiCuteChecklist"
+     "#RingsForWork",
+     "#SkipsDaysOff",
+     "#SmartSchedule",
+     "#EasyAMAlarmClock"
     ],
-    "caption": "Every task gets its own emoji\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nReminders keep you on track\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Sleeping in? One tap\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nHolidays for 67 countries & regions\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #SmartSchedule #EasyAMAlarmClock",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "Mochi: Cute Checklist — Every task gets its own emoji — Reminders keep you on track — Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+    "alt": "EasyAM: Holiday Alarm Clock — Sleeping in? One tap — Holidays for 67 countries & regions — Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
+    "store": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
+     "url": "https://apps.apple.com/app/id6821790092?action=write-review"
     },
     "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
+     "workday",
+     "shift",
+     "public",
+     "calendar",
+     "weekday",
+     "vacation"
     ],
-    "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+    "keyline": "Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "d18d6ecb0cbb3db2",
+     "board": "8bae076750ff2ab9",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "Every task gets its own emoji\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nReminders keep you on track\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
-     "link": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8"
+     "description": "Sleeping in? One tap\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nHolidays for 67 countries & regions\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #SmartSchedule #EasyAMAlarmClock\n\nGet it on the App Store: https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
+     "link": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
    },
    {
-    "kind": "clip",
-    "key": "maskmyfile_b/en",
+    "kind": "card",
+    "key": "card/christmas2026/2026-12-24",
     "locale": "en",
-    "app": "maskmyfile_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/533b426ce1.mp4",
-    "hook": "Phone number still showing?",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Phone number still showing? | Remove Your Info · Batch processing and unlimited verified outputs ne…",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261224.jpg",
+    "caption": "Christmas 1 day to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "Christmas 1 day to go",
+    "alt": "CountDaysNow — Christmas 1 day to go — Plan the gifts backwards — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "Christmas 1 day to go",
     "tags": [
-     "#HideText",
-     "#PersonalData",
-     "#RedactPDF",
-     "#CensorImages",
-     "#MaskMyFile"
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
     ],
-    "caption": "Phone number still showing?\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nCheck every email and number it finds\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #RedactPDF #CensorImages #MaskMyFile",
     "button": "Get it on the App Store",
-    "variant": "a",
-    "alt": "Mask My File: Remove Your Info — Phone number still showing? — Check every email and number it finds — Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
-    },
-    "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
-    ],
-    "keyline": "Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "61b4ce82a1be188a",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
     "pinterest": {
-     "description": "Phone number still showing?\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nCheck every email and number it finds\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #RedactPDF #CensorImages #MaskMyFile\n\nGet it on the App Store: https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-     "link": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8"
-    },
-    "slot": 15
+     "description": "Christmas 1 day to go\nPlan the gifts backwards\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8"
+    }
    },
    {
     "kind": "card",
@@ -1008,94 +877,47 @@
    },
    {
     "kind": "clip",
-    "key": "mochi_c/en",
+    "key": "easyam_b/en",
     "locale": "en",
-    "app": "mochi_c",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/eebab35bfc.mp4",
-    "hook": "Ignoring your boring to-do list?",
-    "name": "Mochi: Cute Checklist",
-    "title": "Ignoring your boring to-do list? | Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Pr…",
+    "app": "easyam_b",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/2e5a4efc2a.mp4",
+    "hook": "Will it actually ring tomorrow?",
+    "name": "EasyAM: Holiday Alarm Clock",
+    "title": "Will it actually ring tomorrow? | Rings for work, skips days off · Shift patterns and 100 of 101 cl…",
     "tags": [
-     "#CozyToDoListWidget",
-     "#Chores",
-     "#Cute",
-     "#MochiCuteChecklist"
+     "#RingsForWork",
+     "#SkipsDaysOff",
+     "#SmartSchedule",
+     "#EasyAMAlarmClock"
     ],
-    "caption": "Ignoring your boring to-do list?\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nEvery task gets its own emoji\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist",
+    "caption": "Will it actually ring tomorrow?\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nSleeping in? One tap\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #SmartSchedule #EasyAMAlarmClock",
     "button": "Get it on the App Store",
     "variant": "a",
-    "alt": "Mochi: Cute Checklist — Ignoring your boring to-do list? — Every task gets its own emoji — Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
-    "store": "https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi",
+    "alt": "EasyAM: Holiday Alarm Clock — Will it actually ring tomorrow? — Sleeping in? One tap — Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
+    "store": "https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6785004775?action=write-review"
+     "url": "https://apps.apple.com/app/id6821790092?action=write-review"
     },
     "keywords": [
-     "planner",
-     "todo",
-     "aesthetic",
-     "daily",
-     "reminder",
-     "routine"
+     "workday",
+     "shift",
+     "public",
+     "calendar",
+     "weekday",
+     "vacation"
     ],
-    "keyline": "Cozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)",
+    "keyline": "Rings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "d18d6ecb0cbb3db2",
+     "board": "8bae076750ff2ab9",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "Ignoring your boring to-do list?\nCozy To-Do List Widget, Chores · 131 themes (5 free, 126 with Premium)\nEvery task gets its own emoji\nMochi: Cute Checklist\nSearch “Mochi Cute Checklist” on the App Store\nAlso on Google Play\n\n#CozyToDoListWidget #Chores #Cute #MochiCuteChecklist\n\nGet it on the App Store: https://apps.apple.com/us/app/id6785004775?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochi"
-    },
-    "slot": 15
-   },
-   {
-    "kind": "clip",
-    "key": "maskmyfile_b/en",
-    "locale": "en",
-    "app": "maskmyfile_b",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/533b426ce1.mp4",
-    "hook": "Batch up to 100 files",
-    "name": "Mask My File: Remove Your Info",
-    "title": "Batch up to 100 files | Remove Your Info · Batch processing and unlimited verified outputs need a o…",
-    "tags": [
-     "#HideText",
-     "#PersonalData",
-     "#RedactPDF",
-     "#CensorImages",
-     "#MaskMyFile"
-    ],
-    "caption": "Batch up to 100 files\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nCheck every email and number it finds\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #RedactPDF #CensorImages #MaskMyFile",
-    "button": "Get it on the App Store",
-    "variant": "c",
-    "alt": "Mask My File: Remove Your Info — Batch up to 100 files — Check every email and number it finds — Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "store": "https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile",
-    "review": {
-     "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6792850916?action=write-review"
-    },
-    "keywords": [
-     "anonymize",
-     "black out",
-     "hide text",
-     "personal data",
-     "privacy",
-     "metadata"
-    ],
-    "keyline": "Remove Your Info · Batch processing and unlimited verified outputs need a one-time purchase",
-    "compliance": {
-     "store_claims_ok": true,
-     "screen_text_ok": true,
-     "board": "61b4ce82a1be188a",
-     "real_recording": false,
-     "rules": "2026-10-18"
-    },
-    "tiktok": {
-     "caption": "Batch up to 100 files\nRemove Your Info · Batch processing and unlimited verified outputs need a one-time purchase\nCheck every email and number it finds\nMask My File: Remove Your Info\nSearch “Mask My File” on the App Store\nAlso on Google Play\n\n#HideText #PersonalData #RedactPDF #CensorImages #MaskMyFile\n\nGet it on the App Store: https://apps.apple.com/us/app/id6792850916?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MaskMyFile&referrer=utm_source%3Dsocial%26utm_campaign%3Dmaskmyfile"
+     "caption": "Will it actually ring tomorrow?\nRings for work, skips days off · Shift patterns and 100 of 101 clock themes need a one-time purchase\nSleeping in? One tap\nEasyAM: Holiday Alarm Clock\nSearch “holiday alarm clock” on the App Store\nAlso on Google Play\n\n#RingsForWork #SkipsDaysOff #SmartSchedule #EasyAMAlarmClock\n\nGet it on the App Store: https://apps.apple.com/us/app/id6821790092?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.Offday&referrer=utm_source%3Dsocial%26utm_campaign%3Deasyam"
     },
     "slot": 15
    }

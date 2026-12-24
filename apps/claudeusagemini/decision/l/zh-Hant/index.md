@@ -20,7 +20,7 @@ publisher: "Lumi Studio"
 - 主畫面小工具
 - Apple Watch
 - App Store · 免費
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [在 App Store 下載 UsageNow →](https://apps.apple.com/tw/app/id6818607603?pt=118326163&ct=geo_pick&mt=8)
 

@@ -219,6 +219,7 @@ class WebMcpInstallToolsTests(unittest.TestCase):
                 "iag_tripplanet_us_kidsgames": ["en-US", "6787193643"],
                 "iag_cmp_duo_fr_1129": ["fr-FR", "6824946559"],
                 "iag_cmp_snapl_fr_1129": ["fr-FR", "6792856304"],
+                "iag_mochi_ja_buy1225": ["ja", "6785004775"],
             },
             json.loads(match[1]),
         )

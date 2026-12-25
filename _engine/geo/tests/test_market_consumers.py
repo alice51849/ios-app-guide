@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 GEO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(GEO))
@@ -240,11 +241,17 @@ class MarketConsumerTests(unittest.TestCase):
         import os
         import gen_llms
         pages = Path(os.environ["GEO_PAGES"])
-        blocked = gen_llms.build_localized_llms(
-            "zh-Hans",
-            ["lumimath"],
-            pages,
-        )
+        # Lumi Math went on sale in China on 2026-12-25; pin it as the blocked
+        # example so storefront changes do not break this contract test.
+        with mock.patch.dict(
+            market.UNAVAILABLE_APP_MARKETS,
+            {"zh-Hans": frozenset({"6778269699"})},
+        ):
+            blocked = gen_llms.build_localized_llms(
+                "zh-Hans",
+                ["lumimath"],
+                pages,
+            )
         available = gen_llms.build_localized_llms(
             "zh-Hans",
             ["mochi"],

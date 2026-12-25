@@ -177,7 +177,8 @@ class PortfolioOfferCatalogTests(unittest.TestCase):
         )
         # 2026-12-13: Lumi Letters Lite (6778748533) left the zh-Hans list on rechecks.
         # 2026-12-21: Trip Planet (6787193643) left the zh-Hans list (market_availability, ec066ac60).
-        self.assertEqual(3, unavailable_app_pairs)
+        # 2026-12-25: Lumi Math Planet and Pro (6778269699, 6776958488) left the zh-Hans list.
+        self.assertEqual(1, unavailable_app_pairs)
         self.assertEqual(
             expected_app_count * (expected_locale_count - 1) - unavailable_app_pairs,
             self.index["offer_count"],

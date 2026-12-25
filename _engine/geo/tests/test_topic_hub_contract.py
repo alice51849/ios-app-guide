@@ -21,6 +21,7 @@ sys.path.insert(0, str(GEO))
 
 import check_hub_coverage as coverage  # noqa: E402
 import gen_hubs  # noqa: E402
+import market_availability  # noqa: E402
 from live_app_manifest import canonical_manifest  # noqa: E402
 from official_locales import OFFICIAL_LOCALES  # noqa: E402
 
@@ -107,6 +108,14 @@ class CanonicalAuthorityTests(unittest.TestCase):
         key = "lumimath"
         locale = "zh-Hans"
         app = gen_hubs.authority_apps()[key]
+        # Lumi Math went on sale in China on 2026-12-25; pin it as the blocked
+        # example so storefront changes do not break this contract test.
+        pinned = mock.patch.dict(
+            market_availability.UNAVAILABLE_APP_MARKETS,
+            {locale: frozenset({str(app["app_id"])})},
+        )
+        pinned.start()
+        self.addCleanup(pinned.stop)
         with (
             mock.patch.object(
                 gen_hubs,

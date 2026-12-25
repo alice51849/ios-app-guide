@@ -179,10 +179,11 @@ def replace_locale(
 
 # Real portfolio identities: the first is sold in the CN storefront, the
 # second is verified not sold there (market_availability MARKET_APP_NOT_SOLD).
-# 6778748533 left the CN list on 2026-12-13 rechecks; 6778269699 (Lumi Math
-# Planet) is still not sold there and takes over as the N/A example.
+# 6778748533 left the CN list on 2026-12-13 and 6778269699 on 2026-12-25;
+# 6775773117 is the remaining N/A App. setUp pins the list to this fixture so
+# a further App going on sale does not break the gate's own tests.
 SOLD_APP_ID = "6791658210"
-NA_APP_ID = "6778269699"
+NA_APP_ID = "6775773117"
 
 
 def mixed_market_documents() -> dict[str, dict]:
@@ -207,6 +208,14 @@ def mixed_market_documents() -> dict[str, dict]:
 
 
 class PublicMarketCoverageTests(unittest.TestCase):
+    def setUp(self):
+        patcher = mock.patch.dict(
+            coverage.market.UNAVAILABLE_APP_MARKETS,
+            {"zh-Hans": frozenset({NA_APP_ID})},
+        )
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def audit_mixed(self, documents: dict[str, dict]) -> dict:
         return coverage.audit_public_market_coverage(
             expected_apps=2,

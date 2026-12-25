@@ -28,7 +28,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "social"))
 sys.path.insert(0, HERE)
 from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
-from aeo_guide import en_desc, competitors, gaps, SCHEMA_CAT, OPENAI_MODEL  # noqa: E402
+from aeo_guide import en_desc, competitors, gaps, SCHEMA_CAT, OPENAI_MODEL, reviewed_content  # noqa: E402
 from appstore_live import live_app_keys  # noqa: E402
 from site_config import PUBLIC_SITE  # noqa: E402
 
@@ -101,6 +101,9 @@ SYS = ("You are a native-speaking app reviewer writing a genuinely useful 'how t
 
 
 def gen(key, locale):
+    reviewed = reviewed_content(key, locale)
+    if reviewed:
+        return reviewed
     a = APPS[key]
     lang = LANGS[locale][0]
     user = (f"TARGET LANGUAGE: {lang} (locale {locale}).\n"

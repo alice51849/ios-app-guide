@@ -123,6 +123,15 @@ def en_desc(key):
     return (d.get("en-US", {}).get("description") or "")[:700]
 
 
+def reviewed_content(key, locale):
+    """已審定稿(data/guide_reviewed/<key>.json)優先:重產不得讓模型帶回不實功能宣稱。"""
+    path = os.path.join(HERE, "data", "guide_reviewed", f"{key}.json")
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        return json.load(fh).get(locale)
+
+
 def competitors(key):
     if not os.path.exists(SOV):
         return []
@@ -171,6 +180,9 @@ SYS = ("You write honest, genuinely useful 'how to choose + recommendation' guid
 
 
 def gen_content(key):
+    reviewed = reviewed_content(key, "en")
+    if reviewed:
+        return reviewed
     a = APPS[key]
     comps = competitors(key)
     g = gaps(key)
@@ -191,6 +203,9 @@ def gen_content(key):
 
 def deterministic_content(key):
     """Build a truthful guide from the reviewed persona when no guide exists."""
+    reviewed = reviewed_content(key, "en")
+    if reviewed:
+        return reviewed
     app = APPS[key]
     entries = PERSONAS.get(key) or []
     if not entries:

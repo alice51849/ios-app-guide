@@ -23,14 +23,16 @@ import app_install_decision_feeds as install_feeds
 import queries
 from official_locales import OFFICIAL_LOCALES
 
-TARGET_IDS = {"6778269699", "6776958488", "6775773117"}
+TARGET_IDS = {"6775773117"}
 #: Trip Planet:2026-12-13 複查仍查無,2026-12-21 連查 3 次都查得到後移出名單。
 TRIP_PLANET_ID = "6787193643"
+#: Lumi 數學星球與 Pro:2026-12-13 複查仍查無,2026-12-25 連查 3 次都查得到後移出名單。
+MATH_IDS = {"6778269699", "6776958488"}
 CONTROL_ID = "6791658210"
 
 
 class AppMarketContract(unittest.TestCase):
-    def test_cn_exceptions_are_exactly_the_three_observed_apps(self):
+    def test_cn_exceptions_are_exactly_the_one_observed_app(self):
         self.assertEqual(TARGET_IDS, market.UNAVAILABLE_APP_MARKETS["zh-Hans"])
         self.assertEqual({"6775773117"}, set(market.APP_MARKET_LOOKUP_EVIDENCE_BY_APP))
         for app_id in TARGET_IDS:
@@ -59,10 +61,14 @@ class AppMarketContract(unittest.TestCase):
         self.assertEqual(
             {(removed, "2026-12-13"), (TRIP_PLANET_ID, "2026-12-13"),
              (TRIP_PLANET_ID, "2026-12-21"),
-             *((app_id, "2026-12-13") for app_id in TARGET_IDS)},
+             *((app_id, "2026-12-13") for app_id in TARGET_IDS | MATH_IDS),
+             *((app_id, "2026-12-25") for app_id in MATH_IDS)},
             set(rechecks),
         )
-        sold = {(removed, "2026-12-13"), (TRIP_PLANET_ID, "2026-12-21")}
+        sold = {
+            (removed, "2026-12-13"), (TRIP_PLANET_ID, "2026-12-21"),
+            *((app_id, "2026-12-25") for app_id in MATH_IDS),
+        }
         for (app_id, observed_at), row in rechecks.items():
             with self.subTest(app_id=app_id, observed_at=observed_at):
                 self.assertEqual("CN", row["country"])
@@ -77,7 +83,7 @@ class AppMarketContract(unittest.TestCase):
                     self.assertEqual((0, 0, 0), row["lookup_results"])
 
     def test_trip_planet_left_the_cn_list_on_recorded_lookups(self):
-        """2026-12-21 country=cn 連查 3 次都查得到才移出;其餘三款仍在名單。"""
+        """2026-12-21 country=cn 連查 3 次都查得到才移出;當天其餘三款仍在名單。"""
         self.assertFalse(market.is_unavailable("zh-Hans", TRIP_PLANET_ID))
         self.assertEqual({}, market.record_fields("zh-Hans", TRIP_PLANET_ID))
         self.assertEqual(
@@ -87,7 +93,22 @@ class AppMarketContract(unittest.TestCase):
         self.assertNotIn(TRIP_PLANET_ID, market.UNAVAILABLE_APP_MARKETS["zh-Hans"])
         self.assertEqual("cn", market.reinstated_storefront("zh-Hans", TRIP_PLANET_ID))
 
-    def test_all_four_cn_cells_keep_content_without_a_fallback(self):
+    def test_lumi_math_pair_left_the_cn_list_on_recorded_lookups(self):
+        """2026-12-25 country=cn 連查 3 次都查得到才移出;只剩 Lumi 注音星球 Pro 在名單。"""
+        for app_id in sorted(MATH_IDS):
+            with self.subTest(app_id=app_id):
+                self.assertFalse(market.is_unavailable("zh-Hans", app_id))
+                self.assertEqual({}, market.record_fields("zh-Hans", app_id))
+                self.assertEqual(
+                    f"https://apps.apple.com/cn/app/id{app_id}",
+                    market.canonical_app_store_url_for(app_id, "zh-Hans", "cn"),
+                )
+                self.assertNotIn(app_id, market.UNAVAILABLE_APP_MARKETS["zh-Hans"])
+                self.assertEqual("cn", market.reinstated_storefront("zh-Hans", app_id))
+                # 國家層級的孟加拉不受影響。
+                self.assertTrue(market.is_unavailable("bn-BD", app_id))
+
+    def test_every_listed_cn_cell_keeps_content_without_a_fallback(self):
         for app_id in TARGET_IDS:
             with self.subTest(app_id=app_id):
                 fields = market.record_fields("zh-Hans", app_id)
@@ -247,11 +268,11 @@ class ExistingSurfaceContract(unittest.TestCase):
         self.assertEqual(source, policy.enforce_html(source, "zh-Hans"))
 
     def test_catalog_feed_retains_na_guid_content_and_date(self):
-        app_id = "6776958488"
+        app_id = "6775773117"
         app = {
-            "app_store_id": app_id, "name": "数学学习", "summary": "完整的数学课程介绍。",
-            "guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/lumimathpro.html",
-            "search_terms": ["数学"], "app_store_url": None,
+            "app_store_id": app_id, "name": "注音学习", "summary": "完整的注音课程介绍。",
+            "guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/lumi.html",
+            "search_terms": ["注音"], "app_store_url": None,
             **market.record_fields("zh-Hans", app_id),
         }
         first = catalog.feed_payload(
@@ -309,7 +330,7 @@ class ReinstatedCellContract(unittest.TestCase):
 
     def test_only_the_rechecked_removal_is_reinstated(self):
         self.assertEqual(
-            {"zh-Hans": frozenset({self.REINSTATED, TRIP_PLANET_ID})},
+            {"zh-Hans": frozenset({self.REINSTATED, TRIP_PLANET_ID, *MATH_IDS})},
             market.reinstated_app_markets(),
         )
         self.assertEqual("cn", market.reinstated_storefront("zh-Hans", self.REINSTATED))
@@ -324,7 +345,7 @@ class ReinstatedCellContract(unittest.TestCase):
         page = self.quarantined(self.REINSTATED)
         with patch.dict(market.UNAVAILABLE_APP_MARKETS, listed):
             self.assertEqual(
-                {"zh-Hans": frozenset({TRIP_PLANET_ID})}, market.reinstated_app_markets()
+                {"zh-Hans": frozenset({TRIP_PLANET_ID, *MATH_IDS})}, market.reinstated_app_markets()
             )
             self.assertIsNone(market.reinstated_storefront("zh-Hans", self.REINSTATED))
             self.assertEqual(page, policy.reinstate_html(page, "zh-Hans"))
@@ -428,17 +449,17 @@ class ReinstatedCellContract(unittest.TestCase):
             (pages / "api").mkdir()
             (pages / "zh-Hans/lumiletters.html").write_text(self.quarantined(self.REINSTATED), encoding="utf-8")
             listed_page = policy.enforce_html(ExistingSurfaceContract.page(None, listed_id), "zh-Hans")
-            (pages / "zh-Hans/lumimath.html").write_text(listed_page, encoding="utf-8")
+            (pages / "zh-Hans/lumi.html").write_text(listed_page, encoding="utf-8")
             bengali = self.quarantined(self.REINSTATED, locale="bn-BD")
             (pages / "bn-BD/lumiletters.html").write_text(bengali, encoding="utf-8")
             feed = json.dumps({"records": [record, still_listed]}, ensure_ascii=False, indent=4) + "\n"
             (pages / "api/zh-Hans.json").write_text(feed, encoding="utf-8")
             report = gen.reinstate(pages)
             self.assertEqual(
-                {"zh-Hans": sorted([self.REINSTATED, TRIP_PLANET_ID])}, report["reinstated"]
+                {"zh-Hans": sorted([self.REINSTATED, TRIP_PLANET_ID, *MATH_IDS])}, report["reinstated"]
             )
             self.assertEqual(["api/zh-Hans.json", "zh-Hans/lumiletters.html"], sorted(report["paths"]))
-            self.assertEqual(listed_page, (pages / "zh-Hans/lumimath.html").read_text(encoding="utf-8"))
+            self.assertEqual(listed_page, (pages / "zh-Hans/lumi.html").read_text(encoding="utf-8"))
             self.assertEqual(bengali, (pages / "bn-BD/lumiletters.html").read_text(encoding="utf-8"))
             rewritten = (pages / "api/zh-Hans.json").read_text(encoding="utf-8")
             self.assertTrue(rewritten.startswith('{\n    "records": [\n        {'))  # 4-space indent kept

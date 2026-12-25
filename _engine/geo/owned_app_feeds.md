@@ -31,11 +31,12 @@
 
 ### App 層級的中國市場 N/A
 
-2026-09-12 的公開 `lookup country=cn` 對 Lumi Letters、Lumi Math、
-Lumi Math Pro、Trip Planet 四個精確 App ID 均未返回商品；同批控制商品
-AI Brief 正常返回 `/cn/`，不能把 App 未返回誤稱中國沒有 App Store。
-`market_availability.UNAVAILABLE_APP_MARKETS` 保存這四個有證據的例外，
-不影響其他 App 或這四款的其他可驗證市場。未返回者的 catalog、
+2026-12-25 的公開 `lookup country=cn` 只剩 Lumi 注音星球 Pro（6775773117）
+未返回商品（先前同被擋的 Lumi Letters 12-13、Trip Planet 12-21、Lumi Math 與
+Lumi Math Pro 12-25 複查可售後移出，證據在 `APP_MARKET_LOOKUP_RECHECKS`）；控制商品
+正常返回 `/cn/`，不能把 App 未返回誤稱中國沒有 App Store。
+`market_availability.UNAVAILABLE_APP_MARKETS` 保存這個有證據的例外，
+不影響其他 App 或該款的其他可驗證市場。未返回者的 catalog、
 owned feeds、install records 與既有中文頁保留內容／GUID／canonical，
 但 App Store CTA 為 N/A、沒有價格 facts、`outbox_count=0`；禁止
 countryless／US fallback。中國可售商品仍由 `locale_storefronts.json`

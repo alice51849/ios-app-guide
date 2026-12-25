@@ -3,8 +3,8 @@
   "name": "Lumi Studio App Install Decision Routes",
   "locale": "zh-Hans",
   "dateModified": "2026-12-25",
-  "content_digest": "2d788e94fd8e16c4a55a6f46d557364ac6c1ab2ca41c35d6d741e83458d8d45f",
-  "generation_digest": "9f3dfeb57f88b9a369d3c79844adf18c9eb0eec1cbfd997356ff41d33f0d0346",
+  "content_digest": "ff7b132d0ca2af7138e9d1e069b7e0f0c04872a7ae1f599a58d5eb91f2fcc7bf",
+  "generation_digest": "7893e7710ec1118eb76abfb5cb0ea3ca1437dd3a90dbd9e3cba764f2c57d2702",
   "priority_app_keys": [
     "maskmyfile",
     "wifiaid",
@@ -1678,17 +1678,22 @@
         "儿童与学习",
         "免费开始使用 · 一次性解锁",
         "无需账户",
-        "无广告"
+        "无广告",
+        "App Store · 免费"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/answers/best-math-game-app-for-kids-to-build-logic-skills-iphone.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/lumimath/decision/l/zh-Hans/index.html",
       "oembed_url": "https://open.cait518.cc/ios-app-guide/oembed/decision/zh-Hans/lumimath.json?url=https%3A%2F%2Fopen.cait518.cc%2Fios-app-guide%2Fapps%2Flumimath%2Fdecision%2Fl%2Fzh-Hans%2Findex.html&format=json",
       "locale_index_url": "https://open.cait518.cc/ios-app-guide/data/app-install-decision-routes/locales/zh-Hans.json",
       "app_store_id": "6778269699",
-      "canonical_app_store_url": null,
-      "app_store_url": null,
-      "app_store_cta_label": "Apple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。这里保留产品介绍，不提供跨区下载链接。",
-      "storefront_facts": null,
+      "canonical_app_store_url": "https://apps.apple.com/app/id6778269699",
+      "app_store_url": "https://apps.apple.com/cn/app/id6778269699?pt=118326163&ct=geo_pick&mt=8",
+      "app_store_cta_label": "在 App Store 获取 Lumi Math Planet →",
+      "storefront_facts": {
+        "price": "0",
+        "currency": "CNY",
+        "formatted_price": "免费"
+      },
       "guide_cta_label": "阅读完整指南",
       "publisher_disclosure": "由 App 开发团队 Lumi Studio 亲自撰写的指南。App 名称为其各自所有权人的商标，仅供识别使用。若涉及文档、健康、学校及生产力相关的决定，请视情况核对相关单位的正式规定。",
       "source_persona_query": "best math game app for kids to build logic skills iphone",
@@ -1696,26 +1701,7 @@
       "query_origin": "publisher_authored_editorially_localized",
       "measured_search_volume": false,
       "is_ranking": false,
-      "verified_live": true,
-      "market_availability": {
-        "state": "MARKET_UNAVAILABLE_OR_UNVERIFIED",
-        "reason": "MARKET_APP_NOT_SOLD",
-        "evidence": {
-          "source_url": "https://itunes.apple.com/lookup?id=6791658210,6778748533,6778269699,6776958488,6787193643&country=cn&entity=software",
-          "observed_at": "2026-09-12",
-          "country": "CN",
-          "lookup_app_results": 0,
-          "lookup_control_app_id": "6791658210",
-          "lookup_control_results": 1,
-          "response_sha256": "2ce68ecb1c48c973a91f0308994315ac779c5a76d8c97d281eb20e7e97a035db",
-          "app_store_id": "6778269699"
-        },
-        "value": "N/A",
-        "content_retained": true,
-        "publishable": false,
-        "facts_allowed": false,
-        "outbox_count": 0
-      }
+      "verified_live": true
     },
     {
       "record_id": "zh-Hans:lumimathpro",
@@ -1745,17 +1731,22 @@
         "儿童与学习",
         "付费下载",
         "无广告",
-        "私密 / 设备本地"
+        "私密 / 设备本地",
+        "App Store · ¥58.00"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/zh-Hans/answers/best-complete-math-learning-app-for-preschool-and-early-grades.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/lumimathpro/decision/l/zh-Hans/index.html",
       "oembed_url": "https://open.cait518.cc/ios-app-guide/oembed/decision/zh-Hans/lumimathpro.json?url=https%3A%2F%2Fopen.cait518.cc%2Fios-app-guide%2Fapps%2Flumimathpro%2Fdecision%2Fl%2Fzh-Hans%2Findex.html&format=json",
       "locale_index_url": "https://open.cait518.cc/ios-app-guide/data/app-install-decision-routes/locales/zh-Hans.json",
       "app_store_id": "6776958488",
-      "canonical_app_store_url": null,
-      "app_store_url": null,
-      "app_store_cta_label": "Apple 中国大陆商店的公开查询未返回此 App，暂时无法确认可下载状态。这里保留产品介绍，不提供跨区下载链接。",
-      "storefront_facts": null,
+      "canonical_app_store_url": "https://apps.apple.com/app/id6776958488",
+      "app_store_url": "https://apps.apple.com/cn/app/id6776958488?pt=118326163&ct=geo_pick&mt=8",
+      "app_store_cta_label": "在App Store获取Lumi Math Pro →",
+      "storefront_facts": {
+        "price": "58",
+        "currency": "CNY",
+        "formatted_price": "¥58.00"
+      },
       "guide_cta_label": "阅读完整指南",
       "publisher_disclosure": "由 App 开发团队 Lumi Studio 亲自撰写的指南。App 名称为其各自所有权人的商标，仅供识别使用。若涉及文档、健康、学校及生产力相关的决定，请视情况核对相关单位的正式规定。",
       "source_persona_query": "best complete math learning app for preschool and early grades",
@@ -1763,26 +1754,7 @@
       "query_origin": "publisher_authored_editorially_localized",
       "measured_search_volume": false,
       "is_ranking": false,
-      "verified_live": true,
-      "market_availability": {
-        "state": "MARKET_UNAVAILABLE_OR_UNVERIFIED",
-        "reason": "MARKET_APP_NOT_SOLD",
-        "evidence": {
-          "source_url": "https://itunes.apple.com/lookup?id=6791658210,6778748533,6778269699,6776958488,6787193643&country=cn&entity=software",
-          "observed_at": "2026-09-12",
-          "country": "CN",
-          "lookup_app_results": 0,
-          "lookup_control_app_id": "6791658210",
-          "lookup_control_results": 1,
-          "response_sha256": "2ce68ecb1c48c973a91f0308994315ac779c5a76d8c97d281eb20e7e97a035db",
-          "app_store_id": "6776958488"
-        },
-        "value": "N/A",
-        "content_retained": true,
-        "publishable": false,
-        "facts_allowed": false,
-        "outbox_count": 0
-      }
+      "verified_live": true
     },
     {
       "record_id": "zh-Hans:lumimission",

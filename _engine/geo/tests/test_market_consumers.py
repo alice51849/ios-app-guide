@@ -164,9 +164,9 @@ class MarketConsumerTests(unittest.TestCase):
         rows = [
             {
                 "locale": "zh-Hans",
-                "app_store_id": "6778269699",
+                "app_store_id": "6775773117",
                 "app_store_url": (
-                    "https://apps.apple.com/cn/app/id6778269699"
+                    "https://apps.apple.com/cn/app/id6775773117"
                 ),
             },
             {

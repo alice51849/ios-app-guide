@@ -98,12 +98,13 @@ UNAVAILABLE_MARKETS: Final[dict[str, dict[str, str]]] = {
 
 UNAVAILABLE_APP_MARKETS: Final = {
     "zh-Hans": frozenset({
-        "6778269699", "6776958488", "6775773117",
+        "6775773117",
     }),
 }
 #: 2026-09-12 共同查詢(當時查無 6778748533 與另外三款)。6778748533 已於 2026-12-13、
-#: 6787193643 已於 2026-12-21 依 APP_MARKET_LOOKUP_RECHECKS 移出名單;這筆舊證據仍是
-#: 其餘兩款不可售的一手紀錄,原樣保留(值一改,已發佈的 market_availability 紀錄就全部失配)。
+#: 6787193643 已於 2026-12-21、6778269699 與 6776958488 已於 2026-12-25 依
+#: APP_MARKET_LOOKUP_RECHECKS 移出名單;這筆是當時不可售的一手紀錄,也是復原舊隔離痕跡時
+#: 逐字比對的依據,原樣保留(值一改,尚未復原的 market_availability 紀錄就全部失配)。
 APP_MARKET_LOOKUP_EVIDENCE: Final = {
     "source_url": (
         "https://itunes.apple.com/lookup?"
@@ -178,9 +179,44 @@ APP_MARKET_LOOKUP_RECHECKS: Final = (
         ),
         "rollback": "country=cn 連續 12 小時查無就回退：指南站純 git revert 本次提交（不再跑 gen_market_availability.py --pages .，不帶 --path 會連帶改到其他款頁面）；GE 只還原 geo/ 的 market_availability.py、同步契約與測試釘值（不 revert 整個提交，以免刪掉 reports/ 查詢證據）。",
     },
+    {
+        # Lumi 數學星球:2026-12-21 05:48Z 仍查無,2026-12-25 連查 3 次都查得到(cn 頁 301 到在售頁);移出名單。
+        # 12-13 那筆 STILL_NOT_SOLD 是當時的一手紀錄,原樣保留。
+        "app_store_id": "6778269699",
+        "decision": "REMOVED_NOW_SOLD",
+        "source_url": "https://itunes.apple.com/lookup?id=6778269699&country=cn",
+        "observed_at": "2026-12-25",
+        "country": "CN",
+        "lookup_results": (1, 1, 1),
+        "response_sha256": "b8a6b5cf9036f63d3342e7b776808e28d7a4f56945c3e08003eafaa70f922576",
+        "locale": "zh-Hans",
+        "storefront": "cn",
+        "storefront_redirect": (
+            "https://apps.apple.com/cn/app/lumi-math-planet-explorer/id6778269699"
+        ),
+        "rollback": "country=cn 連續 12 小時查無就回退：指南站純 git revert 本次提交（不再跑 gen_market_availability.py --pages .，不帶 --path 會連帶改到其他款頁面）；GE 只還原 geo/ 的 market_availability.py、同步契約與測試釘值（不 revert 整個提交，以免刪掉 reports/ 查詢證據）。兩款同一次移出：只有一款再查無時不 revert，把該款加回 UNAVAILABLE_APP_MARKETS，同步契約與測試一起改，指南站跑 gen_market_availability.py --pages . 並用 --path 限定該款頁面；revert 撞到之後的自動產頁提交時，產出檔取主線版再照這個單款做法重跑。",
+    },
+    {
+        # Lumi 數學星球 Pro:2026-12-21 05:48Z 仍查無,2026-12-25 連查 3 次都查得到(cn 頁 301 到在售頁);移出名單。
+        # 12-13 那筆 STILL_NOT_SOLD 是當時的一手紀錄,原樣保留。
+        "app_store_id": "6776958488",
+        "decision": "REMOVED_NOW_SOLD",
+        "source_url": "https://itunes.apple.com/lookup?id=6776958488&country=cn",
+        "observed_at": "2026-12-25",
+        "country": "CN",
+        "lookup_results": (1, 1, 1),
+        "response_sha256": "c1a172915e939a213d1f8d3b186ff4bf21a4a7d936a80386ed38a6f22913f9d6",
+        "locale": "zh-Hans",
+        "storefront": "cn",
+        "storefront_redirect": (
+            "https://apps.apple.com/cn/app/lumi-%E6%95%B0%E5%AD%A6%E6%98%9F%E7%90%83-%E5%84%BF%E7%AB%A5%E6%95%B0%E5%AD%97/id6776958488"
+        ),
+        "rollback": "country=cn 連續 12 小時查無就回退：指南站純 git revert 本次提交（不再跑 gen_market_availability.py --pages .，不帶 --path 會連帶改到其他款頁面）；GE 只還原 geo/ 的 market_availability.py、同步契約與測試釘值（不 revert 整個提交，以免刪掉 reports/ 查詢證據）。兩款同一次移出：只有一款再查無時不 revert，把該款加回 UNAVAILABLE_APP_MARKETS，同步契約與測試一起改，指南站跑 gen_market_availability.py --pages . 並用 --path 限定該款頁面；revert 撞到之後的自動產頁提交時，產出檔取主線版再照這個單款做法重跑。",
+    },
     *(
         {
-            # 仍被擋;6778269699(Lumi 數學星球)接手當測試裡的「中國不可售」範例。
+            # 12-13 當天四款都仍被擋;之後只剩 6775773117(Lumi 注音星球 Pro)在名單裡,
+            # 由它當測試裡的「中國不可售」範例。
             "app_store_id": app_id,
             "decision": "STILL_NOT_SOLD",
             "source_url": f"https://itunes.apple.com/lookup?id={app_id}&country=cn",

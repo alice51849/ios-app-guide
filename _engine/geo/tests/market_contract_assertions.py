@@ -21,7 +21,7 @@ def assert_blocked_record(test, record, url_fields=("canonical_app_store_url", "
     evidence = state["evidence"]
     if evidence["country"] == "CN":
         test.assertEqual(state["reason"], "MARKET_APP_NOT_SOLD")
-        test.assertIn(evidence["app_store_id"], {"6778269699", "6776958488", "6775773117"})
+        test.assertIn(evidence["app_store_id"], {"6775773117"})
         test.assertEqual(evidence["app_store_id"], record.get("app_store_id", record.get("_lumi_app_store_id")))
         test.assertTrue(evidence["source_url"].startswith("https://itunes.apple.com/lookup?"))
         test.assertIn("country=cn", evidence["source_url"])

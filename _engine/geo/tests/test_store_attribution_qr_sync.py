@@ -129,7 +129,7 @@ class AppSpecificUnavailableMarketTests(unittest.TestCase):
         )
 
     def test_mixed_locale_removes_only_the_blocked_app_destinations(self):
-        app_id = "6778269699"
+        app_id = "6775773117"
         store_url = f"https://apps.apple.com/cn/app/id{app_id}"
         available_id = "6791658210"
         available_url = (

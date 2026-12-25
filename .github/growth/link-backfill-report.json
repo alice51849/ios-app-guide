@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T10:31:57Z",
+ "generated": "2026-12-25T01:25:40Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 159,
-  "unknown_app": 53,
-  "ok_backfilled_earlier": 249,
-  "ok_store_only": 482,
+  "ok_reply": 160,
+  "unknown_app": 54,
+  "ok_backfilled_earlier": 251,
+  "ok_store_only": 480,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,28 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18119091524612057",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhVR9f4lfzA",
+   "date": "2026-12-24",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/25 週五）穿什麼？ 台北 13–19°C 台中 12–21°C 高雄 18–28°C 以台北來說，偏冷：長袖＋毛衣或刷毛，外面加一件防風外套。 台北明天可能下雨，記得帶傘。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我做的 ",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "17963953713295800",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhVmIulj6d7",
+   "date": "2026-12-24",
+   "app": "",
+   "status": "unknown_app",
+   "text": "開了兩種以上語言，底列會多一顆語言鍵：點一下換下一種，長按直接選。 開發者分享，非獨立評比。注音、倉頡、速成與 40 多國語言，都用自己的原生排列。免費下載，多數主題需一次性 App 內購買。 Keymochi",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "17924130627531690",
@@ -3055,11 +3077,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTppmlcCF",
    "date": "2026-08-31",
    "app": "wordmatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Wordmate Lite: ইংরেজি শেখা প্রতিদিন ৫টি নতুন শব্দ বড় কোর্স নয়, দিনে মাত্র এক মিনিট। পাঁচটি নতুন শব্দ শিখুন আর নিজের পথ বাড়তে দেখুন। ৪৪টি ",
    "why": "url+brand",
    "ios_id": "6797601720",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18092353874306027",
+   "at": "2026-12-25T01:23:17Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3749,16 +3776,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctUBJCCINZ",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "CalDaily: calculadora i temes Widget, eines i historial Cada resultat que desis pot tenir nom i tipus, i el retrobes quan vulguis. Vuit eine",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18053153819826190",
-   "at": "2026-12-24T10:29:27Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4004,16 +4026,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctT03GEx3Z",
    "date": "2026-08-31",
    "app": "aim990",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Aim990 Ddomina el TOEIC L&R Millora la teva puntuació TOEIC amb Aim990! Pla destudi personalitzat de 30 dies, sense anuncis i amb opció de c",
    "why": "url+brand",
    "ios_id": "6784974530",
-   "locale": "other",
-   "own_replies": [],
-   "comment_id": "18365973847219266",
-   "at": "2026-12-24T10:29:27Z",
-   "verified": true,
-   "via": "list"
+   "locale": "other"
   },
   {
    "channel": "threads",
@@ -4725,11 +4742,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTvOhiJj0",
    "date": "2026-08-31",
    "app": "aibriefpack",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "AI Brief: Fitxers a prompt IA Fitxers a context clar Agrupa captures de pantalla, documents i notes. Conserva els fets. Revisa els detalls p",
    "why": "url+brand",
    "ios_id": "6791658210",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17973118032243769",
+   "at": "2026-12-25T01:23:17Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

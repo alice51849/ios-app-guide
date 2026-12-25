@@ -294,7 +294,7 @@
       "record_count": 62
     },
     "bn-BD": {
-      "date_modified": "2026-12-24T21:53:57Z",
+      "date_modified": "2026-12-25T03:08:25Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -304,7 +304,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "c4bb658ee619177622441f34098c1fd2681f2891005befa899fc6403e169e501",
+          "sha256": "218429bd4ed7070ba6606b795f6fc2980108c5ac616ecddf837b2996d364955f",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -314,7 +314,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "09d2f5e48a17a199482991d7f8585ea97f1ba6b35408d73a2f29ee8db923d859",
+          "sha256": "5c9e25a659d9fe10098db1dd92a99fac374ecbd0312dbee9c5d2e215c9f73d5f",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -325,7 +325,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "bbdb8cc372048f489fc8bae8d1d4a92b8c90f4c178f2b8e379bdf01dcd61ab52",
+          "sha256": "82ccc8820c5190186a8397d22a327a87cd39b91cba79230a88ab6e2f7af371f9",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2254,7 +2254,7 @@
       "record_count": 62
     }
   },
-  "generation_digest": "7c8a604886be9bdaaae68e9afecfc127b6b7ba38787da80456ed1fc4b2debc9e",
+  "generation_digest": "44563835f53b2a6228d5bde7000be11372c7e44d27bcb764e6838e912b20eb12",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2265,14 +2265,14 @@
   "record_count": 3100,
   "schema": "lumi.owned-app-feeds/v2",
   "site": "https://open.cait518.cc/ios-app-guide",
-  "sitemap_sha256": "914c84fe7bda315449cf59e31016a38ff472b5ae306cae47df32c8d9a31280cc",
+  "sitemap_sha256": "6d66d2a121baf32d7acda8cca75173ab88db1d6b16e69fab1034e2b6f2942551",
   "source": {
     "catalog_content_digest": "5ac8fa430eb7634014f0d361a4f5e8c03d166d909b0518440fa833b2dab60b7d",
     "roster_digest": "b1f9f559921d4f751ce7fdda7d8249d65a5b5cb536b29bc3450158a62249f2a6",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",
       "app_store_storefronts.py": "d92e06809677ae7357a5205b61491acbbf4523e3b863d8c6c515d7c387e7cff2",
-      "build_pages_i18n.py": "e5572554eb062e80a42c94f8aecbcc67cf9603cb2f43b505d357c232249f8ef8",
+      "build_pages_i18n.py": "7fbb4f43db1eebe0ed143632d667a85e8ee3e2dcd97fc98a585d79b1813b22fa",
       "data/paid_upfront_surface_repairs.json": "b7f48683121484d0327ae24b9d70ced2c48920debde420218de05dfa20e6fa1c",
       "deployment_generation.py": "37306bb0800b15b9fcea2d72207e0dd6cd1ebcbf65b6affe16791218bcdaae6b",
       "external_app_locales.py": "fd144441926d6d1e51f6f65438b79dd55d07e37d434ccf2496f4a48b80586d2d",

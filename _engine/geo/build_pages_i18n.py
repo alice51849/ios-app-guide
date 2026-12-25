@@ -1001,7 +1001,16 @@ def json_for_script(value, **kwargs):
     )
 
 
+# 可愛待辦清單日文頁（執行長晚場 12-24 卡「加」）：買斷句放句首，手機決策卡首屏看得到。
+# 事實：唯一內購是非消耗型 Premium、無訂閱（support_network/monetization_cache.json）。
+PRICING_TEXT_OVERRIDES = {
+    ("mochi", "ja"): "プレミアムは買い切りで、サブスクなし。ダウンロードは無料です。",
+}
+
+
 def pricing_text_for(key, locale):
+    if (key, locale) in PRICING_TEXT_OVERRIDES:
+        return PRICING_TEXT_OVERRIDES[(key, locale)]
     profile = pricing_profile(key)
     if APPS[key].get("purchase_model") == "paid_upfront":
         return PAID_UPFRONT_PRICING.get(

@@ -170,7 +170,8 @@ class AttributionIntegrityTests(unittest.TestCase):
         table = attribution.load_app_page_campaigns()
         self.assertEqual(
             {**{page: (code, jelly_id) for page, (code, _) in self.JELLYDAY_PAGE_CAMPAIGNS.items()},
-             **self.HONEST_COMPARE_PAGE_CAMPAIGNS}, table,
+             **self.HONEST_COMPARE_PAGE_CAMPAIGNS,
+             "ja/mochi.html": ("iag_mochi_ja_buy1225", "6785004775")}, table,
         )
         for page, (code, _) in self.JELLYDAY_PAGE_CAMPAIGNS.items():
             self.assertEqual((code, jelly_id), attribution.APP_PAGE_CAMPAIGNS[page])

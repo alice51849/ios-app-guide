@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T05:52:38Z",
+  "updated_at": "2026-12-25T05:43:58Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 31 posts",
+    "instagram": "ok: 32 posts",
     "threads": "ok: 7 posts"
   },
   "boost": [
@@ -17,7 +17,7 @@
     "tripplanet_b",
     "tripbee_t10",
     "tripbee_t10b",
-    "lumibopomofo_d"
+    "easyam_b"
   ],
   "hook_winners": {
     "apps": {
@@ -61,7 +61,7 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 8.0,
+        "median_views": 7.0,
         "keep_slot": 1,
         "daily": 2
       },
@@ -118,8 +118,8 @@
       },
       "ja": {
         "hour": 18,
-        "avg_views": 43.4,
-        "posts": 64,
+        "avg_views": 40.3,
+        "posts": 65,
         "hours": {
           "1": 35.8,
           "4": 26.0,
@@ -128,7 +128,7 @@
           "9": 28.0,
           "12": 10.5,
           "14": 21.5,
-          "18": 43.4,
+          "18": 40.3,
           "20": 23.5,
           "22": 24.7
         }
@@ -136,7 +136,7 @@
       "ko": {
         "hour": 22,
         "avg_views": 88.0,
-        "posts": 42,
+        "posts": 43,
         "hours": {
           "1": 74.8,
           "5": 0.0,
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 95,
+        "posts": 96,
         "hours": {
-          "1": 10.0,
+          "1": 9.8,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -509,14 +509,6 @@
         "avg_score": 21.0
       },
       {
-        "key": "mochi",
-        "posts": 18,
-        "views": 368,
-        "engagement": 2,
-        "score": 376,
-        "avg_score": 20.9
-      },
-      {
         "key": "mochi_halloween",
         "posts": 3,
         "views": 62,
@@ -539,6 +531,14 @@
         "engagement": 0,
         "score": 20,
         "avg_score": 20.0
+      },
+      {
+        "key": "mochi",
+        "posts": 19,
+        "views": 368,
+        "engagement": 2,
+        "score": 376,
+        "avg_score": 19.8
       },
       {
         "key": "lumiweather",
@@ -597,6 +597,14 @@
         "avg_score": 11.5
       },
       {
+        "key": "savetag",
+        "posts": 2,
+        "views": 18,
+        "engagement": 1,
+        "score": 23,
+        "avg_score": 11.5
+      },
+      {
         "key": "picclear",
         "posts": 3,
         "views": 29,
@@ -611,14 +619,6 @@
         "engagement": 0,
         "score": 43,
         "avg_score": 10.8
-      },
-      {
-        "key": "savetag",
-        "posts": 2,
-        "views": 16,
-        "engagement": 1,
-        "score": 21,
-        "avg_score": 10.5
       },
       {
         "key": "scanto",
@@ -701,11 +701,27 @@
         "avg_score": 7.0
       },
       {
+        "key": "mochi_cleaning",
+        "posts": 1,
+        "views": 7,
+        "engagement": 0,
+        "score": 7,
+        "avg_score": 7.0
+      },
+      {
         "key": "dailymatelite",
         "posts": 2,
         "views": 12,
         "engagement": 0,
         "score": 12,
+        "avg_score": 6.0
+      },
+      {
+        "key": "lumibopomofo_d",
+        "posts": 1,
+        "views": 6,
+        "engagement": 0,
+        "score": 6,
         "avg_score": 6.0
       },
       {
@@ -861,7 +877,7 @@
         "avg_score": 0.0
       },
       {
-        "key": "lumibopomofo_d",
+        "key": "easyam_b",
         "posts": 1,
         "views": 0,
         "engagement": 0,
@@ -888,11 +904,11 @@
       },
       {
         "key": "ko",
-        "posts": 43,
+        "posts": 44,
         "views": 2050,
         "engagement": 2,
         "score": 2058,
-        "avg_score": 47.9
+        "avg_score": 46.8
       },
       {
         "key": "id",
@@ -912,19 +928,19 @@
       },
       {
         "key": "ja",
-        "posts": 68,
-        "views": 1607,
+        "posts": 69,
+        "views": 1616,
         "engagement": 6,
-        "score": 1633,
-        "avg_score": 24.0
+        "score": 1642,
+        "avg_score": 23.8
       },
       {
         "key": "zh-Hant",
-        "posts": 113,
-        "views": 2000,
+        "posts": 114,
+        "views": 2006,
         "engagement": 21,
-        "score": 2095,
-        "avg_score": 18.5
+        "score": 2101,
+        "avg_score": 18.4
       },
       {
         "key": "fr",
@@ -2753,6 +2769,16 @@
         "avg_score": 9.0
       },
       {
+        "app": "savetag",
+        "locale": "ja",
+        "hook": "稍后阅读・链接整理・自动标签。",
+        "posts": 1,
+        "views": 4,
+        "engagement": 1,
+        "score": 9,
+        "avg_score": 9.0
+      },
+      {
         "app": "tripbee",
         "locale": "en",
         "hook": "Six confirmation emails, two screenshots, one note — and no ",
@@ -2933,6 +2959,16 @@
         "avg_score": 7.0
       },
       {
+        "app": "mochi_cleaning",
+        "locale": "ja",
+        "hook": "キッチン、窓、玄関…タップで完了",
+        "posts": 1,
+        "views": 7,
+        "engagement": 0,
+        "score": 7,
+        "avg_score": 7.0
+      },
+      {
         "app": "mochi",
         "locale": "fr",
         "hook": "Ta liste de tâches, mais en mignon",
@@ -2956,16 +2992,6 @@
         "app": "ledmovingtext",
         "locale": "en",
         "hook": "Type a message and hold up your phone, and people can read i",
-        "posts": 1,
-        "views": 2,
-        "engagement": 1,
-        "score": 7,
-        "avg_score": 7.0
-      },
-      {
-        "app": "savetag",
-        "locale": "ja",
-        "hook": "稍后阅读・链接整理・自动标签。",
         "posts": 1,
         "views": 2,
         "engagement": 1,
@@ -3046,6 +3072,16 @@
         "app": "dbhalo",
         "locale": "zh-Hant",
         "hook": "Apple Watch 與小工具",
+        "posts": 1,
+        "views": 6,
+        "engagement": 0,
+        "score": 6,
+        "avg_score": 6.0
+      },
+      {
+        "app": "lumibopomofo_d",
+        "locale": "zh-Hant",
+        "hook": "注音都認得，卻拼不出音？",
         "posts": 1,
         "views": 6,
         "engagement": 0,
@@ -4116,7 +4152,7 @@
         "app": "mochi",
         "locale": "ko",
         "hook": "",
-        "posts": 1,
+        "posts": 2,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4513,9 +4549,9 @@
         "avg_score": 0.0
       },
       {
-        "app": "lumibopomofo_d",
+        "app": "easyam_b",
         "locale": "zh-Hant",
-        "hook": "注音都認得，卻拼不出音？",
+        "hook": "明天想晚起？按一下就好",
         "posts": 1,
         "views": 0,
         "engagement": 0,
@@ -4534,19 +4570,19 @@
       },
       {
         "key": "b",
-        "posts": 115,
-        "views": 3366,
+        "posts": 117,
+        "views": 3373,
         "engagement": 10,
-        "score": 3407,
-        "avg_score": 29.6
+        "score": 3414,
+        "avg_score": 29.2
       },
       {
         "key": "a",
         "posts": 93,
-        "views": 1310,
+        "views": 1316,
         "engagement": 4,
-        "score": 1322,
-        "avg_score": 14.2
+        "score": 1328,
+        "avg_score": 14.3
       }
     ]
   },
@@ -12705,12 +12741,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 2,
+        "views": 4,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 7
+      "score": 9
     },
     {
       "channel": "instagram",
@@ -12724,6 +12760,27 @@
       "kind": "clip",
       "variant": "a",
       "metrics": {
+        "views": 6,
+        "reach": 6,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 6
+    },
+    {
+      "channel": "instagram",
+      "id": "18040367315884123",
+      "link": "https://www.instagram.com/p/DhUc2ZbGw7q/",
+      "posted_at": "2026-12-24T05:27:50",
+      "app": "mochidonestamp",
+      "locale": "ko",
+      "hook": "",
+      "clip": "utility/chore/mochidonestamp/smoke_alarm/ko",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
         "views": 0,
         "reach": 0,
         "likes": 0,
@@ -12735,13 +12792,55 @@
     },
     {
       "channel": "instagram",
-      "id": "18040367315884123",
-      "link": "https://www.instagram.com/p/DhUc2ZbGw7q/",
-      "posted_at": "2026-12-24T05:27:50",
-      "app": "mochidonestamp",
+      "id": "17978441985188069",
+      "link": "https://www.instagram.com/reel/DhV2tPxh52G/",
+      "posted_at": "2026-12-24T18:33:13",
+      "app": "mochi_cleaning",
+      "locale": "ja",
+      "hook": "キッチン、窓、玄関…タップで完了",
+      "clip": "mochi_cleaning/ja",
+      "kind": "clip",
+      "variant": "b",
+      "metrics": {
+        "views": 7,
+        "reach": 7,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 7
+    },
+    {
+      "channel": "instagram",
+      "id": "18139570414589243",
+      "link": "https://www.instagram.com/reel/DhWmzvIid_3/",
+      "posted_at": "2026-12-25T01:33:30",
+      "app": "easyam_b",
+      "locale": "zh-Hant",
+      "hook": "明天想晚起？按一下就好",
+      "clip": "easyam_b/zh-Hant",
+      "kind": "clip",
+      "variant": "b",
+      "metrics": {
+        "views": 0,
+        "reach": 0,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 0
+    },
+    {
+      "channel": "instagram",
+      "id": "17886562110631610",
+      "link": "https://www.instagram.com/p/DhXBTVYG2eZ/",
+      "posted_at": "2026-12-25T05:24:51",
+      "app": "mochi",
       "locale": "ko",
       "hook": "",
-      "clip": "utility/chore/mochidonestamp/smoke_alarm/ko",
+      "clip": "utility/checklist/mochi/low-energy-day/ko",
       "kind": "utility",
       "variant": null,
       "metrics": {

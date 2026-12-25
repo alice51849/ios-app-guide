@@ -152,6 +152,14 @@ STYLESHEET = """\
   white-space: nowrap;
 }
 
+.iag-decision-card__title,
+.iag-decision-card__promise,
+.iag-decision-card__terms,
+.iag-decision-card__cta {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .iag-decision-card__title {
   color: #fff;
   font-size: clamp(1.2rem, 1rem + 1vw, 1.85rem);

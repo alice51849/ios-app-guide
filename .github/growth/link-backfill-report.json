@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T10:43:25Z",
+ "generated": "2026-12-25T18:48:23Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 161,
+  "ok_reply": 162,
   "unknown_app": 54,
-  "ok_backfilled_earlier": 253,
-  "ok_store_only": 478,
+  "ok_backfilled_earlier": 255,
+  "ok_store_only": 476,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -24,6 +24,18 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18083019734769433",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhYHsO3Cc-u",
+   "date": "2026-12-25",
+   "app": "lumimissionpro",
+   "status": "ok_reply",
+   "text": "3歳から7歳の子に、はみがきやごはん、おかたづけを毎日すすめるのは大変なことです。 Lumi ミッション星 Pro 毎日の習慣",
+   "why": "brand",
+   "ios_id": "6779745474",
+   "locale": "ja"
   },
   {
    "channel": "threads",
@@ -5045,16 +5057,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTkUflNBZ",
    "date": "2026-08-31",
    "app": "wordmate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Wordmate: শব্দভাণ্ডার শিখুন ৪৪টি ভাষা, নিজের গতিতে একবার Wordmate কিনলেই পুরো অ্যাপটি আপনার: ৪৪টি ভাষা, সব স্তর, ইন্টারঅ্যাকটিভ উইজেট ও Appl",
    "why": "url+brand",
    "ios_id": "6789917808",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18182809426443306",
-   "at": "2026-12-25T10:40:56Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5648,16 +5655,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTe6ADB5m",
    "date": "2026-08-31",
    "app": "wifiaidlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid Lite নেট সমস্যা খুঁজে সমাধান করুন আসল সমস্যা খুঁজুন. প্রতিটি টুল একবার বিনামূল্যে সম্পূর্ণ ব্যবহার করা যায়। অসীম ব্যবহারের জন্য ঐচ",
    "why": "url+brand",
    "ios_id": "6793414462",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18124328443785089",
-   "at": "2026-12-25T10:40:56Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5747,11 +5749,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTZStkmex",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "WiFi Aid: নেটওয়ার্ক সমস্যা নেটওয়ার্ক পরীক্ষা ও প্রমাণ স্বাধীন পথ, DNS, TCP, TLS, টাইমিং ও স্থিতিশীলতা পরীক্ষায় সংযোগ সমস্যার সম্ভাব্য কার",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18135483211816484",
+   "at": "2026-12-25T18:45:50Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5759,11 +5766,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTTwbkwaO",
    "date": "2026-08-31",
    "app": "unblurry",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Unblurry Pro: ঝাপসা দূর ঝাপসা ছবি HD পরিষ্কার ঝাপসা বা কাঁপা ছবি সেকেন্ডে পরিষ্কার করুন। HD enhance, 4K upscale ও পুরনো ছবি restore সব iPhon",
    "why": "url+brand",
    "ios_id": "6782275018",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18119648366140075",
+   "at": "2026-12-25T18:45:50Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

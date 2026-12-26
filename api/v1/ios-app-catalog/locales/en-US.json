@@ -2,7 +2,7 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2026-12-26",
-  "content_digest": "de330954a528b47407560f52337345ea59e8104e6440e63c7217063b982bc020",
+  "content_digest": "6dc88742e81152abaa94240ef896174c793bb771cd8b6ea002118767297392d6",
   "locale": "en-US",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -282,7 +282,8 @@
         "recruiter",
         "interview",
         "professional",
-        "docx"
+        "docx",
+        "ats resume"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -497,7 +498,9 @@
         "schedule",
         "wake",
         "skip",
-        "roster"
+        "roster",
+        "holiday alarm clock",
+        "alarm skip holidays"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1011,7 +1014,10 @@
         "preschool",
         "writing",
         "stroke",
-        "order"
+        "order",
+        "learn zhuyin",
+        "bopomofo",
+        "zhuyin"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1051,7 +1057,9 @@
         "homeschool",
         "quiz",
         "first",
-        "grade"
+        "grade",
+        "zhuyin",
+        "bopomofo"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1512,7 +1520,10 @@
         "notes",
         "watch",
         "goals",
-        "kawaii"
+        "kawaii",
+        "aesthetic to do list",
+        "checklist",
+        "to do list widget"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1557,7 +1568,8 @@
         "days",
         "since",
         "car",
-        "oil"
+        "oil",
+        "when did i last do"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1646,7 +1658,8 @@
         "pdf",
         "notes",
         "pptx",
-        "csv"
+        "csv",
+        "one page summary"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2198,7 +2211,8 @@
         "museum",
         "airport",
         "family",
-        "quest"
+        "quest",
+        "kids travel games"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2411,7 +2425,9 @@
         "requests",
         "widget",
         "remaining",
-        "llm"
+        "llm",
+        "ai usage tracker",
+        "claude usage limit"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

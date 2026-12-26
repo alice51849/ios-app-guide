@@ -270,6 +270,10 @@ jobs:
         # k9top50_1121（reports/yi_review/log.md 2026-11-20 件 B K9）。只改部署產物、跳過按位元組釘選的頁、
         # 失敗不擋部署；要在點擊計數之前，計數才在點擊當下讀到新 ct。
         run: python3 _engine/geo/k9_first_screen.py apply --pages .
+      - name: Remove Snapport store buttons from ID-photo intent pages
+        # 00_GrowthEngine geo/snapport_doc_gate.py(鏡像 _engine/geo;裁定 2026-12-26 09:07 卡六)。
+        # 只改部署產物、跳過按位元組釘選的頁;目標頁還留著商店連結就擋部署。
+        run: python3 _engine/geo/snapport_doc_gate.py apply --pages .
       - name: Add the anonymous download-click counter
         # 與支援站同一塊匿名點擊計數（00_GrowthEngine geo/click_beacon.py，鏡像在
         # _engine/geo）：點 App Store／Google Play 連結時用 sendBeacon 送 {p,a,ct,s}

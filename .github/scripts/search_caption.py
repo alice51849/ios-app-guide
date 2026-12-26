@@ -164,10 +164,17 @@ def winner(wins, key, locale):
     return (wins.get("apps") or {}).get(key) or (wins.get("locales") or {}).get(locale) or wins.get("global")
 
 
+# Bluesky and Telegram open with the problem sentence (hook a) only: the other hooks lead with a feature fragment, so
+# the whole post reads as stitched keywords (2026-12-26 ruling, card 14; quality_audit 2026-12-26_0900).
+SENTENCE_HOOK_CHANNELS = ("bluesky", "telegram")
+
+
 def choose(clip, channel, day, wins=None):
     """Variant to post: rotates across platforms and days; once the performance loop has a winner for this
     clip (or its locale, or overall) the winner goes out two days in three, the rotation keeps testing."""
     hooks = variants(clip)
+    if channel in SENTENCE_HOOK_CHANNELS:
+        return next((h for h in hooks if h.get("id") == "a"), hooks[0])
     if len(hooks) == 1:
         return hooks[0]
     wins = winners() if wins is None else wins

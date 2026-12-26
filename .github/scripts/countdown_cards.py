@@ -206,7 +206,9 @@ def due(day):
     otherwise the active events take turns day by day. None if nothing is active."""
     active = sorted(((e, (dt.date.fromisoformat(e["date"]) - day).days) for e in EVENTS),
                     key=lambda x: x[1])
-    active = [(e, n) for e, n in active if 0 <= n <= e["window"]]
+    # No card on the day itself (2026-12-26 ruling, card 14): all that is left then is a greeting or a planning line
+    # that is already too late ("Merry Christmas! Order early, relax later", Telegram 1284).
+    active = [(e, n) for e, n in active if 0 < n <= e["window"]]
     if not active:
         return None
     if active[0][1] <= 10:

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T18:48:23Z",
+ "generated": "2026-12-26T10:10:45Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 162,
+  "ok_reply": 163,
   "unknown_app": 54,
-  "ok_backfilled_earlier": 255,
-  "ok_store_only": 476,
+  "ok_backfilled_earlier": 257,
+  "ok_store_only": 474,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "17997503271066830",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhZXKApkcC8",
+   "date": "2026-12-26",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Not waiting for Monday, or January, to restart anymore. One cute list on my Home Screen: move a little, save a little, sleep earlier, call m",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18118647356616370",
@@ -3807,11 +3819,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTN_AicBB",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Trip Planet: World Travel পারিবারিক ভ্রমণ অ্যাডভেঞ্চার 'আমরা এখনও সেখানে?' মজার মধ্যে অফলাইন ভ্রমণ মিশন, প্যাকিং সহায়তা এবং পুরষ্কার য",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18133550707886057",
+   "at": "2026-12-26T10:08:17Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5117,11 +5134,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTInmE-U1",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee Lite: ভ্রমণ পরিকল্পনা একটি সফর, সুন্দর গোছানো পরবর্তী সফরটিতেই পুরো মন দিন। TripBee Lite একটি শান্ত ও পরিপাটি পরিকল্পনাকারী, যা একটি",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18124158236091123",
+   "at": "2026-12-26T10:08:17Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5749,16 +5771,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTZStkmex",
    "date": "2026-08-31",
    "app": "wifiaid",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "WiFi Aid: নেটওয়ার্ক সমস্যা নেটওয়ার্ক পরীক্ষা ও প্রমাণ স্বাধীন পথ, DNS, TCP, TLS, টাইমিং ও স্থিতিশীলতা পরীক্ষায় সংযোগ সমস্যার সম্ভাব্য কার",
    "why": "url+brand",
    "ios_id": "6790467886",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18135483211816484",
-   "at": "2026-12-25T18:45:50Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5766,16 +5783,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTTwbkwaO",
    "date": "2026-08-31",
    "app": "unblurry",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Unblurry Pro: ঝাপসা দূর ঝাপসা ছবি HD পরিষ্কার ঝাপসা বা কাঁপা ছবি সেকেন্ডে পরিষ্কার করুন। HD enhance, 4K upscale ও পুরনো ছবি restore সব iPhon",
    "why": "url+brand",
    "ios_id": "6782275018",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18119648366140075",
-   "at": "2026-12-25T18:45:50Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

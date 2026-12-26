@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T10:10:45Z",
+ "generated": "2026-12-26T17:45:25Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 163,
+  "ok_reply": 165,
   "unknown_app": 54,
-  "ok_backfilled_earlier": 257,
-  "ok_store_only": 474,
+  "ok_backfilled_earlier": 259,
+  "ok_store_only": 472,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,30 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18145588843668052",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DharZqIH7Kx",
+   "date": "2026-12-26",
+   "app": "hourstaglite",
+   "status": "ok_reply",
+   "text": "结账前,先看这笔要工作几小时。输入你的实际到手时薪,HoursTag Lite 就把每个价格换算成工作时数。 HoursTag Lite：买前先算工时",
+   "why": "brand",
+   "ios_id": "6794039979",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18046089590849680",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhabjUElmwG",
+   "date": "2026-12-26",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/27 週日）穿什麼？ 台北 9–13°C 台中 7–15°C 高雄 13–18°C 以台北來說，很冷：發熱衣＋毛衣＋厚外套，圍巾手套一起帶；孩子再多一層。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我做的 Lumi天氣星球 會",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
   {
    "channel": "threads",
    "id": "17997503271066830",
@@ -3279,11 +3303,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTDGdjogc",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "TripBee: ট্রিপ প্ল্যানার ভ্রমণ রুট ও প্যাকিং লিস্ট স্মার্ট প্ল্যান করুন, হালকা প্যাক করুন। একবার কিনুন — কোনো সাবস্ক্রিপশন বা বিজ্ঞাপন নেই। ",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18124324345976870",
+   "at": "2026-12-26T17:42:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3819,16 +3848,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTN_AicBB",
    "date": "2026-08-31",
    "app": "tripplanet",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Trip Planet: World Travel পারিবারিক ভ্রমণ অ্যাডভেঞ্চার 'আমরা এখনও সেখানে?' মজার মধ্যে অফলাইন ভ্রমণ মিশন, প্যাকিং সহায়তা এবং পুরষ্কার য",
    "why": "url+brand",
    "ios_id": "6787193643",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18133550707886057",
-   "at": "2026-12-26T10:08:17Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4742,11 +4766,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctS-BOD_0Y",
    "date": "2026-08-31",
    "app": "sononote",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sono Note ভয়েস টু টেক্সট · নোট শুধু বলুন—পরিষ্কার নোট পান। যেকোনো কণ্ঠকে স্পষ্ট নোট, সারসংক্ষেপ আর কাজে বদলান, iPhone-এ ব্যক্তিগতভাবে। সাবস",
    "why": "url+brand",
    "ios_id": "6782139553",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18140383846664780",
+   "at": "2026-12-26T17:42:56Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5134,16 +5163,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTInmE-U1",
    "date": "2026-08-31",
    "app": "tripbeelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee Lite: ভ্রমণ পরিকল্পনা একটি সফর, সুন্দর গোছানো পরবর্তী সফরটিতেই পুরো মন দিন। TripBee Lite একটি শান্ত ও পরিপাটি পরিকল্পনাকারী, যা একটি",
    "why": "url+brand",
    "ios_id": "6791299610",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18124158236091123",
-   "at": "2026-12-26T10:08:17Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

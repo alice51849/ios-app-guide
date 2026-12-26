@@ -351,5 +351,12 @@ class SingularDayTest(unittest.TestCase):
                 self.assertEqual(f"{e['title']} 1 day to go", head)
                 self.assertEqual(f"{e['title']} 2 days to go", C.caption(e, 2, day).split("\n")[0])
 
+class NoDayOfCard(unittest.TestCase):
+    def test_no_card_on_the_day_itself(self):
+        import datetime as dt
+        for event in C.EVENTS:
+            hit = C.due(dt.date.fromisoformat(event["date"]))
+            self.assertFalse(hit and hit[1] == 0, event["id"])
+
 if __name__ == "__main__":
     unittest.main()

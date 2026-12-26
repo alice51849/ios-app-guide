@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:43:58Z",
+  "updated_at": "2026-12-26T05:39:04Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
     "instagram": "ok: 32 posts",
@@ -13,11 +13,11 @@
     "gmoneylite"
   ],
   "demote": [
+    "wordmate",
     "lumimath",
     "tripplanet_b",
     "tripbee_t10",
-    "tripbee_t10b",
-    "easyam_b"
+    "tripbee_t10b"
   ],
   "hook_winners": {
     "apps": {
@@ -49,7 +49,7 @@
       "de": "b",
       "en": "b",
       "ja": "c",
-      "ko": "c",
+      "ko": "b",
       "pt-BR": "b",
       "zh-Hant": "b"
     },
@@ -61,8 +61,8 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 7.0,
-        "keep_slot": 1,
+        "median_views": 9.5,
+        "keep_slot": 15,
         "daily": 2
       },
       "threads": {
@@ -118,7 +118,7 @@
       },
       "ja": {
         "hour": 18,
-        "avg_views": 40.3,
+        "avg_views": 41.2,
         "posts": 65,
         "hours": {
           "1": 35.8,
@@ -128,7 +128,7 @@
           "9": 28.0,
           "12": 10.5,
           "14": 21.5,
-          "18": 40.3,
+          "18": 41.2,
           "20": 23.5,
           "22": 24.7
         }
@@ -136,13 +136,13 @@
       "ko": {
         "hour": 22,
         "avg_views": 88.0,
-        "posts": 43,
+        "posts": 45,
         "hours": {
-          "1": 74.8,
+          "1": 69.4,
           "5": 0.0,
           "9": 65.5,
           "12": 41.4,
-          "18": 67.8,
+          "18": 58.4,
           "22": 88.0
         }
       },
@@ -158,9 +158,9 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 96,
+        "posts": 97,
         "hours": {
-          "1": 9.8,
+          "1": 10.2,
           "4": 14.0,
           "5": 0.4,
           "7": 0.1,
@@ -253,14 +253,6 @@
         "avg_score": 53.9
       },
       {
-        "key": "gbago",
-        "posts": 2,
-        "views": 104,
-        "engagement": 0,
-        "score": 104,
-        "avg_score": 52.0
-      },
-      {
         "key": "cyca_t10",
         "posts": 1,
         "views": 51,
@@ -307,6 +299,14 @@
         "engagement": 1,
         "score": 195,
         "avg_score": 39.0
+      },
+      {
+        "key": "gbago",
+        "posts": 3,
+        "views": 114,
+        "engagement": 0,
+        "score": 114,
+        "avg_score": 38.0
       },
       {
         "key": "keymochi",
@@ -549,6 +549,14 @@
         "avg_score": 19.5
       },
       {
+        "key": "mochi_cleaning",
+        "posts": 2,
+        "views": 38,
+        "engagement": 0,
+        "score": 38,
+        "avg_score": 19.0
+      },
+      {
         "key": "lumibopomofo_b",
         "posts": 7,
         "views": 111,
@@ -619,6 +627,14 @@
         "engagement": 0,
         "score": 43,
         "avg_score": 10.8
+      },
+      {
+        "key": "easyam_b",
+        "posts": 1,
+        "views": 10,
+        "engagement": 0,
+        "score": 10,
+        "avg_score": 10.0
       },
       {
         "key": "scanto",
@@ -701,14 +717,6 @@
         "avg_score": 7.0
       },
       {
-        "key": "mochi_cleaning",
-        "posts": 1,
-        "views": 7,
-        "engagement": 0,
-        "score": 7,
-        "avg_score": 7.0
-      },
-      {
         "key": "dailymatelite",
         "posts": 2,
         "views": 12,
@@ -733,20 +741,20 @@
         "avg_score": 4.7
       },
       {
-        "key": "aim990",
-        "posts": 7,
-        "views": 27,
-        "engagement": 1,
-        "score": 32,
-        "avg_score": 4.6
-      },
-      {
         "key": "moneytag",
         "posts": 9,
         "views": 32,
         "engagement": 1,
         "score": 37,
         "avg_score": 4.1
+      },
+      {
+        "key": "aim990",
+        "posts": 8,
+        "views": 27,
+        "engagement": 1,
+        "score": 32,
+        "avg_score": 4.0
       },
       {
         "key": "caldaily_b",
@@ -875,14 +883,6 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
-      },
-      {
-        "key": "easyam_b",
-        "posts": 1,
-        "views": 0,
-        "engagement": 0,
-        "score": 0,
-        "avg_score": 0.0
       }
     ],
     "locales": [
@@ -904,11 +904,11 @@
       },
       {
         "key": "ko",
-        "posts": 44,
-        "views": 2050,
+        "posts": 46,
+        "views": 2081,
         "engagement": 2,
-        "score": 2058,
-        "avg_score": 46.8
+        "score": 2089,
+        "avg_score": 45.4
       },
       {
         "key": "id",
@@ -929,17 +929,17 @@
       {
         "key": "ja",
         "posts": 69,
-        "views": 1616,
+        "views": 1626,
         "engagement": 6,
-        "score": 1642,
-        "avg_score": 23.8
+        "score": 1652,
+        "avg_score": 23.9
       },
       {
         "key": "zh-Hant",
-        "posts": 114,
-        "views": 2006,
+        "posts": 115,
+        "views": 2016,
         "engagement": 21,
-        "score": 2101,
+        "score": 2111,
         "avg_score": 18.4
       },
       {
@@ -2099,6 +2099,16 @@
         "avg_score": 21.0
       },
       {
+        "app": "mochi_cleaning",
+        "locale": "ko",
+        "hook": "홈 화면에 바로",
+        "posts": 1,
+        "views": 21,
+        "engagement": 0,
+        "score": 21,
+        "avg_score": 21.0
+      },
+      {
         "app": "lumiletters",
         "locale": "ko",
         "hook": "스마트폰 시간을 ABC 시간으로",
@@ -2222,6 +2232,16 @@
         "app": "tripplanet",
         "locale": "cs",
         "hook": "Malé mise, velké úsměvy",
+        "posts": 1,
+        "views": 17,
+        "engagement": 0,
+        "score": 17,
+        "avg_score": 17.0
+      },
+      {
+        "app": "mochi_cleaning",
+        "locale": "ja",
+        "hook": "キッチン、窓、玄関…タップで完了",
         "posts": 1,
         "views": 17,
         "engagement": 0,
@@ -2709,6 +2729,26 @@
         "avg_score": 10.0
       },
       {
+        "app": "easyam_b",
+        "locale": "zh-Hant",
+        "hook": "明天想晚起？按一下就好",
+        "posts": 1,
+        "views": 10,
+        "engagement": 0,
+        "score": 10,
+        "avg_score": 10.0
+      },
+      {
+        "app": "gbago",
+        "locale": "ko",
+        "hook": "빨리 감기 최대 32배",
+        "posts": 1,
+        "views": 10,
+        "engagement": 0,
+        "score": 10,
+        "avg_score": 10.0
+      },
+      {
         "app": "mochi",
         "locale": "en",
         "hook": "Right on your Home Screen",
@@ -2952,16 +2992,6 @@
         "app": "lumiweather",
         "locale": "ko",
         "hook": "오늘의 하늘을 홈 화면에",
-        "posts": 1,
-        "views": 7,
-        "engagement": 0,
-        "score": 7,
-        "avg_score": 7.0
-      },
-      {
-        "app": "mochi_cleaning",
-        "locale": "ja",
-        "hook": "キッチン、窓、玄関…タップで完了",
         "posts": 1,
         "views": 7,
         "engagement": 0,
@@ -3449,16 +3479,6 @@
         "avg_score": 2.5
       },
       {
-        "app": "aim990",
-        "locale": "zh-Hant",
-        "hook": "",
-        "posts": 2,
-        "views": 0,
-        "engagement": 1,
-        "score": 5,
-        "avg_score": 2.5
-      },
-      {
         "app": "snapportlite",
         "locale": "en",
         "hook": "",
@@ -3577,6 +3597,16 @@
         "engagement": 0,
         "score": 2,
         "avg_score": 2.0
+      },
+      {
+        "app": "aim990",
+        "locale": "zh-Hant",
+        "hook": "",
+        "posts": 3,
+        "views": 0,
+        "engagement": 1,
+        "score": 5,
+        "avg_score": 1.7
       },
       {
         "app": "lumibopomofo",
@@ -4547,34 +4577,24 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
-      },
-      {
-        "app": "easyam_b",
-        "locale": "zh-Hant",
-        "hook": "明天想晚起？按一下就好",
-        "posts": 1,
-        "views": 0,
-        "engagement": 0,
-        "score": 0,
-        "avg_score": 0.0
       }
     ],
     "variants": [
       {
         "key": "c",
-        "posts": 76,
-        "views": 2268,
+        "posts": 78,
+        "views": 2299,
         "engagement": 6,
-        "score": 2299,
-        "avg_score": 30.2
+        "score": 2330,
+        "avg_score": 29.9
       },
       {
         "key": "b",
         "posts": 117,
-        "views": 3373,
+        "views": 3393,
         "engagement": 10,
-        "score": 3414,
-        "avg_score": 29.2
+        "score": 3434,
+        "avg_score": 29.4
       },
       {
         "key": "a",
@@ -12802,14 +12822,14 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
-        "views": 7,
-        "reach": 7,
+        "views": 17,
+        "reach": 16,
         "likes": 0,
         "saves": 0,
         "shares": 0,
         "replies": 0
       },
-      "score": 7
+      "score": 17
     },
     {
       "channel": "instagram",
@@ -12823,6 +12843,27 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
+        "views": 10,
+        "reach": 10,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 10
+    },
+    {
+      "channel": "instagram",
+      "id": "17886562110631610",
+      "link": "https://www.instagram.com/p/DhXBTVYG2eZ/",
+      "posted_at": "2026-12-25T05:24:51",
+      "app": "mochi",
+      "locale": "ko",
+      "hook": "",
+      "clip": "utility/checklist/mochi/low-energy-day/ko",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
         "views": 0,
         "reach": 0,
         "likes": 0,
@@ -12834,13 +12875,55 @@
     },
     {
       "channel": "instagram",
-      "id": "17886562110631610",
-      "link": "https://www.instagram.com/p/DhXBTVYG2eZ/",
-      "posted_at": "2026-12-25T05:24:51",
-      "app": "mochi",
+      "id": "17923573041493424",
+      "link": "https://www.instagram.com/reel/DhYbiNLsAxT/",
+      "posted_at": "2026-12-25T18:33:25",
+      "app": "mochi_cleaning",
       "locale": "ko",
+      "hook": "홈 화면에 바로",
+      "clip": "mochi_cleaning/ko",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 21,
+        "reach": 20,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 21
+    },
+    {
+      "channel": "instagram",
+      "id": "17891360589626431",
+      "link": "https://www.instagram.com/reel/DhZLVDPiSaq/",
+      "posted_at": "2026-12-26T01:31:05",
+      "app": "gbago",
+      "locale": "ko",
+      "hook": "빨리 감기 최대 32배",
+      "clip": "gbago/ko",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 10,
+        "reach": 10,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 10
+    },
+    {
+      "channel": "instagram",
+      "id": "18039784448863348",
+      "link": "https://www.instagram.com/p/DhZlux_jsxx/",
+      "posted_at": "2026-12-26T05:21:39",
+      "app": "aim990",
+      "locale": "zh-Hant",
       "hook": "",
-      "clip": "utility/checklist/mochi/low-energy-day/ko",
+      "clip": "utility/word/aim990/warranty/zh-Hant",
       "kind": "utility",
       "variant": null,
       "metrics": {

@@ -725,6 +725,8 @@ def qa_variant(clip, channel, preferred, online=True):
     (post_qa.py), else the first variant that does; (None, problems) when none may go out."""
     hooks = SC.variants(clip)
     order = [preferred] + [h for h in hooks if h is not preferred and h.get("id") != preferred.get("id")]
+    if channel in SC.SENTENCE_HOOK_CHANNELS:  # no fragment-led fallback there: refused means not posted
+        order = order[:1]
     first = None
     for v in order:
         try:

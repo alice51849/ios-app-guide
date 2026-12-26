@@ -1774,6 +1774,8 @@ def pool(data, channel, day, perf=None):
         raw = clip_item(key, clip, channel, day)
         if not outgoing(raw, channel):  # a clip whose download link cannot be attached is not offered
             continue
+        if channel in SC.SENTENCE_HOOK_CHANNELS and qa_problems(raw, channel, online=False):
+            continue  # hook a is the only opening there: refused by the text QA means not offered
         item = public(raw, channel)
         if clip.get("app") in rank:
             item["boost_rank"] = rank[clip["app"]] + 1

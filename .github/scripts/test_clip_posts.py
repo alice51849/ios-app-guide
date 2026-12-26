@@ -1251,5 +1251,18 @@ class ClipUploadTest(unittest.TestCase):
         self.assertIn("::error::a/en telegram: no source", out.getvalue())
 
 
+class SentenceHookOnly(unittest.TestCase):
+    CLIP = {"app": "a", "locale": "en", "hook_best": "b",
+            "hooks": [{"id": "a", "lead": "Where did it go?", "benefit": "By category"},
+                      {"id": "b", "lead": "By category", "benefit": "Offline"}]}
+
+    def test_bluesky_and_telegram_open_with_the_problem_sentence(self):
+        import datetime as dt
+        for channel in ("bluesky", "telegram"):
+            for offset in range(6):
+                day = dt.date(2026, 12, 27) + dt.timedelta(days=offset)
+                picked = C.SC.choose(self.CLIP, channel, day, wins={"global": "b"})
+                self.assertEqual(picked["id"], "a", (channel, day))
+
 if __name__ == "__main__":
     unittest.main()

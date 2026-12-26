@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:37:13Z",
+  "updated_at": "2026-12-26T02:35:42Z",
   "note": "Planned by 00_GrowthEngine shorts/scripts/schedule_posts.py; each clip at most once per channel.",
   "clips": {
     "mochi/en": {
@@ -17495,7 +17495,7 @@
     "duowallpaperstudio_e/en": {
       "app": "duowallpaperstudio_e",
       "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/f553e4ea13.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/bf68093275.mp4",
       "store_url": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_e&mt=8",
       "hook": "Most wallpapers fit one screen",
       "name": "Foldable Wallpaper Studio",
@@ -17514,7 +17514,7 @@
         "pairs",
         "outer"
       ],
-      "keyline": "fold · folding · inner",
+      "keyline": "Dual Screen Pairs & Widgets",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17543,10 +17543,62 @@
       ],
       "hook_best": "b"
     },
+    "duowallpaperstudio_e/ja": {
+      "app": "duowallpaperstudio_e",
+      "locale": "ja",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/57079670d2.mp4",
+      "store_url": "https://apps.apple.com/jp/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_e&mt=8",
+      "hook": "普通の壁紙だと構図が崩れがち",
+      "name": "折りたたみ壁紙 - 外画面と内画面",
+      "search": "折りたたみ壁紙",
+      "tags": [
+        "#ロック画面",
+        "#おそろい",
+        "#イラスト",
+        "#星空",
+        "#折りたたみ壁紙"
+      ],
+      "keywords": [
+        "スマホ",
+        "2画面",
+        "待ち受け",
+        "ロック画面",
+        "おそろい",
+        "イラスト"
+      ],
+      "keyline": "外画面と内画面",
+      "compliance": {
+        "store_claims_ok": true,
+        "screen_text_ok": true,
+        "board": "20cec7822fc5351b",
+        "real_recording": false,
+        "rules": "2026-10-18"
+      },
+      "base": "duowallpaperstudio",
+      "variant": "e",
+      "hooks": [
+        {
+          "id": "a",
+          "lead": "普通の壁紙だと、構図が崩れがち",
+          "benefit": "だから 2枚1組のペア壁紙"
+        },
+        {
+          "id": "b",
+          "lead": "だから 2枚1組のペア壁紙",
+          "benefit": "同じ作品から、画面ごとに切り出し"
+        },
+        {
+          "id": "c",
+          "lead": "色も、自分好みに",
+          "benefit": "だから 2枚1組のペア壁紙"
+        }
+      ],
+      "hook_best": "c"
+    },
     "duowallpaperstudio_e/de": {
       "app": "duowallpaperstudio_e",
       "locale": "de",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7b950fb421.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/000fb4d7ad.mp4",
       "store_url": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_e&mt=8",
       "hook": "Ein Bild passt selten auf beide Displays",
       "name": "Foldable Hintergrundbilder",
@@ -17566,7 +17618,7 @@
         "innendisplay",
         "sperrbildschirm"
       ],
-      "keyline": "faltbar · klapphandy · paar",
+      "keyline": "Fürs Klapphandy: außen & innen",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17598,9 +17650,9 @@
     "duowallpaperstudio_e/zh-Hans": {
       "app": "duowallpaperstudio_e",
       "locale": "zh-Hans",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/82c0fe5362.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/be4c49ac28.mp4",
       "store_url": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_e&mt=8",
-      "hook": "一张图很难 兼顾两块屏",
+      "hook": "一张图很难兼顾两块屏",
       "name": "折叠屏壁纸 - Foldable Wallpaper",
       "search": "折叠屏壁纸",
       "tags": [
@@ -17618,7 +17670,7 @@
         "纯色",
         "质感"
       ],
-      "keyline": "唯美 · 可爱 · 简约",
+      "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17650,7 +17702,7 @@
     "duowallpaperstudio_f/en": {
       "app": "duowallpaperstudio_f",
       "locale": "en",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/7cf3b8e4e3.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/a9dcd2f144.mp4",
       "store_url": "https://apps.apple.com/us/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_f&mt=8",
       "hook": "No ads, no account, no tracking",
       "name": "Foldable Wallpaper Studio",
@@ -17669,7 +17721,7 @@
         "pairs",
         "outer"
       ],
-      "keyline": "fold · folding · inner",
+      "keyline": "Dual Screen Pairs & Widgets",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17682,16 +17734,11 @@
       "hooks": [
         {
           "id": "a",
-          "lead": "No ads, no account, no tracking",
-          "benefit": "Your photos stay on your device"
-        },
-        {
-          "id": "b",
           "lead": "Your photos stay on your device",
           "benefit": "Saved as two images"
         },
         {
-          "id": "c",
+          "id": "b",
           "lead": "Add one line of your own text",
           "benefit": "Your photos stay on your device"
         }
@@ -17701,9 +17748,9 @@
     "duowallpaperstudio_f/ja": {
       "app": "duowallpaperstudio_f",
       "locale": "ja",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/9d3e40fce8.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/57b8cff63b.mp4",
       "store_url": "https://apps.apple.com/jp/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_f&mt=8",
-      "hook": "広告なし・登録なし トラッキングなし",
+      "hook": "広告なし・登録なしトラッキングなし",
       "name": "折りたたみ壁紙 - 外画面と内画面",
       "search": "折りたたみ壁紙",
       "tags": [
@@ -17753,7 +17800,7 @@
     "duowallpaperstudio_f/de": {
       "app": "duowallpaperstudio_f",
       "locale": "de",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/53a74e062e.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/6bb3899bfa.mp4",
       "store_url": "https://apps.apple.com/de/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_f&mt=8",
       "hook": "Ohne Werbung, Konto oder Tracking",
       "name": "Foldable Hintergrundbilder",
@@ -17773,7 +17820,7 @@
         "innendisplay",
         "sperrbildschirm"
       ],
-      "keyline": "faltbar · klapphandy · paar",
+      "keyline": "Fürs Klapphandy: außen & innen",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -17805,9 +17852,9 @@
     "duowallpaperstudio_f/zh-Hans": {
       "app": "duowallpaperstudio_f",
       "locale": "zh-Hans",
-      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8f6398c944.mp4",
+      "url": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/85b696d760.mp4",
       "store_url": "https://apps.apple.com/cn/app/id6824946559?pt=118326163&ct=h7_duowallpaperstudio_f&mt=8",
-      "hook": "无广告、无需账号 不追踪",
+      "hook": "无广告、无需账号不追踪",
       "name": "折叠屏壁纸 - Foldable Wallpaper",
       "search": "折叠屏壁纸",
       "tags": [
@@ -17825,7 +17872,7 @@
         "纯色",
         "质感"
       ],
-      "keyline": "唯美 · 可爱 · 简约",
+      "keyline": "双屏壁纸·外屏内屏成对·600+张高清原创·锁屏小组件",
       "compliance": {
         "store_claims_ok": true,
         "screen_text_ok": true,
@@ -20601,7 +20648,7 @@
           "pairs",
           "outer"
         ],
-        "keyline": "fold · folding · inner",
+        "keyline": "Dual Screen Pairs & Widgets",
         "tags": [
           "#DualScreenPairs",
           "#Foldable",
@@ -20618,7 +20665,7 @@
           "插畫",
           "星空"
         ],
-        "keyline": "雙螢幕成對桌布",
+        "keyline": "高畫質・外螢幕特寫・內螢幕全景・鎖定畫面小工具",
         "tags": [
           "#雙螢幕成對桌布",
           "#折疊",
@@ -26098,7 +26145,8 @@
       "date": "2026-12-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofo_e/ja"
+      "clip": "photocream/zh-Hant",
+      "floor": true
     },
     {
       "date": "2026-12-27",
@@ -26149,15 +26197,13 @@
       "date": "2026-12-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "claudeusagemini_b/es",
-      "floor": true
+      "clip": "lumibopomofo_e/ja"
     },
     {
       "date": "2026-12-28",
       "slot": 1,
       "channel": "telegram",
-      "clip": "dbhalo_b/ja",
-      "floor": true
+      "clip": "easyam_b/ja"
     },
     {
       "date": "2026-12-28",
@@ -26169,7 +26215,8 @@
       "date": "2026-12-28",
       "slot": 9,
       "channel": "telegram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "metrotimehelper/de",
+      "floor": true
     },
     {
       "date": "2026-12-28",
@@ -26195,7 +26242,7 @@
       "date": "2026-12-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "countdaysnow_b/zh-Hant",
+      "clip": "claudeusagemini_b/es",
       "floor": true
     },
     {
@@ -26214,7 +26261,7 @@
       "date": "2026-12-29",
       "slot": 9,
       "channel": "telegram",
-      "clip": "aim990_t10b/vi"
+      "clip": "lumibopomofopro_t10/ja"
     },
     {
       "date": "2026-12-29",
@@ -26240,7 +26287,7 @@
       "date": "2026-12-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "photocream/zh-Hant",
+      "clip": "countdaysnow_b/zh-Hant",
       "floor": true
     },
     {
@@ -26259,7 +26306,7 @@
       "date": "2026-12-30",
       "slot": 9,
       "channel": "telegram",
-      "clip": "metrotimehelper/de"
+      "clip": "aim990_t10b/vi"
     },
     {
       "date": "2026-12-30",
@@ -26291,7 +26338,8 @@
       "date": "2026-12-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ja"
+      "clip": "cvdesk/ko",
+      "floor": true
     },
     {
       "date": "2026-12-31",
@@ -26329,7 +26377,8 @@
       "date": "2027-01-01",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai/zh-Hant"
+      "clip": "gbago/de",
+      "floor": true
     },
     {
       "date": "2027-01-01",
@@ -26367,7 +26416,7 @@
       "date": "2027-01-02",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock/ko"
+      "clip": "battai/ko"
     },
     {
       "date": "2027-01-02",
@@ -26386,6 +26435,12 @@
       "slot": 8,
       "channel": "telegram",
       "clip": "battai/en"
+    },
+    {
+      "date": "2027-01-02",
+      "slot": 9,
+      "channel": "telegram",
+      "clip": "aim990/vi"
     },
     {
       "date": "2027-01-02",
@@ -26411,7 +26466,7 @@
       "date": "2027-01-03",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/zh-Hant"
+      "clip": "stayclock/ko"
     },
     {
       "date": "2027-01-03",
@@ -26449,7 +26504,7 @@
       "date": "2027-01-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10b/zh-Hant"
+      "clip": "unblurry_b/zh-Hant"
     },
     {
       "date": "2027-01-04",
@@ -26487,7 +26542,7 @@
       "date": "2027-01-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai_t10/ko"
+      "clip": "battai_t10b/zh-Hant"
     },
     {
       "date": "2027-01-05",
@@ -26525,13 +26580,13 @@
       "date": "2027-01-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/zh-Hant"
+      "clip": "easyam_b/ja"
     },
     {
       "date": "2027-01-06",
       "slot": 1,
       "channel": "telegram",
-      "clip": "aim990/zh-Hant"
+      "clip": "metrotimehelper/ja"
     },
     {
       "date": "2027-01-06",
@@ -26549,7 +26604,7 @@
       "date": "2027-01-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "battai/ko"
+      "clip": "unblurry/zh-Hant"
     },
     {
       "date": "2027-01-07",
@@ -26573,7 +26628,7 @@
       "date": "2027-01-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "stayclock_t10/ja"
+      "clip": "battai/zh-Hant"
     },
     {
       "date": "2027-01-08",
@@ -26597,13 +26652,13 @@
       "date": "2027-01-09",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_b/ko"
+      "clip": "battai_t10/ko"
     },
     {
       "date": "2027-01-09",
       "slot": 1,
       "channel": "telegram",
-      "clip": "metrotimehelper/zh-Hant"
+      "clip": "caldaily_b/zh-Hant"
     },
     {
       "date": "2027-01-09",
@@ -26621,7 +26676,7 @@
       "date": "2027-01-10",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro/zh-Hant"
+      "clip": "unblurry_b/ko"
     },
     {
       "date": "2027-01-10",
@@ -26645,19 +26700,19 @@
       "date": "2027-01-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile_b/zh-Hant"
+      "clip": "cvdesk/id"
     },
     {
       "date": "2027-01-11",
       "slot": 1,
       "channel": "telegram",
-      "clip": "caldaily_b/zh-Hant"
+      "clip": "lumimission_b/zh-Hant"
     },
     {
       "date": "2027-01-11",
       "slot": 1,
       "channel": "threads",
-      "clip": "countdaysnow_b/zh-Hant"
+      "clip": "photocream/zh-Hant"
     },
     {
       "date": "2027-01-11",
@@ -26675,31 +26730,31 @@
       "date": "2027-01-12",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry/ko"
+      "clip": "lumibopomofopro/ja"
     },
     {
       "date": "2027-01-12",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumimission_b/zh-Hant"
+      "clip": "caldaily/zh-Hant"
     },
     {
       "date": "2027-01-12",
       "slot": 1,
       "channel": "threads",
-      "clip": "photocream/zh-Hant"
+      "clip": "countdaysnow_b/zh-Hant"
     },
     {
       "date": "2027-01-12",
       "slot": 15,
       "channel": "threads",
-      "clip": "lockhour_b/en"
+      "clip": "aim990/en"
     },
     {
       "date": "2027-01-13",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumibopomofopro_t10/ja"
+      "clip": "unblurry/ko"
     },
     {
       "date": "2027-01-13",
@@ -26717,19 +26772,13 @@
       "date": "2027-01-13",
       "slot": 15,
       "channel": "threads",
-      "clip": "aim990/en"
+      "clip": "lockhour_b/en"
     },
     {
       "date": "2027-01-14",
       "slot": 1,
       "channel": "instagram",
-      "clip": "maskmyfile/zh-Hant"
-    },
-    {
-      "date": "2027-01-14",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "caldaily/zh-Hant"
+      "clip": "maskmyfile_b/zh-Hant"
     },
     {
       "date": "2027-01-14",
@@ -26747,7 +26796,7 @@
       "date": "2027-01-15",
       "slot": 1,
       "channel": "instagram",
-      "clip": "unblurry_t10b/ja"
+      "clip": "lumibopomofopro_t10/ja"
     },
     {
       "date": "2027-01-15",
@@ -26765,7 +26814,7 @@
       "date": "2027-01-16",
       "slot": 1,
       "channel": "instagram",
-      "clip": "savetag/zh-Hant"
+      "clip": "unblurry_t10b/ja"
     },
     {
       "date": "2027-01-16",
@@ -26789,13 +26838,13 @@
       "date": "2027-01-17",
       "slot": 1,
       "channel": "instagram",
-      "clip": "studydown_b/zh-Hant"
+      "clip": "maskmyfile/zh-Hant"
     },
     {
       "date": "2027-01-17",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour/zh-Hant"
+      "clip": "aim990/zh-Hant"
     },
     {
       "date": "2027-01-17",
@@ -26807,7 +26856,7 @@
       "date": "2027-01-18",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour_b/zh-Hant"
+      "clip": "savetag/zh-Hant"
     },
     {
       "date": "2027-01-18",
@@ -26825,13 +26874,13 @@
       "date": "2027-01-19",
       "slot": 1,
       "channel": "instagram",
-      "clip": "aim990_t10b/vi"
+      "clip": "studydown_b/zh-Hant"
     },
     {
       "date": "2027-01-19",
       "slot": 1,
       "channel": "threads",
-      "clip": "aim990/zh-Hant"
+      "clip": "lockhour/zh-Hant"
     },
     {
       "date": "2027-01-19",
@@ -26843,25 +26892,25 @@
       "date": "2027-01-20",
       "slot": 1,
       "channel": "instagram",
-      "clip": "tripbeecute/zh-Hant"
+      "clip": "aim990_t10b/vi"
     },
     {
       "date": "2027-01-20",
       "slot": 1,
       "channel": "threads",
-      "clip": "lockhour_b/zh-Hant"
+      "clip": "sereno/zh-Hant"
     },
     {
       "date": "2027-01-20",
       "slot": 15,
       "channel": "threads",
-      "clip": "sereno_storm/en"
+      "clip": "lumimissionpro/en"
     },
     {
       "date": "2027-01-21",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lockhour/zh-Hant"
+      "clip": "tripbeecute/zh-Hant"
     },
     {
       "date": "2027-01-21",
@@ -26873,49 +26922,49 @@
       "date": "2027-01-21",
       "slot": 15,
       "channel": "threads",
-      "clip": "lumimissionpro/en"
-    },
-    {
-      "date": "2027-01-22",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990/zh-Hant"
-    },
-    {
-      "date": "2027-01-22",
-      "slot": 1,
-      "channel": "threads",
-      "clip": "aibriefpack/zh-Hant"
-    },
-    {
-      "date": "2027-01-22",
-      "slot": 15,
-      "channel": "threads",
       "clip": "mochidonestamp/en"
     },
     {
-      "date": "2027-01-23",
+      "date": "2027-01-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "sereno/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
-      "date": "2027-01-23",
+      "date": "2027-01-22",
       "slot": 1,
       "channel": "threads",
-      "clip": "sereno/zh-Hant"
+      "clip": "lockhour_b/zh-Hant"
     },
     {
-      "date": "2027-01-23",
+      "date": "2027-01-22",
       "slot": 15,
       "channel": "threads",
       "clip": "lumiletterspro/en"
     },
     {
+      "date": "2027-01-23",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/vi"
+    },
+    {
+      "date": "2027-01-23",
+      "slot": 1,
+      "channel": "threads",
+      "clip": "aibriefpack/zh-Hant"
+    },
+    {
+      "date": "2027-01-23",
+      "slot": 15,
+      "channel": "threads",
+      "clip": "sereno_storm/en"
+    },
+    {
       "date": "2027-01-24",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext_b/ja"
+      "clip": "sereno/zh-Hant"
     },
     {
       "date": "2027-01-24",
@@ -26933,7 +26982,7 @@
       "date": "2027-01-25",
       "slot": 1,
       "channel": "instagram",
-      "clip": "dbhalo_b/zh-Hant"
+      "clip": "lockhour/zh-Hant"
     },
     {
       "date": "2027-01-25",
@@ -26951,8 +27000,7 @@
       "date": "2027-01-26",
       "slot": 1,
       "channel": "instagram",
-      "clip": "moneytag/ja",
-      "variant_repost": true
+      "clip": "ledmovingtext_b/ja"
     },
     {
       "date": "2027-01-26",
@@ -26970,7 +27018,7 @@
       "date": "2027-01-27",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext/zh-Hant"
+      "clip": "metrotimehelper/ja"
     },
     {
       "date": "2027-01-27",
@@ -26988,8 +27036,7 @@
       "date": "2027-01-28",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimath/ja",
-      "variant_repost": true
+      "clip": "dbhalo_b/zh-Hant"
     },
     {
       "date": "2027-01-28",
@@ -27007,8 +27054,7 @@
       "date": "2027-01-29",
       "slot": 1,
       "channel": "instagram",
-      "clip": "metrotimehelper/ja",
-      "variant_repost": true
+      "clip": "ledmovingtext/zh-Hant"
     },
     {
       "date": "2027-01-29",
@@ -27026,7 +27072,7 @@
       "date": "2027-01-30",
       "slot": 1,
       "channel": "instagram",
-      "clip": "scanto/ja",
+      "clip": "moneytag/ja",
       "variant_repost": true
     },
     {
@@ -27045,7 +27091,7 @@
       "date": "2027-01-31",
       "slot": 1,
       "channel": "instagram",
-      "clip": "cvdesk/ko",
+      "clip": "scanto/ja",
       "variant_repost": true
     },
     {
@@ -27121,7 +27167,7 @@
       "date": "2027-02-04",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ja",
+      "clip": "lumimath/ja",
       "variant_repost": true
     },
     {
@@ -27140,7 +27186,7 @@
       "date": "2027-02-05",
       "slot": 1,
       "channel": "instagram",
-      "clip": "kumo/ko",
+      "clip": "caldaily/ja",
       "variant_repost": true
     },
     {
@@ -27159,7 +27205,7 @@
       "date": "2027-02-06",
       "slot": 1,
       "channel": "instagram",
-      "clip": "notesstudio100/ko",
+      "clip": "kumo/ko",
       "variant_repost": true
     },
     {
@@ -27172,21 +27218,21 @@
       "date": "2027-02-07",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimission/ko",
+      "clip": "notesstudio100/ko",
       "variant_repost": true
     },
     {
       "date": "2027-02-07",
       "slot": 1,
       "channel": "telegram",
-      "clip": "stayclock_t10/ja",
+      "clip": "dbhalo_b/ja",
       "variant_repost": true
     },
     {
       "date": "2027-02-08",
       "slot": 1,
       "channel": "instagram",
-      "clip": "easyam_b/ja",
+      "clip": "lumimission/ko",
       "variant_repost": true
     },
     {
@@ -27196,17 +27242,17 @@
       "clip": "lumimission/zh-Hant"
     },
     {
-      "date": "2027-02-09",
+      "date": "2027-02-10",
       "slot": 1,
-      "channel": "telegram",
-      "clip": "easyam_b/ja",
+      "channel": "instagram",
+      "clip": "easyam_b/ko",
       "variant_repost": true
     },
     {
       "date": "2027-02-11",
       "slot": 1,
       "channel": "telegram",
-      "clip": "lumibopomofopro/ko",
+      "clip": "easyam_b/ko",
       "variant_repost": true
     },
     {
@@ -27216,6 +27262,13 @@
       "clip": "lumimission_b/zh-Hant"
     },
     {
+      "date": "2027-02-12",
+      "slot": 1,
+      "channel": "telegram",
+      "clip": "lumibopomofopro/ko",
+      "variant_repost": true
+    },
+    {
       "date": "2027-02-14",
       "slot": 1,
       "channel": "telegram",
@@ -27223,91 +27276,91 @@
       "variant_repost": true
     },
     {
-      "date": "2027-02-19",
+      "date": "2027-02-16",
       "slot": 1,
-      "channel": "instagram",
-      "clip": "countdaysnow/ja",
+      "channel": "telegram",
+      "clip": "aim990/zh-Hant",
       "variant_repost": true
     },
     {
       "date": "2027-02-20",
-      "slot": 1,
-      "channel": "telegram",
-      "clip": "aim990/ko",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-22",
       "slot": 1,
       "channel": "instagram",
       "clip": "photocream/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-02-23",
+      "date": "2027-02-20",
       "slot": 1,
       "channel": "telegram",
-      "clip": "metrotimehelper/ja",
+      "clip": "metrotimehelper/zh-Hant",
       "variant_repost": true
     },
     {
-      "date": "2027-02-26",
+      "date": "2027-02-23",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "countdaysnow/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-25",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "stayclock_t10/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-02-25",
       "slot": 1,
       "channel": "telegram",
       "clip": "lumimission/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-02-27",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lumibopomofopro/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-28",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "maskmyfile/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-02-28",
+      "date": "2027-02-26",
       "slot": 1,
       "channel": "telegram",
       "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-03-02",
+      "date": "2027-03-01",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumibopomofopro/zh-Hant",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-03",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "maskmyfile/ja",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-04",
       "slot": 1,
       "channel": "instagram",
       "clip": "savetag/ja",
       "variant_repost": true
     },
     {
-      "date": "2027-03-06",
+      "date": "2027-03-07",
       "slot": 1,
       "channel": "instagram",
       "clip": "tripbeecute/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-03-07",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "lockhour/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-08",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "aim990/ja",
-      "variant_repost": true
-    },
-    {
       "date": "2027-03-09",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "aim990/zh-Hant",
+      "variant_repost": true
+    },
+    {
+      "date": "2027-03-10",
       "slot": 1,
       "channel": "instagram",
       "clip": "sereno/ja",
@@ -27317,49 +27370,42 @@
       "date": "2027-03-11",
       "slot": 1,
       "channel": "instagram",
-      "clip": "dbhalo_b/ja",
-      "variant_repost": true
-    },
-    {
-      "date": "2027-03-12",
-      "slot": 1,
-      "channel": "instagram",
-      "clip": "moneytag/ko",
+      "clip": "lockhour/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-13",
       "slot": 1,
       "channel": "instagram",
-      "clip": "ledmovingtext/ja",
+      "clip": "metrotimehelper/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-14",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimath/ko",
+      "clip": "dbhalo_b/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-15",
       "slot": 1,
       "channel": "instagram",
-      "clip": "metrotimehelper/ko",
+      "clip": "ledmovingtext/ja",
       "variant_repost": true
     },
     {
       "date": "2027-03-16",
       "slot": 1,
       "channel": "instagram",
-      "clip": "scanto/ko",
+      "clip": "moneytag/ko",
       "variant_repost": true
     },
     {
       "date": "2027-03-17",
       "slot": 1,
       "channel": "instagram",
-      "clip": "cvdesk/id",
+      "clip": "scanto/ko",
       "variant_repost": true
     },
     {
@@ -27387,14 +27433,14 @@
       "date": "2027-03-21",
       "slot": 1,
       "channel": "instagram",
-      "clip": "caldaily/ko",
+      "clip": "lumimath/ko",
       "variant_repost": true
     },
     {
-      "date": "2027-03-24",
+      "date": "2027-03-22",
       "slot": 1,
       "channel": "instagram",
-      "clip": "lumimission_b/ja",
+      "clip": "caldaily/ko",
       "variant_repost": true
     },
     {
@@ -27403,10 +27449,17 @@
       "channel": "telegram",
       "clip": "dbhalo_b/ko",
       "variant_repost": true
+    },
+    {
+      "date": "2027-03-25",
+      "slot": 1,
+      "channel": "instagram",
+      "clip": "lumimission_b/ja",
+      "variant_repost": true
     }
   ],
   "bluesky_floor": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "days": 7,
     "apps": [
       "wordmate",
@@ -27418,34 +27471,34 @@
       "onepageppt",
       "dailymate",
       "foldparty",
+      "qrcodehalo",
       "hourstag",
       "picclear",
-      "qrcodehalo",
       "wifiaidlite",
       "wordmatelite",
-      "cvdesk",
       "gmoneylite",
       "moneytag",
       "scanto",
       "savetag",
       "tripbee",
-      "lockhour",
-      "hourstaglite",
       "tripbeecute",
+      "hourstaglite",
       "tripbeelite",
       "sononote",
+      "lockhour",
       "sereno",
       "shotinbox",
       "ledmovingtext",
       "lumimathpro",
       "aibriefpack",
       "lumimissionpro",
-      "lumimath",
       "mochidonestamp",
       "lumiletterspro",
       "dailymatelite",
       "lumiletters",
       "tripplanet",
+      "dbhalo",
+      "lumimath",
       "caldaily",
       "kumo",
       "notesstudio100",

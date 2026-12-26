@@ -21,6 +21,7 @@ publisher: "Lumi Studio"
 - بدون تتبع
 - خاص / على الجهاز
 - App Store · مجاني
+- ★ 5.0/5 · 1
 
 [احصل على Cyca من App Store →](https://apps.apple.com/sa/app/id6782251621?pt=118326163&ct=geo_pick&mt=8)
 

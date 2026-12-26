@@ -2,7 +2,7 @@
 title: "折りたたみ壁紙 - 外画面と内画面 — 同じ作品から作る、外画面用と内画面用のペア壁紙 | iOS App"
 lang: "ja"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/duowallpaperstudio/decision/l/ja/index.html"
-modified: "2026-12-25"
+modified: "2026-12-26"
 app_store_id: "6824946559"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"

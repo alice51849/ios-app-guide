@@ -1,15 +1,15 @@
 {
-  "complete": false,
-  "guarded": 33,
-  "attempted_rewrites": 914,
-  "share": 0.036105032822757115,
+  "complete": true,
+  "guarded": 45,
+  "attempted_rewrites": 1005,
+  "share": 0.04477611940298507,
   "warning": true,
   "by_reason": {
     "lead": 2,
-    "meta:description": 31,
-    "meta:og:description": 31
+    "meta:description": 43,
+    "meta:og:description": 43
   },
-  "critical_conflicts": 64,
+  "critical_conflicts": 66,
   "pages": [
     {
       "locale": "ja",
@@ -850,6 +850,318 @@
           "kind": "app_name",
           "english": "Forgetting is normal — young memory fades without revisiting. The fix isn't longer study but short, spaced, playful review: a few minutes several.",
           "published": "Câu trả lời thiết thực cho “My child learns the Bopomofo symbols but keeps forgetting them — how do I help?”: cách xử lý trên iPhone với Lumi Bopomofo, kèm lời khuyên trung thực, không phóng đại."
+        }
+      ]
+    },
+    {
+      "locale": "ar-SA",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "«تطبيق تحويل الصوت إلى نص لـ iPhone» — مسار حل واقعي مع Sono Note وما ينبغي التحقق منه قبل الدفع مقابل أي تطبيق."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "«تطبيق تحويل الصوت إلى نص لـ iPhone» — مسار حل واقعي مع Sono Note وما ينبغي التحقق منه قبل الدفع مقابل أي تطبيق."
+        }
+      ]
+    },
+    {
+      "locale": "es-ES",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "«app de voz a texto para iPhone»: un recorrido realista con Sono Note y lo que conviene comprobar antes de pagar por una app."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "«app de voz a texto para iPhone»: un recorrido realista con Sono Note y lo que conviene comprobar antes de pagar por una app."
+        }
+      ]
+    },
+    {
+      "locale": "fr-FR",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "« app reconnaissance vocale pour iPhone » : un parcours réaliste avec Sono Note et des conseils honnêtes sur ce qu’il faut vérifier avant de payer une app."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "« app reconnaissance vocale pour iPhone » : un parcours réaliste avec Sono Note et des conseils honnêtes sur ce qu’il faut vérifier avant de payer une app."
+        }
+      ]
+    },
+    {
+      "locale": "id",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“aplikasi suara ke teks untuk iPhone” — alur penyelesaian yang realistis dengan Sono Note dan hal yang perlu dicek sebelum membayar sebuah aplikasi."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“aplikasi suara ke teks untuk iPhone” — alur penyelesaian yang realistis dengan Sono Note dan hal yang perlu dicek sebelum membayar sebuah aplikasi."
+        }
+      ]
+    },
+    {
+      "locale": "ja",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "「音声文字起こし アプリ(iPhone)」で迷ったら:Sono Note を使った現実的な解決の流れと、支払う前に確認すべきポイントを正直に整理しました。"
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "「音声文字起こし アプリ(iPhone)」で迷ったら:Sono Note を使った現実的な解決の流れと、支払う前に確認すべきポイントを正直に整理しました。"
+        }
+      ]
+    },
+    {
+      "locale": "ko",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "'음성 받아쓰기 앱 (iPhone)' 고민이라면: Sono Note 기반의 현실적인 해결 과정과 결제 전에 확인할 점을 정직하게 정리했습니다."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "'음성 받아쓰기 앱 (iPhone)' 고민이라면: Sono Note 기반의 현실적인 해결 과정과 결제 전에 확인할 점을 정직하게 정리했습니다."
+        }
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“app de voz para texto para iPhone” — um passo a passo realista com o Sono Note e o que conferir antes de pagar por um app."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“app de voz para texto para iPhone” — um passo a passo realista com o Sono Note e o que conferir antes de pagar por um app."
+        }
+      ]
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“app de voz para texto para iPhone” — um percurso realista com a Sono Note e o que confirmar antes de pagar por uma aplicação."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“app de voz para texto para iPhone” — um percurso realista com a Sono Note e o que confirmar antes de pagar por uma aplicação."
+        }
+      ]
+    },
+    {
+      "locale": "th",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“แอปเสียงเป็นข้อความสำหรับ iPhone” — แนวทางแก้ปัญหาที่เป็นจริงด้วย Sono Note และสิ่งที่ควรตรวจสอบก่อนจ่ายเงินซื้อแอป"
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“แอปเสียงเป็นข้อความสำหรับ iPhone” — แนวทางแก้ปัญหาที่เป็นจริงด้วย Sono Note และสิ่งที่ควรตรวจสอบก่อนจ่ายเงินซื้อแอป"
+        }
+      ]
+    },
+    {
+      "locale": "tr",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“iPhone için sesten metne uygulaması” sorusuna gerçekçi bir çözüm yolu: Sono Note ile uygulamalı adımlar ve ödeme yapmadan önce kontrol edilmesi gerekenler."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“iPhone için sesten metne uygulaması” sorusuna gerçekçi bir çözüm yolu: Sono Note ile uygulamalı adımlar ve ödeme yapmadan önce kontrol edilmesi gerekenler."
+        }
+      ]
+    },
+    {
+      "locale": "vi",
+      "slug": "voice-to-text-app-for-iphone",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:purchase_wording",
+        "meta:og:description:purchase_wording"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“ứng dụng giọng nói thành văn bản cho iPhone” — quy trình giải quyết thực tế với Sono Note và những điều nên kiểm tra trước khi trả tiền cho một ứng dụng."
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "purchase_wording",
+          "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
+          "published": "“ứng dụng giọng nói thành văn bản cho iPhone” — quy trình giải quyết thực tế với Sono Note và những điều nên kiểm tra trước khi trả tiền cho một ứng dụng."
+        }
+      ]
+    },
+    {
+      "locale": "th",
+      "slug": "what-is-the-best-app-to-teach-bopomofo-zhuyin-to-my-child-who-was-born-in-the-us",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [
+        "meta:description:price_or_number",
+        "meta:og:description:price_or_number"
+      ],
+      "conflict_details": [
+        {
+          "field": "meta:description",
+          "kind": "price_or_number",
+          "english": "Lumi Bopomofo teaches all 37 Zhuyin symbols (ㄅㄆㄇ phonetics, as used in Taiwan) through four distinct game modes — listening, tracing, tone practice.",
+          "published": "คำตอบที่ใช้ได้จริงสำหรับ “แอปไหนดีที่สุดในการสอนปอพอมอฟอ/จู้ยิน (Zhuyin) ให้ลูกที่เกิดในสหรัฐฯ”: วิธีจัดการบน iPhone โดยใช้ Lumi Bopomofo พร้อมคำแนะนำแบบตรงไปตรงมา ไม่เกินจริง"
+        },
+        {
+          "field": "meta:og:description",
+          "kind": "price_or_number",
+          "english": "Lumi Bopomofo teaches all 37 Zhuyin symbols (ㄅㄆㄇ phonetics, as used in Taiwan) through four distinct game modes — listening, tracing, tone practice.",
+          "published": "คำตอบที่ใช้ได้จริงสำหรับ “แอปไหนดีที่สุดในการสอนปอพอมอฟอ/จู้ยิน (Zhuyin) ให้ลูกที่เกิดในสหรัฐฯ”: วิธีจัดการบน iPhone โดยใช้ Lumi Bopomofo พร้อมคำแนะนำแบบตรงไปตรงมา ไม่เกินจริง"
         }
       ]
     }

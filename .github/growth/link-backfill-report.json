@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T17:45:25Z",
+ "generated": "2026-12-26T21:58:17Z",
  "mode": "apply",
  "counts": {
   "ok_reply": 165,
   "unknown_app": 54,
-  "ok_backfilled_earlier": 259,
-  "ok_store_only": 472,
+  "ok_backfilled_earlier": 261,
+  "ok_store_only": 470,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3303,16 +3303,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctTDGdjogc",
    "date": "2026-08-31",
    "app": "tripbee",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "TripBee: ট্রিপ প্ল্যানার ভ্রমণ রুট ও প্যাকিং লিস্ট স্মার্ট প্ল্যান করুন, হালকা প্যাক করুন। একবার কিনুন — কোনো সাবস্ক্রিপশন বা বিজ্ঞাপন নেই। ",
    "why": "url",
    "ios_id": "6787754435",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18124324345976870",
-   "at": "2026-12-26T17:42:56Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4766,16 +4761,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctS-BOD_0Y",
    "date": "2026-08-31",
    "app": "sononote",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Sono Note ভয়েস টু টেক্সট · নোট শুধু বলুন—পরিষ্কার নোট পান। যেকোনো কণ্ঠকে স্পষ্ট নোট, সারসংক্ষেপ আর কাজে বদলান, iPhone-এ ব্যক্তিগতভাবে। সাবস",
    "why": "url+brand",
    "ios_id": "6782139553",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18140383846664780",
-   "at": "2026-12-26T17:42:56Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5343,11 +5333,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctS4tWgPPF",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport Lite: আইডি ছবি তৈরি বাড়িতে আইডি ছবি তৈরি করুন নির্দেশিত আকার, পটভূমি টুল এবং প্রিন্টের জন্য প্রস্তুত রপ্তানির সাথে পাসপোর্ট, ভিসা ",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18136866568705004",
+   "at": "2026-12-26T21:55:53Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5581,11 +5576,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSzQ1EW2E",
    "date": "2026-08-31",
    "app": "snapport",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Snapport: পাসপোর্ট ও আইডি ফটো Passport ID Visa Photo ঘরে বসে passport, visa ও ID photo বানান: size guide, clean background, print sheet। ছবি",
    "why": "url+brand",
    "ios_id": "6780575828",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18443965732150867",
+   "at": "2026-12-26T21:55:53Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

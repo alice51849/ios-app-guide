@@ -18,7 +18,7 @@ Wenn sich die meisten To-Do-Apps aufgebläht anfühlen, ist die richtige eine sa
 - Widget
 - Apple Watch
 - App Store · Kostenlos
-- ★ 3.5/5 · 4
+- ★ 3.0/5 · 5
 
 [Mochi im App Store laden →](https://apps.apple.com/de/app/id6785004775?pt=118326163&ct=geo_pick&mt=8)
 

@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T13:29:20Z",
+ "generated": "2026-12-27T19:53:31Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 166,
+  "ok_reply": 167,
   "unknown_app": 54,
-  "ok_backfilled_earlier": 263,
-  "ok_store_only": 468,
+  "ok_backfilled_earlier": 265,
+  "ok_store_only": 466,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18125172040755464",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhdOC-aCVQd",
+   "date": "2026-12-27",
+   "app": "hourstag",
+   "status": "ok_reply",
+   "text": "それ、本当はいくら?お金ではなく、あなたの人生の「時間」で。 HoursTag: 価格を時間に",
+   "why": "brand",
+   "ios_id": "6754218117",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18082197920757594",
@@ -3951,11 +3963,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSglwgTQr",
    "date": "2026-08-31",
    "app": "picclear",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "PicClear Pro: ছবি ক্লিনার Photo cleaner, জায়গা খালি Duplicate, screenshots, ঝাপসা ছবি ও বড় videos খুঁজুন। Delete করার আগে device এ review ক",
    "why": "url+brand",
    "ios_id": "6780223070",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18122486608807158",
+   "at": "2026-12-27T19:51:06Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4429,11 +4446,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSa4QDu9v",
    "date": "2026-08-31",
    "app": "photocream",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "PhotoCream Pro: ফিল্ম ফিল্টার রেট্রো ক্যামেরা ও ফটো এডিট প্রতিটি ছবিতে দিন ফিল্মের প্রাণ: আসল গ্রেন, লাইট লিক, 100+ ভিনটেজ লুক আর প্রো বিউটি",
    "why": "url+brand",
    "ios_id": "6781808054",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18011822454044201",
+   "at": "2026-12-27T19:51:06Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4571,16 +4593,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSsxRlK1s",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Sereno: Sleep Sounds White noise for sleep & focus একবার কিনুন, চিরকাল ঘুমান। কয়েক ডজন জীবন্ত শব্দ মিশিয়ে ১০০০+ অনন্য সাউন্ডস্কেপ তৈরি করু",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18129316370318417",
-   "at": "2026-12-27T13:26:44Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5218,16 +5235,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSmd9jcgz",
    "date": "2026-08-31",
    "app": "scanto",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "ScanTo Pro: PDF স্ক্যান অফলাইন OCR, গোপন PDF যা খুশি স্ক্যান করুন, চিরকাল খুঁজে পান। ঝকঝকে PDF, খোঁজা যায় এমন OCR টেক্সট আর Face ID লক—পুরো",
    "why": "url+brand",
    "ios_id": "6779977651",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18122111153098033",
-   "at": "2026-12-27T13:26:44Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

@@ -21,6 +21,7 @@ Anyone planning a walk, run, commute or errand needs more than a temperature: a 
 - Private / on-device
 - Widget
 - App Store · Free
+- ★ 5.0/5 · 1
 
 [Get Lumi Weather on the App Store →](https://apps.apple.com/us/app/id6779552704?pt=118326163&ct=geo_pick&mt=8)
 

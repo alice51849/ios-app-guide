@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T21:58:17Z",
+ "generated": "2026-12-27T13:29:20Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 165,
+  "ok_reply": 166,
   "unknown_app": 54,
-  "ok_backfilled_earlier": 261,
-  "ok_store_only": 470,
+  "ok_backfilled_earlier": 263,
+  "ok_store_only": 468,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18082197920757594",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhcB_ENjbOv",
+   "date": "2026-12-27",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Midterms now, finals next, and \"study everything\" was my whole plan. Now each class gets its own cute checklist: chapter notes, practice pro",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18145588843668052",
@@ -4559,11 +4571,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSsxRlK1s",
    "date": "2026-08-31",
    "app": "sereno",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Sereno: Sleep Sounds White noise for sleep & focus একবার কিনুন, চিরকাল ঘুমান। কয়েক ডজন জীবন্ত শব্দ মিশিয়ে ১০০০+ অনন্য সাউন্ডস্কেপ তৈরি করু",
    "why": "url+brand",
    "ios_id": "6788236641",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18129316370318417",
+   "at": "2026-12-27T13:26:44Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5201,11 +5218,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSmd9jcgz",
    "date": "2026-08-31",
    "app": "scanto",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "ScanTo Pro: PDF স্ক্যান অফলাইন OCR, গোপন PDF যা খুশি স্ক্যান করুন, চিরকাল খুঁজে পান। ঝকঝকে PDF, খোঁজা যায় এমন OCR টেক্সট আর Face ID লক—পুরো",
    "why": "url+brand",
    "ios_id": "6779977651",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18122111153098033",
+   "at": "2026-12-27T13:26:44Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5333,16 +5355,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctS4tWgPPF",
    "date": "2026-08-31",
    "app": "snapportlite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport Lite: আইডি ছবি তৈরি বাড়িতে আইডি ছবি তৈরি করুন নির্দেশিত আকার, পটভূমি টুল এবং প্রিন্টের জন্য প্রস্তুত রপ্তানির সাথে পাসপোর্ট, ভিসা ",
    "why": "url+brand",
    "ios_id": "6792856304",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18136866568705004",
-   "at": "2026-12-26T21:55:53Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5576,16 +5593,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSzQ1EW2E",
    "date": "2026-08-31",
    "app": "snapport",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Snapport: পাসপোর্ট ও আইডি ফটো Passport ID Visa Photo ঘরে বসে passport, visa ও ID photo বানান: size guide, clean background, print sheet। ছবি",
    "why": "url+brand",
    "ios_id": "6780575828",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18443965732150867",
-   "at": "2026-12-26T21:55:53Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

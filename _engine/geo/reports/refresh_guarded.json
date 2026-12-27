@@ -1,15 +1,15 @@
 {
-  "complete": true,
-  "guarded": 45,
-  "attempted_rewrites": 1005,
-  "share": 0.04477611940298507,
+  "complete": false,
+  "guarded": 44,
+  "attempted_rewrites": 946,
+  "share": 0.046511627906976744,
   "warning": true,
   "by_reason": {
     "lead": 2,
-    "meta:description": 43,
-    "meta:og:description": 43
+    "meta:description": 42,
+    "meta:og:description": 42
   },
-  "critical_conflicts": 66,
+  "critical_conflicts": 64,
   "pages": [
     {
       "locale": "ja",
@@ -1136,32 +1136,6 @@
           "kind": "purchase_wording",
           "english": "Discover Sono Note, a voice to text app for iPhone that offers on-device-first transcription without subscriptions.",
           "published": "“ứng dụng giọng nói thành văn bản cho iPhone” — quy trình giải quyết thực tế với Sono Note và những điều nên kiểm tra trước khi trả tiền cho một ứng dụng."
-        }
-      ]
-    },
-    {
-      "locale": "th",
-      "slug": "what-is-the-best-app-to-teach-bopomofo-zhuyin-to-my-child-who-was-born-in-the-us",
-      "reasons": [
-        "meta:description",
-        "meta:og:description"
-      ],
-      "conflicts": [
-        "meta:description:price_or_number",
-        "meta:og:description:price_or_number"
-      ],
-      "conflict_details": [
-        {
-          "field": "meta:description",
-          "kind": "price_or_number",
-          "english": "Lumi Bopomofo teaches all 37 Zhuyin symbols (ㄅㄆㄇ phonetics, as used in Taiwan) through four distinct game modes — listening, tracing, tone practice.",
-          "published": "คำตอบที่ใช้ได้จริงสำหรับ “แอปไหนดีที่สุดในการสอนปอพอมอฟอ/จู้ยิน (Zhuyin) ให้ลูกที่เกิดในสหรัฐฯ”: วิธีจัดการบน iPhone โดยใช้ Lumi Bopomofo พร้อมคำแนะนำแบบตรงไปตรงมา ไม่เกินจริง"
-        },
-        {
-          "field": "meta:og:description",
-          "kind": "price_or_number",
-          "english": "Lumi Bopomofo teaches all 37 Zhuyin symbols (ㄅㄆㄇ phonetics, as used in Taiwan) through four distinct game modes — listening, tracing, tone practice.",
-          "published": "คำตอบที่ใช้ได้จริงสำหรับ “แอปไหนดีที่สุดในการสอนปอพอมอฟอ/จู้ยิน (Zhuyin) ให้ลูกที่เกิดในสหรัฐฯ”: วิธีจัดการบน iPhone โดยใช้ Lumi Bopomofo พร้อมคำแนะนำแบบตรงไปตรงมา ไม่เกินจริง"
         }
       ]
     }

@@ -21,7 +21,7 @@ publisher: "Lumi Studio"
 - 隱私優先／裝置端
 - 主畫面小工具
 - App Store · 免費
-- ★ 4.5/5 · 4
+- ★ 4.0/5 · 5
 
 [在 App Store 取得 Lumi天氣星球：天氣預報與穿搭建議](https://apps.apple.com/tw/app/id6779552704?pt=118326163&ct=geo_pick&mt=8)
 

@@ -23,7 +23,7 @@ Stay Clock — Stay Clock turns your iPhone or iPad into an always-on desk clock
 - Widget
 - Apple Watch
 - App Store · Free
-- ★ 5.0/5 · 2
+- ★ 4.5/5 · 4
 
 [Get Stay Clock on the App Store →](https://apps.apple.com/us/app/id6814035888?pt=118326163&ct=geo_pick&mt=8)
 

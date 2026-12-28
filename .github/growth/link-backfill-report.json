@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T01:16:07Z",
+ "generated": "2026-12-28T22:36:27Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 167,
-  "unknown_app": 54,
-  "ok_backfilled_earlier": 267,
-  "ok_store_only": 464,
+  "unknown_app": 55,
+  "ok_reply": 169,
+  "ok_backfilled_earlier": 269,
+  "ok_store_only": 462,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,40 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18662623546025437",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dhf4gwbj7-G",
+   "date": "2026-12-28",
+   "app": "",
+   "status": "unknown_app",
+   "text": "ปลดล็อกภายในแอปครั้งเดียวเพื่อใช้ฟีเจอร์ทั้งหมด ไม่มีการสมัครสมาชิก Lumi อากาศ: พยากรณ์วันนี้",
+   "why": ""
+  },
+  {
+   "channel": "threads",
+   "id": "18200178133400407",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhflJhTFB4q",
+   "date": "2026-12-28",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "明天（12/29 週二）穿什麼？ 台北 15–21°C 台中 14–20°C 高雄 18–24°C 以台北來說，早晚涼：長袖＋薄外套，洋蔥式穿法方便調整。 台北、台中明天可能下雨，記得帶傘。 #明天穿什麼 #天氣 預報：MET Norway，僅供參考，出門前以實際天氣為準。 我做",
+   "why": "brand",
+   "ios_id": "6779552704",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18086248580720512",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhegnzFDOAW",
+   "date": "2026-12-28",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Friendsgiving at my place this year, so naturally I made lists. A menu list and a grocery list, both cute enough that I don't dread opening ",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18125172040755464",
@@ -3197,11 +3231,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSEjLE-rW",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi DoneStamp: শেষবার কখন করেছিলেন মনে রাখুন কাজটি করুন, একবার ট্যাপ করুন—কখন করেছিলেন আমরা মনে রাখব। ব্যক্তিগতভাবে ও অফলাইনে যেকোনো অনিয়",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18115773290189696",
+   "at": "2026-12-28T22:34:01Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3639,16 +3678,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSVRFk3U4",
    "date": "2026-08-31",
    "app": "onepageppt",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "OnePage PPT: এক স্লাইড নোট থেকে নিখুঁত উপস্থাপনা নোট, স্ক্রিনশট বা PDF পেস্ট করুন — সত্যিকারের চার্টসহ ঝকঝকে একটি 16:9 স্লাইড পান। সম্পাদনযো",
    "why": "url+brand",
    "ios_id": "6798814385",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17968732254010962",
-   "at": "2026-12-28T01:13:44Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5088,11 +5122,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSKdeEyNd",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "MoneyTag: আয় ও ব্যয় প্রকল্প · ট্যাগ · রিপোর্ট ফ্রিল্যান্স কাজ, ছোট দোকান, ভাড়ার ঘর, ক্লাসের চাঁদা—প্রতিটির আলাদা খাতা, আর একটিমাত্র ট্যাগ",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18358260874270732",
+   "at": "2026-12-28T22:34:01Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5350,16 +5389,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSQE2Cg-l",
    "date": "2026-08-31",
    "app": "notesstudio100",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "100 Notes Studio: Pen & Paper হাতে লেখা নোট ও PDF পড়া ট্যাবলেটে ডিজিটাল কলমে লিখুন, PDF-এ টীকা দিন, রেকর্ডিংটি সেই পাতায় রাখুন আর ফ্ল্যাশক",
    "why": "url+brand",
    "ios_id": "6798813048",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18147935479613961",
-   "at": "2026-12-28T01:13:44Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

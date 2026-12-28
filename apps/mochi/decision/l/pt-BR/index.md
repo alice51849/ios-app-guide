@@ -18,7 +18,7 @@ Se a maioria dos apps de tarefas parece inchada, o ideal é uma lista limpa com 
 - Widget
 - Apple Watch
 - App Store · Grátis
-- ★ 3.9/5 · 8
+- ★ 3.9/5 · 9
 
 [Baixar Mochi na App Store →](https://apps.apple.com/br/app/id6785004775?pt=118326163&ct=geo_pick&mt=8)
 

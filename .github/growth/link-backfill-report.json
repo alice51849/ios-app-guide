@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T17:22:11Z",
+ "generated": "2026-12-29T23:46:22Z",
  "mode": "apply",
  "counts": {
   "unknown_app": 56,
   "ok_reply": 171,
-  "ok_backfilled_earlier": 273,
-  "ok_store_only": 458,
+  "ok_backfilled_earlier": 275,
+  "ok_store_only": 456,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -3361,11 +3361,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRk3SCS8r",
    "date": "2026-08-31",
    "app": "lumimathpro",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Math Pro: শিশুদের সংখ্যা প্রতিযোগিতামূলক গণিত মজা পুরো সংখ্যার গ্যালাক্সি। প্রতিটি গণনা আর গণিত অ্যাডভেঞ্চার এক অ্যাপে—মজার, বিজ্ঞাপন ন",
    "why": "url+brand",
    "ios_id": "6776958488",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18227943757352234",
+   "at": "2026-12-29T23:43:42Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3407,16 +3412,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctR1KYD3Ry",
    "date": "2026-08-31",
    "app": "lumiweather",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Weather: পরিবারের আবহাওয় আবহাওয়ার পূর্বাভাস ও বৃষ্টি শিশুদের নিয়ে দিন সেকেন্ডে পরিকল্পনা করুন। বন্ধুত্বপূর্ণ পূর্বাভাস আর স্মার্ট আউ",
    "why": "url+brand",
    "ios_id": "6779552704",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18369847753217732",
-   "at": "2026-12-29T17:19:42Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4084,16 +4084,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRvOzCK63",
    "date": "2026-08-31",
    "app": "lumimissionpro",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Mission Planet Pro শিশুদের রুটিন ও অভ্যাস যে রুটিন শিশুরা সত্যিই শেষ করে। কাজ, অভ্যাস আর ঘুমের সময় খেলা হয়ে যায়—শান্ত সকাল, খুশির রা",
    "why": "url+brand",
    "ios_id": "6779745474",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18228950581339939",
-   "at": "2026-12-29T17:19:42Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5291,11 +5286,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRqCulbP1",
    "date": "2026-08-31",
    "app": "lumimission",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Mission Planet শিশুদের পুরস্কার চার্ট কাজ আর ঘুমের সময় প্রিয় খেলা হয়ে যায়। পুরস্কার দিয়ে টেকসই অভ্যাস গড়ুন—শান্ত সকাল, বেশি খুশির",
    "why": "url+brand",
    "ios_id": "6779750237",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17939876925147904",
+   "at": "2026-12-29T23:43:42Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

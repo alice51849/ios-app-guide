@@ -1,10 +1,10 @@
 {
   "schema": 3,
   "note": "geo-daily 停新增網址守門每場被擋新網址數（只有數字，不含網址）；來源 _engine/geo/new_url_freeze.py＋aeo_answers/aeo_pages 的 FROZEN 輸出；K1 名額轉移讀 days[].blocked_first_seen（同一頁只計第一次）；blocked_total_* 是每場毛數、含重試重複，只供停損查因",
-  "updated_at": "2026-12-29T18:24:09Z",
+  "updated_at": "2026-12-29T21:18:33Z",
   "latest": {
-    "date": "2026-12-29",
-    "run_at": "2026-12-29T18:24:09Z",
+    "date": "2026-12-30",
+    "run_at": "2026-12-29T21:18:33Z",
     "status": "frozen",
     "blocked_new_urls": 0,
     "stripped_sitemap_url_count": 11,
@@ -26,7 +26,7 @@
     "blocked_total": 23,
     "blocked_first_seen": 0,
     "blocked_unidentified": 0,
-    "source_date_mismatch": true
+    "source_date_mismatch": false
   },
   "days": [
     {
@@ -357,6 +357,21 @@
       "status_last": "frozen",
       "last_run_at": "2026-12-29T18:24:09Z",
       "last_run_id": "52538712524"
+    },
+    {
+      "date": "2026-12-30",
+      "runs": 1,
+      "blocked_new_urls_max": 0,
+      "blocked_new_urls_last": 0,
+      "frozen_new_pages_max": 23,
+      "frozen_new_pages_last": 23,
+      "blocked_total_max": 23,
+      "blocked_total_last": 23,
+      "blocked_first_seen": 0,
+      "stripped_sitemap_url_count_last": 11,
+      "status_last": "frozen",
+      "last_run_at": "2026-12-29T21:18:33Z",
+      "last_run_id": "52557111508"
     }
   ],
   "counted": [

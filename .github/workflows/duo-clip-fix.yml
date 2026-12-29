@@ -1,0 +1,54 @@
+name: Duo clip fix
+
+# Correct (not delete) our duowallpaperstudio posts on t.me/LumiApps2026 and WhiteWind; targets and rules in
+# .github/scripts/duo_clip_fix.py. Manual only. Minutes (7.8): ubuntu-latest, under 5.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run (read only) or apply"
+        type: choice
+        options:
+          - dry-run
+          - apply
+        default: "dry-run"
+      confirm:
+        description: "apply only: the digest the dry run printed"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: duo-clip-fix
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            .github
+          sparse-checkout-cone-mode: true
+      - name: Test
+        run: |
+          cd .github/scripts
+          python3 -m unittest test_duo_clip_fix
+      - name: Dry run
+        if: inputs.mode == 'dry-run'
+        run: python3 .github/scripts/duo_clip_fix.py dry-run
+      - name: Apply
+        if: inputs.mode == 'apply'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          CONFIRM: ${{ inputs.confirm }}
+        run: python3 .github/scripts/duo_clip_fix.py apply --confirm "$CONFIRM"

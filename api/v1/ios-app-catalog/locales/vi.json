@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-28",
-  "content_digest": "a204d4ad12774ff2f72ddb8903fa0eb5d57b75ec64e001635914c55dc1abc28a",
+  "date_modified": "2026-12-29",
+  "content_digest": "25fe1993360d7b08f2a0c6172adc645c868d82f47c7ebeeecc48dde95247c0f0",
   "locale": "vi",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -325,7 +325,8 @@
         "đau bụng kinh",
         "canh",
         "tính",
-        "đếm"
+        "đếm",
+        "lịch theo dõi kinh"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -502,9 +503,7 @@
         "sớm",
         "học",
         "trực",
-        "tuần",
-        "báo thức tắt ngày lễ",
-        "widget báo thức"
+        "tuần"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -629,8 +628,7 @@
         "du lịch",
         "đơn giản",
         "nhật ký",
-        "smartwatch",
-        "chi tiêu du lịch"
+        "smartwatch"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -813,7 +811,8 @@
         "management",
         "kawaii",
         "hẹn",
-        "giờ"
+        "giờ",
+        "kế hoạch hàng ngày"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1281,7 +1280,8 @@
         "động lực",
         "kỷ luật",
         "biếng ăn",
-        "ăn ngoan"
+        "ăn ngoan",
+        "bảng khen thưởng"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2266,9 +2266,7 @@
         "đếm ngược",
         "cùng",
         "nhóm",
-        "checklist",
-        "lịch trình nhóm",
-        "đếm ngược chuyến đi"
+        "checklist"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

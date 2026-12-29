@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T07:17:53Z",
+ "generated": "2026-12-29T17:22:11Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 170,
-  "unknown_app": 55,
-  "ok_backfilled_earlier": 271,
-  "ok_store_only": 460,
+  "unknown_app": 56,
+  "ok_reply": 171,
+  "ok_backfilled_earlier": 273,
+  "ok_store_only": 458,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,16 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18139190761751364",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhiffJ8EsE8",
+   "date": "2026-12-29",
+   "app": "",
+   "status": "unknown_app",
+   "text": "想要可愛的鍵盤，又不想放棄注音、倉頡、速成？ Keymochi 支援注音、倉頡、速成與 40 多種語言，每種語言都用自己的原生排列，200 款主題可選，平板有專屬排列。多數主題需一次性 App 內購買。沒有廣告，不用註冊帳號。",
+   "why": ""
+  },
   {
    "channel": "threads",
    "id": "18093935408290301",
@@ -24,6 +34,18 @@
    "why": "trial",
    "ios_id": "6785004775",
    "locale": "en-US"
+  },
+  {
+   "channel": "threads",
+   "id": "18035257952859995",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhiSGYSEhZ3",
+   "date": "2026-12-29",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "新しいスマホ、箱を開けたあとのほうがやること多めです。 ・写真の移行 ・アプリのログインし直し ・アラームの設定 ・古いスマホの整理 年末のうちに片づけたいことは、かわいいToDoリスト「Mochi」へ。終わったら小さな丸をタップするだけ。テーマもお好みで選べます。 無料版はリス",
+   "why": "brand",
+   "ios_id": "6785004775",
+   "locale": "ja"
   },
   {
    "channel": "threads",
@@ -3385,11 +3407,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctR1KYD3Ry",
    "date": "2026-08-31",
    "app": "lumiweather",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Weather: পরিবারের আবহাওয় আবহাওয়ার পূর্বাভাস ও বৃষ্টি শিশুদের নিয়ে দিন সেকেন্ডে পরিকল্পনা করুন। বন্ধুত্বপূর্ণ পূর্বাভাস আর স্মার্ট আউ",
    "why": "url+brand",
    "ios_id": "6779552704",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18369847753217732",
+   "at": "2026-12-29T17:19:42Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3949,16 +3976,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctR_UfEcAj",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi: মিষ্টি টাস্ক লিস্ট দিন গুছান নরমভাবে যে টু-ডু লিস্ট আপনি সত্যিই পছন্দ করবেন। আরামদায়ক, সুন্দর আর টিক দিতে তৃপ্তিকর—ফ্রি, বিজ্ঞাপন নে",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18141653144509178",
-   "at": "2026-12-29T07:15:24Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4062,11 +4084,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRvOzCK63",
    "date": "2026-08-31",
    "app": "lumimissionpro",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Mission Planet Pro শিশুদের রুটিন ও অভ্যাস যে রুটিন শিশুরা সত্যিই শেষ করে। কাজ, অভ্যাস আর ঘুমের সময় খেলা হয়ে যায়—শান্ত সকাল, খুশির রা",
    "why": "url+brand",
    "ios_id": "6779745474",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18228950581339939",
+   "at": "2026-12-29T17:19:42Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5468,16 +5495,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctR6STjPya",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mask My File: গোপন তথ্য মুছুন শেয়ারের আগে গোপন তথ্য ঢাকুন শেয়ারের আগে ডিভাইসেই ব্যক্তিগত তথ্য স্থায়ীভাবে ঢাকুন। প্রতিটি ফাইল আবার খুলে যা",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17937376320163598",
-   "at": "2026-12-29T07:15:24Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

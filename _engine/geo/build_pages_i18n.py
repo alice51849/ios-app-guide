@@ -1089,6 +1089,22 @@ EXTRA_SECTIONS = {
 }
 
 
+# 既有 App 頁「下載」段之後的手寫附加段（已過反方與在地審）。放在下載段之後，Android 直連注入才會
+# 繼續用頁面原碼；段內 App Store 專屬碼要登記在 gen_store_attribution.AFTER_DOWNLOAD_SECTION_CAMPAIGNS，
+# 否則每日重產會蓋成 geo_pick。
+AFTER_DOWNLOAD_SECTIONS = {
+    ("scanto", "ja"): (
+        '  <section>\n'
+        '  <h2>Microsoft Lens のサポート終了後、書類のスキャンはどうする？</h2>\n'
+        '  <p>Microsoft の公式案内によると、Microsoft Lens は2026年2月9日にサポートが終了し、2026年3月9日より後は新しいスキャンを作成できなくなりました。以前のスキャンは、アプリが端末に残っていて、最後に使っていたアカウントでサインインしていれば閲覧できます。Microsoft は代わりに OneDrive アプリを推奨していますが、OneDrive はスキャンを端末内に保存することには対応していないと説明しています。</p>\n'
+        '  <p>書類を端末内で管理したい場合は、当サイト運営元が開発する ScanTo Pro という選択肢もあります。iOS 版では、スキャン、写真の読み込み、端末内の文字検索を無料で回数制限なく使えます。PDF の書き出しは最初の3回まで無料で、無料の書き出しには透かしが入ります。一度の購入で PDF の書き出しが無制限になり、透かしを永久に除去できるほか、OCR テキストの書き出しやパスワード付き PDF も使えるようになります。Android 版は無料でスキャンできる回数に上限があります。詳しくは Google Play の説明をご確認ください。</p>\n'
+        '  <p><a href="https://apps.apple.com/jp/app/id6779977651?pt=118326163&amp;ct=dh_1223_01&amp;mt=8">App Store で ScanTo Pro を入手</a> ／ <a href="https://play.google.com/store/apps/details?id=com.alice51849.OfflineScannerPro&amp;referrer=utm_source%3Ddh_1223_01%26utm_campaign%3Dscanto">Google Play で入手</a></p>\n'
+        '  <p><small>Microsoft および Microsoft Lens は Microsoft グループの企業の商標です。当サイトと ScanTo Pro は Microsoft とは関係ありません。</small></p>\n'
+        '  </section>\n'
+    ),
+}
+
+
 def sanitize_description(key, locale, description):
     if not description:
         return description
@@ -1710,7 +1726,7 @@ def build_one(key, locale, all_locales, *, copy_by_locale=None):
 {faq_section}
 {EXTRA_SECTIONS.get((key, locale), "")}  <h2>{e(ui["dl"])}</h2>
   {store_block}
-</main>
+{AFTER_DOWNLOAD_SECTIONS.get((key, locale), "")}</main>
 </body>
 </html>
 """

@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-28",
-  "content_digest": "a204d4ad12774ff2f72ddb8903fa0eb5d57b75ec64e001635914c55dc1abc28a",
+  "date_modified": "2026-12-29",
+  "content_digest": "25fe1993360d7b08f2a0c6172adc645c868d82f47c7ebeeecc48dde95247c0f0",
   "locale": "ja",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -616,7 +616,9 @@
         "休み",
         "ロック画面",
         "海外",
-        "めざまし"
+        "めざまし",
+        "祝日 目覚まし",
+        "平日 目覚まし"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1652,7 +1654,7 @@
         "コーディネート",
         "服装 天気",
         "今日の服装",
-        "降水確率"
+        "天気"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1758,8 +1760,7 @@
         "友達",
         "家族",
         "折り畳み",
-        "フォルダブル",
-        "折りたたみ ゲーム"
+        "フォルダブル"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -2718,7 +2719,8 @@
         "旅費",
         "精算",
         "遠征",
-        "卒業"
+        "卒業",
+        "友達 旅行計画"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2932,9 +2934,9 @@
         "アカウント",
         "コーディング",
         "ai開発",
-        "codex 使用制限",
         "ai 使用量 管理",
-        "claude 使用制限"
+        "claude 使用制限",
+        "codex 使用制限"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

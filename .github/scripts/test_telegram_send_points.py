@@ -36,6 +36,8 @@ SEND_POINTS = {
     ".github/scripts/telegram_alert_cleanup.py": ("public_maintenance", "清理 10-18 前誤發到公開頻道的內部警報：只動已複審名單的 id（刪除或改成（此訊息已移除））"),
     ".github/scripts/telegram_text_fix.py": ("public_maintenance", "更正 1267、1269 兩則文字與圖（editMessageMedia），只能手動"),
     ".github/workflows/telegram-text-fix.yml": ("public_maintenance", "更正兩則舊貼文（只能手動）"),
+    ".github/scripts/duo_clip_fix.py": ("public_maintenance", "更正雙螢幕桌布舊短片貼文（editMessageMedia），只能手動"),
+    ".github/workflows/duo-clip-fix.yml": ("public_maintenance", "更正舊短片貼文（只能手動）"),
     ".github/workflows/telegram-daily.yml": ("promo", "每日宣傳貼文／鉤子片／全 App 精選"),
     ".github/workflows/telegram-clips.yml": ("promo", "時段鉤子片"),
     ".github/workflows/clip-backup.yml": ("promo", "鉤子片備援發文"),

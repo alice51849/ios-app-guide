@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T22:36:27Z",
+ "generated": "2026-12-29T07:17:53Z",
  "mode": "apply",
  "counts": {
+  "ok_reply": 170,
   "unknown_app": 55,
-  "ok_reply": 169,
-  "ok_backfilled_earlier": 269,
-  "ok_store_only": 462,
+  "ok_backfilled_earlier": 271,
+  "ok_store_only": 460,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18093935408290301",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhhK14zm4eH",
+   "date": "2026-12-29",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "Tiny night routine that fixed my mornings: Before bed I write tomorrow's three things in a cute checklist and set a reminder for the first o",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "en-US"
+  },
   {
    "channel": "threads",
    "id": "18662623546025437",
@@ -3231,16 +3243,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSEjLE-rW",
    "date": "2026-08-31",
    "app": "mochidonestamp",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Mochi DoneStamp: শেষবার কখন করেছিলেন মনে রাখুন কাজটি করুন, একবার ট্যাপ করুন—কখন করেছিলেন আমরা মনে রাখব। ব্যক্তিগতভাবে ও অফলাইনে যেকোনো অনিয়",
    "why": "url+brand",
    "ios_id": "6790800323",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18115773290189696",
-   "at": "2026-12-28T22:34:01Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -3942,11 +3949,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctR_UfEcAj",
    "date": "2026-08-31",
    "app": "mochi",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mochi: মিষ্টি টাস্ক লিস্ট দিন গুছান নরমভাবে যে টু-ডু লিস্ট আপনি সত্যিই পছন্দ করবেন। আরামদায়ক, সুন্দর আর টিক দিতে তৃপ্তিকর—ফ্রি, বিজ্ঞাপন নে",
    "why": "url+brand",
    "ios_id": "6785004775",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18141653144509178",
+   "at": "2026-12-29T07:15:24Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5122,16 +5134,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctSKdeEyNd",
    "date": "2026-08-31",
    "app": "moneytag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "MoneyTag: আয় ও ব্যয় প্রকল্প · ট্যাগ · রিপোর্ট ফ্রিল্যান্স কাজ, ছোট দোকান, ভাড়ার ঘর, ক্লাসের চাঁদা—প্রতিটির আলাদা খাতা, আর একটিমাত্র ট্যাগ",
    "why": "url+brand",
    "ios_id": "6801956402",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18358260874270732",
-   "at": "2026-12-28T22:34:01Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5461,11 +5468,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctR6STjPya",
    "date": "2026-08-31",
    "app": "maskmyfile",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Mask My File: গোপন তথ্য মুছুন শেয়ারের আগে গোপন তথ্য ঢাকুন শেয়ারের আগে ডিভাইসেই ব্যক্তিগত তথ্য স্থায়ীভাবে ঢাকুন। প্রতিটি ফাইল আবার খুলে যা",
    "why": "url+brand",
    "ios_id": "6792850916",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17937376320163598",
+   "at": "2026-12-29T07:15:24Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

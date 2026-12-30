@@ -3,6 +3,7 @@
 import os as _os_reserved
 _os_reserved.environ["THREADS_RESERVED_WINDOWS"] = "off"  # threads_cap.RESERVED_UTC depends on the hour; these cases do not
 import datetime as dt
+import hashlib
 import io
 import json
 import os
@@ -151,10 +152,76 @@ class ClipPostsTest(unittest.TestCase):
         self.assertEqual(len(tags), 5)
         self.assertNotIn("#iphoneapps", tags)  # generic store tags never go out
         self.assertEqual(C.caption(c, "threads").splitlines()[-1], "#AIUsageTracker")  # one topic tag
-        self.assertEqual(len(C.caption(c, "telegram").splitlines()[-1].split()), 3)
+        self.assertNotIn("#", C.caption(c, "telegram"))  # 2026-12-29: no split-out hashtags on short-video posts
         long = dict(c, hooks=[dict(c["hooks"][0], benefit="x" * 120)])
         self.assertIn("Claude, Codex & Copilot Limits", C.caption(long, "instagram")[:125])
         self.assertTrue(C.caption(c, "instagram", c["hooks"][1]).startswith("See what's left"))
+
+    def test_short_video_posts_carry_no_keyword_line_and_keep_the_payment_disclosure(self):
+        c = dict(clip("u", "en"), name="Name: App", search="name app",
+                 keyline="Emulator .gba .gbc · 8 themes included; the rest are a one-time in-app purchase",
+                 tags=["#SaveStates", "#Emulator"],
+                 hooks=[{"id": "a", "lead": "Lost your progress again?", "benefit": "Four save slots"},
+                        {"id": "b", "lead": "Four save slots", "benefit": "Lost your progress again?"}])
+        for channel in ("bluesky", "mastodon", "telegram"):
+            v = C.SC.choose(c, channel, dt.date(2026, 12, 30), wins={"global": "b"})
+            text = C.caption(c, channel, v)
+            self.assertTrue(text.startswith("Lost your progress again?\nFour save slots\n"), text)
+            self.assertIn("one-time in-app purchase", text)
+            self.assertNotIn(".gba", text)
+            self.assertNotIn("#", text)
+        for channel in ("instagram", "threads"):  # search channels keep the keyword line and tags
+            self.assertIn(".gba", C.caption(c, channel))
+            self.assertIn("#SaveStates", C.caption(c, channel))
+
+    def test_reviewed_scenario_text_replaces_the_template_only_when_it_qualifies(self):
+        c = dict(clip("u", "en"), name="Name: App", search="name app",
+                 hooks=[{"id": "a", "lead": "Lost your progress again?", "benefit": "Four save slots"}])
+        good = "Stopped mid-boss to catch the bus?\nSave there and pick it up tonight."
+        row = {"app": "u", "locale": "en", "reviewer_model": "opus", "review_receipt_path": "r.md",
+               "not_before": "2026-01-01", "not_after": "2999-01-01"}
+
+        def caption(text, **change):
+            stored = {**row, "text": text, "text_sha256": hashlib.sha256(text.encode()).hexdigest(), **change}
+            with tempfile.TemporaryDirectory() as tmp:
+                path = Path(tmp) / "s.json"
+                path.write_text(json.dumps({"rows": [stored]}), encoding="utf-8")
+                with mock.patch.object(C, "SCENARIOS", path):
+                    return C.caption(c, "bluesky")
+
+        text = caption(good + "\nhttps://apps.apple.com/us/app/id1?ct=x")
+        self.assertTrue(text.startswith(good + "\nName: App\n"), text)
+        self.assertNotIn("http", text)
+        template = "Lost your progress again?\nFour save slots\n"
+        for bad in (caption(good, text_sha256="0" * 64), caption(good, not_after="2026-01-02"),
+                    caption(good, reviewer_model=""), caption(good, app="other"),
+                    caption("x" * 290), caption("Save #now\n#a #b #c #d")):
+            self.assertTrue(bad.startswith(template), bad)
+
+        # the payment disclosure stays under a scenario text, once, and counts towards the length
+        paid = "8 themes included; the rest are a one-time in-app purchase"
+        c["keyline"] = "Emulator .gba · " + paid
+        template = "Lost your progress again?\nFour save slots\n" + paid + "\n"
+        self.assertTrue(caption(good).startswith(good + "\n" + paid + "\nName: App\n"))
+        self.assertEqual(caption(good + "\n" + paid).count(paid), 1)
+        long = "Stopped mid-boss?\n" + "Pick it up tonight. " * 8  # fits alone, not with the disclosure
+        self.assertTrue(caption(long).startswith(template), caption(long))
+        del c["keyline"]
+        self.assertTrue(caption(long).startswith(long.strip()), caption(long))
+
+    def test_scenario_text_with_trial_health_hashtag_or_address_is_refused(self):
+        c = dict(clip("u", "en"), name="Name: App", search="name app")
+        for channel in ("bluesky", "telegram"):
+            def problems(line, app=c):
+                return C.scenario_problems(app, channel, line, line)
+            self.assertEqual(problems("Save there and pick it up tonight."), [])
+            self.assertIn("trial offer wording", " ".join(problems("Try it free for a week.")))
+            kumo = dict(c, app="kumo")
+            for line in ("Log every injection in one place.", "Made for your weight loss."):
+                self.assertIn("medical or banned word in a health app", problems(line, kumo))
+            self.assertIn("hashtag", problems("Save there tonight. #saves"))
+            for line in ("Get it at apps.apple.com/us/app/id1", "詳見example.tw/app"):
+                self.assertIn("web address", problems(line))
 
     def test_hook_variants_rotate_and_winner_is_preferred(self):
         import search_caption as SC
@@ -1093,7 +1160,8 @@ class ReviewLinksTest(unittest.TestCase):
         self.assertIn("https://apps.apple.com/app/id6818607603?action=write-review", cap)
         self.assertIn(R.config()["labels"]["ko"], cap)
         self.assertEqual(C.post_qa.clip_problems(c, "telegram", cap, online=False), [])
-        self.assertTrue(cap.split("\n")[-1].startswith("#"))  # hashtags stay last
+        self.assertEqual(cap.split("\n")[-1],  # no hashtags (2026-12-29): the review link closes the caption
+                         "https://apps.apple.com/app/id6818607603?action=write-review")
         for channel in ("instagram", "threads"):
             self.assertNotIn("write-review", C.caption(c, channel, variant))
         other = clip("a", "ko")

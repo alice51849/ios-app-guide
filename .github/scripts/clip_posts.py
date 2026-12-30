@@ -26,7 +26,8 @@ answer from a platform drops that channel one stage (volume_ramp.handle_error)
 and opens a volume-throttle GitHub issue.
 
 Captions are search-first (search_caption.py): the problem line, benefit and
-keyword line from clips.json, then a few keyword hashtags; the hook variant
+keyword line from clips.json, then a few keyword hashtags (Telegram, Bluesky: no keyword line and no
+hashtags, see _caption); the hook variant
 rotates across platforms and days and is recorded in clip-posts.json so
 post_performance.py can rank variants.
 
@@ -44,6 +45,7 @@ ig_bio.caption() are the last guards at the send call, so nothing goes out wrong
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -65,6 +67,7 @@ import ig_bio as IGB
 import post_qa
 import review_links
 import threads_topics
+import trial_offer_gate
 import search_caption as SC
 import segment_ct
 import threads_cap
@@ -75,6 +78,10 @@ from social_post_common import SnapshotMissing, play_store_url
 HERE = Path(__file__).resolve().parent
 CLIPS = HERE.parent / "growth" / "clips.json"
 GRAPH = "https://graph.instagram.com/v21.0"
+# Reviewed scenario texts for the short-video posts (quality audit 2026-12-29), rows in the manual-queue shape:
+# app, locale, text, text_sha256, reviewer_model, review_receipt_path, not_before, not_after.
+SCENARIOS = HERE.parent / "growth" / "scenario_captions.json"
+SENDER_ROOM = 40   # characters the other repo's sender adds under a Bluesky / Mastodon caption (its link line)
 
 TEXT = {
     "en": {"search": "Search “{s}” on the App Store", "button": "Get it on the App Store"},
@@ -257,7 +264,9 @@ DUO_CHANNELS = ("telegram", "instagram", "threads")
 
 def caption(clip, channel, variant=None, tag=None):
     """Search-first caption (search_caption.py): problem line, benefit and keyword line inside the first
-    125 characters, app name + App Store search line, then a few keyword hashtags. tag: the ct suffix of a
+    125 characters, app name + App Store search line, then a few keyword hashtags. The channels in
+    SC.SENTENCE_HOOK_CHANNELS differ (see _caption): no keyword line (only its payment disclosure) and no
+    hashtags. tag: the ct suffix of a
     surface with its own row (default: the channel's, CHANNEL_CT).
 
     The iPhone Duo line (duo_line.py, copy of 00_GrowthEngine aso/duo/duo_line.py: only an App duo_list.load() can
@@ -282,10 +291,80 @@ def caption(clip, channel, variant=None, tag=None):
         return plain
 
 
+def scenario_texts(clip, day):
+    """The reviewed scenario texts for this app and locale that may go out on `day`: the row names its reviewer
+    and receipt, the hash still matches the text and `day` is inside its window. Link lines are dropped (the
+    poster attaches the download links itself)."""
+    try:
+        rows = json.loads(SCENARIOS.read_text(encoding="utf-8")).get("rows") or []
+    except (OSError, ValueError, AttributeError):
+        return []
+    out = []
+    for row in rows:
+        try:
+            if ((row["app"], row["locale"]) != (clip.get("app"), clip.get("locale"))
+                    or not row["reviewer_model"] or not row["review_receipt_path"]
+                    or not row["not_before"] <= day.isoformat() <= row["not_after"]
+                    or hashlib.sha256(row["text"].encode("utf-8")).hexdigest() != row["text_sha256"]):
+                continue
+            text = "\n".join(x for x in row["text"].split("\n") if "http" not in x).strip()
+        except (KeyError, TypeError, AttributeError):
+            continue
+        if text:
+            out.append(text)
+    return out
+
+
+# A web address written without a scheme (apps.apple.com/…, example.tw) as well as with one.
+ADDRESS = re.compile(r"https?://|www\.|(?<![a-z0-9.-])(?:[a-z0-9-]+\.)+"
+                     r"(?:com|net|org|io|app|me|co|cc|ly|tw|jp|gl|to|page|dev|link)(?![a-z0-9-])", re.IGNORECASE)
+
+
+def scenario_problems(clip, channel, text, scenario):
+    """Why a scenario text may not go out. `scenario` itself: no trial offer (rule 4.4), no medical or banned
+    word in a health app (rule 1.9), no hashtag, no web address. `text` (the whole caption): the word checks
+    post_qa.clip_problems makes offline (links are added by the poster and checked there)."""
+    out = []
+    trial = trial_offer_gate.trial_offer_match(clip.get("locale", ""), scenario)
+    if trial:
+        out.append(f"trial offer wording {trial!r}")
+    if SC.health_app(clip) and (SC.medical(scenario) or SC.health_banned(scenario)):
+        out.append("medical or banned word in a health app")
+    if "#" in scenario or "\uff03" in scenario:
+        out.append("hashtag")
+    if ADDRESS.search(scenario):
+        out.append("web address")
+    facts = "\n".join([clip.get("name", ""), clip.get("keyline", "")])
+    return out + post_qa.text_problems(text, clip.get("locale", ""), channel, facts=facts,
+                                 allowed=(clip.get("name", ""), clip.get("search", ""))) + \
+        post_qa.stale_claim_problems(text, clip.get("store_url", ""))
+
+
 def _caption(clip, channel, variant=None, tag=None, duo=""):
+    """Channels in SC.SENTENCE_HOOK_CHANNELS get a reviewed scenario text when one fits, else the storyboard's
+    problem line and benefit: no keyword line and no split-out hashtags. The other channels keep both."""
+    variant = variant or SC.variants(clip)[0]
+    if channel not in SC.SENTENCE_HOOK_CHANNELS:
+        return _compose(clip, channel, SC.body(clip, variant), SC.tags(clip, SC.TAG_LIMIT.get(channel, 5)), tag, duo)
+    limit = post_qa.LIMITS[channel] - (0 if channel in LINK_IN_CAPTION else SENDER_ROOM)
+    for scenario in scenario_texts(clip, SC.today()):
+        try:
+            lines = scenario.split("\n")
+            paid = SC.disclosure(clip)
+            if paid and paid not in scenario:
+                lines.append(paid)  # the payment disclosure the template would have carried
+            text = _compose(clip, channel, lines, [], tag, duo)
+        except DL.MissingDownloadLink:
+            continue
+        if len(text) <= limit and not scenario_problems(clip, channel, text, scenario):
+            return text
+    lines = [SC.tidy(variant.get("lead", "")), SC.tidy(variant.get("benefit", "")), SC.disclosure(clip)]
+    return _compose(clip, channel, [x for x in lines if x], [], tag, duo)
+
+
+def _compose(clip, channel, lines, tags, tag, duo):
     t = text_for(clip["locale"])
-    lines = SC.body(clip, variant or SC.variants(clip)[0])
-    lines += [clip["name"], t["search"].format(s=SC.clip_search(clip))]
+    lines = [*lines, clip["name"], t["search"].format(s=SC.clip_search(clip))]
     lines = SC.dedupe(lines)  # a keyline the app name already says ("可愛待辦清單" / "Mochi: 可愛待辦清單") goes
     if duo:
         lines.append(duo)
@@ -299,7 +378,6 @@ def _caption(clip, channel, variant=None, tag=None, duo=""):
         # Clickable existing-user review link: the review_links.json pair line, else the same neutral
         # line for any App in a reviewed locale (Threads posts carry none).
         lines += review_links.lines(review_links.for_clip(clip, any_app=True))
-    tags = SC.tags(clip, SC.TAG_LIMIT.get(channel, 5))
     if tags:
         lines += ["", " ".join(tags)]
     text = "\n".join(lines)

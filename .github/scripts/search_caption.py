@@ -164,9 +164,23 @@ def winner(wins, key, locale):
     return (wins.get("apps") or {}).get(key) or (wins.get("locales") or {}).get(locale) or wins.get("global")
 
 
-# Bluesky and Telegram open with the problem sentence (hook a) only: the other hooks lead with a feature fragment, so
+# Words that make a keyline segment a payment disclosure ("8 themes included; the others are a one-time purchase").
+PAID_WORDS = re.compile(
+    r"purchase|premium|\bpro\b|\bfree\b|unlock|in-app|subscri|買い切り|課金|無料|購入|プレミアム|解除"
+    r"|付費|內購|内购|免費|免费|解鎖|解锁|購買|购买|買斷|买断|무료|구매|인앱|프리미엄|유료|잠금"
+    r"|kauf|kostenlos|gratis|grátis|compra|gratuit|achat intégré|pago|miễn phí|mua |ซื้อ|ฟรี|pembelian|berbayar",
+    re.IGNORECASE)
+
+
+def disclosure(clip):
+    """The payment disclosure carried by the keyword line: the " · " segments after the first one (the store
+    subtitle / keyword list) that name a payment; "" when there is none."""
+    return " · ".join(p for p in safe_keyline(clip).split(" · ")[1:] if PAID_WORDS.search(p))
+
+
+# Bluesky, Mastodon and Telegram open with the problem sentence (hook a) only: the other hooks lead with a feature fragment, so
 # the whole post reads as stitched keywords (2026-12-26 ruling, card 14; quality_audit 2026-12-26_0900).
-SENTENCE_HOOK_CHANNELS = ("bluesky", "telegram")
+SENTENCE_HOOK_CHANNELS = ("bluesky", "telegram", "mastodon")
 
 
 def choose(clip, channel, day, wins=None):

@@ -548,7 +548,7 @@ class BlueskyTest(unittest.TestCase):
         record = json.loads(fake.find("createRecord")[0]["data"])["record"]
         self.assertEqual(record["embed"]["$type"], "app.bsky.embed.video")
         kinds = [f["features"][0]["$type"].rsplit("#", 1)[1] for f in record["facets"]]
-        self.assertEqual(sorted(kinds), ["link", "tag", "tag", "tag"])  # App Store link + three phrase tags
+        self.assertEqual(kinds, ["link"])  # App Store link only: no split-out hashtags (2026-12-29)
 
     def test_video_failure_falls_back_to_a_link_card(self):
         fake = Fake([self.session(), ("GET", "getServiceAuth", RuntimeError("HTTP 403 no video quota")),

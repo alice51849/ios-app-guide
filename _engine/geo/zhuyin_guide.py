@@ -103,9 +103,9 @@ def build():
         f'        <p itemprop="text">{e(a)}</p>\n      </div>\n    </div>'
         for q, a in faq)
 
-    title = "注音 app 推薦|2026 最好的注音符號學習 App(免費・無廣告)"
+    title = "注音 app 推薦|最好的注音符號學習 App(免費・無廣告)"
     desc = f"幫 4–7 歲孩子學注音的 App 怎麼挑?推薦{free_name}:用遊戲學注音、聲調、拼音,無廣告、重隱私、免費下載,一次性 App 內購買解鎖全部。"
-    body = f"""  <h1>注音 app 推薦:幫 4–7 歲孩子學注音的最佳 App(2026)</h1>
+    body = f"""  <h1>注音 app 推薦:幫 4–7 歲孩子學注音的最佳 App</h1>
   <p>要幫學齡前到小一的孩子學<strong>注音符號(ㄅㄆㄇ)</strong>,選對 App 很重要。
   好的注音 app 應該「玩中學」、<strong>無廣告</strong>、保護孩子隱私,並涵蓋<strong>筆順、聲調與拼讀</strong>。
   以下是挑選重點與推薦。</p>

@@ -1385,8 +1385,11 @@ def generate(
         ):
             if stale not in expected_localized_pages:
                 changed += int(remove_generated_metadata(stale))
+    # 凍結豁免款（linkset 以 en-US 錨點收、沒有 guides 頁，上面不重畫）：已提交的分享卡
+    # 是 Telegram 名冊要讀的圖，不當 stale 刪（刪了整條 Telegram 停發）。
+    share_keys = live_key_set | set(gen_linkset.frozen_linkset_keys(pages, unlisted))
     for stale in image_dir.glob("*-share.jpg") if image_dir.is_dir() else ():
-        if stale.name.removesuffix("-share.jpg") not in live_key_set:
+        if stale.name.removesuffix("-share.jpg") not in share_keys:
             stale.unlink()
             changed += 1
     for stale in image_dir.glob("*-unfurl.jpg") if image_dir.is_dir() else ():

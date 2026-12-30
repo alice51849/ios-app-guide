@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-29",
-  "content_digest": "b36e30af762e46eeb2858ec7f7dcc061f04aa4314bc80d8cd6fbce184728269b",
+  "date_modified": "2026-12-30",
+  "content_digest": "4e148b1bf75bbe3132ecffc78ebc69d8fa79963fe27253dc70dfbe28a153db4a",
   "locale": "ko",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -207,7 +207,7 @@
         "경고",
         "확인",
         "꾸미기",
-        "배터리 용량"
+        "배터리"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1765,8 +1765,7 @@
         "비식별화",
         "영수증",
         "전화번호",
-        "주소",
-        "개인정보 가리기"
+        "주소"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1989,7 +1988,7 @@
         "화분",
         "빨래",
         "기한",
-        "마지막 기록",
+        "집안일 기록",
         "마지막으로 한 날"
       ],
       "purchase_model": "free_with_lifetime_unlock",

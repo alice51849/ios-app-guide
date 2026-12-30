@@ -41,6 +41,8 @@ _STORE = (
     + "|".join(re.escape(p) for p in PACKAGES) + r")(?![\w.]))[^\"'\s<>]*"
 )
 STORE_RE = re.compile(_STORE)
+# snapport_reposition 整頁重寫過的頁(新定位,不含證件字眼)保留下載鈕。
+REPOSITIONED = "iag-snapport-reposition"
 _APP_REF_RE = re.compile(
     r"(?<!\d)(?:" + "|".join(IDS) + r")(?!\d)|"
     + "|".join(re.escape(p) + r"(?![\w.])" for p in PACKAGES))
@@ -164,7 +166,7 @@ def _topic_page(relative: str) -> bool:
 
 
 def is_target(relative: str, source: str) -> bool:
-    if not STORE_RE.search(source):
+    if not STORE_RE.search(source) or f'<meta name="{REPOSITIONED}"' in source:
         return False
     if relative in NAMED_PAGES or _topic_page(relative):
         return True

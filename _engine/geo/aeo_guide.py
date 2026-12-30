@@ -31,6 +31,7 @@ from videogen.registry import APPS, APPSTORE, appstore_url  # noqa: E402
 from appstore_live import live_app_keys  # noqa: E402
 import gen_store_attribution  # noqa: E402
 import new_url_freeze  # noqa: E402
+import store_copy_guard  # noqa: E402
 
 # Campaign token for this page family.  gen_store_attribution.py is the
 # single authority on ?ct= for the whole tree and it runs last, *after*

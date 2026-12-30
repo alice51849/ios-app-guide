@@ -394,6 +394,9 @@ TODAY_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 RTL_LOCALES = frozenset({"ar-SA", "he", "ur-PK"})
 BASE_APP_COUNT = 26
 BASE_RECORD_COUNT = 1300
+# 這些款的決策文案一律取自家介紹頁,不取問答文章:Snapport 付費版 1.2.7 起是一般照片
+# 裁切與列印,舊問答(寶寶護照照片)寫的功能已拿掉(rulings/2026-12-30_2107_round.md 卡一)。
+GUIDE_PAGE_KEYS = frozenset({"snapport"})
 EXPECTED_APP_COUNT = len(PERSONAS)
 EXPECTED_LOCALE_COUNT = len(OFFICIAL_LOCALES)
 EXPECTED_RECORD_COUNT = EXPECTED_APP_COUNT * EXPECTED_LOCALE_COUNT
@@ -1140,7 +1143,11 @@ def _page_record(
     source_query = str(PERSONAS[key][0]["query"])
     page_slug = slugify(source_query)
     path = pages / locale / "answers" / f"{page_slug}.html"
-    answer_page = path.is_file() and not market.is_unavailable(locale)
+    answer_page = (
+        key not in GUIDE_PAGE_KEYS
+        and path.is_file()
+        and not market.is_unavailable(locale)
+    )
     if not answer_page:
         path = pages / locale / f"{key}.html"
     source = path.read_text(encoding="utf-8")

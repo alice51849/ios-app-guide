@@ -2,7 +2,7 @@
 
 Pages are built from data/<app>_full.json, which mirrors the live App Store
 text. While a resubmission is pending, the guard file holds a filtered copy
-of the description, keywords and subtitle for each locale, together with the
+of the description, keywords, subtitle and name for each locale, together with the
 recorded old value of each field (the description by SHA-256). Each field
 is replaced only while its data value still equals that old value, so each
 one retires on its own once its store text is updated and synced into data/. A missing or unreadable guard file changes nothing.
@@ -117,7 +117,7 @@ def guard_signature(path=None):
     return (*stat, _stat(CLAIM_LINES_PATH), _stat(DUO_LIST_PATH))
 
 
-FIELDS = ("description", "keywords", "subtitle", "promotionalText")
+FIELDS = ("description", "keywords", "subtitle", "promotionalText", "name")
 
 
 def guarded_locales(key, values, path=None, claim_lines_path=None):
@@ -157,7 +157,7 @@ def guarded_locales(key, values, path=None, claim_lines_path=None):
             current.get("description", "")
         ) == row.get("old_sha256"):
             updated["description"] = row["description"]
-        for field in ("keywords", "subtitle", "promotionalText"):
+        for field in ("keywords", "subtitle", "promotionalText", "name"):
             if field in fields and field in row and current.get(field) == row.get(f"old_{field}"):
                 updated[field] = row[field]
         if updated != current:

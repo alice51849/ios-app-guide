@@ -36,12 +36,24 @@ class ContentTests(unittest.TestCase):
                 lines = [copy["tagline"], *copy["price_items"]]
                 for section in copy["sections"]:
                     lines += [section["heading"], *section["items"]]
-                self.assertEqual(5, len(copy["sections"]), locale)
+                self.assertEqual(5 if key == "snapport" else 4, len(copy["sections"]), locale)
                 for line in lines:
                     self.assertFalse(repo.has_intent(line), (key, locale, line))
                     self.assertIsNone(re.search(r"free trial|try free|免費試用|免费试用", line, re.I),
                                       (key, locale, line))
 
+
+    def test_lite_matches_1_0_10_without_removed_features(self):
+        live = json.loads((GEO.parent / "data" / "snapportlite_live_desc.json")
+                          .read_text(encoding="utf-8")) if (GEO.parent / "data" /
+                          "snapportlite_live_desc.json").is_file() else None
+        for locale, copy in CONTENT["snapportlite"].items():
+            items = [item for section in copy["sections"] for item in section["items"]]
+            self.assertEqual(7, len(items), locale)
+            self.assertEqual(2, len(copy["price_items"]), locale)
+            if live:  # 快照只在 00;指南站鏡像沒有。
+                for line in items + copy["price_items"]:
+                    self.assertIn(line, live["locales"][locale]["description"], locale)
 
     def test_no_apple_only_proper_nouns(self):
         banned = re.compile(r"Apple|Vision\b|iPhone|iPad|\biOS\b|Face ID|iCloud|AirDrop|Core ML|"
@@ -77,6 +89,12 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual((1, []), (first["changed"], first["failed"]))
         self.assertEqual((0, 1), (second["changed"], second["unchanged"]))
         self.assertEqual(0, gate_stats["targets"])
+        import portfolio_app_catalog_api as catalog
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "p.html"
+            page.write_text(out, encoding="utf-8")
+            self.assertEqual("Snapport", catalog._search_terms(page)[0])
+            self.assertTrue(catalog._localized_summary(page, "6780575828"))
         for kept in (repo.PLATFORM_NOTE, APPLE, PLAY, "<h1>Snapport</h1>", "買い切り。", "開示", "発行者",
                      'content="1"', "App Store で Snapport を入手"):
             self.assertIn(kept, out)

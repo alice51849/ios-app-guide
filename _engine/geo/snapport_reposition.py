@@ -6,7 +6,8 @@ rulings/2026-12-26_0907_round.md 卡六第二段。頁面由多支產生器寫�
 模板重寫,不沿用舊頁的任何宣傳文字。
 
 * ``build``(00_GrowthEngine):從 ``aso/pending_copy``(標語)與 ``data/*_full.json``
-  (線上商店描述,只讀不改)挑出不含證件字眼的句子,寫成 ``CONTENT``。
+  (線上商店描述,只讀不改)挑出不含證件字眼的句子,寫成 ``CONTENT``;Snapport Lite 讀
+  ``data/snapportlite_live_desc.json``(1.0.10 線上讀回;沒有換背景、修飾、範本更新檢查)。
 * ``apply``(Guide pages.yml,排在 snapport_doc_gate 之前):重寫各語言的自家頁。下載鈕連結、價格句、揭露聲明沿用該語言現有自家頁。
 
 本檔與 ``data/snapport_reposition.json`` 是正本,Guide ``_engine/geo/`` 逐 byte 鏡像。
@@ -101,7 +102,7 @@ def _sections(description: str) -> list[list[str]]:
     out = []
     for block in re.split(r"\n\s*\n", description.strip()):
         lines = [line.strip() for line in block.split("\n") if line.strip()]
-        if len(lines) >= 2 and all(line[0] in "•-" for line in lines[1:]):
+        if len(lines) >= 2 and all(line[0] in "•-・" for line in lines[1:]):
             out.append([lines[0]] + [line[1:].strip() for line in lines[1:]])
     return out
 
@@ -125,15 +126,22 @@ def locale_content(key: str, description: str, tagline: str) -> dict:
         size = [size[0], size[3]]
         price = []
     else:
-        if len(found) != 6:
-            raise ValueError(f"expected 6 sections, got {len(found)}")
-        unlock, size, align, background, export, private = found
-        size = [size[0], size[-1]]
+        # 1.0.10:解鎖、尺寸、臉部、匯出是條列;隱私是「小標＋一段」。
+        if len(found) != 4:
+            raise ValueError(f"expected 4 sections, got {len(found)}")
+        unlock, size, align, export = found
+        private = [line.strip() for line in
+                   re.split(r"\n\s*\n", description.strip())[-1].split("\n") if line.strip()]
+        if len(private) != 2:
+            raise ValueError("no privacy paragraph")
         price = unlock[1:]
+    picked = [size, align, export, private]
+    if key == "snapport":
+        picked.insert(2, background)
     if has_intent(tagline):
         raise ValueError(f"tagline has intent words: {tagline!r}")
     return {"tagline": tagline,
-            "sections": [_section(rows) for rows in (size, align, background, export, private)],
+            "sections": [_section(rows) for rows in picked],
             "price_items": price}
 
 
@@ -147,7 +155,8 @@ def _tagline(copy: dict) -> str:
 def build(root: Path) -> dict:
     content = {}
     for key in APPS:
-        data = json.loads((root / "data" / f"{key}_full.json").read_text(encoding="utf-8"))
+        source = "snapportlite_live_desc" if key == "snapportlite" else f"{key}_full"
+        data = json.loads((root / "data" / f"{source}.json").read_text(encoding="utf-8"))
         data = data.get("locales", data)
         pending = json.loads((root / "aso" / "pending_copy" / f"{key}.json")
                              .read_text(encoding="utf-8"))["locales"]
@@ -225,7 +234,7 @@ def render(relative: str, source: str, key: str, content: dict, parts: dict,
     lang = lang.group(1) if lang else "en"
     rtl = ' dir="rtl"' if lang.split("-")[0] in ("ar", "he", "ur") else ""
     title = f"{brand} — {content['tagline']}"
-    description = f"{content['tagline']}. {content['sections'][3]['items'][0]}"
+    description = f"{content['tagline']}. {content['sections'][-2]['items'][0]}"
     apple, play = links
     alternates = re.findall(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', source)
     banner_meta = _first(r'<meta name="apple-itunes-app"[^>]*>', source)
@@ -238,12 +247,16 @@ def render(relative: str, source: str, key: str, content: dict, parts: dict,
         "operatingSystem": "iOS", "applicationCategory": "PhotographyApplication",
         "description": description, "url": html.unescape(apple) or _url(relative)},
         ensure_ascii=False).replace("</", "<\\/")
+    # 下游的 portfolio_app_catalog_api 讀自家頁的 keywords 當搜尋詞,缺了整站部署失敗。
+    keywords = ",".join([brand, content["tagline"],
+                         *[section["heading"] for section in content["sections"]]])
     head = [
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
         f'<meta name="{MARKER}" content="1">',
         f"<title>{esc(title)}</title>",
         f'<meta name="description" content="{esc(description)}">',
+        f'<meta name="keywords" content="{esc(keywords)}">',
         '<meta name="robots" content="index,follow,max-image-preview:large">',
         canonical, *alternates, banner_meta,
         '<meta property="og:type" content="product">',

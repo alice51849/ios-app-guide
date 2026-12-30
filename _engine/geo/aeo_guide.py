@@ -120,6 +120,7 @@ def en_desc(key):
     if not os.path.exists(os.path.join(DATA, fn)):
         return ""
     d = json.load(open(os.path.join(DATA, fn), encoding="utf-8"))
+    d = store_copy_guard.guarded_locales(key, d)
     return (d.get("en-US", {}).get("description") or "")[:700]
 
 

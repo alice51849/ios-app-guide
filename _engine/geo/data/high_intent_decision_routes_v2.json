@@ -5,7 +5,7 @@
     "relative_path": "data/verified-ios-app-finder-catalog.json",
     "expected_app_count": 61,
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "e3e44e3bc0fab06524592b031b216703147827131cc0a179614f5f03fbe39290",
+    "copy_sha256": "6334b063ad2bd32266ba951288b6d8caf86fa7445603243dadb1d96fdbe46941",
     "official_locales_sha256": "e26dabf9370286ad8fd12034270cfcade92b2db4f4a0eecc19324203ce84d5bd"
   },
   "publisher": {
@@ -1592,19 +1592,19 @@
         "en-US": {
           "language": "en",
           "market": "United States",
-          "culture_route": "US families may need a passport, visa, or ID photo outside retail hours, especially when photographing a baby or coordinating several applicants.",
-          "query": "How can I prepare a passport or visa photo at home on iPhone without a subscription?",
-          "buyer_problem": "A convenient home photo still has to match the exact document authority's current size, background, pose, and print or upload rules. The decision is whether an on-device preparation workflow saves a trip without creating false confidence.",
-          "decision_rule": "Use a home photo tool for preparation and layout, then verify every requirement against the issuing authority. Use a professional service when the applicant, lighting, or deadline makes a compliant capture difficult.",
+          "culture_route": "US home printers and photo kiosks commonly use 4×6, 5×7 and 8×10 paper, while phone photos come in other proportions.",
+          "query": "How can I crop iPhone photos to print size and put different photos on one sheet?",
+          "buyer_problem": "A phone photo rarely has the same proportions as 4×6, 5×7 or 8×10 paper, so a printer may cut off edges. The decision is whether to crop each photo yourself before printing, and whether several different photos should share one sheet.",
+          "decision_rule": "Pick the print size first, crop and straighten the photo to that size, then export it or place it with other photos on a 4×6, A4 or Letter sheet. If you only need a quick print of the whole photo, the built-in Photos app may be enough.",
           "workflow_checks": [
-            "Can the original be captured with even light and a neutral expression?",
-            "Can the result be checked against the correct country's current specification?",
-            "Can the final file or print layout match the submission channel?"
+            "Is the size you print on in the list, or do you need a free crop?",
+            "Do you want one photo per sheet, or different photos on one sheet with cut guides?",
+            "Does your printer or print shop take JPEG, PNG or PDF?"
           ],
-          "alternative_lens": "A pharmacy or photo studio is better when physical printing and retakes must be handled together. An official acceptance service remains the authority on compliance.",
+          "alternative_lens": "A print shop or kiosk is better when you need large formats or special paper. The built-in Photos app can crop to common ratios and print single photos.",
           "verify_before_install": [
-            "Check the destination government's current official photo rules.",
-            "Confirm current supported formats and device requirements on the listing."
+            "Check that the print sizes and paper sizes you use are on the current App Store listing.",
+            "Confirm current device requirements on the listing."
           ],
           "evidence_refs": [
             "summary.en",

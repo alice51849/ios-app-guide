@@ -168,6 +168,11 @@ def _topic_page(relative: str) -> bool:
 def is_target(relative: str, source: str) -> bool:
     if not STORE_RE.search(source) or f'<meta name="{REPOSITIONED}"' in source:
         return False
+    # 付費版 1.2.7 起自家頁已是一般照片文案(snapport_general_photo 先跑):整頁沒有證件字就留鈕。
+    if relative.rsplit("/", 1)[-1] == "snapport.html" and IDS[1] not in source:
+        import snapport_general_photo as general
+        if not general.intent(general.page_text(source)):
+            return False
     if relative in NAMED_PAGES or _topic_page(relative):
         return True
     banner = re.search(r'name="apple-itunes-app" content="app-id=(\d+)', source)

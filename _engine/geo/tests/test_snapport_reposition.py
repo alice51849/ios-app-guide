@@ -11,20 +11,20 @@ import snapport_doc_gate as gate  # noqa: E402
 import snapport_reposition as repo  # noqa: E402
 
 CONTENT = json.loads(repo.CONTENT.read_text(encoding="utf-8"))
-APPLE = "https://apps.apple.com/jp/app/id6780575828?pt=1&amp;ct=x&amp;mt=8"
-PLAY = "https://play.google.com/store/apps/details?id=com.snapport.app&amp;referrer=a"
+APPLE = "https://apps.apple.com/jp/app/id6792856304?pt=1&amp;ct=x&amp;mt=8"
+PLAY = "https://play.google.com/store/apps/details?id=com.alice51849.SnapportLite&amp;referrer=a"
 
 
 def lang_page(download):
-    return ('<!DOCTYPE html>\n<html lang="ja"><head><title>Snapport: パスポート</title>'
-            '<link rel="canonical" href="https://open.cait518.cc/ios-app-guide/ja/snapport.html">'
+    return ('<!DOCTYPE html>\n<html lang="ja"><head><title>Snapport Lite: パスポート</title>'
+            '<link rel="canonical" href="https://open.cait518.cc/ios-app-guide/ja/snapportlite.html">'
             '</head><body><p class="first-party-disclosure">開示</p><main>'
-            '<h1>Snapport: パスポート</h1><p>ビザ写真</p><h2>価格</h2>\n<p>買い切り。</p>\n'
+            '<h1>Snapport Lite: パスポート</h1><p>ビザ写真</p><h2>価格</h2>\n<p>買い切り。</p>\n'
             f'<h2>ダウンロード</h2>\n{download}\n'
             '<p class="publisher-disclosure">発行者</p></main></body></html>')
 
 
-BUTTON = (f'<p><a href="{APPLE}">App Store で Snapport: パスポート を入手</a></p>'
+BUTTON = (f'<p><a href="{APPLE}">App Store で Snapport Lite: パスポート を入手</a></p>'
           f'<p class="android-play"><a href="{PLAY}">Google Play</a></p>')
 
 
@@ -72,16 +72,16 @@ class ApplyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "ja/stories").mkdir(parents=True)
-            (root / "ja/snapport.html").write_text(lang_page(download), encoding="utf-8")
-            (root / "ja/stories/snapport.html").write_text(lang_page(download), encoding="utf-8")
+            (root / "ja/snapportlite.html").write_text(lang_page(download), encoding="utf-8")
+            (root / "ja/stories/snapportlite.html").write_text(lang_page(download), encoding="utf-8")
             first = repo.apply_tree(root, CONTENT)
             self.assertEqual(lang_page(download),
-                             (root / "ja/stories/snapport.html").read_text(encoding="utf-8"))
-            out = (root / "ja/snapport.html").read_text(encoding="utf-8")
+                             (root / "ja/stories/snapportlite.html").read_text(encoding="utf-8"))
+            out = (root / "ja/snapportlite.html").read_text(encoding="utf-8")
             second = repo.apply_tree(root, CONTENT)
-            (root / "ja/stories/snapport.html").unlink()
+            (root / "ja/stories/snapportlite.html").unlink()
             gate_stats = gate.apply_tree(root)
-            self.assertEqual(out, (root / "ja/snapport.html").read_text(encoding="utf-8"))
+            self.assertEqual(out, (root / "ja/snapportlite.html").read_text(encoding="utf-8"))
             return first, second, gate_stats, out
 
     def test_rewrite_keeps_buttons_past_the_gate_and_is_idempotent(self):
@@ -93,13 +93,21 @@ class ApplyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             page = Path(tmp) / "p.html"
             page.write_text(out, encoding="utf-8")
-            self.assertEqual("Snapport", catalog._search_terms(page)[0])
-            self.assertTrue(catalog._localized_summary(page, "6780575828"))
-        for kept in (repo.PLATFORM_NOTE, APPLE, PLAY, "<h1>Snapport</h1>", "買い切り。", "開示", "発行者",
-                     'content="1"', "App Store で Snapport を入手"):
+            self.assertEqual("Snapport Lite", catalog._search_terms(page)[0])
+            self.assertTrue(catalog._localized_summary(page, "6792856304"))
+        for kept in (repo.PLATFORM_NOTE, APPLE, PLAY, "<h1>Snapport Lite</h1>", "買い切り。", "開示", "発行者",
+                     'content="1"', "App Store で Snapport Lite を入手"):
             self.assertIn(kept, out)
         for gone in ("パスポート", "ビザ"):
             self.assertNotIn(gone, out)
+
+    def test_paid_page_is_left_to_the_generators(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "ja").mkdir()
+            (root / "ja/snapport.html").write_text(lang_page(BUTTON), encoding="utf-8")
+            self.assertEqual({"changed": 0, "unchanged": 0, "failed": []}, repo.apply_tree(root, CONTENT))
+            self.assertEqual(lang_page(BUTTON), (root / "ja/snapport.html").read_text(encoding="utf-8"))
 
     def test_market_without_app_store_keeps_notice_and_gets_no_button(self):
         first, _, _, out = self.run_tree('<p class="market-availability">Not available.</p>')
@@ -112,10 +120,10 @@ class ApplyTests(unittest.TestCase):
             root = Path(tmp)
             (root / "ja").mkdir()
             source = f'<html><body><a href="{APPLE}">get</a></body></html>'
-            (root / "ja/snapport.html").write_text(source, encoding="utf-8")
+            (root / "ja/snapportlite.html").write_text(source, encoding="utf-8")
             stats = repo.apply_tree(root, CONTENT)
             self.assertTrue(stats["failed"])
-            self.assertEqual(source, (root / "ja/snapport.html").read_text(encoding="utf-8"))
+            self.assertEqual(source, (root / "ja/snapportlite.html").read_text(encoding="utf-8"))
             self.assertEqual(1, gate.apply_tree(root)["changed"])
 
 

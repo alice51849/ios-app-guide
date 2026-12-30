@@ -490,6 +490,7 @@ def drop_article_links(source: str) -> str:
         while previous != result:
             previous = result
             result = gate._EMPTY_RE.sub("", gate._ORPHAN_RE.sub("", result))
+            result = re.sub(r"<h2(?:\s[^>]*)?>[^<]*</h2>\s*(?=</main>)", "", result)
     return result
 
 
@@ -502,7 +503,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
         return _fix_attributes(_fix_ld(result, row, True), row, True), "指南頁"
     if is_article(relative, source):
         with paid_only():
-            result = gate.clean_html(drop_cards(source), relative)
+            result = gate.clean_html(unlink_own_pages(drop_cards(source)), relative)
         return neutral_article(result), "文章"
     original = source
     if own_page(relative):
@@ -519,6 +520,16 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
 
 
 _CARD_TAGS = frozenset(("li", "tr", "div", "section", "article", "figure"))
+
+
+_OWN_HREF = (r'<a\b[^>]*\bhref="[^"]*(?:/snapport\.html|/decide/snapport/|(?:^|/|")apps/snapport/)[^"]*"[^>]*>')
+
+
+def unlink_own_pages(source: str) -> str:
+    """文章裡連到付費版自家頁的站內連結:單獨成項整項拿掉,夾在句中只留字,只寫名稱的整個拿掉。"""
+    source = re.sub(rf"<li\b[^>]*>\s*{_OWN_HREF}(?:(?!</li>).)*</li>", "", source, flags=re.S)
+    return re.sub(rf"{_OWN_HREF}(.*?)</a>",
+                  lambda m: "" if NAME_RE.search(_visible(m.group(1))) else m.group(1), source, flags=re.S)
 
 
 def drop_cards(source: str) -> str:
@@ -690,8 +701,12 @@ def main(argv=None) -> int:
                      ensure_ascii=False))
     for relative, text in list(stats["left"].items())[:20]:
         print(f"{relative}: {text}")
-    changed = args.command == "check" and any(stats["changed"].values())
-    return 1 if stats["left"] or stats["failed"] or changed else 0
+    if args.command == "apply":
+        # 部署步驟不因單頁沒改好擋下整站;改不動的頁原樣留著,由 check 與每日巡查抓。
+        if stats["left"] or stats["failed"]:
+            print(f"::warning::snapport_general_photo: {len(stats['left'])} left, {len(stats['failed'])} failed")
+        return 0
+    return 1 if stats["left"] or stats["failed"] or any(stats["changed"].values()) else 0
 
 
 if __name__ == "__main__":

@@ -37,7 +37,7 @@ def build(pages=PAGES):
     guides = os.path.join(pages, "guides")
     free_name = "Lumi 注音星球"
     pro_name = "Lumi 注音星球 Pro"
-    title = "小一注音暑假怎麼準備？14 天低壓暖身指南（2026）"
+    title = "小一注音暑假怎麼準備？14 天低壓暖身指南"
     desc = ("免費 14 天小一注音暑假暖身指南：三條彈性起點、每天 8–10 分鐘，"
             "不打卡、不評分、不設定入學門檻，並附教育部符號與筆順來源。")
 

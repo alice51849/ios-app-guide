@@ -8,7 +8,7 @@ rulings/2026-12-26_0907_round.md 卡六第二段。頁面由多支產生器寫�
 * ``build``(00_GrowthEngine):從 ``aso/pending_copy``(標語)與 ``data/*_full.json``
   (線上商店描述,只讀不改)挑出不含證件字眼的句子,寫成 ``CONTENT``;Snapport Lite 讀
   ``data/snapportlite_live_desc.json``(1.0.10 線上讀回;沒有換背景、修飾、範本更新檢查)。
-* ``apply``(Guide pages.yml,排在 snapport_doc_gate 之前):重寫各語言的自家頁。下載鈕連結、價格句、揭露聲明沿用該語言現有自家頁。
+* ``apply``(Guide pages.yml,排在 snapport_doc_gate 之前):重寫 Snapport Lite 各語言的自家頁(付費版見 ``APPLY``)。下載鈕連結、價格句、揭露聲明沿用該語言現有自家頁。
 
 本檔與 ``data/snapport_reposition.json`` 是正本,Guide ``_engine/geo/`` 逐 byte 鏡像。
 """
@@ -27,6 +27,9 @@ import snapport_doc_gate as gate
 GEO = Path(__file__).resolve().parent
 CONTENT = GEO / "data" / "snapport_reposition.json"
 APPS = {"snapport": "Snapport", "snapportlite": "Snapport Lite"}
+# 付費版 1.2.7 起自家頁由產生器直接寫新文案(data/store_copy_guard.json),這裡的付費版稿還寫著
+# 臉部導引與換背景,套上去會把已拿掉的功能寫回來;所以部署時只改 Lite。
+APPLY = ("snapportlite",)
 MARKER = gate.REPOSITIONED
 SITE_PATH = "/ios-app-guide"
 ORIGIN = "https://open.cait518.cc" + SITE_PATH
@@ -299,7 +302,7 @@ def targets(pages: Path) -> list[tuple[str, str, str]]:
     """(相對路徑, app, 語言)。本批只改各語言的自家頁;guides／hubs／stories／videos 與
     apps/ 決策頁要保留原頁型改字,另批處理。"""
     found = []
-    for key in APPS:
+    for key in APPLY:
         for locale in json.loads(CONTENT.read_text(encoding="utf-8"))[key]:
             if (pages / locale / f"{key}.html").is_file():
                 found.append((f"{locale}/{key}.html", key, locale))
@@ -311,7 +314,7 @@ def apply_tree(pages: Path, content: dict) -> dict:
     stats = {"changed": 0, "unchanged": 0, "failed": []}
     cache: dict[tuple[str, str], tuple[dict, str]] = {}
     # 先把各語言自家頁的素材讀齊,再開始改寫。
-    for key in APPS:
+    for key in APPLY:
         for locale in content[key]:
             path = pages / locale / f"{key}.html"
             if path.is_file():

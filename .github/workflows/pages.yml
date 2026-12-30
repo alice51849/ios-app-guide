@@ -275,6 +275,11 @@ jobs:
         # 只改部署產物(各語言自家頁);要排在下一步之前,重寫過的頁才保留下載鈕。失敗不擋部署。
         continue-on-error: true
         run: python3 _engine/geo/snapport_reposition.py apply --pages .
+      - name: Snapport general-photo copy (deploy artifact only)
+        # 00_GrowthEngine geo/snapport_general_photo.py(鏡像 _engine/geo):付費版 1.2.7 起是一般照片裁切與
+        # 列印,指南頁換新文案、證件照文章拿掉付費版。要排在 snapport_doc_gate 之前,否則自家頁的下載鈕會被拿掉。失敗不擋部署。
+        continue-on-error: true
+        run: python3 _engine/geo/snapport_general_photo.py apply --pages .
       - name: Remove Snapport store buttons from ID-photo intent pages
         # 00_GrowthEngine geo/snapport_doc_gate.py(鏡像 _engine/geo;裁定 2026-12-26 09:07 卡六)。
         # 只改部署產物、跳過按位元組釘選的頁;目標頁還留著商店連結就擋部署。

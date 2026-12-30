@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T17:06:41Z",
+ "generated": "2026-12-30T23:43:53Z",
  "mode": "apply",
  "counts": {
+  "ok_reply": 173,
   "unknown_app": 57,
-  "ok_reply": 172,
-  "ok_backfilled_earlier": 277,
-  "ok_store_only": 454,
+  "ok_backfilled_earlier": 279,
+  "ok_store_only": 452,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18662501386030555",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhlJsDiE2gB",
+   "date": "2026-12-30",
+   "app": "cyca",
+   "status": "ok_reply",
+   "text": "年末年始の予定を立てる前に、次の生理がいつ頃か目安を知っておきたい方へ。 Cyca に生理を記録すると、次の生理の予測がカレンダーに表示されます（予測は買い切りの Cyca Pro）。記録は無料、アカウント不要で、データは iPhone の中だけ。 医療機器でも避妊手段でもありま",
+   "why": "brand",
+   "ios_id": "6782251621",
+   "locale": "ja"
+  },
   {
    "channel": "threads",
    "id": "18124336105966747",
@@ -4231,11 +4243,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRSlxDJe2",
    "date": "2026-08-31",
    "app": "lumiletters",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Letters Lite: ABC শিশু ABC লেখা ও ফোনিক্স গেম প্রথম ABC অ্যাডভেঞ্চার! অক্ষর আঁকো, ধ্বনি শোনো, মিনি গেম খেলো আর আত্মবিশ্বাস গড়ো। ৩-৭ বছ",
    "why": "url+brand",
    "ios_id": "6778748533",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18005413773019314",
+   "at": "2026-12-30T23:41:26Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4567,16 +4584,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRfIJAnAc",
    "date": "2026-08-31",
    "app": "lumimath",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Math Planet: অভিযাত্রী শিশুদের গণিত ৩-৬ গণিতকে অ্যাডভেঞ্চার বানান। গণনা আর সংখ্যার খেলায় ভরা এক আস্ত গ্যালাক্সি যা শিশুরা ভালোবাসে—বিজ",
    "why": "url+brand",
    "ios_id": "6778269699",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18125793055766589",
-   "at": "2026-12-30T17:04:14Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5488,11 +5500,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRNMjDJLJ",
    "date": "2026-08-31",
    "app": "lockhour",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "LockHour Pro: অ্যাপ ব্লকার App Blocker・ফোকাস টাইমার মনোযোগ নষ্ট করা অ্যাপ লক করুন! ফোকাস সেশন শুরু করুন, অ্যাপ ব্লক করুন, স্ট্রিক গড়ুন আর স",
    "why": "url+brand",
    "ios_id": "6780107485",
-   "locale": "ja"
+   "locale": "ja",
+   "own_replies": [],
+   "comment_id": "18224446984358322",
+   "at": "2026-12-30T23:41:26Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5738,16 +5755,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRYeKCBm2",
    "date": "2026-08-31",
    "app": "lumiletterspro",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Letters Pro: ABC Phonics ABC ফোনিক্স: পড়া-লেখা সম্পূর্ণ ফনিক্স অ্যাডভেঞ্চার। অক্ষরের শব্দ, লেখা অনুশীলন আর শব্দ গঠন—আত্মবিশ্বাসী পড়ার",
    "why": "url+brand",
    "ios_id": "6778491147",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17885976069548360",
-   "at": "2026-12-30T17:04:14Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

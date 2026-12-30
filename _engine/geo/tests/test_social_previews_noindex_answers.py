@@ -137,5 +137,28 @@ class NoindexAnswerSocialPreviewTest(unittest.TestCase):
             self._reconcile()
 
 
+class FrozenShareCardTest(unittest.TestCase):
+    def test_generate_keeps_frozen_linkset_share_card(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            images = pages / "social" / "img"
+            images.mkdir(parents=True)
+            frozen = images / "keymochi-share.jpg"
+            gone = images / "retired-share.jpg"
+            frozen.write_bytes(b"card")
+            gone.write_bytes(b"card")
+            linkset = gen_social_previews.gen_linkset
+            with mock.patch.object(
+                linkset, "listable_live_keys", return_value=(set(), {"keymochi"})
+            ), mock.patch.object(
+                linkset, "frozen_linkset_keys", return_value=["keymochi"]
+            ), mock.patch.object(
+                linkset, "build_document", return_value=({}, [])
+            ):
+                gen_social_previews.generate(pages, {"keymochi"})
+            self.assertTrue(frozen.is_file())
+            self.assertFalse(gone.exists())
+
+
 if __name__ == "__main__":
     unittest.main()

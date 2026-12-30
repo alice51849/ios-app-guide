@@ -1409,6 +1409,16 @@ def retitle_localized_alternatives(key, slug, comp, pages=None):
     return changed
 
 
+# 既有比較頁文末的手寫附加段（已過反方）。段內 App Store 專屬碼要登記在
+# gen_store_attribution.AFTER_DOWNLOAD_SECTION_CAMPAIGNS，否則每日重產會蓋成 geo_pick。
+ALT_PAGE_AFTER_SECTIONS = {
+    "mochi-vs-microsoft-to-do": (
+        '\n\n  <h2>Microsoft To Do is retiring: starting a fresh list</h2>\n'
+        '  <p>Microsoft says the <a href="https://support.microsoft.com/en-us/planner/to-do-to-planner">To Do apps will retire on June 30, 2027</a>, including for personal accounts, which cannot use Planner. It also says it will provide a way to export your data before then. Mochi is our own app, a cute checklist for everyday tasks. Its store listing does not mention importing from Microsoft To Do, so plan to type in the items you still need. On iPhone, the free version holds 2 lists with up to 4 tasks each; a one-time in-app purchase unlocks unlimited lists and tasks. <a href="https://apps.apple.com/us/app/id6785004775?pt=118326163&amp;ct=dh_1225_01&amp;mt=8">Get Mochi on the App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.alice51849.MochiTodo&amp;referrer=utm_source%3Ddh_1225_01%26utm_campaign%3Dmochi">Get Mochi on Google Play</a></p>'
+    ),
+}
+
+
 def alt_page(key, comp_norm, gap_queries):
     a = APPS[key]
     comp = disp(comp_norm)
@@ -1470,6 +1480,7 @@ def alt_page(key, comp_norm, gap_queries):
 
   <p><a href="{e(url)}"><strong>{e(position['cta'])} →</strong></a></p>"""
     slug = f"{key}-vs-{slugify(comp)}"
+    body += ALT_PAGE_AFTER_SECTIONS.get(slug, "")
     canonical = f"{SITE}/alternatives/{slug}.html"
     return slug, page_shell(title, desc, canonical, schemas, body)
 

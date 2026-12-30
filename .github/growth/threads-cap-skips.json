@@ -187,5 +187,14 @@
   "grace_minutes": 120,
   "workflow": "threads-post",
   "run_id": "52527635333"
+ },
+ {
+  "slot": "2026-12-30T13:00:00+00:00",
+  "decided_at": "2026-12-30T13:11:36+00:00",
+  "reason": "cap_full_after_grace",
+  "cap": 3,
+  "grace_minutes": 120,
+  "workflow": "threads-post",
+  "run_id": "52756786668"
  }
 ]

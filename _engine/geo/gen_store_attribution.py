@@ -268,8 +268,9 @@ _codes = [code for code, _ in APP_PAGE_CAMPAIGNS.values()]
 if len(_codes) != len(set(_codes)):
     raise ValueError("App page campaign codes must be unique per page")
 del _page, _entry, _codes
-# build_pages_i18n.AFTER_DOWNLOAD_SECTIONS 段內專屬碼：只保護該段連結，頁面其他連結照舊 geo_pick。
-AFTER_DOWNLOAD_SECTION_CAMPAIGNS = {"dh_1223_01": "6779977651"}
+# build_pages_i18n.AFTER_DOWNLOAD_SECTIONS 與 aeo_pages.ALT_PAGE_AFTER_SECTIONS 段內專屬碼：
+# 只保護該段連結，頁面其他連結照舊 geo_pick。
+AFTER_DOWNLOAD_SECTION_CAMPAIGNS = {"dh_1223_01": "6779977651", "dh_1225_01": "6785004775"}
 APP_BOUND_CAMPAIGNS = {"duo_img": "6824946559", **WEB_TOOL_PILOT_CAMPAIGNS, **WEB_HOOK_CAMPAIGNS,
                        **WEB_GALLERY_CAMPAIGNS, **SERIES_PAGE_CAMPAIGNS,
                        **AFTER_DOWNLOAD_SECTION_CAMPAIGNS,

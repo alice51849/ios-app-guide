@@ -4053,11 +4053,18 @@
    "status": "green"
   },
   "snapportlite": {
-   "blocked_terms": [],
+   "blocked_terms": [
+    "Background and touch-ups",
+    "Bom saber",
+    "Choose a photo size",
+    "Fundo e retoques",
+    "Good to know",
+    "À savoir"
+   ],
    "brands": [
     "Snapport Lite"
    ],
-   "live_updated": "2026-11-17",
+   "live_updated": "2026-12-30",
    "live_version": "1.0.9",
    "locales": {
     "de-DE": {
@@ -4068,18 +4075,106 @@
      "same": true
     },
     "en-GB": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-17",
-     "live_version": "1.0.9",
-     "same": true
+     "added": [
+      "Snapport Lite crops your own portrait photos to the exact size you pick and lays out copies for printing at home.",
+      "FREE TO CROP, ONE-TIME UNLOCK",
+      "Every size and crop tool is free to use, and your first export is included",
+      "A one-time purchase unlocks unlimited exports and print sheets — no subscription, no ads, no account",
+      "PICK A SIZE",
+      "12 ready-made sizes, from 2 × 2 in and 35 × 45 mm to 50 × 70 mm",
+      "Or set your own size in mm, inches or pixels, with your own DPI",
+      "LINE UP THE FACE",
+      "On-device face detection with head-top, eye-line and chin guides",
+      "Pinch, drag and rotate to fine-tune the crop",
+      "EXPORT AND PRINT",
+      "Export JPEG, PNG or PDF",
+      "Print several copies on one 4×6 in, A4 or Letter sheet, with cut guides",
+      "PRIVATE BY DESIGN",
+      "Your photos are processed on your device and never uploaded. Works fully offline."
+     ],
+     "dropped": [
+      "Need an ID photo, or a photo for your CV or an application? Snapport Lite crops your portrait to the exact size you pick: 35 built-in presets, or your own size in mm, inches or pixels.",
+      "On-device face detection lines up head-top, eye and chin guides, and you can switch to a clean white, light grey or blue background.",
+      "Export JPEG, PNG or PDF, or print several copies on one 4×6 in, A4 or Letter sheet.",
+      "Free to try, one-time unlock",
+      "Every size preset and editing tool is free to use.",
+      "Your first export is included.",
+      "A one-time purchase unlocks unlimited exports. No subscription, no ads, no tracking, no account.",
+      "Choose a photo size",
+      "35 built-in presets for 28 countries and regions, including 2×2 in, 35×45 mm, 33×48 mm and 50×70 mm photos for passport and visa applications, CVs and more.",
+      "Set a custom size in mm, inches or pixels, with your own DPI and background colour.",
+      "Line up your face",
+      "On-device face detection with head-top, eye-line and chin guides.",
+      "Pinch, drag and rotate to fine-tune the crop.",
+      "Background and touch-ups",
+      "Keep the original background or switch to white, light grey, blue, red or a custom colour, then compare before and after and refine the edges.",
+      "Gentle brightness, contrast, warmth and sharpness controls keep you looking natural.",
+      "Export and print",
+      "Export as JPEG, PNG or PDF.",
+      "Lay out print sheets on 4×6 in, A4 or Letter paper, with several copies per page and cut guides.",
+      "Save to Photos or Files, or share.",
+      "Private by design",
+      "Photos are processed on your device and never uploaded.",
+      "Works offline. The optional template update check only downloads a public list of photo sizes and sends no personal data.",
+      "Good to know",
+      "Photo rules differ by country, agency and application type. Snapport Lite provides common sizes and guides; the office you submit to decides whether a photo meets its requirements, so check them before you send it.",
+      "Available in 44 languages.",
+      "Optimised for iPhone Duo."
+     ],
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.10",
+     "same": false
     },
     "en-US": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-17",
-     "live_version": "1.0.9",
-     "same": true
+     "added": [
+      "Snapport Lite crops your own portrait photos to the exact size you pick and lays out copies for printing at home.",
+      "FREE TO CROP, ONE-TIME UNLOCK",
+      "Every size and crop tool is free to use, and your first export is included",
+      "A one-time purchase unlocks unlimited exports and print sheets — no subscription, no ads, no account",
+      "PICK A SIZE",
+      "12 ready-made sizes, from 2 × 2 in and 35 × 45 mm to 50 × 70 mm",
+      "Or set your own size in mm, inches or pixels, with your own DPI",
+      "LINE UP THE FACE",
+      "On-device face detection with head-top, eye-line and chin guides",
+      "Pinch, drag and rotate to fine-tune the crop",
+      "EXPORT AND PRINT",
+      "Export JPEG, PNG or PDF",
+      "Print several copies on one 4×6 in, A4 or Letter sheet, with cut guides",
+      "PRIVATE BY DESIGN",
+      "Your photos are processed on your device and never uploaded. Works fully offline."
+     ],
+     "dropped": [
+      "Need an ID photo, or a photo for your resume or an application? Snapport Lite crops your portrait to the exact size you pick: 35 built-in presets, or your own size in mm, inches or pixels.",
+      "On-device face detection lines up head-top, eye and chin guides, and you can switch to a clean white, light gray or blue background.",
+      "Export JPEG, PNG or PDF, or print several copies on one 4×6 in, A4 or Letter sheet.",
+      "Free to try, one-time unlock",
+      "Every size preset and editing tool is free to use.",
+      "Your first export is included.",
+      "A one-time purchase unlocks unlimited exports. No subscription, no ads, no tracking, no account.",
+      "Choose a photo size",
+      "35 built-in presets for 28 countries and regions, including 2×2 in, 35×45 mm, 33×48 mm and 50×70 mm photos for passport and visa applications, resumes and more.",
+      "Set a custom size in mm, inches or pixels, with your own DPI and background color.",
+      "Line up your face",
+      "On-device face detection with head-top, eye-line and chin guides.",
+      "Pinch, drag and rotate to fine-tune the crop.",
+      "Background and touch-ups",
+      "Keep the original background or switch to white, light gray, blue, red or a custom color, then compare before and after and refine the edges.",
+      "Gentle brightness, contrast, warmth and sharpness controls keep you looking natural.",
+      "Export and print",
+      "Export as JPEG, PNG or PDF.",
+      "Lay out print sheets on 4×6 in, A4 or Letter paper, with several copies per page and cut guides.",
+      "Save to Photos or Files, or share.",
+      "Private by design",
+      "Photos are processed on your device and never uploaded.",
+      "Works offline. The optional template update check only downloads a public list of photo sizes and sends no personal data.",
+      "Good to know",
+      "Photo rules differ by country, agency and application type. Snapport Lite provides common sizes and guides; the office you submit to decides whether a photo meets its requirements, so check them before you send it.",
+      "Available in 44 languages.",
+      "Optimized for iPhone Duo."
+     ],
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.10",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -4089,11 +4184,55 @@
      "same": true
     },
     "fr-FR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-17",
-     "live_version": "1.0.9",
-     "same": true
+     "added": [
+      "Snapport Lite recadre vos propres portraits à la taille exacte de votre choix et dispose plusieurs copies pour les imprimer chez vous.",
+      "RECADRAGE GRATUIT, DÉBLOCAGE UNIQUE",
+      "Toutes les tailles et tous les outils de recadrage sont gratuits, et le premier export est inclus",
+      "Un achat unique débloque les exports et planches d’impression illimités : sans abonnement, sans pub, sans compte",
+      "CHOISISSEZ UNE TAILLE",
+      "12 tailles prêtes à l’emploi, de 2 × 2 in et 35 × 45 mm à 50 × 70 mm",
+      "Ou définissez votre taille en mm, pouces ou pixels, avec votre propre DPI",
+      "ALIGNEZ LE VISAGE",
+      "Détection du visage sur l’appareil avec repères du sommet du crâne, des yeux et du menton",
+      "Pincez, faites glisser et pivotez pour affiner le recadrage",
+      "EXPORT ET IMPRESSION",
+      "Exportez en JPEG, PNG ou PDF",
+      "Imprimez plusieurs copies sur une feuille 10×15, A4 ou Lettre, avec repères de coupe",
+      "CONFIDENTIALITÉ D’ABORD",
+      "Vos photos sont traitées sur votre appareil et jamais envoyées. Fonctionne entièrement hors ligne."
+     ],
+     "dropped": [
+      "Besoin d’une photo d’identité, d’une photo pour votre CV ou pour un dossier ? Snapport Lite recadre votre portrait au format exact que vous choisissez : 35 modèles intégrés, ou votre propre format en mm, pouces ou pixels.",
+      "La détection du visage sur l’appareil aligne les repères du haut de la tête, des yeux et du menton, et vous pouvez passer à un fond blanc, gris clair ou bleu.",
+      "Exportez en JPEG, PNG ou PDF, ou imprimez plusieurs exemplaires sur une seule feuille 4×6 po, A4 ou Letter.",
+      "Essai gratuit, déblocage unique",
+      "Tous les formats prédéfinis et tous les outils de retouche sont gratuits.",
+      "Votre premier export est inclus.",
+      "Un achat unique débloque les exports illimités. Sans abonnement, sans publicité, sans pistage, sans compte.",
+      "Choisissez une taille de photo",
+      "35 modèles intégrés pour 28 pays et régions, dont 2×2 po, 35×45 mm, 33×48 mm et 50×70 mm, pour les photos de demandes de passeport et de visa, les CV et plus encore.",
+      "Définissez une taille personnalisée en mm, en pouces ou en pixels, avec la résolution (DPI) et la couleur de fond de votre choix.",
+      "Alignez votre visage",
+      "Détection du visage sur l’appareil, avec repères pour le haut de la tête, la ligne des yeux et le menton.",
+      "Pincez, faites glisser et pivotez pour ajuster le cadrage.",
+      "Arrière-plan et retouches",
+      "Gardez l’arrière-plan d’origine ou passez au blanc, gris clair, bleu, rouge ou à une couleur personnalisée, comparez avant et après et affinez les contours.",
+      "Des réglages doux de luminosité, contraste, chaleur et netteté préservent un rendu naturel.",
+      "Export et impression",
+      "Export en JPEG, PNG ou PDF.",
+      "Planches d’impression en 4×6 po, A4 ou Letter, avec plusieurs copies par page et repères de coupe.",
+      "Enregistrez dans Photos ou Fichiers, ou partagez.",
+      "Confidentialité avant tout",
+      "Vos photos sont traitées sur votre appareil et ne sont jamais envoyées en ligne.",
+      "Fonctionne hors ligne. La vérification facultative des modèles télécharge seulement une liste publique de tailles et n’envoie aucune donnée personnelle.",
+      "À savoir",
+      "Les règles varient selon le pays, l’administration et le type de demande. Snapport Lite propose des formats courants et des repères ; c’est l’organisme auquel vous envoyez la photo qui décide si elle répond à ses exigences, alors vérifiez-les avant de l’envoyer.",
+      "Disponible en 44 langues.",
+      "Optimisée pour l'iPhone Duo."
+     ],
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.10",
+     "same": false
     },
     "ja": {
      "added": [],
@@ -4110,11 +4249,55 @@
      "same": true
     },
     "pt-BR": {
-     "added": [],
-     "dropped": [],
-     "live_updated": "2026-11-17",
-     "live_version": "1.0.9",
-     "same": true
+     "added": [
+      "O Snapport Lite recorta seus próprios retratos no tamanho exato que você escolher e organiza várias cópias para imprimir em casa.",
+      "RECORTE GRÁTIS, DESBLOQUEIO ÚNICO",
+      "Todos os tamanhos e ferramentas de recorte são gratuitos, e a primeira exportação está incluída",
+      "Uma compra única libera exportações e folhas de impressão ilimitadas: sem assinatura, sem anúncios, sem conta",
+      "ESCOLHA UM TAMANHO",
+      "12 tamanhos prontos, de 2 × 2 in e 35 × 45 mm até 50 × 70 mm",
+      "Ou defina seu próprio tamanho em mm, polegadas ou pixels, com seu próprio DPI",
+      "ALINHE O ROSTO",
+      "Detecção facial no dispositivo com guias de topo da cabeça, olhos e queixo",
+      "Pince, arraste e gire para ajustar o recorte",
+      "EXPORTE E IMPRIMA",
+      "Exporte em JPEG, PNG ou PDF",
+      "Imprima várias cópias numa folha 4×6 in, A4 ou Carta, com guias de corte",
+      "PRIVACIDADE EM PRIMEIRO LUGAR",
+      "Suas fotos são processadas no dispositivo e nunca enviadas. Funciona totalmente offline."
+     ],
+     "dropped": [
+      "Precisa de uma foto 3x4, uma foto para o currículo ou para algum cadastro? O Snapport Lite recorta seu retrato no tamanho exato que você escolher: 35 modelos integrados ou um tamanho próprio em mm, polegadas ou pixels.",
+      "A detecção de rosto no aparelho alinha as guias do topo da cabeça, dos olhos e do queixo, e você pode trocar o fundo para branco, cinza-claro ou azul.",
+      "Exporte em JPEG, PNG ou PDF, ou imprima várias cópias em uma única folha de 4×6 pol, A4 ou Carta.",
+      "Teste grátis, desbloqueio único",
+      "Todos os modelos de tamanho e ferramentas de edição são gratuitos.",
+      "A primeira exportação está incluída.",
+      "Uma compra única libera exportações ilimitadas. Sem assinatura, sem anúncios, sem rastreamento, sem conta.",
+      "Escolha o tamanho da foto",
+      "35 modelos integrados para 28 países e regiões, incluindo 2×2 pol, 35×45 mm, 33×48 mm e 50×70 mm, para fotos de pedidos de passaporte e visto, currículos e muito mais.",
+      "Defina um tamanho personalizado em mm, polegadas ou pixels, com o DPI e a cor de fundo que quiser.",
+      "Alinhe o rosto",
+      "Detecção de rosto no próprio dispositivo, com guias para o topo da cabeça, a linha dos olhos e o queixo.",
+      "Faça pinça, arraste e gire para ajustar o enquadramento.",
+      "Fundo e retoques",
+      "Mantenha o fundo original ou troque por branco, cinza-claro, azul, vermelho ou uma cor personalizada; compare antes e depois e refine as bordas.",
+      "Ajustes suaves de brilho, contraste, temperatura e nitidez mantêm um visual natural.",
+      "Exporte e imprima",
+      "Exporte em JPEG, PNG ou PDF.",
+      "Folhas de impressão em 4×6 pol, A4 ou Carta, com várias cópias por página e guias de corte.",
+      "Salve em Fotos ou Arquivos, ou compartilhe.",
+      "Privacidade desde o início",
+      "As fotos são processadas no seu dispositivo e nunca são enviadas.",
+      "Funciona offline. A verificação opcional de modelos só baixa uma lista pública de tamanhos e não envia dados pessoais.",
+      "Bom saber",
+      "As regras para fotos variam conforme o país, o órgão e o tipo de pedido. O Snapport Lite oferece tamanhos comuns e guias; quem decide se a foto atende aos requisitos é o órgão onde você a entrega, então confira-os antes de enviar.",
+      "Disponível em 44 idiomas.",
+      "Otimizado para o iPhone Duo."
+     ],
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.10",
+     "same": false
     },
     "zh-Hans": {
      "added": [],
@@ -4131,7 +4314,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "sononote": {
    "blocked_terms": [],
@@ -5078,7 +5261,7 @@
     "Wordmate Lite 1日5単語",
     "Wordmate Lite"
    ],
-   "live_updated": "2026-12-15",
+   "live_updated": "2026-12-30",
    "live_version": "1.0.10",
    "locales": {
     "de-DE": {
@@ -5091,16 +5274,16 @@
     "en-GB": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.11",
      "same": true
     },
     "en-US": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.10",
-     "same": true
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.11",
+     "same": false
     },
     "es-ES": {
      "added": [],
@@ -5112,8 +5295,8 @@
     "fr-FR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.11",
      "same": true
     },
     "ja": {
@@ -5133,8 +5316,8 @@
     "pt-BR": {
      "added": [],
      "dropped": [],
-     "live_updated": "2026-12-15",
-     "live_version": "1.0.10",
+     "live_updated": "2026-12-30",
+     "live_version": "1.0.11",
      "same": true
     },
     "zh-Hans": {
@@ -5152,7 +5335,7 @@
      "same": true
     }
    },
-   "status": "green"
+   "status": "red"
   },
   "zipbox": {
    "blocked_terms": [],
@@ -5246,11 +5429,11 @@
   "gb"
  ],
  "counts": {
-  "green": 62,
-  "red": 0,
+  "green": 60,
+  "red": 2,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2026-12-30T03:56:13Z",
+ "generated_at": "2026-12-30T16:31:01Z",
  "schema": "growth.store-copy-drift/v1"
 }

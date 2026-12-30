@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T23:46:22Z",
+ "generated": "2026-12-30T17:06:41Z",
  "mode": "apply",
  "counts": {
-  "unknown_app": 56,
-  "ok_reply": 171,
-  "ok_backfilled_earlier": 275,
-  "ok_store_only": 456,
+  "unknown_app": 57,
+  "ok_reply": 172,
+  "ok_backfilled_earlier": 277,
+  "ok_store_only": 454,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,28 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18124336105966747",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dhk3ZABlNa8",
+   "date": "2026-12-30",
+   "app": "",
+   "status": "unknown_app",
+   "text": "Before the year ends, try this with one photo from your camera roll: open the Create tab, drag to set the focus, and you get a pair for your",
+   "why": ""
+  },
+  {
+   "channel": "threads",
+   "id": "17972445441236072",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhjwFbFEbk5",
+   "date": "2026-12-30",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "시험 전 투두리스트는 작게 쪼개는 게 답이더라 ✏️ '영어 공부' 말고 '단어 30개', '기출 1회'처럼 나눠서 적고, 하나 끝낼 때마다 톡 체크. 귀여운 테마로 바꿔두니까 앱 여는 게 덜 부담스러움. 오늘도 체크 하나씩.",
+   "why": "trial",
+   "ios_id": "6785004775",
+   "locale": "ko"
+  },
   {
    "channel": "threads",
    "id": "18139190761751364",
@@ -3361,16 +3383,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRk3SCS8r",
    "date": "2026-08-31",
    "app": "lumimathpro",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Math Pro: শিশুদের সংখ্যা প্রতিযোগিতামূলক গণিত মজা পুরো সংখ্যার গ্যালাক্সি। প্রতিটি গণনা আর গণিত অ্যাডভেঞ্চার এক অ্যাপে—মজার, বিজ্ঞাপন ন",
    "why": "url+brand",
    "ios_id": "6776958488",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18227943757352234",
-   "at": "2026-12-29T23:43:42Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4550,11 +4567,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRfIJAnAc",
    "date": "2026-08-31",
    "app": "lumimath",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Math Planet: অভিযাত্রী শিশুদের গণিত ৩-৬ গণিতকে অ্যাডভেঞ্চার বানান। গণনা আর সংখ্যার খেলায় ভরা এক আস্ত গ্যালাক্সি যা শিশুরা ভালোবাসে—বিজ",
    "why": "url+brand",
    "ios_id": "6778269699",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18125793055766589",
+   "at": "2026-12-30T17:04:14Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5286,16 +5308,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRqCulbP1",
    "date": "2026-08-31",
    "app": "lumimission",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Lumi Mission Planet শিশুদের পুরস্কার চার্ট কাজ আর ঘুমের সময় প্রিয় খেলা হয়ে যায়। পুরস্কার দিয়ে টেকসই অভ্যাস গড়ুন—শান্ত সকাল, বেশি খুশির",
    "why": "url+brand",
    "ios_id": "6779750237",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17939876925147904",
-   "at": "2026-12-29T23:43:42Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5721,11 +5738,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRYeKCBm2",
    "date": "2026-08-31",
    "app": "lumiletterspro",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Lumi Letters Pro: ABC Phonics ABC ফোনিক্স: পড়া-লেখা সম্পূর্ণ ফনিক্স অ্যাডভেঞ্চার। অক্ষরের শব্দ, লেখা অনুশীলন আর শব্দ গঠন—আত্মবিশ্বাসী পড়ার",
    "why": "url+brand",
    "ios_id": "6778491147",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17885976069548360",
+   "at": "2026-12-30T17:04:14Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

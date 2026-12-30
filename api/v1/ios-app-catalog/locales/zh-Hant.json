@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-29",
-  "content_digest": "b36e30af762e46eeb2858ec7f7dcc061f04aa4314bc80d8cd6fbce184728269b",
+  "date_modified": "2026-12-30",
+  "content_digest": "4e148b1bf75bbe3132ecffc78ebc69d8fa79963fe27253dc70dfbe28a153db4a",
   "locale": "zh-Hant",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -213,8 +213,8 @@
         "充電測試",
         "發燙",
         "掉電",
-        "電池檢測",
         "電池",
+        "電池檢測",
         "電池健康度"
       ],
       "purchase_model": "free_with_lifetime_unlock",
@@ -1144,8 +1144,8 @@
         "單手",
         "分離",
         "雙螢幕",
-        "可愛 鍵盤",
-        "鍵盤 按鍵音效"
+        "鍵盤 按鍵音效",
+        "可愛 鍵盤"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1741,7 +1741,9 @@
         "蓋章",
         "教養",
         "幼兒園",
-        "早睡早起"
+        "早睡早起",
+        "兒童 習慣",
+        "睡前 習慣"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1860,8 +1862,9 @@
         "即時",
         "逐時",
         "一週",
-        "穿搭 天氣",
-        "天氣 穿搭"
+        "帶傘嗎",
+        "今天穿什麼",
+        "天氣"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

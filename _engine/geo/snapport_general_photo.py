@@ -675,8 +675,8 @@ def apply_tree(pages: Path, dry_run: bool = False) -> dict:
         try:
             result, kind = fix_file(relative, source, rows)
             left = leftovers(relative, result)
-        except (ValueError, KeyError) as error:
-            stats["failed"].append(f"{relative}: {error}")
+        except Exception as error:  # noqa: BLE001 一頁改不動不該擋下整站部署
+            stats["failed"].append(f"{relative}: {type(error).__name__} {error}")
             continue
         if left:
             stats["left"][relative] = left

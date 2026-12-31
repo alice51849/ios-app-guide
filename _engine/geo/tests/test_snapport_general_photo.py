@@ -33,6 +33,7 @@ class CopyTests(unittest.TestCase):
 class PageTests(unittest.TestCase):
     def test_article_stays_without_the_paid_app(self):
         source = page("How to print a passport photo", (
+            '<h2>What the paid download includes</h2><p>One purchase includes size templates, face-alignment guides.</p>'
             '<p>Keep a plain wall behind you.</p>'
             f'<div class="card"><h3>Snapport</h3><p>Passport sizes.</p><a href="{APPLE}">Get</a></div>'
             '<ul><li><a href="/ios-app-guide/en-US/snapport.html">Snapport</a> details</li>'
@@ -41,7 +42,7 @@ class PageTests(unittest.TestCase):
         ), head='<meta name="apple-itunes-app" content="app-id=6780575828">')
         out, kind = general.fix_html("answers/passport-photo.html", source, ROWS)
         self.assertEqual("文章", kind)
-        for gone in ("6780575828", "Snapport", "snapport.html"):
+        for gone in ("6780575828", "Snapport", "snapport.html", "paid download", "face-alignment"):
             self.assertNotIn(gone, out)
         for kept in ("How to print a passport photo", "Keep a plain wall behind you.", "photo size page", OTHER):
             self.assertIn(kept, out)
@@ -92,6 +93,17 @@ class PageTests(unittest.TestCase):
         row = ROWS["ja"]
         source = page(row["name"], f'<p>{row["promotionalText"]}</p><p><a href="{APPLE}">Get</a></p>', lang="ja")
         self.assertFalse(gate.is_target("apps/snapport/decision/l/ja/index.html", source))
+
+    def test_old_subtitle_outside_the_word_list_is_swapped(self):
+        row = ROWS["ja"]
+        source = page(f'{row["old_name"]} · 質問', (
+            f'<p>{row["old_subtitle"]}</p><p><a href="{APPLE}">入手</a></p><h2>質問</h2>'
+            '<div class="ll"><a href="/ios-app-guide/ja/answers/passport-photo.html">写真</a></div>'), lang="ja")
+        out, _ = general.fix_file("ja/hubs/snapport.html", source, ROWS)
+        self.assertIn(f'<title>{row["name"]} · 質問</title>', out)
+        self.assertIn(row["subtitle"], out)
+        self.assertNotIn("学生証", out)
+        self.assertIn('/ja/snapport.html">' + row["name"], out)
 
     def test_json_entry(self):
         source = json.dumps({"apps": [

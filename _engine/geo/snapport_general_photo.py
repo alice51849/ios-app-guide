@@ -39,6 +39,7 @@ STORE_RE = re.compile(
     r"(?:https?://)?(?:apps\.apple\.com/[^\"'\s<>]*id6780575828(?!\d)"
     r"|play\.google\.com/store/apps/details\?id=com\.snapport\.app(?![\w.]))[^\"'\s<>]*")
 NEUTRAL = "iPhone App"
+SITE = "https://open.cait518.cc/ios-app-guide"
 SKIP_DIRS = ("_engine", ".git", ".github", "node_modules")
 TEXT_SUFFIXES = (".html", ".json", ".jsonld", ".jsonl", ".xml", ".csv", ".md", ".txt", ".svg")
 # 臉部對位與舊尺寸也不再有;gate 的詞表只管證件詞。
@@ -503,11 +504,18 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
         return _fix_attributes(_fix_ld(result, row, True), row, True), "指南頁"
     if is_article(relative, source):
         with paid_only():
-            result = gate.clean_html(unlink_own_pages(drop_cards(source)), relative)
+            result = gate.clean_html(unlink_own_pages(drop_cards(_OLD_FEATURES_RE.sub("", source))), relative)
         return neutral_article(drop_app_data(result)), "文章"
     original = source
     if own_page(relative):
         source = drop_article_links(source)
+        if row and "hubs/" in relative:
+            # 主題頁的問答清單全是證件照文章;拿掉後改連介紹頁(那裡有這款的常見問題),不留空卡片。
+            guide = re.sub(r"hubs/snapport\.html$", "snapport.html", f"{SITE}/{relative}")
+            if relative == "hubs/snapport.html":
+                guide = f"{SITE}/en-US/snapport.html"
+            source = re.sub(r'(<div class="ll">)\s*(</div>)', lambda m: (
+                f'{m.group(1)}<a href="{guide}">{html.escape(row["name"])}</a>{m.group(2)}'), source, count=1)
     if not intent(page_text(source)):
         return source, "自家頁" if source != original else ""
     whole = own_page(relative)
@@ -530,6 +538,11 @@ def unlink_own_pages(source: str) -> str:
     source = re.sub(rf"<li\b[^>]*>\s*{_OWN_HREF}(?:(?!</li>).)*</li>", "", source, flags=re.S)
     return re.sub(rf"{_OWN_HREF}(.*?)</a>",
                   lambda m: "" if NAME_RE.search(_visible(m.group(1))) else m.group(1), source, flags=re.S)
+
+
+# 手寫文章裡描述付費版舊功能(臉部導引、換背景)的段落:沒有 App 名稱,上面幾步抓不到。
+_OLD_FEATURES_RE = re.compile(
+    r"<h2>What the paid download includes</h2>\s*<p>One purchase includes size templates(?:(?!</p>).)*</p>", re.S)
 
 
 def drop_cards(source: str) -> str:
@@ -615,15 +628,46 @@ def entry_text(source: str) -> list[str]:
     return found
 
 
+_LINE_FIELDS = ("name", "subtitle", "promotionalText")
+
+
+def swap_old_copy(source: str, row: dict | None, rows: dict, article: bool = False, markup: bool = False) -> str:
+    """付費版舊的名稱、副標、推廣文字逐字換成新的。副標常只寫「學生證照片」這類詞表沒有的字,要靠逐字比對。
+    文章裡舊名稱只留 App 名(後面再換成泛稱),副標與推廣文字不換成新文案。"""
+    def quoted(text):
+        return json.dumps(text, ensure_ascii=False)[1:-1]
+
+    pairs = []
+    for mine in filter(None, (row, rows.get("en-US"))):
+        for field in _LINE_FIELDS:
+            old = mine.get("old_" + field) or ""
+            if len(old) >= 8 and not (article and field != "name"):
+                pairs.append((old, "Snapport" if article else mine[field]))
+    if not any(form(old) in source for old, _ in pairs for form in (str, html.escape, quoted)):
+        return source
+    parts = re.split(r"(<script\b.*?</script>)", source, flags=re.S) if markup else [source]
+    for index, part in enumerate(parts):
+        forms = (html.escape,) if markup and not part.startswith("<script") else (quoted, str)
+        for old, new in pairs:
+            for form in forms:
+                part = part.replace(form(old), form(new))
+        parts[index] = part
+    return "".join(parts)
+
+
 def fix_file(relative: str, source: str, rows: dict) -> tuple[str, str]:
-    if relative.endswith(".html"):
-        return fix_html(relative, source, rows)
     row = row_for(relative, source, rows)
+    if relative.endswith(".html"):
+        swapped = swap_old_copy(source, row, rows, is_article(relative, source) and not own_page(relative),
+                                markup=True)
+        result, kind = fix_html(relative, swapped, rows)
+        return result, kind or ("換字" if result != source else "")
+    original, source = source, swap_old_copy(source, row, rows)
     if relative.endswith((".json", ".jsonld")):
         data = json.loads(source)
         fixed = fix_json(data, row)
         if fixed == data:
-            return source, ""
+            return source, "換字" if source != original else ""
         indent = re.match(r"[\[{]\n( +)", source)
         text = json.dumps(fixed, ensure_ascii=False, indent=len(indent.group(1)) if indent else None,
                           separators=None if indent or '": ' in source[:400] else (",", ":"))
@@ -646,7 +690,7 @@ def fix_file(relative: str, source: str, rows: dict) -> tuple[str, str]:
         result = fix_xml(source, row)
     else:
         result = source
-    return result, "換字" if result != source else ""
+    return result, "換字" if result != original else ""
 
 
 def walk(pages: Path):

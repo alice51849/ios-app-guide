@@ -12,6 +12,10 @@
 * 證件照文章:文章留著,拿掉付費版的連結、按鈕、橫幅與名稱。
 * 其他還連到付費版的頁:同一條目裡的證件字句換成新文案;整頁若仍有證件字,
   就把付費版的連結與名稱拿掉。
+* 自家頁先不放 Google Play 連結(安卓版商店頁還是證件照定位),開關在
+  ``data/snapport_general_photo_policy.json``。
+* 檔名含 snapport 的評測、比較、替代、教學頁:換成不索引的轉址頁(回該語言首頁),並從
+  sitemap、清單與 llms 拿掉;主控台有曝光的兩頁留索引、補足內容。倉庫原稿不動,關掉開關就還原。
 * ``check``:連到付費版的檔不可再有證件字;有就回傳 1。
 
 本檔是 00_GrowthEngine geo/ 的正本,Guide ``_engine/geo/`` 逐 byte 鏡像。
@@ -20,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import contextlib
+import functools
 import html
 import json
 import os
@@ -38,23 +43,92 @@ REF_RE = re.compile(r"(?<!\d)6780575828(?!\d)|com\.snapport\.app(?![\w.])")
 STORE_RE = re.compile(
     r"(?:https?://)?(?:apps\.apple\.com/[^\"'\s<>]*id6780575828(?!\d)"
     r"|play\.google\.com/store/apps/details\?id=com\.snapport\.app(?![\w.]))[^\"'\s<>]*")
-NEUTRAL = "iPhone App"
 SITE = "https://open.cait518.cc/ios-app-guide"
 SKIP_DIRS = ("_engine", ".git", ".github", "node_modules")
 TEXT_SUFFIXES = (".html", ".json", ".jsonld", ".jsonl", ".xml", ".csv", ".md", ".txt", ".svg")
 # 臉部對位與舊尺寸也不再有;gate 的詞表只管證件詞。
 _EXTRA_RE = re.compile(
-    r"face[- ]?(?:align\w*|detect\w*|guide\w*)|head[- ]?top|eye[- ]?line|chin guide|"
+    r"face[- ]?(?:align\w*|detect\w*|guide\w*)|head[- ]?top|eye[- ]?line|chin guide|ảnh thẻ|ảnh ID|"
     r"(?<![0-9])(?:2\s*[x×*]\s*2|3\s*[x×]\s*4|35\s*[x×]\s*45|45\s*[x×]\s*35|33\s*[x×]\s*48|"
     r"50\s*[x×]\s*70|51\s*[x×]\s*51)(?![0-9])", re.I)
 _EYES_RE = re.compile(r"\b[Oo]či\b")
 _URL_RE = re.compile(r"(?:https?://|/ios-app-guide/)[^\s\"'<>)\\]+|[\w./-]+\.(?:html|svg|jpg|png|json|xml|md)\b")
+# gate 的詞表缺加泰隆尼亞、捷克、芬蘭、印度多語、烏爾都等,也沒有各語的詞尾變化與「證件照」說法。
+# 只補在這支(不改 gate,Snapport Lite 的線上行為不變);比對前先去重音、去零寬連接字元。
+_MORE_LATIN = (
+    r"passaports?", r"fot\w* (?:de |per a |per al )?visats?", r"fot\w* d.identitat", r"document d.identitat", r"photos? d.identite", r"pieces? d.identite",
+    r"fot\w* (?:de |tipo |para |do |a |pro )?(?:identifica\w*|identidad\w*|identidade|carnet?|visto|visado|visa|documentos?|passe|dni|rg|cnh)",
+    r"fot\w* tipo passe", r"fototessera\w*", r"fot\w* (?:per )?(?:visto|documenti|id)", r"id[- ]?(?:kuv|fot|bild|billed|kort|kep)\w*",
+    r"cestovn\w* pas\w*", r"pasov\w* (?:fot|snim|obraz)\w*", r"fot\w* pasov\w*", r"vizum\w*", r"viza", r"vizu", r"vize", r"vizov\w*", r"obcansk\w*", r"obciansk\w*",
+    r"prukaz\w*", r"preukaz\w*", r"fot\w* (?:na|za) (?:doklad\w*|dokument\w*|osebno|osobnu)", r"slik\w* za (?:dokument\w*|osebno|osobnu|vizu\w*)",
+    r"potn\w* list\w*", r"potnisk\w*", r"osebn\w* izkaznic\w*", r"osobn\w* iskaznic\w*",
+    r"pasfoto\w*", r"pasbilled\w*", r"passfoto\w*", r"passbild\w*", r"visum\w*", r"pass?- (?:og|och|und|&)", r"legitimation\w*",
+    r"legitimasjon\w*", r"k(?:o|ø)rekort\w*", r"f(?:o|ø)rerkort\w*", r"korkort\w*", r"identiteitsbewij\w*", r"identiteitskaart\w*", r"rijbewij\w*",
+    r"\w*ausweis\w*", r"bewerbungsfoto\w*", r"fuhrerschein\w*", r"biometri\w*", r"passikuv\w*", r"passin kuv\w*", r"viisum\w*", r"henkilokort\w*",
+    r"henkilollisyys\w*", r"ajokort\w*", r"utlevel\w*", r"igazolvany\w*", r"szemelyi igazolvany\w*", r"okmanyfot\w*",
+    r"paszport\w*", r"wiz(?:a|y|e|owe|owy|owego|owych)", r"dowod\w* osobist\w*", r"legitymac\w*", r"zdje\w* do (?:dokument\w*|id|dowodu|cv)", r"zdje\w* id",
+    r"pasaport\w*", r"act\w* de identitate", r"poz\w* (?:de |pentru |tip )?(?:buletin|viza|pasaport|document\w*|acte)",
+    r"kimlik\w*", r"biyometrik", r"vesikalik\w*", r"ehliyet\w*", r"foto id", r"gambar pasport", r"kad pengenalan", r"ktp",
+    r"can cuoc\w*", r"chung minh nhan dan", r"pasipoti", r"pasaporte\w*", r"pasporto\w*", r"asmens tapatyb\w*",
+)
+_MORE_SCRIPT = (
+    "身分証", "身份證", "学生証", "社員証", "免許", "ID写真", "사진관 여권", "학생증", "신분증", "민증", "주민등록",
+    "διαβατηρ", "βιζα", "ταυτοτητ", "פספורט", "תעודת זהות", "אשרה", "ויזה",
+    "شخصية للوثائق", "بطاقة الهوية", "هويه", "پاسپورٹ", "ویزا", "ویزہ", "شناختی کارڈ", "شناختی فوٹو", "پاسپورت", "گذرنامه",
+    "पासपोर्ट", "वीज़ा", "वीजा", "व्हिसा", "आईडी", "आयडी", "पहचान पत्र", "ओळखपत्र", "পাসপোর্ট", "ভিসা", "আইডি ফ", "পরিচয়পত্র",
+    "પાસપોર્ટ", "વિઝા", "આઈડી", "ઓળખપત્ર", "ਪਾਸਪੋਰਟ", "ਵੀਜ਼ਾ", "ਵੀਜ਼ਾ", "ਆਈਡੀ", "ਪਛਾਣ ਪੱਤਰ", "ପାସପୋର୍ଟ", "ଭିସା", "ପରିଚୟ ପତ୍ର",
+    "பாஸ்போர்ட்", "விசா பு", "விசா போ", "விசா,", "அடையாள அட்டை", "பாஸ்போர்ட", "పాస్‌పోర్ట్", "వీసా", "ఐడీ", "గుర్తింపు కార్డు",
+    "ಪಾಸ್‌ಪೋರ್ಟ್", "ವೀಸಾ", "ಐಡಿ ಫೋ", "ಗುರುತಿನ ಚೀಟಿ", "പാസ്‌പോർട്ട്", "വിസ ഫോ", "വിസ,", "ഐഡി ഫോ", "തിരിച്ചറിയൽ കാർഡ്",
+    "บัตรประจำตัว", "รูปถ่ายติดบัตร", "паспорт", "віза", "на візу", "визы", "фото на документ", "id-фото",
+    "удостоверен", "посвідчен", "證書照", "大頭照", "身份照",
+)
+_ZERO_WIDTH = str.maketrans("", "", "\u200b\u200c\u200d\u2060")
+
+
+def _plain(text: str) -> str:
+    return gate._normal(text).translate(_ZERO_WIDTH).replace("\u2019", "'").replace("ı", "i")
+
+
+_MORE_LATIN_RE = re.compile(r"(?<![a-z0-9])(?:" + "|".join(_MORE_LATIN) + r")(?![a-z0-9])")
+_MORE_WORDS = tuple(sorted({_plain(word) for word in (*_MORE_SCRIPT, *gate.INTENT_SCRIPT)}))
 
 
 def intent(text: str) -> bool:
     """證件、臉部對位或舊尺寸字樣;網址不算(文章檔名不改)。"""
     text = _URL_RE.sub(" ", _EYES_RE.sub("", unicodedata.normalize("NFC", html.unescape(text))))
-    return bool(_EXTRA_RE.search(text)) or gate.has_intent(text)
+    if _EXTRA_RE.search(text) or gate.has_intent(text):
+        return True
+    plain = _plain(text)
+    return bool(_MORE_LATIN_RE.search(plain)) or any(word in plain for word in _MORE_WORDS)
+
+
+_DATA = Path(__file__).resolve().parent / "data"
+
+
+@functools.lru_cache(maxsize=1)
+def policy() -> dict:
+    return json.loads((_DATA / "snapport_general_photo_policy.json").read_text(encoding="utf-8"))
+
+
+@functools.lru_cache(maxsize=1)
+def _kept() -> frozenset:
+    """主控台有曝光的頁(名單只增不減):留收錄。"""
+    pages = json.loads((_DATA / policy()["keep_indexed_evidence"]).read_text(encoding="utf-8"))["pages"]
+    return frozenset(url.split("/ios-app-guide/", 1)[-1] for url in pages) | frozenset(policy()["retained_pages"])
+
+
+def retired(relative: str) -> bool:
+    """主題就是付費版舊功能的評測、比較、替代、教學頁。"""
+    parts = relative.split("/")
+    return bool(policy()["retired_noindex"] and relative.endswith(".html") and NAME_RE.search(parts[-1])
+                and set(parts[:-1]) & set(policy()["retired_dirs"]) and relative not in _kept())
+
+
+_PAGE_URL_RE = re.compile(r"(?:https?://open\.cait518\.cc)?/ios-app-guide/([^\s\"'<>)#?&\\]+\.html)")
+
+
+def links_retired(text: str) -> bool:
+    return any(retired(path) for path in _PAGE_URL_RE.findall(text))
 
 
 def copy_rows() -> dict:
@@ -253,7 +327,7 @@ def _fix_attributes(source: str, row: dict | None, whole: bool = False) -> str:
         return re.sub(r'\b(alt|title|aria-label|content|data-title)="([^"]*)"',
                       lambda m: f'{m.group(1)}="{new}"'
                       if intent(m.group(2)) and "://" not in m.group(2) else m.group(0), whole)
-    return re.sub(r"<(?:a|img|link|meta|figure|section|div)\b[^>]*>", tag, source)
+    return re.sub(r"<(?:a|img|link|meta|figure|section|div|span|p|button|amp-story)\b[^>]*>", tag, source)
 
 
 def fix_guide(source: str, row: dict) -> str:
@@ -306,18 +380,101 @@ def gate_nodes(value):
             yield from gate_nodes(child)
 
 
+# 文章裡提到付費版的固定寫法:先整段改順,再把還提到它的句子拿掉,不留「某 App」這種讀不通的句子。
+_REPHRASE = tuple((re.compile(a, re.I | re.S), b) for a, b in (
+    (r"\s*[|·]\s*Snapport\s*$", ""),
+    (r"Snapport for a baby(?:'|’|&#x27;|&#39;)s photo:", "A baby&#x27;s passport photo:"),
+    (r"\s*Where Snapport fits:.*$", ""),
+    (r"\s*Snapport 的(?:定位|適用場合)[:：].*$", ""),
+    (r",? and where Snapport fits(?=[.。]|$)", ""),
+    (r"\bSnapport (?:and|or|&amp;|&) (?=Snapport Lite)", ""),
+))
+_SENTENCE_RE = re.compile(r"(?<=[。!?！？।])\s*|(?<=\.)\s+(?=[^a-z])|(?<=\.)$")
+
+
+def without_name(text: str) -> str:
+    """一段字裡提到付費版的句子拿掉;沒有提到就原樣。"""
+    if not NAME_RE.search(text):
+        return text
+    for pattern, new in _REPHRASE:
+        text = pattern.sub(new, text)
+    if not NAME_RE.search(text):
+        return text
+    lead, tail = re.match(r"\s*", text).group(0), re.search(r"\s*$", text).group(0)
+    kept = [part for part in _SENTENCE_RE.split(text.strip()) if part and not NAME_RE.search(part)]
+    return lead + " ".join(kept) + tail if kept else ""
+
+
+# 頁上已沒有 App,這幾句裡的「the app」要改順。
+_APP_TAILS = (
+    ("A background tool being available in the app does", "A background tool being available in an app does"),
+    ("This guide focuses on its one-time-purchase option. Verify current pricing", "Verify current pricing"),
+    (" — plus an option with no recurring payment.", "."),
+    ("Publisher-authored guide from Lumi Studio, the app developer.", "Publisher-authored guide from Lumi Studio."),
+)
+# 只在付費版分享圖上出現的檔名:文章不再掛這幾張。
+_SHARE_RE = re.compile(r"/snapport-(?:share|unfurl|poster)\.jpg|/visuals/[\w-]+/snapport\.svg|/app-store-qr/id6780575828")
+
+
+# 整篇照付費版舊功能寫的文章:提到它開頭的段落整段是在講 App,整段拿掉;問 App 的常見問題也拿掉。
+_APP_ARTICLES = ("make-korean-passport-photo-at-home-35x45-guides-print-sheet.html",)
+_APP_LINES = (
+    r"\s*Pay once, no subscription, ads or account\.", r"\s*한 번 구매[^.<\"]*(?:계정|광고)[^.<\"]*\.",
+    r"\s*<p class=\"notice\">(?:This is a publisher-authored|이 안내서는 앱 개발자가)[^<]*</p>",
+    r"\s*<h2>(?:Best for|최적 대상)</h2>\s*(?:<p class=\"muted\">[^<]*</p>)?",
+    r"<p>(?:<span class=\"pill\">[^<]*</span>)+</p>", r"\s*<h2>(?:Helpful links|도움이 되는 링크)</h2>(?=\s*<h2)",
+)
+_APP_QUESTION_RE = re.compile(r"sent to a server|extra charges|서버|추가 (?:비용|요금)|구독")
+
+
+def drop_app_article(source: str) -> str:
+    source = re.sub(r"\s*<(p|h2)\b[^>]*>\s*Snapport(?:(?!</\1>).)*</\1>",
+                    lambda m: "" if m.group(1) == "p" and "itemprop" not in m.group(0)[:80] else m.group(0), source, flags=re.S)
+    for pattern in _APP_LINES:
+        source = re.sub(pattern, "", source)
+    source = re.sub(r"\s*<div\b[^>]*itemtype=\"https://schema.org/Question\"[^>]*>\s*<h3[^>]*>([^<]*)</h3>\s*<div[^>]*>\s*"
+                    r"<p[^>]*>[^<]*</p>\s*</div>\s*</div>",
+                    lambda m: "" if _APP_QUESTION_RE.search(m.group(1)) else m.group(0), source, flags=re.S)
+
+    def script(match):
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        nodes = [n for n in gate_nodes(data) if isinstance(n.get("mainEntity"), list)]
+        for node in nodes:
+            node["mainEntity"] = [q for q in node["mainEntity"]
+                                  if not _APP_QUESTION_RE.search(str(q.get("name", "") if isinstance(q, dict) else ""))]
+        return match.group(1) + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + match.group(3) if nodes else match.group(0)
+    return _LD_RE.sub(script, source)
+
+
 def neutral_article(source: str) -> str:
-    """證件照文章:付費版名稱換成泛稱,網址、檔名與 Snapport Lite 不動。"""
-    def words(text):
-        return NAME_RE.sub(NEUTRAL, text)
+    """證件照文章:拿掉付費版名稱、分享圖與提到它的句子;網址、檔名、程式碼與 Snapport Lite 不動。"""
+    heading = re.search(r"<h1[^>]*>(.*?)</h1>", source, re.S)
+    title = without_name(re.sub(r"<[^>]+>", "", heading.group(1))) if heading else ""
+    if _SHARE_RE.search(source):
+        source = re.sub(r'\s*<meta (?:property="og:image|name="twitter:image)[^>]*>', "", source)
+        source = re.sub(r'\s*<link rel="image_src"[^>]*>', "", source)
+        source = source.replace('content="summary_large_image"', 'content="summary"')
     out, last = [], 0
-    for match in re.finditer(r"<!--.*?-->|<style\b.*?</style>|<[^>]+>", source, re.S):
-        out.append(words(source[last:match.start()]) if not _in_script(out) else source[last:match.start()])
+
+    def words(text, before=""):
+        new = without_name(text)
+        if new.strip() or not text.strip():
+            return new
+        return html.escape(html.unescape(title)) or "iOS App Guide" if before.endswith(("<title>", "h1")) else new
+
+    for match in re.finditer(r"<!--.*?-->|<(style|script)\b.*?</\1>|<[^>]+>", source, re.S):
+        out.append(words(source[last:match.start()], source[max(0, last - 7):last]))
         tag = match.group(0)
         if re.match(r"<(?:meta|img|a|link|section|figure)\b", tag):
-            tag = re.sub(r'\b(content|alt|title|aria-label)="([^"]*)"',
-                         lambda m: m.group(0) if "/" in m.group(2) else f'{m.group(1)}="{words(m.group(2))}"', tag)
-        out.append(re.sub(r'\s+data-app-(?:store-id="6780575828"|key="snapport")', "", tag))
+            tag = re.sub(r'\b(content|alt|title|aria-label)="([^"]*)"', lambda m: m.group(0) if "://" in m.group(2) else
+                         f'{m.group(1)}="{words(m.group(2)) or (title if m.group(1) == "content" else "")}"'
+                         if NAME_RE.search(m.group(2)) else m.group(0), tag)
+        if not tag.startswith("<script"):
+            tag = re.sub(r'\s+data-app-(?:store-id="6780575828"|key="snapport")', "", tag)
+        out.append(tag)
         last = match.end()
     result = "".join(out) + source[last:]
 
@@ -329,19 +486,31 @@ def neutral_article(source: str) -> str:
 
         def walk(value):
             if isinstance(value, dict):
-                return {k: walk(v) for k, v in value.items()}
+                if any(isinstance(v, str) and _SHARE_RE.search(v) for v in value.values()):
+                    return None
+                return {k: v for k, v in ((k, walk(v)) for k, v in value.items()) if v is not None}
             if isinstance(value, list):
-                return [walk(v) for v in value]
-            return words(value) if isinstance(value, str) and not re.fullmatch(r"\S*/\S*", value) else value
+                return [v for v in map(walk, value) if v is not None]
+            if isinstance(value, str) and _SHARE_RE.search(value):
+                return None
+            if isinstance(value, str) and NAME_RE.search(value) and not re.fullmatch(r"\S*/\S*", value):
+                return html.unescape(without_name(value)) or html.unescape(title) or None
+            return value
         fixed = walk(data)
         if fixed == data:
             return match.group(0)
+        if not fixed:
+            return ""
         return match.group(1) + json.dumps(fixed, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + match.group(3)
-    return _LD_RE.sub(ld, result)
-
-
-def _in_script(parts: list[str]) -> bool:
-    return bool(parts) and parts[-1].startswith("<script")
+    result = _LD_RE.sub(ld, result)
+    for old, new in _APP_TAILS:
+        result = result.replace(old, new)
+    # 文字拿光的段落、清單項、連結與小標不留空殼。
+    previous = None
+    while previous != result:
+        previous = result
+        result = re.sub(r"\s*<(p|li|a|h2|h3|strong|small|em)\b[^>]*>\s*</\1>", "", result)
+    return result
 
 
 # ---------------------------------------------------------------- 純文字格式
@@ -350,11 +519,22 @@ def fix_lines(source: str, row: dict | None) -> str:
     """Markdown／llms 清單:同一行提到付費版又帶證件字,就只留名稱、連結與新文案。"""
     out, own = [], False
     for line in source.split("\n"):
+        if links_retired(line):
+            continue
+        if re.match(r"\s+\S", line):
+            pass  # 縮排的子項跟著上一個條目
+        elif re.match(r"[-*] ", line):
+            own = bool(REF_RE.search(line)) and not LITE_RE.search(line)
         if re.match(r"#{1,4} ", line):
             own = bool(NAME_RE.search(line)) and not LITE_RE.search(line)
         mine = (REF_RE.search(line) or NAME_RE.search(_URL_RE.sub(" ", line)) or own) and not LITE_RE.search(line)
         if not mine or not intent(line):
             out.append(line)
+            continue
+        if re.match(r"\s+- ", line):
+            # 條目下的子項:對象說明整行拿掉;Google Play 那行只留連結(安卓版還沒改版,不替它寫新功能)。
+            if PACKAGE in line:
+                out.append(re.sub(r"(\([^()\s]*com\.snapport\.app[^()\s]*\)).*$", r"\1", line))
             continue
         name = row["name"] if row else "Snapport"
         line = re.sub(r"\[([^\]]*)\]\(", lambda m: f"[{name}](" if intent(m.group(1)) else m.group(0), line)
@@ -371,7 +551,7 @@ def fix_lines(source: str, row: dict | None) -> str:
                     used = True
                 else:
                     kept.append("")
-            line = "".join(kept).rstrip()
+            line = "".join(kept).rstrip().replace(" — the calm, private way", "")
         if not intent(line):
             out.append(line)
     return "\n".join(out)
@@ -380,6 +560,8 @@ def fix_lines(source: str, row: dict | None) -> str:
 def fix_xml(source: str, row: dict | None) -> str:
     def block(match):
         whole = match.group(0)
+        if match.group(1) == "url" and links_retired(re.search(r"<loc>(.*?)</loc>|$", whole, re.S).group(1) or ""):
+            return ""
         if not (REF_RE.search(whole) or NAME_RE.search(_URL_RE.sub(" ", whole))) or LITE_RE.search(whole) or not intent(whole):
             return whole
 
@@ -495,20 +677,233 @@ def drop_article_links(source: str) -> str:
     return result
 
 
+def retire_page(relative: str, source: str) -> str:
+    """不索引的轉址頁:回該語言首頁。檔案與網址都在,原稿在倉庫裡不動。"""
+    lang = relative.split("/")[0]
+    home = f"{SITE}/{lang}/index.html" if lang in copy_rows() else f"{SITE}/index.html"
+    code = re.search(r'<html[^>]*\blang="([^"]+)"', source[:2000])
+    note = re.search(r'<p class="first-party-disclosure".*?</p>', source, re.S)
+    return f"""<!DOCTYPE html>
+<html lang="{html.escape(code.group(1)) if code else "en"}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iOS App Guide</title>
+<meta name="robots" content="noindex,follow">
+<meta name="iag-retired" content="snapport-general-photo">
+<meta http-equiv="refresh" content="0; url={home}">
+<link rel="stylesheet" href="/ios-app-guide/assets/guide-premium-v1.css">
+</head><body>
+{note.group(0) if note else ""}
+<main class="wrap"><h1>iOS App Guide</h1><p><a href="{home}">{home}</a></p></main>
+</body></html>
+"""
+
+
+def retained_page(relative: str, source: str, row: dict) -> str:
+    """主控台有曝光、留收錄的兩頁:標題、描述、結構化資料與內文換成 data/ 裡補足的內容,頁首頁尾沿用。"""
+    page = json.loads((_DATA / "snapport_retained_pages.json").read_text(encoding="utf-8"))[
+        policy()["retained_pages"][relative]]
+    url, esc = f"{SITE}/{relative}", html.escape
+    store = "https://apps.apple.com/us/app/id6780575828?pt=118326163&ct=geo_pick&mt=8"
+    paid = page["mentions_app"]
+    data = [{"@context": "https://schema.org", "@type": "Article", "headline": page["title"],
+             "description": page["description"], "url": url, "mainEntityOfPage": url,
+             "dateModified": page["updated"], "inLanguage": "en",
+             "author": {"@type": "Organization", "name": "Lumi Studio"}},
+            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+                for q, a in page["faq"]]}]
+    if paid:
+        data[0]["about"] = {"@type": "MobileApplication", "@id": f"https://apps.apple.com/app/id{APP_ID}",
+                            "name": row["name"], "operatingSystem": "iOS",
+                            "applicationCategory": "PhotographyApplication", "url": store,
+                            "description": row["promotionalText"], "featureList": bullets(row)}
+    body = [f"<h1>{esc(page['h1'])}</h1>"]
+    for block in page["body"]:
+        if "h2" in block:
+            body.append(f"<h2>{esc(block['h2'])}</h2>")
+        elif "ul" in block:
+            body.append("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in block["ul"]) + "</ul>")
+        elif "links" in block:
+            body.append("<ul>" + "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a></li>'
+                                         for t, u in block["links"]) + "</ul>")
+        elif "store" in block:
+            body.append(f'<p><a class="cta" href="{esc(store)}" rel="nofollow noopener">{esc(block["store"])}</a></p>')
+        else:
+            body.append(f"<p>{esc(block['p'])}</p>")
+    body.append("<h2>Frequently asked questions</h2>")
+    body += [f'<details class="faq"><summary><strong>{esc(q)}</strong></summary><p>{esc(a)}</p></details>'
+             for q, a in page["faq"]]
+    body.append(f'<p class="disclosure">{esc(page["disclosure"])}</p>')
+    note = re.search(r'<p class="first-party-disclosure".*?</p>', source, re.S)
+    feeds = "\n".join(re.findall(r'<link rel="alternate" type="application/(?:atom|rss|feed)[^>]*>', source))
+    banner = f'<meta name="apple-itunes-app" content="app-id={APP_ID}">\n' if paid else ""
+    ld = "\n".join('<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
+                   + "</script>" for d in data)
+    inner = "\n".join(body)
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(page["title"])}</title>
+<meta name="description" content="{esc(page["description"])}">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{esc(page["title"])}">
+<meta property="og:description" content="{esc(page["description"])}">
+<meta property="og:url" content="{url}">
+{banner}<link rel="stylesheet" href="/ios-app-guide/assets/guide-premium-v1.css">
+{ld}
+{feeds}
+</head><body>
+{note.group(0) if note else ""}
+<main class="wrap">
+<p><a href="{SITE}/en-US/index.html">← App Guide</a></p>
+{inner}
+</main>
+</body></html>
+"""
+
+
+_PLAY_HREF = r'<a\b[^>]*\bhref="[^"]*play\.google\.com/[^"]*com\.snapport\.app(?![\w.])[^"]*"[^>]*>.*?</a>'
+
+
+def drop_play(source: str) -> str:
+    """自家頁拿掉 Google Play:按鈕、「Also on Android」整段、評分連結、結構化資料。"""
+    source = re.sub(r'\s*<(p|a|div|li)\b[^>]*\bdata-android-play="com\.snapport\.app"[^>]*>.*?</\1>', "", source, flags=re.S)
+    source = re.sub(rf"\s*(?:·|\|)\s*{_PLAY_HREF}", "", source, flags=re.S)
+    source = re.sub(rf"\s*<li\b[^>]*>\s*{_PLAY_HREF}\s*</li>", "", source, flags=re.S)
+    source = re.sub(rf"\s*{_PLAY_HREF}", "", source, flags=re.S)
+    source = re.sub(r'\s*<meta name="google-play-app"[^>]*>', "", source)
+
+    def play(value) -> bool:
+        return isinstance(value, str) and PACKAGE in value
+
+    def walk(value):
+        if isinstance(value, dict):
+            if any(play(v) for k, v in value.items() if k in ("@id", "url", "installUrl", "downloadUrl", "target",
+                                                              "urlTemplate", "value")):
+                return None
+            out = {}
+            for key, item in value.items():
+                item = walk(item)
+                if item is not None:
+                    out[key] = re.sub(r"\s*(?:,|&|/|and)\s*Android\b.*|^Android\b(?:\s*,\s*)?", "", item) \
+                        if key == "operatingSystem" and isinstance(item, str) else item
+            return out
+        if isinstance(value, list):
+            return [v for v in map(walk, value) if v is not None]
+        return None if play(value) else value
+
+    def script(match):
+        if PACKAGE not in match.group(2):
+            return match.group(0)
+        try:
+            data = walk(json.loads(match.group(2)))
+        except ValueError:
+            return match.group(0)
+        return "" if data in (None, [], {}) else (match.group(1) + json.dumps(data, ensure_ascii=False)
+                                                  .replace("</", "<\\/") + match.group(3))
+    return _LD_RE.sub(script, source)
+
+
+def drop_article_items(source: str, relative: str, row: dict | None) -> str:
+    """自家頁結構化資料的清單(ItemList、問答):連到證件照文章或字面是證件照的項目拿掉,空了就改連介紹頁。"""
+    own = f"{SITE}/{relative}"
+    guide = re.sub(r"hubs/snapport\.html$", "snapport.html", own)
+    if relative == "hubs/snapport.html":
+        guide = f"{SITE}/en-US/snapport.html"
+
+    def article(value) -> bool:
+        if isinstance(value, dict):
+            texts = [v for v in value.values() if isinstance(v, str)]
+            texts += [v.get("@id", "") + " " + str(v.get("name", "")) for v in value.values() if isinstance(v, dict)]
+        else:
+            texts = [value] if isinstance(value, str) else []
+        for text in texts:
+            for path in _PAGE_URL_RE.findall(text):
+                if f"{SITE}/{path}" != own and gate.has_intent(re.sub(r"[-_/.]", " ", path)):
+                    return True
+            if "://" not in text and intent(text) and isinstance(value, dict) \
+                    and value.get("@type") in ("ListItem", "Question", "WebPage", "Article"):
+                return True
+        return False
+
+    def walk(value):
+        if isinstance(value, dict):
+            out = {k: walk(v) for k, v in value.items()}
+            items = value.get("itemListElement")
+            if isinstance(items, list) and value.get("@type") != "BreadcrumbList" and out["itemListElement"] != items:
+                kept = out["itemListElement"] or [{"@type": "ListItem", "url": guide,
+                                                   "name": row["name"] if row else "Snapport"}]
+                for index, item in enumerate(kept, 1):
+                    if isinstance(item, dict):
+                        item["position"] = index
+                out["itemListElement"] = kept
+                if "numberOfItems" in out:
+                    out["numberOfItems"] = len(kept)
+            return out
+        if isinstance(value, list):
+            return [walk(v) for v in value if not article(v)]
+        return value
+
+    def script(match):
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        if isinstance(data, dict) and data.get("@type") == "BreadcrumbList":
+            return match.group(0)
+        fixed = walk(data)
+        if fixed == data:
+            return match.group(0)
+        return match.group(1) + json.dumps(fixed, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + match.group(3)
+    return _LD_RE.sub(script, source)
+
+
+def set_description(source: str, row: dict) -> str:
+    """主題頁的描述一律用該語推廣文字,不靠詞表判斷。"""
+    new = html.escape(row["promotionalText"])
+    source = re.sub(r'(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m.group(1) + new, source)
+
+    def script(match):
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        if not (isinstance(data, dict) and data.get("@type") in ("CollectionPage", "WebPage") and "description" in data):
+            return match.group(0)
+        data["description"] = row["promotionalText"]
+        return match.group(1) + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + match.group(3)
+    return _LD_RE.sub(script, source)
+
+
 def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
+    if retired(relative):
+        return retire_page(relative, source), "不索引"
+    if relative in policy()["retained_pages"]:
+        return retained_page(relative, source, rows["en-US"]), "補內容"
     row = row_for(relative, source, rows)
+    source = re.sub(r"<li\b[^>]*>(?:(?!</li>|<li\b).)*</li>", lambda m: "" if links_retired(m.group(0)) else m.group(0),
+                    source, flags=re.S)
     if relative.endswith("guides/snapport.html"):
         if row is None:
             return source, ""
         result = fix_guide(source, row)
+        if not policy()["own_page_play_links"]:
+            result = drop_play(result)
         return _fix_attributes(_fix_ld(result, row, True), row, True), "指南頁"
     if is_article(relative, source):
+        if relative.endswith(_APP_ARTICLES):
+            source = drop_app_article(source)
         with paid_only():
             result = gate.clean_html(unlink_own_pages(drop_cards(_OLD_FEATURES_RE.sub("", source))), relative)
         return neutral_article(drop_app_data(result)), "文章"
     original = source
     if own_page(relative):
-        source = drop_article_links(source)
+        source = drop_article_items(drop_article_links(source), relative, row)
+        if not policy()["own_page_play_links"]:
+            source = drop_play(source)
+        if row and "hubs/" in relative:
+            source = set_description(source, row)
         if row and "hubs/" in relative:
             # 主題頁的問答清單全是證件照文章;拿掉後改連介紹頁(那裡有這款的常見問題),不留空卡片。
             guide = re.sub(r"hubs/snapport\.html$", "snapport.html", f"{SITE}/{relative}")
@@ -519,6 +914,9 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     if not intent(page_text(source)):
         return source, "自家頁" if source != original else ""
     whole = own_page(relative)
+    if whole:
+        # 首屏卡片的關鍵字小標:只要有一個是舊證件關鍵字,整排就是舊的(「student」「badge photo」不在詞表裡)。
+        source = _FACTS_RE.sub(lambda m: "" if intent(page_text(m.group(0))) else m.group(0), source)
     result = _fix_attributes(_fix_entries(_fix_ld(source, row, whole), row, whole), row, whole)
     if not whole and not is_directory(relative, source) and intent(page_text(result)):
         with paid_only():
@@ -527,6 +925,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     return result, "自家頁" if whole else "換字" if result != original else ""
 
 
+_FACTS_RE = re.compile(r'\s*<div class="iag-decision-card__facts">(?:(?!</div>).)*</div>', re.S)
 _CARD_TAGS = frozenset(("li", "tr", "div", "section", "article", "figure"))
 
 

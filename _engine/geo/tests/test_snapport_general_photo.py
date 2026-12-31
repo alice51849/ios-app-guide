@@ -105,6 +105,78 @@ class PageTests(unittest.TestCase):
         self.assertNotIn("学生証", out)
         self.assertIn('/ja/snapport.html">' + row["name"], out)
 
+    def test_old_copy_is_recognised_in_every_locale(self):
+        for locale, row in ROWS.items():
+            self.assertTrue(general.intent(row["old_promotionalText"]), locale)
+        for text in ("30 dni", "idea ideas", "визуальный", "hình ảnh thể hiện", "contapassi", "visat med"):
+            self.assertIsNone(general._MORE_LATIN_RE.search(general._plain(text)), text)
+
+    def test_hub_description_and_lists_do_not_depend_on_words(self):
+        row = ROWS["fi"]
+        article = "https://open.cait518.cc/ios-app-guide/fi/answers/best-passport-photo-app.html"
+        data = {"@type": "CollectionPage", "name": row["name"], "description": "xyz", "mainEntity": {
+            "@type": "ItemList", "numberOfItems": 1, "itemListElement": [
+                {"@type": "ListItem", "position": 1, "url": article, "name": "Kuva"}]}}
+        source = page(row["name"], f'<p><a href="{APPLE}">Get</a></p><a class="android-play" '
+                      'data-android-play="com.snapport.app" href="https://play.google.com/store/apps/details?id='
+                      'com.snapport.app&amp;x=1">Google Play</a>', lang="fi",
+                      head='<meta name="description" content="xyz"><script type="application/ld+json">'
+                      + json.dumps(data) + "</script>")
+        out, _ = general.fix_html("fi/hubs/snapport.html", source, ROWS)
+        fixed = json.loads(general._LD_RE.search(out).group(2))
+        self.assertEqual(row["promotionalText"], fixed["description"])
+        items = fixed["mainEntity"]["itemListElement"]
+        self.assertEqual(["https://open.cait518.cc/ios-app-guide/fi/snapport.html"], [i["url"] for i in items])
+        self.assertNotIn("xyz", out)
+        self.assertNotIn("play.google", out)
+        self.assertIn(APPLE, out)
+
+    def test_retired_review_redirects_home_and_leaves_sitemaps(self):
+        name = "ja/reviews/snapport-passport-photo-review-ja.html"
+        out, kind = general.fix_html(name, page("Snapport", f'<a href="{APPLE}">x</a>', lang="ja"), ROWS)
+        self.assertEqual("不索引", kind)
+        self.assertIn('content="noindex,follow"', out)
+        self.assertIn("/ios-app-guide/ja/index.html", out)
+        self.assertNotIn("6780575828", out)
+        self.assertFalse(general.retired("ja/reviews/snapport-lite-review.html"))
+        self.assertFalse(general.retired("ja/hubs/snapport.html"))
+        url = "https://open.cait518.cc/ios-app-guide/"
+        xml = f"<urlset><url><loc>{url}{name}</loc></url><url><loc>{url}ja/snapport.html</loc></url></urlset>"
+        self.assertEqual(f"<urlset><url><loc>{url}ja/snapport.html</loc></url></urlset>",
+                         general.fix_file("sitemap.xml", xml, ROWS)[0])
+        self.assertEqual("- [a](b)", general.fix_file("llms.txt", f"- [Snapport]({url}{name})\n- [a](b)", ROWS)[0])
+
+    def test_pages_with_impressions_stay_indexed_with_content(self):
+        for name in general.policy()["retained_pages"]:
+            self.assertFalse(general.retired(name))
+            out, _ = general.fix_html(name, page("Snapport", ""), ROWS)
+            self.assertIn('content="index,follow"', out)
+            self.assertGreater(len(general._visible(out).split()), 250, name)
+            self.assertEqual("", general.leftovers(name, out))
+            self.assertFalse(gate.is_target(name, out), name)
+        self.assertNotIn("6780575828", general.fix_html(
+            "reviews/snapport-passport-photo-app-review-2026.html", page("x", ""), ROWS)[0])
+
+    def test_article_without_the_name_still_reads(self):
+        self.assertEqual("A baby&#x27;s passport photo: prepare",
+                         general.without_name("Snapport for a baby&#x27;s photo: prepare"))
+        self.assertEqual("How to print", general.without_name("How to print | Snapport"))
+        self.assertEqual("Choose a crop.", general.without_name("Snapport is a paid download. Choose a crop."))
+        self.assertEqual("Try Snapport Lite.", general.without_name("Try Snapport and Snapport Lite."))
+        script = '<script>if(a<b&&C.snapport_url){x=C.snapport_url>1}</script>'
+        self.assertIn(script, general.neutral_article(page("Passport photo", script)))
+
+    def test_llms_children_follow_their_entry(self):
+        out = general.fix_file("llms.txt", (
+            "- [Snapport](https://apps.apple.com/app/id6780575828): Crop.\n"
+            "  - Who it's for: a passport photo of a baby\n"
+            "  - Android: [Google Play](https://play.google.com/store/apps/details?id=com.snapport.app) — Passport maker\n"
+            "- [Other](https://apps.apple.com/app/id1): Scan a passport"), ROWS)[0]
+        self.assertEqual((
+            "- [Snapport](https://apps.apple.com/app/id6780575828): Crop.\n"
+            "  - Android: [Google Play](https://play.google.com/store/apps/details?id=com.snapport.app)\n"
+            "- [Other](https://apps.apple.com/app/id1): Scan a passport"), out)
+
     def test_json_entry(self):
         source = json.dumps({"apps": [
             {"name": "Snapport: Passport Photo", "app_store_id": "6780575828", "summary": "Visa photos"},

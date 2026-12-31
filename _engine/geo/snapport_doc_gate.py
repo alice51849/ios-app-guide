@@ -169,8 +169,8 @@ def is_target(relative: str, source: str) -> bool:
     if not STORE_RE.search(source) or f'<meta name="{REPOSITIONED}"' in source:
         return False
     # 付費版 1.2.7 起自家頁已是一般照片文案(snapport_general_photo 先跑):整頁沒有證件字就留鈕。
-    if _own_page(relative) and IDS[1] not in source:
-        import snapport_general_photo as general
+    import snapport_general_photo as general
+    if (_own_page(relative) or relative in general.policy()["retained_pages"]) and IDS[1] not in source:
         if not general.intent(general.page_text(source)):
             return False
     if relative in NAMED_PAGES or _topic_page(relative):

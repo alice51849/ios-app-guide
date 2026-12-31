@@ -56,7 +56,7 @@ _URL_RE = re.compile(r"(?:https?://|/ios-app-guide/)[^\s\"'<>)\\]+|[\w./-]+\.(?:
 # gate 的詞表缺加泰隆尼亞、捷克、芬蘭、印度多語、烏爾都等,也沒有各語的詞尾變化與「證件照」說法。
 # 只補在這支(不改 gate,Snapport Lite 的線上行為不變);比對前先去重音、去零寬連接字元。
 _MORE_LATIN = (
-    r"passaports?", r"fot\w* (?:de |per a |per al )?visats?", r"fot\w* d.identitat", r"document d.identitat", r"photos? d.identite", r"pieces? d.identite",
+    r"id[ -]photoprint", r"passaports?", r"fot\w* (?:de |per a |per al )?visats?", r"fot\w* d.identitat", r"document d.identitat", r"photos? d.identite", r"pieces? d.identite",
     r"fot\w* (?:de |tipo |para |do |a |pro )?(?:identifica\w*|identidad\w*|identidade|carnet?|visto|visado|visa|documentos?|passe|dni|rg|cnh)",
     r"fot\w* tipo passe", r"fototessera\w*", r"fot\w* (?:per )?(?:visto|documenti|id)", r"id[- ]?(?:kuv|fot|bild|billed|kort|kep)\w*",
     r"cestovn\w* pas\w*", r"pasov\w* (?:fot|snim|obraz)\w*", r"fot\w* pasov\w*", r"vizum\w*", r"viza", r"vizu", r"vize", r"vizov\w*", r"obcansk\w*", r"obciansk\w*",
@@ -649,7 +649,7 @@ def drop_article_links(source: str) -> str:
         href = node.attrs.get("href", "")
         if node.tag != "a" or "apps.apple" in href or "play.google" in href:
             return False
-        return gate.has_intent(re.sub(r"[-_/.]", " ", re.sub(r"^https?://[^/]+", "", href)))
+        return links_retired(href) or gate.has_intent(re.sub(r"[-_/.]", " ", re.sub(r"^https?://[^/]+", "", href)))
 
     def visit(node):
         if node.tag in ("script", "style", "head"):
@@ -820,7 +820,7 @@ def drop_article_items(source: str, relative: str, row: dict | None) -> str:
             texts = [value] if isinstance(value, str) else []
         for text in texts:
             for path in _PAGE_URL_RE.findall(text):
-                if f"{SITE}/{path}" != own and gate.has_intent(re.sub(r"[-_/.]", " ", path)):
+                if f"{SITE}/{path}" != own and (retired(path) or gate.has_intent(re.sub(r"[-_/.]", " ", path))):
                     return True
             if "://" not in text and intent(text) and isinstance(value, dict) \
                     and value.get("@type") in ("ListItem", "Question", "WebPage", "Article"):

@@ -61,8 +61,8 @@ class PageTests(unittest.TestCase):
         self.assertTrue(gate.is_target("en-US/snapport.html", source))
 
     def test_directory_changes_only_the_paid_entry(self):
-        others = "".join(f'<li><a href="https://apps.apple.com/us/app/id67850047{n}">Resume photo {n}</a></li>'
-                         for n in (70, 71, 72, 73))
+        others = "".join(f'<li><a href="https://apps.apple.com/us/app/id67850047{n:02d}">Resume photo {n}</a></li>'
+                         for n in range(60, 85))
         source = page("All apps", (
             f'<ul><li><a href="{APPLE}">Snapport</a> Passport and visa photos</li>'
             f'<li><a href="{LITE}">Snapport Lite</a> Passport size crops</li>{others}</ul>'))
@@ -71,6 +71,27 @@ class PageTests(unittest.TestCase):
         self.assertIn("Passport size crops", out)
         self.assertIn("Resume photo 70", out)
         self.assertEqual("", general.leftovers("index.html", out))
+
+    def test_short_index_with_document_articles_loses_the_paid_app(self):
+        source = page("Answers", (
+            f'<ul><li><a href="{APPLE}">Snapport</a> print sizes</li><li><a href="{OTHER}">Other</a></li>'
+            '<li><a href="passport-photo.html">Passport photo at home</a></li></ul>'))
+        out, _ = general.fix_html("en-US/answers/index.html", source, ROWS)
+        self.assertNotIn("6780575828", out)
+        self.assertIn("Passport photo at home", out)
+        self.assertIn(OTHER, out)
+
+    def test_market_without_store_link_loses_the_app_object(self):
+        head = ('<script type="application/ld+json">{"@type":"MobileApplication","description":"Visa photos",'
+                '"identifier":{"value":"6780575828"}}</script>')
+        out, _ = general.fix_html("bn-BD/answers/visa.html", page("Visa photo", "<p>Tips.</p>", head), ROWS)
+        self.assertNotIn("6780575828", out)
+        self.assertIn("Tips.", out)
+
+    def test_decision_page_keeps_its_button_past_the_gate(self):
+        row = ROWS["ja"]
+        source = page(row["name"], f'<p>{row["promotionalText"]}</p><p><a href="{APPLE}">Get</a></p>', lang="ja")
+        self.assertFalse(gate.is_target("apps/snapport/decision/l/ja/index.html", source))
 
     def test_json_entry(self):
         source = json.dumps({"apps": [

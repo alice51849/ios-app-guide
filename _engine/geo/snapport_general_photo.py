@@ -504,7 +504,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     if is_article(relative, source):
         with paid_only():
             result = gate.clean_html(unlink_own_pages(drop_cards(source)), relative)
-        return neutral_article(result), "文章"
+        return neutral_article(drop_app_data(result)), "文章"
     original = source
     if own_page(relative):
         source = drop_article_links(source)
@@ -515,7 +515,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     if not whole and not is_directory(relative, source) and intent(page_text(result)):
         with paid_only():
             dropped = gate.clean_html(result, "general/" + relative.replace("snapport", "app"))
-        return neutral_article(dropped), "拿掉付費版"
+        return neutral_article(drop_app_data(dropped)), "拿掉付費版"
     return result, "自家頁" if whole else "換字" if result != original else ""
 
 
@@ -557,13 +557,40 @@ def drop_cards(source: str) -> str:
     return "".join(out) + source[last:]
 
 
+def drop_app_data(source: str) -> str:
+    """沒有上架的市場沒有商店連結,結構化資料只剩 App 編號:付費版的 App 物件整個拿掉。"""
+    def paid(value) -> bool:
+        return isinstance(value, dict) and bool(REF_RE.search(" ".join((
+            str(value.get("@id", "")), json.dumps(value.get("identifier", "")), str(value.get("app_store_id", ""))))))
+
+    def walk(value):
+        if isinstance(value, dict):
+            return {k: walk(v) for k, v in value.items() if not paid(v)}
+        if isinstance(value, list):
+            return [walk(v) for v in value if not paid(v)]
+        return value
+
+    def script(match):
+        if not REF_RE.search(match.group(2)):
+            return match.group(0)
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        if paid(data):
+            return ""
+        return (match.group(1) + json.dumps(walk(data), ensure_ascii=False, separators=(",", ":"))
+                .replace("</", "<\\/") + match.group(3))
+    return _LD_RE.sub(script, source)
+
+
 def is_directory(relative: str, source: str) -> bool:
-    """多款並列的目錄頁:只看付費版自己的條目,別款(例如履歷、Snapport Lite)的字不算。"""
-    return (relative.rsplit("/", 1)[-1] in DIRECTORY_NAMES or relative.rsplit("/", 1)[-1].startswith("browse")
-            or len(set(re.findall(r"apps\.apple\.com/[^\"'\s<>]*id(\d{9,10})", source))) >= 4)
+    """全款並列的目錄頁:只看付費版自己的條目,別款(例如履歷、Snapport Lite)的字不算。
+    只列幾款的索引、比較頁不算目錄:那裡還有證件照文章的連結,就把付費版拿掉。"""
+    return len(set(re.findall(r"apps\.apple\.com/[^\"'\s<>]*id(\d{9,10})", source))) >= DIRECTORY_MIN_APPS
 
 
-DIRECTORY_NAMES = frozenset(("index.html", "about.html", "find-app.html", "priority.html"))
+DIRECTORY_MIN_APPS = 20
 
 
 def entry_text(source: str) -> list[str]:

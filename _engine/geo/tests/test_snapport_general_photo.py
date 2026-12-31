@@ -7,6 +7,7 @@ import unittest
 GEO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(GEO))
 import snapport_doc_gate as gate  # noqa: E402
+import android_play
 import snapport_general_photo as general  # noqa: E402
 
 APPLE = "https://apps.apple.com/us/app/id6780575828?pt=1&amp;ct=x&amp;mt=8"
@@ -289,6 +290,33 @@ class PageTests(unittest.TestCase):
         item = "<item><guid>{}</guid><title>{}</title><link>https://apps.apple.com/app/id6780575828</link></item>"
         self.assertEqual("", general.leftovers("data/a.rss.xml", item.format(row["record_id"], "Crop")))
         self.assertNotEqual("", general.leftovers("data/a.rss.xml", item.format(row["record_id"], "Visa photo")))
+
+    def test_index_cards_to_retired_pages_go_away_whole(self):
+        site = "https://open.cait518.cc/ios-app-guide/"
+        card = '<article class="card"><a class="poster" href="%s"></a><h2>%s</h2></article>'
+        body = (card % (site + "videos/ja/snapport.html", "Visa photo") + card % (site + "videos/ja/picclear.html", "Free space")
+                + f'<a class="lang-link" href="{site}review-hubs/snapport-review-all-languages.html">Review</a>')
+        items = [{"@type": "ListItem", "position": i, "url": f"{site}videos/ja/{key}.html"} for i, key in enumerate(("snapport", "picclear"), 1)]
+        body += '<script type="application/ld+json">%s</script>' % json.dumps(
+            {"@type": "ItemList", "numberOfItems": 2, "itemListElement": items})
+        out = general.fix_file("videos/index.html", page("Videos", body), ROWS)[0]
+        self.assertEqual(1, out.count("<article"))
+        self.assertIn("Free space", out)
+        self.assertFalse(general.links_retired(out))
+        self.assertIn('"numberOfItems":1', out)
+        self.assertIn('"position":1,"url":"%svideos/ja/picclear.html"' % site, out)
+
+    def test_swedish_download_button_is_not_a_visa(self):
+        self.assertFalse(general.intent("Visa på App Store"))
+        self.assertTrue(general.intent("Foto till visa"))
+
+    def test_android_line_drops_the_old_short_description(self):
+        entry = {"play_url": "https://play.google.com/x", "ios_name": "Snapport",
+                 "copy": {"en-US": {"title": "Snapport: X", "short_description": "Passport photo maker"}}}
+        line = android_play.llms_line("snapport", {"snapport": entry})
+        self.assertIn("play.google.com", line)
+        self.assertNotIn("Passport", line)
+        self.assertIn("Passport", android_play.llms_line("snapportlite", {"snapportlite": entry}))
 
     def test_size_dataset_page_does_not_promote_the_paid_app(self):
         source = (GEO / "gen_data_hub.py").read_text(encoding="utf-8")

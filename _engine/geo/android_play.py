@@ -534,10 +534,14 @@ def display_name(key: str, entry: dict) -> str:
     return re.split(r"\s*[:：|｜]\s*|\s+[-–—]\s+", title, maxsplit=1)[0].strip() or title
 
 
+PLAIN_SENTENCE_KEYS = frozenset({"snapport"})
+
+
 def android_sentence(key: str, entry: dict) -> str:
     """Plain English sentence for the Android edition (no feature claims)."""
     name = display_name(key, entry)
-    short = _copy(entry).get("short_description")
+    # iOS 版已改定位、安卓版還沒改的 App,不把安卓的舊短說明接到 iOS 條目下(只留名稱與連結)。
+    short = None if key in PLAIN_SENTENCE_KEYS else _copy(entry).get("short_description")
     sentence = f"{name} is also available for Android on Google Play"
     return f"{sentence}: {short.rstrip('.')}." if short else f"{sentence}."
 

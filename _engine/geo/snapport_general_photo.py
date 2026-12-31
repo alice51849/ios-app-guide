@@ -62,7 +62,8 @@ _EXTRA_RE = re.compile(
     r"face[- ]?(?:align\w*|detect\w*|guide\w*)|head[- ]?top|eye[- ]?line|chin guide|ảnh thẻ|ảnh ID|"
     r"(?<![0-9])(?:2\s*[x×*]\s*2|3\s*[x×]\s*4|35\s*[x×]\s*45|45\s*[x×]\s*35|33\s*[x×]\s*48|"
     r"50\s*[x×]\s*70|51\s*[x×]\s*51)(?![0-9])", re.I)
-_EYES_RE = re.compile(r"\b[Oo]či\b")
+# 瑞典文下載鈕「Visa på App Store」的 visa 是「顯示」,不是簽證。
+_EYES_RE = re.compile(r"\b[Oo]či\b|\bVisa på App Store\b")
 _URL_RE = re.compile(r"(?:https?://|/ios-app-guide/)[^\s\"'<>)\\]+|[\w./-]+\.(?:html|svg|jpg|png|json|xml|md)\b")
 # gate 的詞表缺加泰隆尼亞、捷克、芬蘭、印度多語、烏爾都等,也沒有各語的詞尾變化與「證件照」說法。
 # 只補在這支(不改 gate,Snapport Lite 的線上行為不變);比對前先去重音、去零寬連接字元。
@@ -1051,6 +1052,40 @@ def own_page_problem(relative: str, before: str, after: str, row: dict | None) -
     return ""
 
 
+def drop_retired_list_items(source: str) -> str:
+    """結構化清單裡通往不索引頁的項目拿掉,位置與總數重新編號,跟頁面上看到的卡片一致。"""
+    def walk(value):
+        if isinstance(value, list):
+            return [walk(v) for v in value]
+        if not isinstance(value, dict):
+            return value
+        out = {k: walk(v) for k, v in value.items()}
+        items = value.get("itemListElement")
+        if isinstance(items, list):
+            keep = [v for v in out["itemListElement"] if not (isinstance(v, dict) and links_retired(json.dumps(
+                [v.get("url"), v.get("item") if isinstance(v.get("item"), str) else (v.get("item") or {}).get("url")])))]
+            if len(keep) != len(items):
+                out["itemListElement"] = [{**v, "position": i} if "position" in v else v for i, v in enumerate(keep, 1)]
+                if "numberOfItems" in out:
+                    out["numberOfItems"] = len(keep)
+        return out
+
+    def script(match):
+        if not links_retired(match.group(2)):
+            return match.group(0)
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        return (match.group(1) + json.dumps(walk(data), ensure_ascii=False, separators=(",", ":"))
+                .replace("</", "<\\/") + match.group(3))
+    return _LD_RE.sub(script, source)
+
+
+_RETIRED_ITEM_RE = re.compile(r'<li\b[^>]*>(?:(?!</li>|<li\b).)*</li>|<article\b[^>]*>(?:(?!</article>|<article\b).)*</article>|'
+                              r'<a class="lang-link"[^>]*>(?:(?!</a>).)*</a>', re.S)
+
+
 def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     if retired(relative):
         return retire_page(relative, source), "不索引"
@@ -1058,8 +1093,9 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
         return retained_page(relative, source, rows["en-US"]), "補內容"
     row = row_for(relative, source, rows)
     source = re.sub(r"\(such as Snapport, (?=[A-Z])", "(such as ", source)  # 舉例清單只去掉這一款,不整句刪
-    source = re.sub(r"<li\b[^>]*>(?:(?!</li>|<li\b).)*</li>", lambda m: "" if links_retired(m.group(0)) else m.group(0),
-                    source, flags=re.S)
+    # 索引頁裡通往不索引頁的項目、影片卡片、按鈕整個拿掉,不留沒有標題的半張卡。
+    source = _RETIRED_ITEM_RE.sub(lambda m: "" if links_retired(m.group(0)) else m.group(0), source)
+    source = drop_retired_list_items(source)
     if relative.endswith("guides/snapport.html"):
         if row is None:
             return source, ""

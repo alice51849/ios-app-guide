@@ -658,7 +658,7 @@ def inject_html(source: str, apps: dict[str, dict]) -> str:
                 position = close + 4
             if english:
                 name = display_name(key, entry)
-                short = _copy(entry).get("short_description")
+                short = None if key in PLAIN_SENTENCE_KEYS else _copy(entry).get("short_description")
                 body = (f'Also on Android: <a href="{url}" rel="noopener">'
                         f"Get {html.escape(name)} on Google Play →</a>"
                         + (f" — {html.escape(short)}" if short else ""))

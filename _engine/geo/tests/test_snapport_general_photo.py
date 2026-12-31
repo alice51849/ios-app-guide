@@ -306,6 +306,14 @@ class PageTests(unittest.TestCase):
         self.assertIn('"numberOfItems":1', out)
         self.assertIn('"position":1,"url":"%svideos/ja/picclear.html"' % site, out)
 
+    def test_android_note_on_other_pages_is_link_only(self):
+        note = '<p class="android-play" data-android-play="com.snapport.app">Also on Android: <a href="https://play.google.com/x">Get Snapport on Google Play →</a>%s</p>'
+        source = page("Reviews", f'<p><a href="{APPLE}">Snapport</a></p>' + note % " — Passport photo maker")
+        self.assertIn("安卓列", general.leftovers("review-hubs/index.html", source))
+        out = general.fix_file("review-hubs/index.html", source, ROWS)[0]
+        self.assertIn(note % "", out)
+        self.assertEqual("", general.leftovers("review-hubs/index.html", out))
+
     def test_swedish_download_button_is_not_a_visa(self):
         self.assertFalse(general.intent("Visa på App Store"))
         self.assertTrue(general.intent("Foto till visa"))

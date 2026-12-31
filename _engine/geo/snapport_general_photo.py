@@ -977,6 +977,7 @@ def rebuild_intro(source: str, row: dict) -> str:
                    lambda m: m.group(1) + esc(row["name"]) + m.group(2) + esc(row["subtitle"]) + m.group(3), source, "intro title")
     lines = "".join(f"\n  <p>{esc(line.strip())}</p>" for line in row["description"].split("\n") if line.strip())
     # 「○○是什麼?」下面第一段是一句話介紹(名稱與副標已換),其餘到下一個小標為止都是商店描述。
+    source = source.replace("인쇄이란?", "인쇄란?")  # 韓文:母音結尾的詞不接「이」
     source = _once(r"(<main\b.*?<h2>[^<]*Snapport[^<]*</h2>\s*<p>[^<]*</p>)\s*(?:<p>[^<]*</p>\s*)*(?=<h2>)",
                    lambda m: m.group(1) + lines + "\n\n  ", source, "intro description")
     items = "".join(f"\n    <li>{esc(word)}</li>" for word in keywords(row)[:8])
@@ -1052,6 +1053,11 @@ def own_page_problem(relative: str, before: str, after: str, row: dict | None) -
     return ""
 
 
+# 別款頁、目錄頁的「Also on Android」只留連結:安卓版還是證件照定位,後面不可接舊短說明,也不可接 iOS 的新文案。
+_PLAY_NOTE_RE = re.compile(r'(<p class="android-play" data-android-play="com\.snapport\.app">(?:(?!</a>|</p>).)*</a>)'
+                           r'(?!</p>)(?:(?!</p>).)*</p>', re.S)
+
+
 def drop_retired_list_items(source: str) -> str:
     """結構化清單裡通往不索引頁的項目拿掉,位置與總數重新編號,跟頁面上看到的卡片一致。"""
     def walk(value):
@@ -1096,6 +1102,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     # 索引頁裡通往不索引頁的項目、影片卡片、按鈕整個拿掉,不留沒有標題的半張卡。
     source = _RETIRED_ITEM_RE.sub(lambda m: "" if links_retired(m.group(0)) else m.group(0), source)
     source = drop_retired_list_items(source)
+    source = _PLAY_NOTE_RE.sub(r"\1</p>", source)
     if relative.endswith("guides/snapport.html"):
         if row is None:
             return source, ""
@@ -1326,6 +1333,9 @@ def leftovers(relative: str, source: str) -> str:
     if not REF_RE.search(source):
         return ""
     if relative.endswith(".html"):
+        note = _PLAY_NOTE_RE.search(source)
+        if note:
+            return "安卓列後面還接著說明:" + _visible(note.group(0)).strip()[:120]
         chunks = entry_text(source) if is_directory(relative, source) and not own_page(relative) else [page_text(source)]
     else:
         chunks = [_SLUG_RE.sub(" ", _URL_RE.sub(" ", chunk)) for chunk in _data_chunks(relative, source)]

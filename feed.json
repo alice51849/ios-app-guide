@@ -1,7 +1,7 @@
 {
  "schema": "lumi.social-feed/v1",
  "date": "2026-12-31",
- "generated_at": "2026-12-31T08:40:17Z",
+ "generated_at": "2026-12-31T16:04:15Z",
  "items": {
   "bluesky": [
    {
@@ -137,46 +137,67 @@
    },
    {
     "kind": "clip",
-    "key": "dailymatelite/en",
+    "key": "mochidonestamp/en",
     "locale": "en",
-    "app": "dailymatelite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kdik5x.mp4",
-    "hook": "Your turn to speak…mind goes blank?",
-    "name": "DailyMate Lite: Speak Today",
-    "title": "Your turn to speak…mind goes blank? | 50-Language Travel Phrasebook | DailyMate Lite",
+    "app": "mochidonestamp",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8ebu6b.mp4",
+    "hook": "When did you last change the sheets?",
+    "name": "Mochi DoneStamp: Last Time",
+    "title": "When did you last change the sheets? | When Did I Last? Chore Tracker | Mochi DoneStamp",
     "tags": [
-     "#SpeakToday",
-     "#50LanguageTravelPhrasebook",
-     "#Greek",
-     "#DailyMateLite"
+     "#LastTime",
+     "#WhenDid",
+     "#LastChoreTracker",
+     "#MochiDoneStamp"
     ],
-    "caption": "Your turn to speak…mind goes blank?\n14 real-life topics\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play",
+    "caption": "When did you last change the sheets?\nDone? Tap once.\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play",
     "button": "Get it on the App Store",
     "variant": "a",
-    "alt": "DailyMate Lite: Speak Today — Your turn to speak…mind goes blank? — 14 real-life topics — 50-Language Travel Phrasebook",
-    "store": "https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite",
+    "alt": "Mochi DoneStamp: Last Time — When did you last change the sheets? — Done? Tap once. — When Did I Last? Chore Tracker",
+    "store": "https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6794725568?action=write-review"
+     "url": "https://apps.apple.com/app/id6790800323?action=write-review"
     },
     "keywords": [
-     "greek",
-     "japanese",
-     "italian",
-     "german",
-     "chinese",
-     "portuguese"
+     "maintenance",
+     "household",
+     "cleaning",
+     "filter",
+     "plant",
+     "sheets"
     ],
-    "keyline": "50-Language Travel Phrasebook",
+    "keyline": "When Did I Last? Chore Tracker",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "868dc392df4c559a",
+     "board": "0ba5cdec3a24a67c",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/newyear2027/2026-12-31",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261231.jpg",
+    "caption": "New Year 2027 1 day to go\nSet three goals for 2027\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards",
+    "title": "New Year 2027 1 day to go",
+    "alt": "CountDaysNow — New Year 2027 1 day to go — Set three goals for 2027 — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "New Year 2027 1 day to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -415,46 +436,67 @@
    },
    {
     "kind": "clip",
-    "key": "dailymatelite/en",
+    "key": "mochidonestamp/en",
     "locale": "en",
-    "app": "dailymatelite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kdik5x.mp4",
-    "hook": "Your turn to speak…mind goes blank?",
-    "name": "DailyMate Lite: Speak Today",
-    "title": "Your turn to speak…mind goes blank? | 50-Language Travel Phrasebook | DailyMate Lite",
+    "app": "mochidonestamp",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8ebu6b.mp4",
+    "hook": "When did you last change the sheets?",
+    "name": "Mochi DoneStamp: Last Time",
+    "title": "When did you last change the sheets? | When Did I Last? Chore Tracker | Mochi DoneStamp",
     "tags": [
-     "#SpeakToday",
-     "#50LanguageTravelPhrasebook",
-     "#Greek",
-     "#DailyMateLite"
+     "#LastTime",
+     "#WhenDid",
+     "#LastChoreTracker",
+     "#MochiDoneStamp"
     ],
-    "caption": "Your turn to speak…mind goes blank?\n14 real-life topics\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play",
+    "caption": "When did you last change the sheets?\nDone? Tap once.\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play",
     "button": "Get it on the App Store",
     "variant": "a",
-    "alt": "DailyMate Lite: Speak Today — Your turn to speak…mind goes blank? — 14 real-life topics — 50-Language Travel Phrasebook",
-    "store": "https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite",
+    "alt": "Mochi DoneStamp: Last Time — When did you last change the sheets? — Done? Tap once. — When Did I Last? Chore Tracker",
+    "store": "https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6794725568?action=write-review"
+     "url": "https://apps.apple.com/app/id6790800323?action=write-review"
     },
     "keywords": [
-     "greek",
-     "japanese",
-     "italian",
-     "german",
-     "chinese",
-     "portuguese"
+     "maintenance",
+     "household",
+     "cleaning",
+     "filter",
+     "plant",
+     "sheets"
     ],
-    "keyline": "50-Language Travel Phrasebook",
+    "keyline": "When Did I Last? Chore Tracker",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "868dc392df4c559a",
+     "board": "0ba5cdec3a24a67c",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/newyear2027/2026-12-31",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261231.jpg",
+    "caption": "New Year 2027 1 day to go\nSet three goals for 2027\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "New Year 2027 1 day to go",
+    "alt": "CountDaysNow — New Year 2027 1 day to go — Set three goals for 2027 — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "New Year 2027 1 day to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow"
    },
    {
     "kind": "card",
@@ -657,59 +699,60 @@
    },
    {
     "kind": "clip",
-    "key": "dailymatelite/en",
+    "key": "mochidonestamp/en",
     "locale": "en",
-    "app": "dailymatelite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kdik5x.mp4",
-    "hook": "14 real-life topics",
-    "name": "DailyMate Lite: Speak Today",
-    "title": "14 real-life topics | 50-Language Travel Phrasebook | DailyMate Lite",
+    "app": "mochidonestamp",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8ebu6b.mp4",
+    "hook": "Done? Tap once.",
+    "name": "Mochi DoneStamp: Last Time",
+    "title": "Done? Tap once. | When Did I Last? Chore Tracker | Mochi DoneStamp",
     "tags": [
-     "#SpeakToday",
-     "#50LanguageTravelPhrasebook",
-     "#Greek",
-     "#DailyMateLite"
+     "#LastTime",
+     "#WhenDid",
+     "#LastChoreTracker",
+     "#MochiDoneStamp"
     ],
-    "caption": "14 real-life topics\nHear it, then the reply\n50-Language Travel Phrasebook\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play\n\n#SpeakToday #50LanguageTravelPhrasebook #Greek #DailyMateLite",
+    "caption": "Done? Tap once.\nKnow what's due next\nWhen Did I Last? Chore Tracker\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play\n\n#LastTime #WhenDid #LastChoreTracker #MochiDoneStamp",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "DailyMate Lite: Speak Today — 14 real-life topics — Hear it, then the reply — 50-Language Travel Phrasebook",
-    "store": "https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite",
+    "alt": "Mochi DoneStamp: Last Time — Done? Tap once. — Know what's due next — When Did I Last? Chore Tracker",
+    "store": "https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6794725568?action=write-review"
+     "url": "https://apps.apple.com/app/id6790800323?action=write-review"
     },
     "keywords": [
-     "greek",
-     "japanese",
-     "italian",
-     "german",
-     "chinese",
-     "portuguese"
+     "maintenance",
+     "household",
+     "cleaning",
+     "filter",
+     "plant",
+     "sheets"
     ],
-    "keyline": "50-Language Travel Phrasebook",
+    "keyline": "When Did I Last? Chore Tracker",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "868dc392df4c559a",
+     "board": "0ba5cdec3a24a67c",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "youtube": {
-     "title": "14 real-life topics | DailyMate Lite #Shorts",
-     "description": "14 real-life topics\nHear it, then the reply\n50-Language Travel Phrasebook\n\nDailyMate Lite: Speak Today\nApp Store: https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6794725568?action=write-review\n\ngreek · japanese · italian · german · chinese · portuguese\n\n#Shorts #SpeakToday #DailyMateLite",
+     "title": "Done? Tap once. | Mochi DoneStamp #Shorts",
+     "description": "Done? Tap once.\nKnow what's due next\nWhen Did I Last? Chore Tracker\n\nMochi DoneStamp: Last Time\nApp Store: https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp\nAlready using this app? Rate or review it on the App Store\nhttps://apps.apple.com/app/id6790800323?action=write-review\n\nmaintenance · household · cleaning · filter · plant · sheets\n\n#Shorts #LastTime #MochiDoneStamp",
      "tags": [
-      "greek",
-      "japanese",
-      "italian",
-      "german",
-      "chinese",
-      "portuguese",
-      "SpeakToday",
-      "50LanguageTravelPhrasebook",
-      "DailyMateLite",
-      "DailyMate Lite"
+      "maintenance",
+      "household",
+      "cleaning",
+      "filter",
+      "plant",
+      "sheets",
+      "LastTime",
+      "WhenDid",
+      "LastChoreTracker",
+      "MochiDoneStamp",
+      "Mochi DoneStamp"
      ]
     },
     "slot": 15
@@ -861,50 +904,75 @@
    },
    {
     "kind": "clip",
-    "key": "dailymatelite/en",
+    "key": "mochidonestamp/en",
     "locale": "en",
-    "app": "dailymatelite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kdik5x.mp4",
-    "hook": "14 real-life topics",
-    "name": "DailyMate Lite: Speak Today",
-    "title": "14 real-life topics | 50-Language Travel Phrasebook | DailyMate Lite",
+    "app": "mochidonestamp",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8ebu6b.mp4",
+    "hook": "Done? Tap once.",
+    "name": "Mochi DoneStamp: Last Time",
+    "title": "Done? Tap once. | When Did I Last? Chore Tracker | Mochi DoneStamp",
     "tags": [
-     "#SpeakToday",
-     "#50LanguageTravelPhrasebook",
-     "#Greek",
-     "#DailyMateLite"
+     "#LastTime",
+     "#WhenDid",
+     "#LastChoreTracker",
+     "#MochiDoneStamp"
     ],
-    "caption": "14 real-life topics\nHear it, then the reply\n50-Language Travel Phrasebook\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play\n\n#SpeakToday #50LanguageTravelPhrasebook #Greek #DailyMateLite",
+    "caption": "Done? Tap once.\nKnow what's due next\nWhen Did I Last? Chore Tracker\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play\n\n#LastTime #WhenDid #LastChoreTracker #MochiDoneStamp",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "DailyMate Lite: Speak Today — 14 real-life topics — Hear it, then the reply — 50-Language Travel Phrasebook",
-    "store": "https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite",
+    "alt": "Mochi DoneStamp: Last Time — Done? Tap once. — Know what's due next — When Did I Last? Chore Tracker",
+    "store": "https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6794725568?action=write-review"
+     "url": "https://apps.apple.com/app/id6790800323?action=write-review"
     },
     "keywords": [
-     "greek",
-     "japanese",
-     "italian",
-     "german",
-     "chinese",
-     "portuguese"
+     "maintenance",
+     "household",
+     "cleaning",
+     "filter",
+     "plant",
+     "sheets"
     ],
-    "keyline": "50-Language Travel Phrasebook",
+    "keyline": "When Did I Last? Chore Tracker",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "868dc392df4c559a",
+     "board": "0ba5cdec3a24a67c",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "pinterest": {
-     "description": "14 real-life topics\nHear it, then the reply\n50-Language Travel Phrasebook\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play\n\n#SpeakToday #50LanguageTravelPhrasebook #Greek #DailyMateLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite",
-     "link": "https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8"
+     "description": "Done? Tap once.\nKnow what's due next\nWhen Did I Last? Chore Tracker\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play\n\n#LastTime #WhenDid #LastChoreTracker #MochiDoneStamp\n\nGet it on the App Store: https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
+     "link": "https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8"
     },
     "slot": 15
+   },
+   {
+    "kind": "card",
+    "key": "card/newyear2027/2026-12-31",
+    "locale": "en",
+    "image": "https://raw.githubusercontent.com/alice51849/ios-app-guide/countdown-cards/card-20261231.jpg",
+    "caption": "New Year 2027 1 day to go\nSet three goals for 2027\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow",
+    "title": "New Year 2027 1 day to go",
+    "alt": "CountDaysNow — New Year 2027 1 day to go — Set three goals for 2027 — Search “CountDaysNow” on App Store or Google Play — Countdown Plan: Work Backwards",
+    "name": "CountDaysNow",
+    "hook": "New Year 2027 1 day to go",
+    "tags": [
+     "#EventCounter",
+     "#CountdownPlan",
+     "#WorkBackwards",
+     "#LockScreen",
+     "#CountDaysNow"
+    ],
+    "button": "Get it on the App Store",
+    "store": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+    "pinterest": {
+     "description": "New Year 2027 1 day to go\nSet three goals for 2027\n\nSearch “CountDaysNow” on App Store or Google Play\n\n#EventCounter #CountdownPlan #WorkBackwards #LockScreen #CountDaysNow\n\nGet it on the App Store: https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.CountDaysNow&referrer=utm_source%3Dsocial%26utm_campaign%3Dcountdaysnow",
+     "link": "https://apps.apple.com/us/app/id6807079789?pt=118326163&ct=social&mt=8"
+    }
    },
    {
     "kind": "card",
@@ -1075,47 +1143,47 @@
    },
    {
     "kind": "clip",
-    "key": "dailymatelite/en",
+    "key": "mochidonestamp/en",
     "locale": "en",
-    "app": "dailymatelite",
-    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/kdik5x.mp4",
-    "hook": "14 real-life topics",
-    "name": "DailyMate Lite: Speak Today",
-    "title": "14 real-life topics | 50-Language Travel Phrasebook | DailyMate Lite",
+    "app": "mochidonestamp",
+    "video": "https://github.com/alice51849/ios-app-guide/releases/download/clips-mirror/8ebu6b.mp4",
+    "hook": "Done? Tap once.",
+    "name": "Mochi DoneStamp: Last Time",
+    "title": "Done? Tap once. | When Did I Last? Chore Tracker | Mochi DoneStamp",
     "tags": [
-     "#SpeakToday",
-     "#50LanguageTravelPhrasebook",
-     "#Greek",
-     "#DailyMateLite"
+     "#LastTime",
+     "#WhenDid",
+     "#LastChoreTracker",
+     "#MochiDoneStamp"
     ],
-    "caption": "14 real-life topics\nHear it, then the reply\n50-Language Travel Phrasebook\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play\n\n#SpeakToday #50LanguageTravelPhrasebook #Greek #DailyMateLite",
+    "caption": "Done? Tap once.\nKnow what's due next\nWhen Did I Last? Chore Tracker\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play\n\n#LastTime #WhenDid #LastChoreTracker #MochiDoneStamp",
     "button": "Get it on the App Store",
     "variant": "b",
-    "alt": "DailyMate Lite: Speak Today — 14 real-life topics — Hear it, then the reply — 50-Language Travel Phrasebook",
-    "store": "https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite",
+    "alt": "Mochi DoneStamp: Last Time — Done? Tap once. — Know what's due next — When Did I Last? Chore Tracker",
+    "store": "https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp",
     "review": {
      "label": "Already using this app? Rate or review it on the App Store",
-     "url": "https://apps.apple.com/app/id6794725568?action=write-review"
+     "url": "https://apps.apple.com/app/id6790800323?action=write-review"
     },
     "keywords": [
-     "greek",
-     "japanese",
-     "italian",
-     "german",
-     "chinese",
-     "portuguese"
+     "maintenance",
+     "household",
+     "cleaning",
+     "filter",
+     "plant",
+     "sheets"
     ],
-    "keyline": "50-Language Travel Phrasebook",
+    "keyline": "When Did I Last? Chore Tracker",
     "compliance": {
      "store_claims_ok": true,
      "screen_text_ok": true,
-     "board": "868dc392df4c559a",
+     "board": "0ba5cdec3a24a67c",
      "real_recording": false,
      "rules": "2026-10-18"
     },
     "tiktok": {
-     "caption": "14 real-life topics\nHear it, then the reply\n50-Language Travel Phrasebook\nDailyMate Lite: Speak Today\nSearch “DailyMate Lite” on the App Store\nAlso on Google Play\n\n#SpeakToday #50LanguageTravelPhrasebook #Greek #DailyMateLite\n\nGet it on the App Store: https://apps.apple.com/us/app/id6794725568?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.DailyMateLite&referrer=utm_source%3Dsocial%26utm_campaign%3Ddailymatelite"
+     "caption": "Done? Tap once.\nKnow what's due next\nWhen Did I Last? Chore Tracker\nMochi DoneStamp: Last Time\nSearch “Mochi DoneStamp” on the App Store\nAlso on Google Play\n\n#LastTime #WhenDid #LastChoreTracker #MochiDoneStamp\n\nGet it on the App Store: https://apps.apple.com/us/app/id6790800323?pt=118326163&ct=social&mt=8\nGoogle Play: https://play.google.com/store/apps/details?id=com.alice51849.MochiDoneStamp&referrer=utm_source%3Dsocial%26utm_campaign%3Dmochidonestamp"
     },
     "slot": 15
    }

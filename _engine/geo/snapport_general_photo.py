@@ -7,16 +7,16 @@
 這支處理產生器不會重寫的部分,在 Guide ``pages.yml`` 部署前、``snapport_doc_gate`` 之前跑,
 只改部署產物,所以每日重建寫回舊字也不會上線:
 
-* ``<語系>/guides/snapport.html``:整頁內文換成新文案。
-* 自家頁(介紹、主題、故事、決策):拿掉連到證件照文章的清單項。
-* 證件照文章:文章留著,拿掉付費版的連結、按鈕、橫幅與名稱。
-* 其他還連到付費版的頁:同一條目裡的證件字句換成新文案;整頁若仍有證件字,
-  就把付費版的連結與名稱拿掉。
+* 自家頁(介紹、主題、故事、指南):名稱、說明、條列、結構化資料整段用現行文案重寫,不逐詞換;
+  揭露與商標聲明原字保留。``own_page_problem`` 逐頁硬檢查,有一頁不對就中止部署。
+* 證件照文章:文章留著,講付費版的整節、整題、整段拿掉(連同結構化資料),不留沒有對象的句子。
+* 其他還連到付費版的頁:同一條目裡的證件字句換成新文案;整頁若仍有證件字,就把付費版的連結與名稱拿掉。
 * 自家頁先不放 Google Play 連結(安卓版商店頁還是證件照定位),開關在
   ``data/snapport_general_photo_policy.json``。
-* 檔名含 snapport 的評測、比較、替代、教學頁:換成不索引的轉址頁(回該語言首頁),並從
-  sitemap、清單與 llms 拿掉;主控台有曝光的兩頁留索引、補足內容。倉庫原稿不動,關掉開關就還原。
-* ``check``:連到付費版的檔不可再有證件字;有就回傳 1。
+* 檔名含 snapport 的評測、比較、替代、教學、影片頁:換成不索引的轉址頁(回該語言首頁),並從網站地圖
+  拿掉;主控台有曝光的兩頁留索引、補足內容。倉庫原稿不動,關掉開關就還原。
+* 只改網頁與網站地圖。資料檔不碰(見 ``handled``),由各自的產生器重產。
+* ``check``:只讀。網頁還有舊字、自家頁不符、資料檔還沒重產,任一成立就回傳 1。
 
 本檔是 00_GrowthEngine geo/ 的正本,Guide ``_engine/geo/`` 逐 byte 鏡像。
 """
@@ -46,6 +46,15 @@ STORE_RE = re.compile(
 SITE = "https://open.cait518.cc/ios-app-guide"
 SKIP_DIRS = ("_engine", ".git", ".github", "node_modules")
 TEXT_SUFFIXES = (".html", ".json", ".jsonld", ".jsonl", ".xml", ".csv", ".md", ".txt", ".svg")
+_SITEMAP_RE = re.compile(r"sitemap[\w-]*\.xml")
+
+
+def handled(relative: str) -> bool:
+    """只改網頁;網站地圖只拿掉不索引頁的網址。資料檔(data/、api/、oembed/、動態摘要、llms、README)
+    一律不碰:有的被部署封存或逐位元組重產比對,要改字就從各自的產生器重產。``check`` 只讀它們並列出還沒重產的。"""
+    if relative.startswith("data/"):
+        return False
+    return relative.endswith(".html") or bool(_SITEMAP_RE.fullmatch(relative.rsplit("/", 1)[-1]))
 # 臉部對位與舊尺寸也不再有;gate 的詞表只管證件詞。
 _EXTRA_RE = re.compile(
     r"face[- ]?(?:align\w*|detect\w*|guide\w*)|head[- ]?top|eye[- ]?line|chin guide|ảnh thẻ|ảnh ID|"
@@ -202,28 +211,27 @@ def _is_entry(value: dict) -> bool:
     return ids <= {APP_ID} and not LITE_RE.search(text)
 
 
-def fix_json(value, row: dict | None, inside: bool = False, key: str = ""):
+_WORD_KEYS = frozenset("keywords tags".split())
+
+
+def fix_node(value, row: dict | None, inside: bool = False, key: str = ""):
+    """頁面內嵌的結構化資料:付費版物件裡帶證件字的字串換成現行文案;關鍵字只拿掉不換句子,空值照留。"""
     if isinstance(value, dict):
         inside = inside or _is_entry(value)
         out = {}
         for name, item in value.items():
-            fixed = fix_json(item, row, inside, name)
-            if fixed is not None:
+            fixed = fix_node(item, row, inside, name)
+            if fixed is not None or item is None:
                 out[name] = fixed
         return out
     if isinstance(value, list):
-        kept = [fix_json(item, row, inside, key) for item in value]
-        kept = [item for item in kept if item is not None]
-        if inside and kept != value:
-            seen, unique = set(), []
-            for item in kept:
-                mark = json.dumps(item, ensure_ascii=False, sort_keys=True)
-                if mark not in seen:
-                    seen.add(mark)
-                    unique.append(item)
-            return unique
-        return kept
+        if inside and key in _WORD_KEYS:
+            return [item for item in value if not (isinstance(item, str) and intent(item))]
+        kept = [(item, fix_node(item, row, inside, key)) for item in value]
+        return [new for old, new in kept if new is not None or old is None]
     if isinstance(value, str) and inside and not re.fullmatch(r"\S*(?:://|/)\S*", value) and intent(value):
+        if key in _WORD_KEYS:
+            return ", ".join(keywords(row)) if row else None
         if row is None:
             return "Snapport" if key in _NAME_KEYS else None
         return row["name"] if key in _NAME_KEYS else row["promotionalText"]
@@ -244,7 +252,7 @@ def _fix_ld(source: str, row: dict | None, whole: bool = False) -> str:
             data = json.loads(body)
         except ValueError:
             return match.group(0)
-        fixed = fix_json(data, row, whole)
+        fixed = fix_node(data, row, whole)
         if fixed == data:
             return match.group(0)
         pretty = "\n" in body.strip()
@@ -464,6 +472,7 @@ _QUESTIONS = tuple(re.compile(p, re.S) for p in (
 # 側欄「Best for」與賣點膠囊列的是付費版賣點,App 拿掉後沒有所指。
 _BEST_FOR_RE = re.compile(r"\s*<h2>[^<]*</h2>\s*<p class=\"muted\">[^<]*</p>(?=\s*</aside>)")
 _PILLS_RE = re.compile(r"\s*<p>\s*(?:<span class=\"pill\">[^<]*</span>\s*)+</p>")
+_NOTICE_RE = re.compile(r"\s*<p class=\"notice\">[^<]*</p>(?=(?:\s*<p>\s*<a\b[^>]*>[^<]*</a>\s*</p>)*\s*</article>)")
 _BLOCK_RE = re.compile(r"\s*<(p|li)\b([^>]*)>((?:(?!</?(?:p|li|ul|ol|div|h[1-6]|table)\b).)*)</\1>", re.S)
 _SECTION_RE = re.compile(r"\s*<h2\b[^>]*>((?:(?!</h2>).)*)</h2>(?:(?!<h2\b|</article>|<aside\b|</section>|</main>|<div class=\"footer\"|<footer\b).)*", re.S)
 _SHORT_ANSWER = 14  # 「Yes.」「可以。」這種單獨留著沒有意義
@@ -528,7 +537,9 @@ def drop_app_passages(source: str) -> str:
     body = _SECTION_RE.sub(section, body)
     for pattern in _QUESTIONS:
         body = pattern.sub(question, body)
-    body = _BEST_FOR_RE.sub("", _PILLS_RE.sub("", body))
+    if "6792856304" not in body:  # 同頁還有 Snapport Lite 的商店卡片時,膠囊與說明是 Lite 的
+        for pattern in (_PILLS_RE, _BEST_FOR_RE, _NOTICE_RE):
+            body = pattern.sub("", body)
     body = _BLOCK_RE.sub(block, body)
     source = head + sep + re.sub(r"\0(\d+)\0", lambda m: holes[int(m.group(1))], body)
 
@@ -551,6 +562,30 @@ def drop_app_passages(source: str) -> str:
                 kept.append(item)
             node["mainEntity"] = kept
         return match.group(1) + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + match.group(3)
+    return _LD_RE.sub(script, source)
+
+
+def drop_empty_faq(source: str) -> str:
+    """問題全拿掉了就不留空的 FAQPage。"""
+    def empty(node) -> bool:
+        return isinstance(node, dict) and node.get("@type") == "FAQPage" and not node.get("mainEntity")
+
+    def script(match):
+        if '"FAQPage"' not in match.group(2):
+            return match.group(0)
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        if empty(data):
+            return ""
+        before = json.dumps(data)
+        for node in list(gate_nodes(data)):
+            for key, value in node.items():
+                if isinstance(value, list):
+                    node[key] = [item for item in value if not empty(item)]
+        return match.group(0) if json.dumps(data) == before else (
+            match.group(1) + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + match.group(3))
     return _LD_RE.sub(script, source)
 
 
@@ -618,92 +653,9 @@ def neutral_article(source: str) -> str:
     return result
 
 
-# ---------------------------------------------------------------- 純文字格式
-
-def fix_lines(source: str, row: dict | None) -> str:
-    """Markdown／llms 清單:同一行提到付費版又帶證件字,就只留名稱、連結與新文案。"""
-    out, own = [], False
-    for line in source.split("\n"):
-        if links_retired(line):
-            continue
-        if re.match(r"\s+\S", line):
-            pass  # 縮排的子項跟著上一個條目
-        elif re.match(r"[-*] ", line):
-            own = bool(REF_RE.search(line)) and not LITE_RE.search(line)
-        if re.match(r"#{1,4} ", line):
-            own = bool(NAME_RE.search(line)) and not LITE_RE.search(line)
-        mine = (REF_RE.search(line) or NAME_RE.search(_URL_RE.sub(" ", line)) or own) and not LITE_RE.search(line)
-        if not mine or not intent(line):
-            out.append(line)
-            continue
-        if re.match(r"\s+- ", line):
-            # 條目下的子項:對象說明整行拿掉;Google Play 那行只留連結(安卓版還沒改版,不替它寫新功能)。
-            if PACKAGE in line:
-                out.append(re.sub(r"(\([^()\s]*com\.snapport\.app[^()\s]*\)).*$", r"\1", line))
-            continue
-        name = row["name"] if row else "Snapport"
-        line = re.sub(r"\[([^\]]*)\]\(", lambda m: f"[{name}](" if intent(m.group(1)) else m.group(0), line)
-        if intent(line):
-            parts = re.split(r"(\s—\s|\):\s|\s\|\s|(?<=[.。!?])\s+)", line)
-            used, kept = False, []
-            for part in parts:
-                if not intent(part):
-                    kept.append(part)
-                elif re.match(r"\W*(?:Q:|#|\*\*)", part) or (NAME_RE.search(part) and len(part) < 60):
-                    kept.append(re.match(r"\W*(?:Q:\s*)?", part).group(0) + name)
-                elif row and not used:
-                    kept.append(row["promotionalText"])
-                    used = True
-                else:
-                    kept.append("")
-            line = "".join(kept).rstrip().replace(" — the calm, private way", "")
-        if not intent(line):
-            out.append(line)
-    return "\n".join(out)
-
-
-def fix_xml(source: str, row: dict | None) -> str:
-    def block(match):
-        whole = match.group(0)
-        if match.group(1) == "url" and links_retired(re.search(r"<loc>(.*?)</loc>|$", whole, re.S).group(1) or ""):
-            return ""
-        if not (REF_RE.search(whole) or NAME_RE.search(_URL_RE.sub(" ", whole))) or LITE_RE.search(whole) or not intent(whole):
-            return whole
-
-        def leaf(m):
-            if not intent(m.group(3)):
-                return m.group(0)
-            if row is None:
-                new = "Snapport"
-            else:
-                new = row["name"] if re.search(r"title|name|caption", m.group(1), re.I) else row["promotionalText"]
-            return f"<{m.group(1)}{m.group(2)}>{html.escape(new)}</{m.group(1)}>"
-        return re.sub(r"<([\w:]+)([^<>]*)>([^<]*)</\1>", leaf, whole)
-    return re.sub(r"<(item|entry|url|image:image)\b.*?</\1>", block, source, flags=re.S)
-
-
-def fix_csv(source: str, row: dict | None, rows: dict) -> str:
-    import csv
-    import io
-    table = list(csv.reader(io.StringIO(source, newline="")))
-    if not table:
-        return source
-    head, changed = table[0], False
-    for line in table[1:]:
-        text = " ".join(line)
-        if not (REF_RE.search(text) or NAME_RE.search(_URL_RE.sub(" ", text))) or LITE_RE.search(text) or not intent(text):
-            continue
-        mine = next((rows[cell] for cell in line if cell in rows), row)
-        for index, cell in enumerate(line):
-            if "://" not in cell and intent(cell):
-                name = index < len(head) and re.search(r"name|title", head[index], re.I)
-                line[index] = (mine["name"] if name else mine["promotionalText"]) if mine else "Snapport"
-                changed = True
-    if not changed:
-        return source
-    out = io.StringIO(newline="")
-    csv.writer(out, lineterminator="\r\n" if "\r\n" in source else "\n").writerows(table)
-    return out.getvalue()
+def fix_sitemap(source: str) -> str:
+    return re.sub(r"\s*<url>(?:(?!</url>).)*</url>", lambda m: "" if links_retired(
+        re.search(r"<loc>(.*?)</loc>|$", m.group(0), re.S).group(1) or "") else m.group(0), source, flags=re.S)
 
 
 # ---------------------------------------------------------------- 逐檔
@@ -1118,7 +1070,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
             source = drop_app_passages(source)
         with paid_only():
             result = gate.clean_html(unlink_own_pages(drop_cards(_OLD_FEATURES_RE.sub("", source))), relative)
-        return neutral_article(drop_app_data(result)), "文章"
+        return drop_empty_faq(neutral_article(drop_app_data(result))), "文章"
     original = source
     if own_page(relative):
         if row:
@@ -1252,7 +1204,7 @@ def entry_text(source: str) -> list[str]:
 _LINE_FIELDS = ("name", "subtitle", "promotionalText")
 
 
-def swap_old_copy(source: str, row: dict | None, rows: dict, article: bool = False, markup: bool = False) -> str:
+def swap_old_copy(source: str, row: dict | None, rows: dict, article: bool = False) -> str:
     """付費版舊的名稱、副標、推廣文字逐字換成新的。副標常只寫「學生證照片」這類詞表沒有的字,要靠逐字比對。
     文章裡舊名稱只留 App 名(後面再換成泛稱),副標與推廣文字不換成新文案。"""
     def quoted(text):
@@ -1266,9 +1218,9 @@ def swap_old_copy(source: str, row: dict | None, rows: dict, article: bool = Fal
                 pairs.append((old, "Snapport" if article else mine[field]))
     if not any(form(old) in source for old, _ in pairs for form in (str, html.escape, quoted)):
         return source
-    parts = re.split(r"(<script\b.*?</script>)", source, flags=re.S) if markup else [source]
+    parts = re.split(r"(<script\b.*?</script>)", source, flags=re.S)
     for index, part in enumerate(parts):
-        forms = (html.escape,) if markup and not part.startswith("<script") else (quoted, str)
+        forms = (quoted, str) if part.startswith("<script") else (html.escape,)
         for old, new in pairs:
             for form in forms:
                 part = part.replace(form(old), form(new))
@@ -1277,41 +1229,15 @@ def swap_old_copy(source: str, row: dict | None, rows: dict, article: bool = Fal
 
 
 def fix_file(relative: str, source: str, rows: dict) -> tuple[str, str]:
+    if not handled(relative):
+        return source, ""
+    if not relative.endswith(".html"):
+        result = fix_sitemap(source)
+        return result, "網站地圖" if result != source else ""
     row = row_for(relative, source, rows)
-    if relative.endswith(".html"):
-        swapped = swap_old_copy(source, row, rows, is_article(relative, source) and not own_page(relative),
-                                markup=True)
-        result, kind = fix_html(relative, swapped, rows)
-        return result, kind or ("換字" if result != source else "")
-    original, source = source, swap_old_copy(source, row, rows)
-    if relative.endswith((".json", ".jsonld")):
-        data = json.loads(source)
-        fixed = fix_json(data, row)
-        if fixed == data:
-            return source, "換字" if source != original else ""
-        indent = re.match(r"[\[{]\n( +)", source)
-        text = json.dumps(fixed, ensure_ascii=False, indent=len(indent.group(1)) if indent else None,
-                          separators=None if indent or '": ' in source[:400] else (",", ":"))
-        return text + ("\n" if source.endswith("\n") else ""), "換字"
-    if relative.endswith(".jsonl"):
-        lines = []
-        for line in source.split("\n"):
-            if line.strip() and mentions_paid(line) and intent(line):
-                data = json.loads(line)
-                mine = rows.get(str(data.get("locale") or data.get("language") or ""), row)
-                line = json.dumps(fix_json(data, mine), ensure_ascii=False,
-                                  separators=None if '": ' in line[:200] else (",", ":"))
-            lines.append(line)
-        result = "\n".join(lines)
-    elif relative.endswith(".csv"):
-        result = fix_csv(source, row, rows)
-    elif relative.endswith((".md", ".txt")):
-        result = fix_lines(source, row)
-    elif relative.endswith(".xml"):
-        result = fix_xml(source, row)
-    else:
-        result = source
-    return result, "換字" if result != original else ""
+    swapped = swap_old_copy(source, row, rows, is_article(relative, source) and not own_page(relative))
+    result, kind = fix_html(relative, swapped, rows)
+    return result, kind or ("換字" if result != source else "")
 
 
 def walk(pages: Path):
@@ -1351,8 +1277,11 @@ def leftovers(relative: str, source: str) -> str:
 def apply_tree(pages: Path, dry_run: bool = False) -> dict:
     import click_beacon
     pinned, rows = click_beacon._pinned_paths(pages), copy_rows()
-    stats: dict = {"scanned": 0, "changed": {}, "pinned": [], "failed": [], "left": {}}
+    stats: dict = {"scanned": 0, "changed": {}, "pinned": [], "failed": [], "left": {}, "own": {}, "data_left": {}}
     for path in walk(pages):
+        relative = path.relative_to(pages).as_posix()
+        if dry_run is False and not handled(relative):
+            continue
         try:
             source = path.read_bytes().decode("utf-8", errors="surrogateescape")
         except OSError:
@@ -1360,18 +1289,24 @@ def apply_tree(pages: Path, dry_run: bool = False) -> dict:
         if not mentions_paid(source):
             continue
         stats["scanned"] += 1
-        relative = path.relative_to(pages).as_posix()
         if relative in pinned:
             stats["pinned"].append(relative)
             continue
+        own = relative.endswith(".html") and own_page(relative) and not retired(relative)
         try:
             result, kind = fix_file(relative, source, rows)
             left = leftovers(relative, result)
-        except Exception as error:  # noqa: BLE001 一頁改不動不該擋下整站部署
-            stats["failed"].append(f"{relative}: {type(error).__name__} {error}")
+            problem = own_page_problem(relative, source, result, row_for(relative, source, rows)) if own else ""
+        except Exception as error:  # noqa: BLE001 別的頁改不動不該擋下整站部署;自家頁改不動就中止
+            if own:
+                stats["own"][relative] = f"{type(error).__name__} {error}"
+            else:
+                stats["failed"].append(f"{relative}: {type(error).__name__} {error}")
             continue
+        if problem:
+            stats["own"][relative] = problem
         if left:
-            stats["left"][relative] = left
+            stats["left" if handled(relative) else "data_left"][relative] = left
         if result != source:
             stats["changed"].setdefault(kind, []).append(relative)
             if not dry_run:
@@ -1389,16 +1324,21 @@ def main(argv=None) -> int:
     if args.report:
         args.report.write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({"scanned": stats["scanned"], "changed": {k: len(v) for k, v in stats["changed"].items()},
-                      "pinned": len(stats["pinned"]), "failed": stats["failed"][:20], "left": len(stats["left"])},
-                     ensure_ascii=False))
-    for relative, text in list(stats["left"].items())[:20]:
-        print(f"{relative}: {text}")
+                      "pinned": len(stats["pinned"]), "failed": stats["failed"][:20], "left": len(stats["left"]),
+                      "own": len(stats["own"]), "data_left": len(stats["data_left"])}, ensure_ascii=False))
+    for name in ("own", "left", "data_left"):
+        for relative, text in list(stats[name].items())[:20]:
+            print(f"{name} {relative}: {text}")
+    if stats["own"]:
+        # 付費版自家頁有一頁不對就中止:審核員會點進來看,不可帶著舊功能或缺揭露的頁上線。
+        print(f"::error::snapport_general_photo: {len(stats['own'])} own pages do not match the current store copy")
+        return 1
     if args.command == "apply":
-        # 部署步驟不因單頁沒改好擋下整站;改不動的頁原樣留著,由 check 與每日巡查抓。
+        # 其他頁單頁沒改好不擋整站;由 check 與每日巡查抓。
         if stats["left"] or stats["failed"]:
             print(f"::warning::snapport_general_photo: {len(stats['left'])} left, {len(stats['failed'])} failed")
         return 0
-    return 1 if stats["left"] or stats["failed"] or any(stats["changed"].values()) else 0
+    return 1 if stats["left"] or stats["failed"] or stats["data_left"] or any(stats["changed"].values()) else 0
 
 
 if __name__ == "__main__":

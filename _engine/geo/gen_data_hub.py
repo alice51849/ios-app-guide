@@ -49,7 +49,6 @@ CONTENT_MODIFIED_RE = re.compile(
 
 BOPOMOFO_APP = "https://apps.apple.com/app/id6773017109"      # Lumi Bopomofo
 BOPOMOFO_PRO = "https://apps.apple.com/app/id6775773117"      # Lumi Bopomofo Pro
-SNAPPORT_APP = "https://apps.apple.com/app/id6780575828"      # Snapport: Passport & ID Photos
 CVDESK_APP = "https://apps.apple.com/app/id6781337213"        # CV Desk: ATS Resume Builder
 GMONEY_APP = "https://apps.apple.com/app/id6755782939"        # G+Money: currency + expense
 AIM990_APP = "https://apps.apple.com/app/id6784974530"       # Aim990: 990 Score Coach (TOEIC study)
@@ -430,21 +429,15 @@ def build_passport_page():
     }, ensure_ascii=False)
     pills = (f'<span class="pill">{len(PASSPORT)} countries</span>'
              '<span class="pill">sizes in mm</span>')
-    cta = ('<h2>Make a compliant photo at home — privately on your iPhone</h2>\n'
-           '<p>You don’t need a photo booth. <strong>Snapport</strong> crops your photo to the exact '
-           'size for any country above, checks the head position and prints or exports a ready-to-use '
-           'sheet, with processing kept on your iPhone. Check the App Store listing for current '
-           'access details in your region.</p>\n'
-           f'<a class="cta" href="{SNAPPORT_APP}">Get Snapport on the App Store →</a>\n'
-           f'<p style="font-size:14px"><a href="{SITE}/data/">More open datasets →</a></p>')
+    # 這頁是證件照尺寸表:付費版 Snapport 1.2.7 起是一般照片裁切列印,不在這裡推廣,也不放下載鈕。
+    cta = f'<p style="font-size:14px"><a href="{SITE}/data/">More open datasets →</a></p>'
     page = PAGE.format(title=html.escape(title), desc=html.escape(desc), h1=html.escape(h1),
                        lead=html.escape(lead), site=SITE, slug=slug, today=dj["dateModified"],
                        crumb="Passport photo sizes", pills=pills, tables=tables,
                        schema=schema, cta=cta,
                        related=related_block([
                            ("Passport photos by country", "passport-photos.html"),
-                           ("Passport photo size guide", "tools/passport-photo-size-guide.html"),
-                           ("Snapport guide", "guides/snapport.html")]))
+                           ("Passport photo size guide", "tools/passport-photo-size-guide.html")]))
     os.makedirs(DATA, exist_ok=True)
     write_text_if_changed(
         os.path.join(DATA, f"{slug}.json"),

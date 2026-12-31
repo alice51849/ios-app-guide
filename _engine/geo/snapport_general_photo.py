@@ -24,8 +24,10 @@ from __future__ import annotations
 
 import argparse
 import contextlib
+import csv
 import functools
 import html
+import io
 import json
 import os
 from pathlib import Path
@@ -424,7 +426,6 @@ _APP_TAILS = (
     ("A background tool being available in the app does", "A background tool being available in an app does"),
     ("This guide focuses on its one-time-purchase option. Verify current pricing", "Verify current pricing"),
     (" — plus an option with no recurring payment.", "."),
-    ("Publisher-authored guide from Lumi Studio, the app developer.", "Publisher-authored guide from Lumi Studio."),
 )
 # 只在付費版分享圖上出現的檔名:文章不再掛這幾張。
 _SHARE_RE = re.compile(r"/snapport-(?:share|unfurl|poster)\.jpg|/visuals/[\w-]+/snapport\.svg|/app-store-qr/id6780575828")
@@ -645,6 +646,8 @@ def neutral_article(source: str) -> str:
     result = _LD_RE.sub(ld, result)
     for old, new in _APP_TAILS:
         result = result.replace(old, new)
+    if "apps.apple.com" not in result:  # 頁上已沒有任何 App,頁尾的「the app developer」沒有所指
+        result = result.replace("Publisher-authored guide from Lumi Studio, the app developer.", "Publisher-authored guide from Lumi Studio.")
     # 文字拿光的段落、清單項、連結與小標不留空殼。
     previous = None
     while previous != result:
@@ -1054,6 +1057,7 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     if relative in policy()["retained_pages"]:
         return retained_page(relative, source, rows["en-US"]), "補內容"
     row = row_for(relative, source, rows)
+    source = re.sub(r"\(such as Snapport, (?=[A-Z])", "(such as ", source)  # 舉例清單只去掉這一款,不整句刪
     source = re.sub(r"<li\b[^>]*>(?:(?!</li>|<li\b).)*</li>", lambda m: "" if links_retired(m.group(0)) else m.group(0),
                     source, flags=re.S)
     if relative.endswith("guides/snapport.html"):
@@ -1249,21 +1253,46 @@ def walk(pages: Path):
                 yield path
 
 
+# 資料檔的識別碼、來源查詢句是固定鍵(別的檔與雜湊都用它對應),改版也不改名,檢查時不算文案。
+_KEY_FIELDS = frozenset("record_id route_id route_slug slug persona_slug source_persona_query".split())
+_SLUG_RE = re.compile(r"(?<![\w-])(?:[\w-]+:)*[a-z0-9]+(?:-[a-z0-9]+){2,}(?![\w-])")
+
+
+def _copy_only(value):
+    if isinstance(value, dict):
+        return {k: _copy_only(v) for k, v in value.items() if k not in _KEY_FIELDS}
+    return [_copy_only(v) for v in value] if isinstance(value, list) else value
+
+
+def _data_chunks(relative: str, source: str) -> list[str]:
+    def paid(text: str) -> bool:
+        return bool(REF_RE.search(text)) and not LITE_RE.search(text)
+
+    def entries(data) -> list[str]:
+        return [json.dumps(_copy_only(n), ensure_ascii=False) for n in gate_nodes(data) if _is_entry(n)]
+    if relative.endswith((".json", ".jsonld")):
+        return entries(json.loads(source))
+    if relative.endswith(".jsonl"):
+        return [text for line in source.split("\n") if line.strip() and paid(line) for text in entries(json.loads(line))]
+    if relative.endswith(".csv"):
+        table = list(csv.reader(io.StringIO(source, newline="")))
+        return [" \n ".join(cell for key, cell in zip(table[0], line) if key not in _KEY_FIELDS)
+                for line in table[1:] if paid(" ".join(line))]
+    if relative.endswith(".xml"):
+        return [m.group(0) for m in re.finditer(r"<(item|entry|url)\b.*?</\1>", source, re.S) if paid(m.group(0))]
+    if relative.endswith(".svg"):
+        return [source]
+    return [line for line in source.split("\n") if paid(line)]
+
+
 def leftovers(relative: str, source: str) -> str:
     """連到付費版又帶證件字的那一句;沒有就回空字串。清單類檔案只看付費版自己的條目。"""
     if not REF_RE.search(source):
         return ""
     if relative.endswith(".html"):
         chunks = entry_text(source) if is_directory(relative, source) and not own_page(relative) else [page_text(source)]
-    elif relative.endswith((".json", ".jsonld")):
-        chunks = [json.dumps(n, ensure_ascii=False) for n in gate_nodes(json.loads(source)) if _is_entry(n)]
-    elif relative.endswith(".xml"):
-        chunks = [m.group(0) for m in re.finditer(r"<(item|entry|url)\b.*?</\1>", source, re.S)
-                  if REF_RE.search(m.group(0)) and not LITE_RE.search(m.group(0))]
-    elif relative.endswith(".svg"):
-        chunks = [source]
     else:
-        chunks = [line for line in source.split("\n") if REF_RE.search(line) and not LITE_RE.search(line)]
+        chunks = [_SLUG_RE.sub(" ", _URL_RE.sub(" ", chunk)) for chunk in _data_chunks(relative, source)]
     for chunk in chunks:
         if intent(chunk):
             clean = re.sub(r"\s+", " ", _URL_RE.sub(" ", chunk))

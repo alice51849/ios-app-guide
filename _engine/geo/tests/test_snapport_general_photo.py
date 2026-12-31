@@ -277,6 +277,25 @@ class PageTests(unittest.TestCase):
             self.assertEqual(source, path.read_text(encoding="utf-8"))
             self.assertEqual(1, general.main(["check", "--pages", tmp]))
 
+    def test_fixed_keys_in_data_files_are_not_copy(self):
+        row = {"record_id": "ja:snapport:best-passport-photo-app-for-babies-and-toddlers-at-home", "app_store_id": "6780575828",
+               "source_persona_query": "best passport photo app for babies", "publisher_query": ROWS["ja"]["name"]}
+        old = {**row, "publisher_query": "visa photo"}
+        head = ",".join(row)
+        for name, make in (("data/a.json", json.dumps), ("data/a.jsonl", json.dumps),
+                           ("data/a.csv", lambda r: head + "\n" + ",".join(f'"{v}"' for v in r.values()))):
+            self.assertEqual("", general.leftovers(name, make(row)), name)
+            self.assertNotEqual("", general.leftovers(name, make(old)), name)
+        item = "<item><guid>{}</guid><title>{}</title><link>https://apps.apple.com/app/id6780575828</link></item>"
+        self.assertEqual("", general.leftovers("data/a.rss.xml", item.format(row["record_id"], "Crop")))
+        self.assertNotEqual("", general.leftovers("data/a.rss.xml", item.format(row["record_id"], "Visa photo")))
+
+    def test_size_dataset_page_does_not_promote_the_paid_app(self):
+        source = (GEO / "gen_data_hub.py").read_text(encoding="utf-8")
+        self.assertNotIn("6780575828", source)
+        self.assertIsNone(general.NAME_RE.search("".join(
+            line for line in source.splitlines() if not line.lstrip().startswith("#"))))
+
     def test_embedded_data_keeps_nulls_and_drops_only_document_keywords(self):
         node = {"@id": "id6780575828", "keywords": ["visa photo", "print"], "offers": None, "description": "Visa photos"}
         out = general.fix_node(node, ROWS["en-US"], True)

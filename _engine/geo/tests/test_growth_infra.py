@@ -4291,13 +4291,20 @@ class GeneratorTests(unittest.TestCase):
             root = Path(directory)
             for folder in ("guides", "en-US", "social/img"):
                 (root / folder).mkdir(parents=True)
-            for key in ("with-guide", "frozen-app", "orphan-card"):
+            for key in ("with-guide", "frozen-app", "lost-guide"):
                 Image.new("RGB", gen_feed.PREVIEW_SIZE, "#0d6b50").save(
                     root / "social" / "img" / f"{key}-share.jpg", "JPEG"
                 )
             (root / "guides" / "with-guide.html").write_text("<title>Guide</title>")
-            for key in ("with-guide", "frozen-app", "no-card"):
+            for key in ("with-guide", "frozen-app", "lost-guide"):
                 (root / "en-US" / f"{key}.html").write_text(f"<title>{key}</title>")
+            import gen_linkset
+
+            frozen_list = mock.patch.object(
+                gen_linkset, "frozen_linkset_keys", return_value=["frozen-app"]
+            )
+            frozen_list.start()
+            self.addCleanup(frozen_list.stop)
             items = gen_feed.collect()
             self.assertEqual(
                 {
@@ -4512,13 +4519,16 @@ class GeneratorTests(unittest.TestCase):
             path.name.removesuffix("-share.jpg")
             for path in (pages / "social" / "img").glob("*-share.jpg")
         }
-        # 每張分享卡都要有對應項目。停新增網址期間上架的款沒有 guides 頁，
-        # 由它的 en-US 介紹頁代表；兩頁都沒有的卡照樣不過。
+        # 每張分享卡都要有對應項目。只有停新增網址的豁免款（linkset 同一份名單）由 en-US
+        # 介紹頁代表；別款少了 guides 頁照樣不過。
+        import gen_linkset
+
+        frozen_keys = set(gen_linkset.frozen_linkset_keys(
+            pages,
+            {key for key in preview_keys if not (pages / "guides" / f"{key}.html").is_file()},
+        ))
         expected_preview_ids = {
-            f"{gen_feed.SITE}/guides/{key}.html"
-            if (pages / "guides" / f"{key}.html").is_file()
-            or not (pages / "en-US" / f"{key}.html").is_file()
-            else f"{gen_feed.SITE}/en-US/{key}.html"
+            f"{gen_feed.SITE}/{'en-US' if key in frozen_keys else 'guides'}/{key}.html"
             for key in preview_keys
         }
         self.assertGreaterEqual(len(expected_preview_ids), 24)

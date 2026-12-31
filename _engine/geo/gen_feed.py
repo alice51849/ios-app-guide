@@ -121,15 +121,26 @@ def _desc(path):
 
 
 def _anchor_keys():
-    """有分享卡、沒有 guides 頁、但 en-US 介紹頁已在站上的款：餵送檔用介紹頁代表它。"""
-    keys = []
-    for card in glob.glob(os.path.join(PAGES, "social", "img", "*-share.jpg")):
-        key = os.path.basename(card)[: -len("-share.jpg")]
-        if not os.path.isfile(os.path.join(PAGES, "guides", f"{key}.html")) and os.path.isfile(
-            os.path.join(PAGES, ANCHOR_LOCALE, f"{key}.html")
-        ):
-            keys.append(key)
-    return sorted(keys)
+    """有分享卡、因停新增網址沒有 guides 頁的款：餵送檔用 en-US 介紹頁代表它。
+
+    名單只認 gen_linkset 的凍結豁免款（en-US 頁已在 HEAD）；別款少了 guides 頁不在此列，照樣算缺。
+    """
+    cards = {
+        os.path.basename(card)[: -len("-share.jpg")]
+        for card in glob.glob(os.path.join(PAGES, "social", "img", "*-share.jpg"))
+    }
+    missing = {
+        key for key in cards
+        if not os.path.isfile(os.path.join(PAGES, "guides", f"{key}.html"))
+    }
+    if not missing:
+        return []
+    from gen_linkset import frozen_linkset_keys
+
+    return [
+        key for key in frozen_linkset_keys(Path(PAGES), missing)
+        if os.path.isfile(os.path.join(PAGES, ANCHOR_LOCALE, f"{key}.html"))
+    ]
 
 
 def _git_modified_times():

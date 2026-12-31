@@ -4,7 +4,7 @@
  "own_page_play_links_reason": "2026-12-31 主對話裁定:安卓版商店頁仍是護照定位,付費版自己的頁先不放 Google Play;安卓版改完再改成 true。別款頁與目錄頁不受影響。",
  "retired_noindex": true,
  "retired_reason": "2026-12-31 主對話裁定:付費版的評測、比較、替代、教學頁(內容全是證件照)不索引。搜尋主控台 2026-10-01～12-29 這批曝光 0、點擊 0。",
- "retired_dirs": ["reviews", "vs", "alternatives", "tutorials", "review-hubs", "topic-hubs", "cross"],
+ "retired_dirs": ["reviews", "vs", "alternatives", "tutorials", "review-hubs", "topic-hubs", "cross", "videos"],
  "keep_indexed_evidence": "search_console_page_evidence.json",
  "retained_pages": {
   "alternatives/snapport-no-subscription.html": "retained_no_subscription",

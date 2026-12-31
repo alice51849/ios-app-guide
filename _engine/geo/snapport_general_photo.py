@@ -91,6 +91,12 @@ def _plain(text: str) -> str:
 
 _MORE_LATIN_RE = re.compile(r"(?<![a-z0-9])(?:" + "|".join(_MORE_LATIN) + r")(?![a-z0-9])")
 _MORE_WORDS = tuple(sorted({_plain(word) for word in (*_MORE_SCRIPT, *gate.INTENT_SCRIPT)}))
+# 阿拉伯字母的短詞用包含比對會撞到別的詞(烏爾都語「文件」دستاویزات 裡就有「簽證」ویزا):
+# 五個字母以下的前面不可再接字母,只容許冠詞與連接詞(ال、لل、و、ب…)。其他文字照舊用包含比對。
+_ARABIC = r"\u0600-\u06ff"
+_MORE_WORDS_RE = re.compile("|".join(
+    (rf"(?<![{_ARABIC}])(?:\u0648?(?:\u0627\u0644|\u0644\u0644|\u0628\u0627\u0644)|[\u0648\u0644\u0628])?"
+     if re.fullmatch(rf"[{_ARABIC}]{{1,5}}", word) else "") + re.escape(word) for word in _MORE_WORDS))
 
 
 def intent(text: str) -> bool:
@@ -99,7 +105,7 @@ def intent(text: str) -> bool:
     if _EXTRA_RE.search(text) or gate.has_intent(text):
         return True
     plain = _plain(text)
-    return bool(_MORE_LATIN_RE.search(plain)) or any(word in plain for word in _MORE_WORDS)
+    return bool(_MORE_LATIN_RE.search(plain) or _MORE_WORDS_RE.search(plain))
 
 
 _DATA = Path(__file__).resolve().parent / "data"
@@ -446,6 +452,105 @@ def drop_app_article(source: str) -> str:
             node["mainEntity"] = [q for q in node["mainEntity"]
                                   if not _APP_QUESTION_RE.search(str(q.get("name", "") if isinstance(q, dict) else ""))]
         return match.group(1) + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + match.group(3) if nodes else match.group(0)
+    return _LD_RE.sub(script, source)
+
+
+_QUESTIONS = tuple(re.compile(p, re.S) for p in (
+    r"\s*<div\b[^>]*itemtype=\"https://schema\.org/Question\"[^>]*>\s*<h3[^>]*>[^<]*</h3>\s*<div[^>]*>\s*"
+    r"<p[^>]*>((?:(?!</p>).)*)</p>\s*</div>\s*</div>",
+    r"\s*<details\b[^>]*>\s*<summary>(?:(?!</summary>).)*</summary>\s*<p[^>]*>((?:(?!</p>).)*)</p>\s*</details>",
+    r"\s*<h3>[^<]*</h3>\s*<p>((?:(?!</p>).)*)</p>",
+))
+# 側欄「Best for」與賣點膠囊列的是付費版賣點,App 拿掉後沒有所指。
+_BEST_FOR_RE = re.compile(r"\s*<h2>[^<]*</h2>\s*<p class=\"muted\">[^<]*</p>(?=\s*</aside>)")
+_PILLS_RE = re.compile(r"\s*<p>\s*(?:<span class=\"pill\">[^<]*</span>\s*)+</p>")
+_BLOCK_RE = re.compile(r"\s*<(p|li)\b([^>]*)>((?:(?!</?(?:p|li|ul|ol|div|h[1-6]|table)\b).)*)</\1>", re.S)
+_SECTION_RE = re.compile(r"\s*<h2\b[^>]*>((?:(?!</h2>).)*)</h2>(?:(?!<h2\b|</article>|<aside\b|</section>|</main>|<div class=\"footer\"|<footer\b).)*", re.S)
+_SHORT_ANSWER = 14  # 「Yes.」「可以。」這種單獨留著沒有意義
+
+
+def before_app(text: str) -> str:
+    """一段字只留第一次提到付費版之前的句子。後面的句子講的都是它(「確切功能與價格請以商店頁為準」),
+    留著就沒有對象,不逐句猜。"""
+    if not NAME_RE.search(text):
+        return text
+    for pattern, new in _REPHRASE:
+        text = pattern.sub(new, text)
+    if not NAME_RE.search(text):
+        return text
+    kept = []
+    for part in _SENTENCE_RE.split(text.strip()):
+        if NAME_RE.search(part or ""):
+            break
+        if part:
+            kept.append(part)
+    result = "".join(kept) if kept and re.search(r"[。！？]$", kept[0]) else " ".join(kept)
+    return result if len(html.unescape(_visible(result)).strip()) > _SHORT_ANSWER else ""
+
+
+def drop_app_passages(source: str) -> str:
+    """文章裡講付費版的整節、整題、整項、整段拿掉,頁面與結構化資料用同一條規則。首段(lead)另外逐句處理。"""
+    def balanced(text):
+        return all(len(re.findall(rf"<{tag}\b", text)) == text.count(f"</{tag}>") for tag in ("div", "p", "ul", "ol", "table", "a", "strong", "em"))
+
+    def section(match):
+        named = NAME_RE.search(_visible(match.group(1))) and not LITE_RE.search(match.group(1))
+        return "" if named and balanced(match.group(0)) and "<h3" not in match.group(0) else match.group(0)
+
+    def question(match):
+        text = _visible(match.group(0))
+        if not NAME_RE.search(text):
+            return match.group(0)
+        answer = match.group(1)
+        kept = before_app(answer)
+        return match.group(0).replace(answer, kept) if kept and balanced(kept) and not NAME_RE.search(
+            _visible(match.group(0).replace(answer, ""))) else ""
+
+    def block(match):
+        tag, attrs, inner = match.groups()
+        if not NAME_RE.search(_visible(inner)) or re.search(r'class="[^"]*\blead\b', attrs) or "<a " in inner:
+            return match.group(0)
+        if "<" not in inner:
+            for pattern, new in _REPHRASE:
+                inner = pattern.sub(new, inner)
+        if not NAME_RE.search(_visible(inner)):
+            return match.group(0).replace(match.group(3), inner)
+        kept = before_app(inner) if tag == "p" else ""
+        return match.group(0).replace(match.group(3), kept) if kept and balanced(kept) else ""
+
+    head, sep, body = source.partition("<body")
+    holes: list[str] = []
+
+    def hide(match):
+        holes.append(match.group(0))
+        return f"\0{len(holes) - 1}\0"
+    body = re.sub(r"<(script|style)\b.*?</\1>", hide, body, flags=re.S)
+    body = _SECTION_RE.sub(section, body)
+    for pattern in _QUESTIONS:
+        body = pattern.sub(question, body)
+    body = _BEST_FOR_RE.sub("", _PILLS_RE.sub("", body))
+    body = _BLOCK_RE.sub(block, body)
+    source = head + sep + re.sub(r"\0(\d+)\0", lambda m: holes[int(m.group(1))], body)
+
+    def script(match):
+        if "Question" not in match.group(2) or not NAME_RE.search(match.group(2)):
+            return match.group(0)
+        try:
+            data = json.loads(match.group(2))
+        except ValueError:
+            return match.group(0)
+        for node in [n for n in gate_nodes(data) if isinstance(n.get("mainEntity"), list)]:
+            kept = []
+            for item in node["mainEntity"]:
+                answer = item.get("acceptedAnswer") if isinstance(item, dict) else None
+                if isinstance(answer, dict) and NAME_RE.search(str(item.get("name", "")) + str(answer.get("text", ""))):
+                    text = before_app(str(answer.get("text", "")))
+                    if not text or NAME_RE.search(str(item.get("name", ""))):
+                        continue
+                    answer["text"] = text
+                kept.append(item)
+            node["mainEntity"] = kept
+        return match.group(1) + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + match.group(3)
     return _LD_RE.sub(script, source)
 
 
@@ -859,21 +964,136 @@ def drop_article_items(source: str, relative: str, row: dict | None) -> str:
     return _LD_RE.sub(script, source)
 
 
-def set_description(source: str, row: dict) -> str:
-    """主題頁的描述一律用該語推廣文字,不靠詞表判斷。"""
-    new = html.escape(row["promotionalText"])
-    source = re.sub(r'(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m.group(1) + new, source)
+# ---------------------------------------------------------------- 自家頁整段重產
 
-    def script(match):
+def story_points(row: dict) -> list[str]:
+    """故事頁四條:列印尺寸、裁切、匯出格式、拼一張紙(描述裡的功能條列,不用關鍵字)。"""
+    points = bullets(row)
+    return [points[i] for i in (0, 2, 4, 5)]
+
+
+def keywords(row: dict) -> list[str]:
+    return [word.strip() for word in re.split(r"[,,、؛]+", row["keywords"]) if word.strip()]
+
+
+def _own_head(source: str, row: dict, title: str) -> str:
+    """自家頁的標題、描述、分享資訊與結構化資料,全部直接寫現行文案。"""
+    esc, lead = html.escape, row["promotionalText"]
+    source = re.sub(r"(<title>).*?(</title>)", lambda m: m.group(1) + esc(title) + m.group(2), source, count=1, flags=re.S)
+    source = re.sub(r'(<meta (?:name|property)="(?:og:|twitter:)?description" content=")[^"]*', lambda m: m.group(1) + esc(lead), source)
+    source = re.sub(r'(<meta (?:name|property)="(?:og|twitter):title" content=")[^"]*', lambda m: m.group(1) + esc(title), source)
+    source = re.sub(r'(<meta (?:name|property)="(?:og:image|twitter:image):alt" content=")[^"]*', lambda m: m.group(1) + esc(row["name"]), source)
+    source = re.sub(r'(<meta name="keywords" content=")[^"]*', lambda m: m.group(1) + esc(", ".join(keywords(row))), source)
+
+    def ld(match):
         try:
             data = json.loads(match.group(2))
         except ValueError:
             return match.group(0)
-        if not (isinstance(data, dict) and data.get("@type") in ("CollectionPage", "WebPage") and "description" in data):
-            return match.group(0)
-        data["description"] = row["promotionalText"]
+        for node in gate_nodes(data):
+            kind = node.get("@type")
+            if kind in ("MobileApplication", "SoftwareApplication") and REF_RE.search(json.dumps(node)):
+                new = {"name": row["name"], "description": lead, "keywords": ", ".join(keywords(row)),
+                       "featureList": bullets(row), "alternateName": "Snapport"}
+                node.update({k: v for k, v in new.items() if k in node})
+            elif kind in ("WebPage", "CollectionPage"):
+                node.update({k: v for k, v in (("name", title), ("headline", title), ("description", lead)) if k in node})
+            elif kind == "ImageObject" and "caption" in node:
+                node["caption"] = row["name"]
+        if isinstance(data, dict) and "localized_description" in data:
+            data["localized_description"] = lead
         return match.group(1) + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + match.group(3)
-    return _LD_RE.sub(script, source)
+    return _LD_RE.sub(ld, source)
+
+
+def _once(pattern: str, new, source: str, what: str) -> str:
+    source, count = re.subn(pattern, new, source, count=1, flags=re.S)
+    if not count:
+        raise ValueError(f"{what} layout changed")
+    return source
+
+
+def rebuild_intro(source: str, row: dict) -> str:
+    """介紹頁:名稱、副標、說明、功能清單整段用現行文案重寫;價格、下載、揭露段沿用。"""
+    esc = html.escape
+    source = _own_head(source, row, f"{row['name']} — {row['subtitle']} | iOS App")
+    source = _once(r"(<main\b[^>]*>\s*<h1[^>]*>).*?(</h1>\s*<p><strong>).*?(</strong></p>)",
+                   lambda m: m.group(1) + esc(row["name"]) + m.group(2) + esc(row["subtitle"]) + m.group(3), source, "intro title")
+    lines = "".join(f"\n  <p>{esc(line.strip())}</p>" for line in row["description"].split("\n") if line.strip())
+    # 「○○是什麼?」下面第一段是一句話介紹(名稱與副標已換),其餘到下一個小標為止都是商店描述。
+    source = _once(r"(<main\b.*?<h2>[^<]*Snapport[^<]*</h2>\s*<p>[^<]*</p>)\s*(?:<p>[^<]*</p>\s*)*(?=<h2>)",
+                   lambda m: m.group(1) + lines + "\n\n  ", source, "intro description")
+    items = "".join(f"\n    <li>{esc(word)}</li>" for word in keywords(row)[:8])
+    return _once(r"(<main\b(?:(?!</main>).)*?<h2>[^<]*</h2>\s*<ul>)(?:\s*<li>[^<]*</li>)*\s*(</ul>)",
+                 lambda m: m.group(1) + items + "\n  " + m.group(2), source, "intro features")
+
+
+def rebuild_story(source: str, row: dict) -> str:
+    """故事頁:四個畫面的字整段重寫,條列用描述裡的功能。"""
+    esc, title = html.escape, f"{row['name']}: {row['subtitle']}"
+    source = _own_head(source, row, title)
+    source = _once(r'(<amp-story\b[^>]*?\stitle=")[^"]*', lambda m: m.group(1) + esc(title), source, "story title")
+    source = _once(r"(<h1>).*?(</h1><p class=\"lead\">).*?(</p>)",
+                   lambda m: m.group(1) + esc(row["name"]) + m.group(2) + esc(row["subtitle"]) + m.group(3), source, "story hook")
+    # 根目錄那頁是另一個版型(gen_webstories.py):小標寫旅行、第二畫面只有標題、條列的類別叫 b。
+    source = re.sub(r'(<div class="kick">)[^<]*(</div>)', r"\1iOS\2", source)
+    source = _once(r'(id="what">.*?<h2>).*?</h2>(?:<p class="lead">.*?</p>)?', lambda m: (
+        f'{m.group(1)}{esc(row["subtitle"])}</h2><p class="lead">{esc(row["promotionalText"])}</p>'), source, "story what")
+    name = "b" if '<p class="b">' in source else "bullet"
+    points = "".join(f'<p class="{name}">{esc(point)}</p>' for point in story_points(row))
+    source = _once(rf'(id="feat(?:ures)?">.*?<h2>[^<]*</h2>)(?:\s*<p class="{name}">.*?</p>)*', lambda m: m.group(1) + points, source, "story features")
+    return _once(r'(id="cta">.*?<h2>).*?(</h2>)', lambda m: m.group(1) + esc(row["name"]) + m.group(2), source, "story cta")
+
+
+def rebuild_hub(relative: str, source: str, row: dict) -> str:
+    """主題頁:名稱、副標、描述重寫;問答清單原本全是證件照文章,改連介紹頁(那裡有這款的完整說明)。"""
+    esc = html.escape
+    guide = f"{SITE}/en-US/snapport.html" if relative == "hubs/snapport.html" else \
+        re.sub(r"hubs/snapport\.html$", "snapport.html", f"{SITE}/{relative}")
+    old = html.unescape(re.search(r"<title>(.*?)</title>", source, re.S).group(1))
+    source = _own_head(source, row, row["name"] + (" · " + old.rsplit(" · ", 1)[1] if " · " in old else ""))
+    source = _once(r'(<h1>).*?(</h1>\s*<p class="lead">).*?(</p>)',
+                   lambda m: m.group(1) + esc(row["name"]) + m.group(2) + esc(row["subtitle"]) + m.group(3), source, "hub title")
+    return _once(r'(<div class="ll">).*?(</div>)', lambda m: f'{m.group(1)}<a href="{guide}">{esc(row["name"])}</a>{m.group(2)}', source, "hub list")
+
+
+_DISCLOSURE_RE = re.compile(r'<p class="(?:first-party|publisher)-disclosure"[^>]*>.*?</p>', re.S)
+_HOLLOW_RE = re.compile(r'<li\b[^>]*>\s*</li>|<p class="b(?:ullet)?">\s*</p>|<h[1-3]\b[^>]*>\s*</h[1-3]>|<ul\b[^>]*>\s*</ul>|'
+                        r'<div class="ll">\s*</div>|<span class="iag-decision-card__fact"[^>]*>\s*</span>', re.S)
+
+
+def _old_features() -> dict:
+    from snapport_reposition import FACE_LINE
+    return FACE_LINE
+
+
+def own_page_problem(relative: str, before: str, after: str, row: dict | None) -> str:
+    """付費版自家頁上線前的硬檢查,有一項不對就中止部署:揭露與商標聲明原字保留、沒有空白條列、
+    沒有舊功能與證件字、說明與故事條列等於現行文案。回空字串代表通過。"""
+    if [_visible(p) for p in _DISCLOSURE_RE.findall(before)] != [_visible(p) for p in _DISCLOSURE_RE.findall(after)]:
+        return "揭露聲明被改掉"
+    hollow = _HOLLOW_RE.search(after)
+    if hollow:
+        return "空白條列 " + hollow.group(0)[:60]
+    text = html.unescape(page_text(after))
+    if intent(text):
+        return "證件或舊功能字樣 " + (leftovers(relative, after) or "")
+    if row is None:
+        return ""
+    locale = next((part for part in relative.split("/") if part in _old_features()), "en-US")
+    if _old_features()[locale] in text:
+        return "舊功能:臉部偵測"
+    if row["old_name"] in text and row["old_name"] not in row["name"]:
+        return "舊名稱"
+    main = after[after.find("<main"):] if "<main" in after else after
+    if re.fullmatch(r"[\w-]+/snapport\.html", relative) and not relative.startswith(("hubs/", "stories/", "guides/")):
+        shown = [html.unescape(p) for p in re.findall(r"<p>([^<]*)</p>", main)]
+        wanted = [line.strip() for line in row["description"].split("\n") if line.strip()]
+        if shown[1:1 + len(wanted)] != wanted and shown[:len(wanted)] != wanted:
+            return "說明與現行商店文案不同"
+    if "stories/" in relative and [html.unescape(p) for p in re.findall(r'<p class="b(?:ullet)?">(.*?)</p>', after, re.S)] != story_points(row):
+        return "故事條列與現行文案不同"
+    return ""
 
 
 def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
@@ -894,23 +1114,25 @@ def fix_html(relative: str, source: str, rows: dict) -> tuple[str, str]:
     if is_article(relative, source):
         if relative.endswith(_APP_ARTICLES):
             source = drop_app_article(source)
+        if mentions_paid(source):
+            source = drop_app_passages(source)
         with paid_only():
             result = gate.clean_html(unlink_own_pages(drop_cards(_OLD_FEATURES_RE.sub("", source))), relative)
         return neutral_article(drop_app_data(result)), "文章"
     original = source
     if own_page(relative):
+        if row:
+            source = _FACTS_RE.sub(lambda m: m.group(0) if set(html.unescape(x) for x in re.findall(
+                r'__fact"[^>]*>([^<]*)<', m.group(0))) <= {*keywords(row), *bullets(row)} else "", source)
+            if "hubs/" in relative:
+                source = rebuild_hub(relative, source, row)
+            elif "stories/" in relative:
+                source = rebuild_story(source, row)
+            elif relative.count("/") == 1 and relative.split("/")[0] in rows:
+                source = rebuild_intro(source, row)
         source = drop_article_items(drop_article_links(source), relative, row)
         if not policy()["own_page_play_links"]:
             source = drop_play(source)
-        if row and "hubs/" in relative:
-            source = set_description(source, row)
-        if row and "hubs/" in relative:
-            # 主題頁的問答清單全是證件照文章;拿掉後改連介紹頁(那裡有這款的常見問題),不留空卡片。
-            guide = re.sub(r"hubs/snapport\.html$", "snapport.html", f"{SITE}/{relative}")
-            if relative == "hubs/snapport.html":
-                guide = f"{SITE}/en-US/snapport.html"
-            source = re.sub(r'(<div class="ll">)\s*(</div>)', lambda m: (
-                f'{m.group(1)}<a href="{guide}">{html.escape(row["name"])}</a>{m.group(2)}'), source, count=1)
     if not intent(page_text(source)):
         return source, "自家頁" if source != original else ""
     whole = own_page(relative)

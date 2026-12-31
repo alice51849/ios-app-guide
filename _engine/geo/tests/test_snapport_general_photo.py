@@ -166,6 +166,17 @@ class PageTests(unittest.TestCase):
         script = '<script>if(a<b&&C.snapport_url){x=C.snapport_url>1}</script>'
         self.assertIn(script, general.neutral_article(page("Passport photo", script)))
 
+    def test_question_answered_by_the_app_goes_away_in_page_and_data(self):
+        data = {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": "Pay once?", "acceptedAnswer": {"text": "Yes. Snapport is paid once. Check it."}},
+            {"@type": "Question", "name": "Worth it?", "acceptedAnswer": {"text": "Sometimes, for updates."}}]}
+        out, _ = general.fix_html("answers/passport-photo.html", page("Passport photo", (
+            "<h3>Pay once?</h3><p>Yes. Snapport is paid once. Check it.</p><h3>Worth it?</h3><p>Sometimes, for updates.</p>"
+            f'<p><a href="{APPLE}">Get</a></p><script type="application/ld+json">{json.dumps(data)}</script>')), ROWS)
+        self.assertNotIn("Pay once?", out)
+        self.assertNotIn("Yes.", out)
+        self.assertEqual(2, out.count("Worth it?"))
+
     def test_llms_children_follow_their_entry(self):
         out = general.fix_file("llms.txt", (
             "- [Snapport](https://apps.apple.com/app/id6780575828): Crop.\n"

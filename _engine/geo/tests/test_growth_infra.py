@@ -4284,6 +4284,44 @@ class GeneratorTests(unittest.TestCase):
         self.assertEqual(atom_ids, rss_ids)
         self.assertEqual(atom_ids, json_ids)
 
+    def test_app_without_guide_page_is_syndicated_through_its_en_us_page(self):
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(
+            gen_feed, "PAGES", directory
+        ):
+            root = Path(directory)
+            for folder in ("guides", "en-US", "social/img"):
+                (root / folder).mkdir(parents=True)
+            for key in ("with-guide", "frozen-app", "lost-guide"):
+                Image.new("RGB", gen_feed.PREVIEW_SIZE, "#0d6b50").save(
+                    root / "social" / "img" / f"{key}-share.jpg", "JPEG"
+                )
+            (root / "guides" / "with-guide.html").write_text("<title>Guide</title>")
+            for key in ("with-guide", "frozen-app", "lost-guide"):
+                (root / "en-US" / f"{key}.html").write_text(f"<title>{key}</title>")
+            import gen_linkset
+
+            frozen_list = mock.patch.object(
+                gen_linkset, "frozen_linkset_keys", return_value=["frozen-app"]
+            )
+            frozen_list.start()
+            self.addCleanup(frozen_list.stop)
+            items = gen_feed.collect()
+            self.assertEqual(
+                {
+                    f"{gen_feed.SITE}/guides/with-guide.html",
+                    f"{gen_feed.SITE}/en-US/frozen-app.html",
+                },
+                {url for _, url, _ in items},
+            )
+            frozen = next(
+                item
+                for item in json.loads(gen_feed.render_json_feed(items))["items"]
+                if item["id"].endswith("/frozen-app.html")
+            )
+            self.assertEqual(
+                f"{gen_feed.SITE}/social/img/frozen-app-share.jpg", frozen["image"]
+            )
+
     def test_syndication_feeds_attach_verified_app_preview_images(self):
         with tempfile.TemporaryDirectory() as directory, mock.patch.object(
             gen_feed, "PAGES", directory
@@ -4481,8 +4519,17 @@ class GeneratorTests(unittest.TestCase):
             path.name.removesuffix("-share.jpg")
             for path in (pages / "social" / "img").glob("*-share.jpg")
         }
+        # 每張分享卡都要有對應項目。只有停新增網址的豁免款（linkset 同一份名單）由 en-US
+        # 介紹頁代表；別款少了 guides 頁照樣不過。
+        import gen_linkset
+
+        frozen_keys = set(gen_linkset.frozen_linkset_keys(
+            pages,
+            {key for key in preview_keys if not (pages / "guides" / f"{key}.html").is_file()},
+        ))
         expected_preview_ids = {
-            f"{gen_feed.SITE}/guides/{key}.html" for key in preview_keys
+            f"{gen_feed.SITE}/{'en-US' if key in frozen_keys else 'guides'}/{key}.html"
+            for key in preview_keys
         }
         self.assertGreaterEqual(len(expected_preview_ids), 24)
         self.assertTrue(expected_preview_ids <= set(atom_ids))

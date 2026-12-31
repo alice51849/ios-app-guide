@@ -46,6 +46,8 @@ REQUIRED_RELATIVE_PATHS = (
     "data/lumi-studio-publisher-search-intent-catalog.html",
 )
 RESERVED_SUBDIR_LIMITS = (("tools", 10), ("data", 3))
+# 停新增網址（K1）期間上架的新款沒有 guides 頁，改收它的 en-US 介紹頁；與 gen_linkset 的凍結豁免錨點同一語系。
+ANCHOR_LOCALE = "en-US"
 FEED_TITLE = "iOS App Guide — latest answers &amp; guides"
 FEED_AUTHOR = "Lumi Studio"
 FEED_AUTHOR_URL = f"{SITE}/about.html"
@@ -118,6 +120,29 @@ def _desc(path):
         return ""
 
 
+def _anchor_keys():
+    """有分享卡、因停新增網址沒有 guides 頁的款：餵送檔用 en-US 介紹頁代表它。
+
+    名單只認 gen_linkset 的凍結豁免款（en-US 頁已在 HEAD）；別款少了 guides 頁不在此列，照樣算缺。
+    """
+    cards = {
+        os.path.basename(card)[: -len("-share.jpg")]
+        for card in glob.glob(os.path.join(PAGES, "social", "img", "*-share.jpg"))
+    }
+    missing = {
+        key for key in cards
+        if not os.path.isfile(os.path.join(PAGES, "guides", f"{key}.html"))
+    }
+    if not missing:
+        return []
+    from gen_linkset import frozen_linkset_keys
+
+    return [
+        key for key in frozen_linkset_keys(Path(PAGES), missing)
+        if os.path.isfile(os.path.join(PAGES, ANCHOR_LOCALE, f"{key}.html"))
+    ]
+
+
 def _git_modified_times():
     try:
         result = subprocess.run(
@@ -135,6 +160,7 @@ def _git_modified_times():
                 "tools",
                 "data",
                 "api",
+                *(f"{ANCHOR_LOCALE}/{key}.html" for key in _anchor_keys()),
             ],
             check=True,
             capture_output=True,
@@ -219,6 +245,9 @@ def app_preview_image(key, pages=None, site=None):
 
 
 def _preview_image(path, url):
+    key = os.path.splitext(os.path.basename(path))[0]
+    if url == f"{SITE}/{ANCHOR_LOCALE}/{key}.html" and key in _anchor_keys():
+        return app_preview_image(key)
     if os.path.basename(os.path.dirname(path)) != "guides":
         return None
     try:
@@ -321,6 +350,12 @@ def collect():
         path = os.path.join(PAGES, relative)
         if os.path.exists(path):
             items.append((_content_modified(path, git_modified), url, path))
+    anchor_urls = set()
+    for key in _anchor_keys():
+        path = os.path.join(PAGES, ANCHOR_LOCALE, f"{key}.html")
+        url = f"{SITE}/{ANCHOR_LOCALE}/{key}.html"
+        items.append((_content_modified(path, git_modified), url, path))
+        anchor_urls.add(url)
     from hero_tasks import english_feed_entries
     hero_entries = english_feed_entries(Path(PAGES))
     hero_urls = {url for _, url in hero_entries}
@@ -339,6 +374,7 @@ def collect():
             )
             or _has_owned_resource_cta(item[2])
             or item[1] in hero_urls
+            or item[1] in anchor_urls
         )
     ]
     reserved_shortfall = sum(

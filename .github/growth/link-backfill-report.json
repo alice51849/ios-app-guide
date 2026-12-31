@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T06:34:56Z",
+ "generated": "2026-12-31T17:18:53Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 174,
+  "ok_reply": 175,
   "unknown_app": 57,
-  "ok_backfilled_earlier": 281,
-  "ok_store_only": 450,
+  "ok_backfilled_earlier": 283,
+  "ok_store_only": 448,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -23,6 +23,18 @@
    "text": "剛拿到新的摺疊手機，第一組桌布可以這樣挑： 1. 從現成的成對桌布裡挑一組，或用自己的照片做成一對。 2. 儲存前，先在 App 內預覽合上與展開的樣子。 3. 存下外螢幕比例、內螢幕比例兩張圖，iPhone 再到桌布設定自己套用。 不購買也有 5 組可以直接存、自己的照片也能做",
    "why": "brand",
    "ios_id": "6824946559",
+   "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18031752560936458",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhnjgrWEuJC",
+   "date": "2026-12-31",
+   "app": "lumiweather",
+   "status": "ok_reply",
+   "text": "跨年要在外面待比較久，出門前先看一眼： Lumi天氣星球把體感溫度、紫外線、降雨和風綜合成 0 到 100 的外出指數，告訴你該穿什麼、要不要帶傘。可愛的 Lumi 也會跟著天氣換裝。 沒有廣告、不用註冊。天氣預報僅供參考。",
+   "why": "brand",
+   "ios_id": "6779552704",
    "locale": "zh-Hant"
   },
   {
@@ -3957,11 +3969,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQ1N3jZJK",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate Lite: রোজ কথা বলুন ৫০ ভাষায় স্বাভাবিক কথোপকথন ৫০টি ভাষায় ৮,৪০০টি স্বাভাবিক কথার সূত্র ও জবাব অনুশীলন করুন। ভ্রমণ বিষয়ের শুরুর স",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18112720253202933",
+   "at": "2026-12-31T17:16:27Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -4029,16 +4046,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRFxhkmqS",
    "date": "2026-08-31",
    "app": "hourstag",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "HoursTag: সময়ে কেনাকাটা Budget, Savings & Spending যেকোনো দামকে কাজের ঘণ্টায় বদলান। আয় দিন, দেখুন জিনিস সময়ে কত দামি আর impulse buying থ",
    "why": "url+brand",
    "ios_id": "6754218117",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18125687551755550",
-   "at": "2026-12-31T06:32:28Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4212,16 +4224,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctRAmfDF6S",
    "date": "2026-08-31",
    "app": "gmoneylite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money Lite: ভ্রমণ খরচ ভ্রমণ খরচ ও মুদ্রা ভ্রমণের টাকা, সহজে · বিনামূল্যে: রেট, বাজেট, সারাংশ · ১টি ভ্রমণ · ৩টি খরচ · একবার পেমেন্ট · আজীবন",
    "why": "url+brand",
    "ios_id": "6793436548",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18104395868103620",
-   "at": "2026-12-31T06:32:28Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5135,11 +5142,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQ7Hrj7d-",
    "date": "2026-08-31",
    "app": "gmoney",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "G+Money: দৈনিক খরচ ও বাজেট Expense Tracker & Budget এক অ্যাপে দুই কাজ: খরচ ট্র্যাক করুন, budget সেট করুন আর 50+ currency convert করুন—বাড়িত",
    "why": "url+brand",
    "ios_id": "6755782939",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "17934217611182376",
+   "at": "2026-12-31T17:16:27Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

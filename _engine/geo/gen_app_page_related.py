@@ -114,7 +114,7 @@ BUNDLE_BLOCK = re.compile(
 # 包名照指南站各語系組合包頁 h1；句子各語系原生寫，不寫價格、不寫划算、不寫試用。
 BUNDLE_NAMES = {
     "en": {"lumi": "Lumi Learning Bundle", "language": "Wordmate & DailyMate Bundle",
-           "travel": "Trip Planner, ID Photo, Budget bundle"},
+           "travel": "Trip Planner, Photo, Budget bundle"},
     "zh-Hant": {"lumi": "Lumi 星球學習組合", "language": "語言學習包", "travel": "出國旅遊包"},
     "ja": {"lumi": "Lumi 知育セット", "language": "語学学習パック", "travel": "海外旅行セット"},
 }

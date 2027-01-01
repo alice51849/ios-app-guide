@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T17:18:53Z",
+ "generated": "2027-01-01T07:04:04Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 175,
-  "unknown_app": 57,
-  "ok_backfilled_earlier": 283,
-  "ok_store_only": 448,
+  "ok_reply": 176,
+  "unknown_app": 58,
+  "ok_backfilled_earlier": 285,
+  "ok_store_only": 446,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -13,6 +13,18 @@
   "missing": 3
  },
  "rows": [
+  {
+   "channel": "threads",
+   "id": "18130461068293051",
+   "permalink": "https://www.threads.com/@hourstag.app/post/Dho9aMoksmA",
+   "date": "2027-01-01",
+   "app": "mochi",
+   "status": "ok_reply",
+   "text": "A New Year list small enough to finish: four goals, one date, January 11. Make one list, add your four, and tap the little circle as each on",
+   "why": "brand",
+   "ios_id": "6785004775",
+   "locale": "en"
+  },
   {
    "channel": "threads",
    "id": "18123143153116690",
@@ -24,6 +36,16 @@
    "why": "brand",
    "ios_id": "6824946559",
    "locale": "zh-Hant"
+  },
+  {
+   "channel": "threads",
+   "id": "18104371193396326",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhoadXhEkYr",
+   "date": "2026-12-31",
+   "app": "",
+   "status": "unknown_app",
+   "text": "Your language deserves a cute keyboard too. Keymochi lets you type in 40+ languages, each on its own native layout. Pick from 200 themes, an",
+   "why": ""
   },
   {
    "channel": "threads",
@@ -3215,11 +3237,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQvfaAjTr",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "DailyMate: জীবনের বাক্য ৪৭ ভাষায় বাস্তব কথোপকথন আলাদা শব্দ মুখস্থ নয়—৪৭ ভাষায় ৮,৪০০টি পূর্ণ বাক্য শিখুন। ১৪টি বিষয়, তিনটি স্তর, সিস্টেম ",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18068547503532359",
+   "at": "2027-01-01T07:01:36Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -3969,16 +3996,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQ1N3jZJK",
    "date": "2026-08-31",
    "app": "dailymatelite",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate Lite: রোজ কথা বলুন ৫০ ভাষায় স্বাভাবিক কথোপকথন ৫০টি ভাষায় ৮,৪০০টি স্বাভাবিক কথার সূত্র ও জবাব অনুশীলন করুন। ভ্রমণ বিষয়ের শুরুর স",
    "why": "url+brand",
    "ios_id": "6794725568",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18112720253202933",
-   "at": "2026-12-31T17:16:27Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5142,16 +5164,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQ7Hrj7d-",
    "date": "2026-08-31",
    "app": "gmoney",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "G+Money: দৈনিক খরচ ও বাজেট Expense Tracker & Budget এক অ্যাপে দুই কাজ: খরচ ট্র্যাক করুন, budget সেট করুন আর 50+ currency convert করুন—বাড়িত",
    "why": "url+brand",
    "ios_id": "6755782939",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "17934217611182376",
-   "at": "2026-12-31T17:16:27Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -5373,11 +5390,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQprWk36B",
    "date": "2026-08-31",
    "app": "cyca",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "Cyca: পিরিয়ড ও সাইকেল ট্র্যাক Period Tracker & Ovulation নিজের শরীরকে সহজভাবে বুঝুন। শান্ত ক্যালেন্ডারে মাসিক, ovulation, উর্বর দিন ও PMS ট",
    "why": "url+brand",
    "ios_id": "6782251621",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18493237897115555",
+   "at": "2027-01-01T07:01:36Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",

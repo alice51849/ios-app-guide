@@ -272,8 +272,8 @@ jobs:
         run: python3 _engine/geo/k9_first_screen.py apply --pages .
       - name: Rewrite the Snapport apps' own pages to the photo-size positioning
         # 00_GrowthEngine geo/snapport_reposition.py(鏡像 _engine/geo;裁定 2026-12-26 09:07 卡六第二段)。
-        # 只改部署產物(各語言自家頁);要排在下一步之前,重寫過的頁才保留下載鈕。失敗不擋部署。
-        continue-on-error: true
+        # 只改部署產物(各語言自家頁);要排在下一步之前,重寫過的頁才保留下載鈕。改不了的頁由程式印警告、不擋部署;
+        # 這裡位在部署閘門與上傳之間,契約測試不准略過步驟錯誤,程式本身壞掉就擋部署。
         run: python3 _engine/geo/snapport_reposition.py apply --pages .
       - name: Remove Snapport store buttons from ID-photo intent pages
         # 00_GrowthEngine geo/snapport_doc_gate.py(鏡像 _engine/geo;裁定 2026-12-26 09:07 卡六)。

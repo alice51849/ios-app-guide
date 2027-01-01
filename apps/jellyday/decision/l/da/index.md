@@ -2,7 +2,7 @@
 title: "JellyDay: Visuel Dagsplan — Planlægger, rutiner og timer | iOS App"
 lang: "da"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/jellyday/decision/l/da/index.html"
-modified: "2026-12-30"
+modified: "2027-01-01"
 app_store_id: "6835673714"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -16,6 +16,7 @@ Se din dag som en tidslinje: i JellyDay er alt, du skal, en blød pastelblok, og
 - Produktivitet
 - Gratis at komme i gang
 - App Store · Gratis
+- ★ 5.0/5 · 1
 
 [Hent JellyDay: Visuel Dagsplan i App Store](https://apps.apple.com/dk/app/id6835673714?pt=118326163&ct=geo_pick&mt=8)
 

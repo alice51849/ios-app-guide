@@ -2,9 +2,9 @@
   "schema_version": 1,
   "name": "Lumi Studio App Install Decision Routes",
   "locale": "da",
-  "dateModified": "2026-12-30",
-  "content_digest": "c7ac0a85f27d3bf0a3d4665eccf8a6c047fb5c526d190e0d7c52bed6be16cad7",
-  "generation_digest": "3c7cfe06ee501ee9fd05b7e6223be58e2932c279e64c63aaa029024167e23f57",
+  "dateModified": "2027-01-01",
+  "content_digest": "789afcb322afa28eace1eb02c34ea4ea5ea56ddf8e6d4fa26dc59c6a3fdab8a6",
+  "generation_digest": "5f6dbe209dd590e0b7784641720df3b12c340c2060a48e90a48af08271736fd6",
   "priority_app_keys": [
     "maskmyfile",
     "wifiaid",
@@ -1258,7 +1258,8 @@
       "badge_labels": [
         "Produktivitet",
         "Gratis at komme i gang",
-        "App Store · Gratis"
+        "App Store · Gratis",
+        "★ 5.0/5 · 1"
       ],
       "canonical_guide_url": "https://open.cait518.cc/ios-app-guide/da/jellyday.html",
       "decision_page_url": "https://open.cait518.cc/ios-app-guide/apps/jellyday/decision/l/da/index.html",
@@ -1271,7 +1272,9 @@
       "storefront_facts": {
         "price": "0",
         "currency": "DKK",
-        "formatted_price": "Gratis"
+        "formatted_price": "Gratis",
+        "rating_value": 5.0,
+        "rating_count": 1
       },
       "guide_cta_label": "Læs hele vejledningen",
       "publisher_disclosure": "Dette materiale er udgivet direkte af Lumi Studio, som har udviklet alle de viste apps.",

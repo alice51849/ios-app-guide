@@ -2,7 +2,7 @@
 title: "EasyAM: 國定假日、連假不響的智慧鬧鐘 — 明早要不要響？上班日、補班日照響，請假、特休自動跳過 | iOS App"
 lang: "zh-Hant"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/easyam/decision/l/zh-Hant/index.html"
-modified: "2026-12-30"
+modified: "2027-01-01"
 app_store_id: "6821790092"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
@@ -22,7 +22,7 @@ publisher: "Lumi Studio"
 - 主畫面小工具
 - Apple Watch
 - App Store · 免費
-- ★ 5.0/5 · 1
+- ★ 5.0/5 · 2
 
 [在 App Store 取得 EasyAM: 國定假日、連假不響的智慧鬧鐘](https://apps.apple.com/tw/app/id6821790092?pt=118326163&ct=geo_pick&mt=8)
 

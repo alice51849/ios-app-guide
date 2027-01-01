@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-30",
-  "content_digest": "ce38e3edfa75e0886ec11c8dd34057d59fdbb0886e30157c8cfa74ee1f05de6d",
+  "date_modified": "2027-01-01",
+  "content_digest": "c5cef1d7b6c5bd53908c34aa203eb9ce43acc49d27eb643d1ae8123ccd0565e3",
   "locale": "en-US",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -863,8 +863,8 @@
         "price": "0",
         "currency": "USD",
         "formatted_price": "Free",
-        "rating_value": 5.0,
-        "rating_count": 1,
+        "rating_value": 3.5,
+        "rating_count": 2,
         "storefront_url": "https://apps.apple.com/us/app/id6840740260"
       }
     },
@@ -1014,10 +1014,7 @@
         "preschool",
         "writing",
         "stroke",
-        "order",
-        "learn zhuyin",
-        "bopomofo",
-        "zhuyin"
+        "order"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1058,7 +1055,8 @@
         "quiz",
         "first",
         "grade",
-        "zhuyin"
+        "zhuyin",
+        "bopomofo"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,
@@ -1545,7 +1543,7 @@
         "currency": "USD",
         "formatted_price": "Free",
         "rating_value": 4.2,
-        "rating_count": 77,
+        "rating_count": 78,
         "storefront_url": "https://apps.apple.com/us/app/id6785004775"
       }
     },
@@ -2381,7 +2379,8 @@
         "super resolution",
         "denoise",
         "remove blur",
-        "tools"
+        "tools",
+        "unblur & hd"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2426,9 +2425,7 @@
         "widget",
         "remaining",
         "llm",
-        "copilot usage",
-        "ai usage tracker",
-        "claude usage limit"
+        "ai usage tracker"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

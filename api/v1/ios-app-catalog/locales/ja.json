@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
-  "date_modified": "2026-12-30",
-  "content_digest": "ce38e3edfa75e0886ec11c8dd34057d59fdbb0886e30157c8cfa74ee1f05de6d",
+  "date_modified": "2027-01-01",
+  "content_digest": "c5cef1d7b6c5bd53908c34aa203eb9ce43acc49d27eb643d1ae8123ccd0565e3",
   "locale": "ja",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -617,8 +617,8 @@
         "ロック画面",
         "海外",
         "めざまし",
-        "祝日 目覚まし",
-        "平日 目覚まし"
+        "平日 目覚まし",
+        "祝日 目覚まし"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1228,7 +1228,10 @@
         "幼稚園",
         "練習",
         "ゲーム",
-        "知育"
+        "知育",
+        "ボポモフォ",
+        "注音符号",
+        "注音 学習"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1654,7 +1657,7 @@
         "コーディネート",
         "服装 天気",
         "今日の服装",
-        "天気"
+        "降水確率"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1867,7 +1870,10 @@
         "ToDoリスト",
         "やること",
         "リスト",
-        "繰り返し"
+        "繰り返し",
+        "todoリスト かわいい",
+        "大掃除 チェックリスト",
+        "かわいいtodoリスト"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2375,8 +2381,7 @@
         "自動仕分け",
         "ギャラリー",
         "レシート",
-        "リンク",
-        "スクリーンショット 整理"
+        "リンク"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2720,8 +2725,7 @@
         "旅費",
         "精算",
         "遠征",
-        "卒業",
-        "友達 旅行計画"
+        "卒業"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3193,7 +3197,8 @@
         "aes",
         "bz2",
         "xz",
-        "フォルダ"
+        "フォルダ",
+        "パスワード付きzip"
       ],
       "purchase_model": "paid_upfront",
       "one_time_option": true,

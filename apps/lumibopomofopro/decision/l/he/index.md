@@ -2,7 +2,7 @@
 title: "אפליקציית Zhuyin מלאה לילדים דו-לשוניים"
 lang: "he"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/lumibopomofopro/decision/l/he/index.html"
-modified: "2026-12-30"
+modified: "2027-01-01"
 app_store_id: "6775773117"
 verified_live: true
 purchase_model: "paid_upfront"

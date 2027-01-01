@@ -2,7 +2,7 @@
 title: "Meow Party: Kaksinpelit — 200 peliä taittopuhelimille | iOS App"
 lang: "fi"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/foldparty/decision/l/fi/index.html"
-modified: "2026-12-30"
+modified: "2027-01-01"
 app_store_id: "6829184924"
 verified_live: true
 purchase_model: "paid_upfront"

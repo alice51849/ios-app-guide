@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T06:01:04Z",
+  "updated_at": "2027-01-01T06:32:50Z",
   "note": "Insights of our own IG / Threads posts by .github/scripts/post_performance.py. score = views + 3*likes + 5*replies + 8*(saves+shares+reposts). boost = best apps, read by 00_GrowthEngine shorts/scripts/schedule_posts.py.",
   "sources": {
-    "instagram": "ok: 32 posts",
+    "instagram": "ok: 33 posts",
     "threads": "ok: 7 posts"
   },
   "boost": [
@@ -13,11 +13,11 @@
     "mochi_cleaning"
   ],
   "demote": [
+    "wordmate",
     "lumimath",
     "tripplanet_b",
     "tripbee_t10",
-    "tripbee_t10b",
-    "countdaysnow_b"
+    "tripbee_t10b"
   ],
   "hook_winners": {
     "apps": {
@@ -50,7 +50,7 @@
       "en": "b",
       "fr": "b",
       "ja": "c",
-      "ko": "c",
+      "ko": "b",
       "pt-BR": "b",
       "zh-Hant": "b"
     },
@@ -62,8 +62,8 @@
     "channels": {
       "instagram": {
         "posts": 14,
-        "median_views": 7.5,
-        "keep_slot": 1,
+        "median_views": 6.5,
+        "keep_slot": 15,
         "daily": 2
       },
       "threads": {
@@ -129,9 +129,9 @@
       "ja": {
         "hour": 18,
         "avg_views": 39.4,
-        "posts": 67,
+        "posts": 68,
         "hours": {
-          "1": 36.2,
+          "1": 34.3,
           "4": 26.0,
           "5": 2.3,
           "7": 0.0,
@@ -146,13 +146,13 @@
       "ko": {
         "hour": 22,
         "avg_views": 88.0,
-        "posts": 47,
+        "posts": 48,
         "hours": {
           "1": 62.8,
           "5": 0.1,
           "9": 65.5,
           "12": 41.4,
-          "18": 77.4,
+          "18": 65.8,
           "22": 88.0
         }
       },
@@ -168,11 +168,11 @@
       "zh-Hant": {
         "hour": 12,
         "avg_views": 24.8,
-        "posts": 103,
+        "posts": 104,
         "hours": {
-          "1": 9.4,
+          "1": 9.6,
           "4": 14.0,
-          "5": 0.4,
+          "5": 0.3,
           "7": 0.1,
           "9": 2.8,
           "12": 24.8,
@@ -465,10 +465,10 @@
       {
         "key": "battai",
         "posts": 8,
-        "views": 192,
+        "views": 193,
         "engagement": 3,
-        "score": 207,
-        "avg_score": 25.9
+        "score": 208,
+        "avg_score": 26.0
       },
       {
         "key": "tripbeecute",
@@ -728,11 +728,11 @@
       },
       {
         "key": "mochi_newyear",
-        "posts": 5,
-        "views": 32,
+        "posts": 6,
+        "views": 40,
         "engagement": 0,
-        "score": 32,
-        "avg_score": 6.4
+        "score": 40,
+        "avg_score": 6.7
       },
       {
         "key": "dailymatelite",
@@ -744,6 +744,14 @@
       },
       {
         "key": "lumibopomofo_d",
+        "posts": 1,
+        "views": 6,
+        "engagement": 0,
+        "score": 6,
+        "avg_score": 6.0
+      },
+      {
+        "key": "countdaysnow_b",
         "posts": 1,
         "views": 6,
         "engagement": 0,
@@ -767,14 +775,6 @@
         "avg_score": 4.7
       },
       {
-        "key": "moneytag",
-        "posts": 9,
-        "views": 33,
-        "engagement": 1,
-        "score": 38,
-        "avg_score": 4.2
-      },
-      {
         "key": "aim990",
         "posts": 8,
         "views": 27,
@@ -789,6 +789,14 @@
         "engagement": 0,
         "score": 4,
         "avg_score": 4.0
+      },
+      {
+        "key": "moneytag",
+        "posts": 10,
+        "views": 33,
+        "engagement": 1,
+        "score": 38,
+        "avg_score": 3.8
       },
       {
         "key": "hourstaglite",
@@ -844,6 +852,14 @@
         "views": 2,
         "engagement": 2,
         "score": 10,
+        "avg_score": 2.0
+      },
+      {
+        "key": "ledmovingtext_b",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
         "avg_score": 2.0
       },
       {
@@ -909,14 +925,6 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
-      },
-      {
-        "key": "countdaysnow_b",
-        "posts": 1,
-        "views": 0,
-        "engagement": 0,
-        "score": 0,
-        "avg_score": 0.0
       }
     ],
     "locales": [
@@ -938,11 +946,11 @@
       },
       {
         "key": "ko",
-        "posts": 48,
-        "views": 2223,
+        "posts": 49,
+        "views": 2231,
         "engagement": 2,
-        "score": 2231,
-        "avg_score": 46.5
+        "score": 2239,
+        "avg_score": 45.7
       },
       {
         "key": "id",
@@ -962,19 +970,19 @@
       },
       {
         "key": "ja",
-        "posts": 72,
-        "views": 1698,
+        "posts": 73,
+        "views": 1701,
         "engagement": 9,
-        "score": 1737,
-        "avg_score": 24.1
+        "score": 1740,
+        "avg_score": 23.8
       },
       {
         "key": "zh-Hant",
-        "posts": 122,
-        "views": 2027,
+        "posts": 123,
+        "views": 2033,
         "engagement": 22,
-        "score": 2127,
-        "avg_score": 17.4
+        "score": 2133,
+        "avg_score": 17.3
       },
       {
         "key": "fr",
@@ -1843,6 +1851,16 @@
         "avg_score": 33.0
       },
       {
+        "app": "battai",
+        "locale": "ja",
+        "hook": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目",
+        "posts": 1,
+        "views": 28,
+        "engagement": 1,
+        "score": 33,
+        "avg_score": 33.0
+      },
+      {
         "app": "mochi_b",
         "locale": "de",
         "hook": "Studium, Arbeit, Einkauf an einem Ort",
@@ -1859,16 +1877,6 @@
         "posts": 1,
         "views": 32,
         "engagement": 0,
-        "score": 32,
-        "avg_score": 32.0
-      },
-      {
-        "app": "battai",
-        "locale": "ja",
-        "hook": "設定アプリで見えるのは「今日の最大容量」だけ。BattAI（iPhone版）は、その数字が良いのか悪いのか、機種の設計目",
-        "posts": 1,
-        "views": 27,
-        "engagement": 1,
         "score": 32,
         "avg_score": 32.0
       },
@@ -2983,6 +2991,16 @@
         "avg_score": 8.0
       },
       {
+        "app": "mochi_newyear",
+        "locale": "ko",
+        "hook": "홈 화면에 바로",
+        "posts": 1,
+        "views": 8,
+        "engagement": 0,
+        "score": 8,
+        "avg_score": 8.0
+      },
+      {
         "app": "qrcodehalo",
         "locale": "en",
         "hook": "Scanning never auto-opens a destination.",
@@ -3206,6 +3224,16 @@
         "app": "lumibopomofo_d",
         "locale": "zh-Hant",
         "hook": "注音都認得，卻拼不出音？",
+        "posts": 1,
+        "views": 6,
+        "engagement": 0,
+        "score": 6,
+        "avg_score": 6.0
+      },
+      {
+        "app": "countdaysnow_b",
+        "locale": "zh-Hant",
+        "hook": "重要日子，放上主畫面小工具",
         "posts": 1,
         "views": 6,
         "engagement": 0,
@@ -3723,6 +3751,16 @@
         "avg_score": 2.0
       },
       {
+        "app": "ledmovingtext_b",
+        "locale": "ja",
+        "hook": "掲げれば、見つけやすい",
+        "posts": 1,
+        "views": 2,
+        "engagement": 0,
+        "score": 2,
+        "avg_score": 2.0
+      },
+      {
         "app": "aim990",
         "locale": "zh-Hant",
         "hook": "",
@@ -3916,7 +3954,7 @@
         "app": "moneytag",
         "locale": "zh-Hant",
         "hook": "",
-        "posts": 2,
+        "posts": 3,
         "views": 0,
         "engagement": 0,
         "score": 0,
@@ -4721,33 +4759,23 @@
         "engagement": 0,
         "score": 0,
         "avg_score": 0.0
-      },
-      {
-        "app": "countdaysnow_b",
-        "locale": "zh-Hant",
-        "hook": "重要日子，放上主畫面小工具",
-        "posts": 1,
-        "views": 0,
-        "engagement": 0,
-        "score": 0,
-        "avg_score": 0.0
       }
     ],
     "variants": [
       {
         "key": "c",
-        "posts": 79,
-        "views": 2434,
+        "posts": 81,
+        "views": 2444,
         "engagement": 6,
-        "score": 2465,
-        "avg_score": 31.2
+        "score": 2475,
+        "avg_score": 30.6
       },
       {
         "key": "b",
         "posts": 122,
-        "views": 3456,
+        "views": 3462,
         "engagement": 10,
-        "score": 3497,
+        "score": 3503,
         "avg_score": 28.7
       },
       {
@@ -12667,12 +12695,12 @@
       "kind": "image",
       "variant": null,
       "metrics": {
-        "views": 27,
+        "views": 28,
         "likes": 0,
         "replies": 1,
         "reposts": 0
       },
-      "score": 32
+      "score": 33
     },
     {
       "channel": "instagram",
@@ -13392,6 +13420,27 @@
       "kind": "clip",
       "variant": "b",
       "metrics": {
+        "views": 6,
+        "reach": 5,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 6
+    },
+    {
+      "channel": "instagram",
+      "id": "18119621402231869",
+      "link": "https://www.instagram.com/p/DhmeLJFDm5k/",
+      "posted_at": "2026-12-31T05:25:44",
+      "app": "lumimission",
+      "locale": "zh-Hant",
+      "hook": "",
+      "clip": "utility/bedtime/lumimission/bedtime_thanks/zh-Hant",
+      "kind": "utility",
+      "variant": null,
+      "metrics": {
         "views": 0,
         "reach": 0,
         "likes": 0,
@@ -13403,13 +13452,55 @@
     },
     {
       "channel": "instagram",
-      "id": "18119621402231869",
-      "link": "https://www.instagram.com/p/DhmeLJFDm5k/",
-      "posted_at": "2026-12-31T05:25:44",
-      "app": "lumimission",
+      "id": "18104298293411918",
+      "link": "https://www.instagram.com/reel/Dhn4JxVzSEJ/",
+      "posted_at": "2026-12-31T18:32:09",
+      "app": "mochi_newyear",
+      "locale": "ko",
+      "hook": "홈 화면에 바로",
+      "clip": "mochi_newyear/ko",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 8,
+        "reach": 5,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 8
+    },
+    {
+      "channel": "instagram",
+      "id": "18389617759209806",
+      "link": "https://www.instagram.com/reel/DhoooXkBlNU/",
+      "posted_at": "2027-01-01T01:35:47",
+      "app": "ledmovingtext_b",
+      "locale": "ja",
+      "hook": "掲げれば、見つけやすい",
+      "clip": "ledmovingtext_b/ja",
+      "kind": "clip",
+      "variant": "c",
+      "metrics": {
+        "views": 2,
+        "reach": 1,
+        "likes": 0,
+        "saves": 0,
+        "shares": 0,
+        "replies": 0
+      },
+      "score": 2
+    },
+    {
+      "channel": "instagram",
+      "id": "18038156801856625",
+      "link": "https://www.instagram.com/p/DhpCs8HkTbT/",
+      "posted_at": "2027-01-01T05:23:24",
+      "app": "moneytag",
       "locale": "zh-Hant",
       "hook": "",
-      "clip": "utility/bedtime/lumimission/bedtime_thanks/zh-Hant",
+      "clip": "utility/ledger/moneytag/bakery/zh-Hant",
       "kind": "utility",
       "variant": null,
       "metrics": {

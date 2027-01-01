@@ -2387,6 +2387,10 @@ class StandardSitePublisherTests(ProjectScratchCase):
 
     def test_live_document_republish_drains_for_all_limits(self) -> None:
         pages = Path(os.environ.get("STANDARD_SITE_TEST_PAGES", SOCIAL.parents[1]))
+        if not (pages / generator.LIVE_STATE_NAME).is_file():
+            # Mac-only (conditional skip): the verified live-app catalog sits in
+            # the sibling pages checkout (~/.appstore_live_state.json on the Mac).
+            self.skipTest(f"Mac-only: needs {pages / generator.LIVE_STATE_NAME}")
         manifest = generator.build_manifest(
             pages=pages,
             site=generator.DEFAULT_SITE,

@@ -357,8 +357,14 @@ def audit_catalog_paths(
     personas: Mapping[str, list[dict[str, object]]] = REVIEWED_PERSONAS,
     strict_review_keys: Iterable[str] = (),
     official_locales: Iterable[str] = OFFICIAL_LOCALES,
+    mirror_skip_keys: Iterable[str] = (),
 ) -> dict[str, int]:
-    """Audit checked-in sources and, optionally, their Guide mirror."""
+    """Audit checked-in sources and, optionally, their Guide mirror.
+
+    ``mirror_skip_keys``: keys whose Guide localization mirror is deliberately
+    held back this round (new_app_catchup copy-seal precheck); their sources are
+    still audited, only the mirror comparison is skipped.
+    """
     registry_path = Path(registry_path)
     data_root = Path(data_root)
     registry = _json_object(registry_path, "automatic registry")
@@ -394,7 +400,12 @@ def audit_catalog_paths(
                 "Guide registry mirror differs from the canonical registry: "
                 f"{mirror_registry}"
             )
+        skipped = set(mirror_skip_keys)
+        compared = 0
         for key, source in source_paths.items():
+            if key in skipped:
+                continue
+            compared += 1
             mirror = guide_root / "_engine" / "data" / source.name
             source_document = _json_object(
                 source, f"localization source for {key}"
@@ -421,7 +432,7 @@ def audit_catalog_paths(
                 raise CatalogAuditError(
                     f"Guide localization mirror differs for {key}: {mirror}"
                 )
-        result["mirrors"] = len(selected) + 1
+        result["mirrors"] = compared + 1
     else:
         result["mirrors"] = 0
     return result

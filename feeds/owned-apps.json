@@ -654,7 +654,7 @@
       "record_count": 62
     },
     "en-US": {
-      "date_modified": "2026-12-23T05:55:49Z",
+      "date_modified": "2027-01-01T17:50:44Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -664,7 +664,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "en-US/feed.xml",
-          "sha256": "c54c44ef77c21ab8b1333e3cf0822e1a1747177d6481b9b4f26ebf580ae57359",
+          "sha256": "60685bd043bbb90164616c9423e07255c451be6e7b7a65589191adbfb86186ce",
           "url": "https://open.cait518.cc/ios-app-guide/en-US/feed.xml"
         },
         "json_feed": {
@@ -674,7 +674,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "en-US/feed.json",
-          "sha256": "4a4959f282704a4e881a6b9c43674e79e6e1c9d411a83de7968fc313f19add84",
+          "sha256": "7eb0dd250327cfb30d132dc6765cc429ee90d3d4cb63e6f128b2a77458ec06b8",
           "url": "https://open.cait518.cc/ios-app-guide/en-US/feed.json"
         },
         "rss": {
@@ -685,7 +685,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "en-US/rss.xml",
-          "sha256": "ed987328b3d245075a12d86a2463b3f45be05f9e1a381845f3e55c8101e553b8",
+          "sha256": "f53502a00c2c920a9a27e7df578e069b9fe390a72c7217b037fd6f07499696e6",
           "url": "https://open.cait518.cc/ios-app-guide/en-US/rss.xml"
         }
       },
@@ -2254,7 +2254,7 @@
       "record_count": 62
     }
   },
-  "generation_digest": "974500edb34c52708f665ba1a0f460a03e75c79881cc522803a59a61364ed1ab",
+  "generation_digest": "4f09b02b8926d300fc949fc31bef249eef4e27158c374372a4bdd458d3af92a2",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2265,9 +2265,9 @@
   "record_count": 3100,
   "schema": "lumi.owned-app-feeds/v2",
   "site": "https://open.cait518.cc/ios-app-guide",
-  "sitemap_sha256": "ae988c53c6d6245ab0f489a4a18b398ee4580429b7f5e52a655bb1350f91b678",
+  "sitemap_sha256": "67ad43cd0ee7fd07d22d5d6c7de6d6065ea595836ed4a154a9a66ce4bf0e08d0",
   "source": {
-    "catalog_content_digest": "c5cef1d7b6c5bd53908c34aa203eb9ce43acc49d27eb643d1ae8123ccd0565e3",
+    "catalog_content_digest": "166371ef13d58ba38c36f7cd1c8f5212ecda6ecdd14981f19f4b56df9e9aa0ae",
     "roster_digest": "b1f9f559921d4f751ce7fdda7d8249d65a5b5cb536b29bc3450158a62249f2a6",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",

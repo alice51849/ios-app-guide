@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:11:36+00:00",
+ "generated_at": "2026-12-31T01:16:43+00:00",
  "source": "本機 02 session：state/duo 驗證收據＋ASC 線上版本（唯讀）＋本機 git 差異；宣稱 Duo 滿版優化只可用 verified 列的款",
  "verified": [
   {
@@ -572,8 +572,8 @@
    "pass_build": "19",
    "bundle_id": "com.alice51849.SnapportLite",
    "asc_app_id": "6792856304",
-   "live_version": "1.0.9",
-   "live_build": "25",
+   "live_version": "1.0.10",
+   "live_build": "33",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",
@@ -589,8 +589,8 @@
    "pass_build": "10",
    "bundle_id": "com.alice51849.WordmateLite",
    "asc_app_id": "6797601720",
-   "live_version": "1.0.10",
-   "live_build": "22",
+   "live_version": "1.0.11",
+   "live_build": "26",
    "via": "carry_forward",
    "evidence": {
     "rule": "duo_once_20261028",

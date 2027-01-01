@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T07:04:04Z",
+ "generated": "2027-01-01T17:32:50Z",
  "mode": "apply",
  "counts": {
-  "ok_reply": 176,
+  "ok_reply": 177,
   "unknown_app": 58,
-  "ok_backfilled_earlier": 285,
-  "ok_store_only": 446,
+  "ok_backfilled_earlier": 287,
+  "ok_store_only": 444,
   "backfilled": 2,
   "ok_bio_link": 68,
   "ok_caption": 4,
@@ -24,6 +24,18 @@
    "why": "brand",
    "ios_id": "6785004775",
    "locale": "en"
+  },
+  {
+   "channel": "threads",
+   "id": "18119071220151386",
+   "permalink": "https://www.threads.com/@hourstag.app/post/DhqKMyjEz18",
+   "date": "2027-01-01",
+   "app": "duowallpaperstudio",
+   "status": "ok_reply",
+   "text": "新しい折りたたみスマホで迎える年末年始。 Foldable Wallpaper Studioは、同じ場面から外画面の比率と内画面の比率で2枚を作成。「写真」に保存して、iOSの壁紙設定からご自身で適用できます。外画面用はクローズアップ、内画面用は全景という2枚1組です。",
+   "why": "brand",
+   "ios_id": "6824946559",
+   "locale": "ja"
   },
   {
    "channel": "threads",
@@ -3237,16 +3249,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQvfaAjTr",
    "date": "2026-08-31",
    "app": "dailymate",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "DailyMate: জীবনের বাক্য ৪৭ ভাষায় বাস্তব কথোপকথন আলাদা শব্দ মুখস্থ নয়—৪৭ ভাষায় ৮,৪০০টি পূর্ণ বাক্য শিখুন। ১৪টি বিষয়, তিনটি স্তর, সিস্টেম ",
    "why": "url+brand",
    "ios_id": "6790418321",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18068547503532359",
-   "at": "2027-01-01T07:01:36Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",
@@ -4606,11 +4613,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQeprjZ2J",
    "date": "2026-08-31",
    "app": "caldaily",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "CalDaily ক্যালকুলেটর ও থিম উইজেট, টুল ও গোছানো হিসাব আপনার রাখা প্রতিটি ফলাফলে নাম ও ধরন দেওয়া যায় এবং পরে সহজেই খুঁজে পাওয়া যায়। আটটি উ",
    "why": "url+brand",
    "ios_id": "6794178671",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18101556518668868",
+   "at": "2027-01-01T17:30:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5056,11 +5068,16 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQjroDSg9",
    "date": "2026-08-31",
    "app": "cvdesk",
-   "status": "ok_store_only",
+   "status": "backfilled",
    "text": "CV Desk: ATS রিজিউম নির্মাতা ATS রেজিউমে · CV বিল্ডার রেজ্যুমে ছাঁকা রোবটদের হারান। সঙ্গে সঙ্গে ATS স্কোর পান, ফিল্টার যা বাদ দেয় তা ঠিক কর",
    "why": "url+brand",
    "ios_id": "6781337213",
-   "locale": "en"
+   "locale": "en",
+   "own_replies": [],
+   "comment_id": "18116170568464222",
+   "at": "2027-01-01T17:30:23Z",
+   "verified": true,
+   "via": "list"
   },
   {
    "channel": "threads",
@@ -5390,16 +5407,11 @@
    "permalink": "https://www.threads.com/@hourstag.app/post/DctQprWk36B",
    "date": "2026-08-31",
    "app": "cyca",
-   "status": "backfilled",
+   "status": "ok_backfilled_earlier",
    "text": "Cyca: পিরিয়ড ও সাইকেল ট্র্যাক Period Tracker & Ovulation নিজের শরীরকে সহজভাবে বুঝুন। শান্ত ক্যালেন্ডারে মাসিক, ovulation, উর্বর দিন ও PMS ট",
    "why": "url+brand",
    "ios_id": "6782251621",
-   "locale": "en",
-   "own_replies": [],
-   "comment_id": "18493237897115555",
-   "at": "2027-01-01T07:01:36Z",
-   "verified": true,
-   "via": "list"
+   "locale": "en"
   },
   {
    "channel": "threads",

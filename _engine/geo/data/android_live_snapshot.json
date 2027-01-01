@@ -1,9 +1,9 @@
 {
  "schema": "lumi.android-live-snapshot/v1",
  "source": "AndroidPlay android_live_scan (Play page HTTP 200 + publish LIVE)",
- "source_generated": "2026-12-23T06:25:08+0800",
+ "source_generated": "2027-01-02T03:58:39+0800",
  "count": 62,
- "content_sha256": "d6c0f30b4fdcd11cc554e3384d9ec5062124cbad9e8b485d5e023bacdbc71a95",
+ "content_sha256": "fcd284d7a9c416b77074880bef21ff63d05e2f7fdd0465efc3accb1677dcd8f3",
  "apps": {
   "aibriefpack": {
    "ios_app_id": "6791658210",
@@ -1287,7 +1287,7 @@
    "copy": {
     "en-US": {
      "title": "Zipbox: Unzip RAR, ZIP & 7z",
-     "short_description": "RAR opener, unzip & 7z file extractor: preview first, take what you need"
+     "short_description": "RAR opener, unzip & 7z file extractor: preview, then take what you need"
     },
     "zh-TW": {
      "title": "Zipbox 解壓縮：RAR ZIP 7z",

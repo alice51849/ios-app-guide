@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Poze de buletin — Portrete la dimensiunea exactă | iOS App"
+title: "Snapport Lite: Decupează poze — Portrete la mărimea dorită | iOS App"
 lang: "ro"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/ro/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Poze de buletin — Portrete la dimensiunea exactă | iOS App
+# Snapport Lite: Decupează poze — Portrete la mărimea dorită | iOS App
 
-Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple tot ecranul interior și își ajustează automat aspectul, fie că dispozitivul e pliat, fie deschis. Ai nevoie de o poză de buletin, o fotografie pentru CV sau pentru o cerere? Snapport Lite îți decupează portretul exact la dimensiunea aleasă: 35 de șabloane integrate sau o dimensiune proprie în mm, inchi ori pixeli. Detectarea feței pe dispozitiv aliniază ghidajele pentru creștet, ochi și bărbie. Exportă în JPEG, PNG sau PDF ori tipărește mai multe copii pe o singură coală de 4×6 inchi, A4 sau Letter. Editează gratuit, deblochezi o singură dată - Toate șabloanele de mărime și instrumentele de editare sunt gratuite. - Primul export este inclus. - O achiziție unică deblochează exporturi nelimitate. Fără abonament, fără reclame, fără urmărire, fără cont. Alege mărimea fotografiei - 35 de șabloane integrate pentru 28 de țări și regiuni, printre care 2×2 inchi, 35×45 mm, 33×48 mm și 50×70 mm, pentru fotografiile din cererile de pașaport și viză, CV-uri și altele. - Setează o mărime personalizată în mm, inchi sau pixeli, cu DPI-ul ales de tine. Aliniază fața - Detectarea feței direct pe dispozitiv, cu ghidaje pentru creștet, linia ochilor și bărbie. - Ciupește, trage și rotește pentru a regla fin încadrarea. Export și tipărire - Export în JPEG, PNG sau PDF. - Coli de tipărire de 4×6 inchi, A4 sau Letter, cu mai multe copii pe pagină și linii de tăiere. - Salvează în Poze sau Fișiere ori partajează. Confidențialitate din start - Fotografiile sunt procesate pe dispozitivul tău și nu sunt încărcate niciodată. - Funcționează offline. Verificarea opțională a actualizărilor de șabloane descarcă doar o listă publică de mărimi și nu trimite date personale. Bine de știut Cerințele pentru fotografii diferă în funcție de țară, instituție și tipul cererii. Snapport Lite oferă mărimi uzuale și ghidaje; dacă o fotografie îndeplinește cerințele decide instituția la care o depui, așa că verifică-le înainte de trimitere. Disponibilă în 44 de limbi. Optimizată pentru iPhone Duo.
+Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple tot ecranul interior și își ajustează automat aspectul, fie că dispozitivul e pliat, fie deschis. Snapport Lite decupează propriile tale portrete exact la mărimea aleasă și așază mai multe exemplare pentru tipărit acasă. DECUPARE GRATUITĂ, DEBLOCARE UNICĂ • Toate mărimile și uneltele de decupare sunt gratuite, iar primul export e inclus • O achiziție unică deblochează exporturi și coli de tipărire nelimitate: fără abonament, reclame sau cont ALEGE MĂRIMEA • 12 mărimi gata pregătite, de la 2 × 2 in și 35 × 45 mm până la 50 × 70 mm • Sau setează o mărime proprie în mm, inci sau pixeli, cu DPI-ul tău ALINIAZĂ FAȚA • Detectarea feței pe dispozitiv, cu ghidaje pentru creștet, ochi și bărbie • Ciupește, trage și rotește pentru a ajusta decupajul EXPORT ȘI TIPĂRIRE • Export în JPEG, PNG sau PDF • Mai multe exemplare pe o singură coală 10×15, A4 sau Letter, cu linii de tăiere CONFIDENȚIALITATEA ÎNAINTE DE TOATE Fotografiile sunt procesate pe dispozitiv și nu sunt încărcate niciodată. Funcționează complet offline.
 
 - Fotografie & utilitate
 - Început gratuit
@@ -22,7 +22,7 @@ Optimizată pentru iPhone Duo. Creată cu cel mai recent SDK, aplicația umple t
 - Privat / pe dispozitiv
 - App Store · Gratuit
 
-[Descarcă Snapport Lite: Poze de buletin din App Store](https://apps.apple.com/ro/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Descarcă Snapport Lite: Decupează poze din App Store](https://apps.apple.com/ro/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Citește ghidul complet](https://open.cait518.cc/ios-app-guide/ro/snapportlite.html)
 

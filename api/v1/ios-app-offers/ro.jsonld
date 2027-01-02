@@ -6,7 +6,7 @@
   "name": "Catalogul de intenții de căutare Lumi Studio al editorului",
   "description": "O listă de primă parte a destinatarilor fiecărei aplicații, a sarcinii pe care încearcă să o îndeplinească și a traseului direct către App Store.",
   "inLanguage": "ro",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3120,8 +3120,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ro.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/ro/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: Poze de buletin",
-        "description": "Ai nevoie de o poză de buletin, o fotografie pentru CV sau pentru o cerere? Snapport Lite îți decupează portretul exact la dimensiunea aleasă: 35 de",
+        "name": "Snapport Lite: Decupează poze",
+        "description": "Snapport Lite decupează propriile tale portrete exact la mărimea aleasă și așază mai multe exemplare pentru tipărit acasă.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3136,7 +3136,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: Poze de buletin",
+          "name": "Snapport Lite: Decupează poze",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/ro/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3151,7 +3151,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "ro",
-          "description": "Ai nevoie de o poză de buletin, o fotografie pentru CV sau pentru o cerere? Snapport Lite îți decupează portretul exact la dimensiunea aleasă: 35 de",
+          "description": "Snapport Lite decupează propriile tale portrete exact la mărimea aleasă și așază mai multe exemplare pentru tipărit acasă.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ro.jsonld#offer-snapportlite"
           },

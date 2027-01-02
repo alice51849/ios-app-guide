@@ -6,7 +6,7 @@
   "name": "Lumi Studio வெளியீட்டாளர் தேடல் நோக்கக் குறியீட்டு அட்டவணை",
   "description": "ஒவ்வொரு செயலியும் யாருக்காக வடிவமைக்கப்பட்டுள்ளதோ, அவர்கள் நிறைவேற்ற முயற்சிக்கும் பணியோ, நேரடி App Store பாதையோ ஆகியவற்றின் முதல்-பார்ட்டி அட்டவணை.",
   "inLanguage": "ta-IN",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3054,8 +3054,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ta-IN.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/in/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: ஐடி புகைப்படம்",
-        "description": "ஐடி புகைப்படம், சுயவிவரக் குறிப்புக்கான புகைப்படம் அல்லது ஏதேனும் விண்ணப்பத்துக்கான புகைப்படம் வேண்டுமா? Snapport Lite உங்கள் உருவப்படத்தை நீங்கள்",
+        "name": "Snapport Lite: படம் வெட்டு",
+        "description": "Snapport Lite உங்கள் சொந்த உருவப்படங்களை நீங்கள் தேர்ந்தெடுத்த துல்லிய அளவுக்கு வெட்டி, வீட்டில் அச்சிட பல நகல்களை அடுக்குகிறது.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3070,7 +3070,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: ஐடி புகைப்படம்",
+          "name": "Snapport Lite: படம் வெட்டு",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/in/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3085,7 +3085,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "ta-IN",
-          "description": "ஐடி புகைப்படம், சுயவிவரக் குறிப்புக்கான புகைப்படம் அல்லது ஏதேனும் விண்ணப்பத்துக்கான புகைப்படம் வேண்டுமா? Snapport Lite உங்கள் உருவப்படத்தை நீங்கள்",
+          "description": "Snapport Lite உங்கள் சொந்த உருவப்படங்களை நீங்கள் தேர்ந்தெடுத்த துல்லிய அளவுக்கு வெட்டி, வீட்டில் அச்சிட பல நகல்களை அடுக்குகிறது.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/ta-IN.jsonld#offer-snapportlite"
           },

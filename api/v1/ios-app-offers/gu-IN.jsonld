@@ -6,7 +6,7 @@
   "name": "Lumi Studio પ્રકાશક શોધ ઇરાદા કેટલોગ",
   "description": "વિકાસકર્તા દ્વારા સીધો પ્રકાશિત કેટલોગ, જે દરેક એપ કોના માટે બનાવાઈ છે, વપરાશકર્તા કયું કામ પૂર્ણ કરવા માંગે છે અને App Store સુધીનો સીધો માર્ગ શું છે તે સમજાવે છે.",
   "inLanguage": "gu-IN",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3054,8 +3054,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/gu-IN.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/in/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: ઓળખ ફોટાનું માપ",
-        "description": "ઓળખ ફોટો, બાયોડેટાનો ફોટો કે કોઈ અરજી માટે ફોટો જોઈએ છે? Snapport Lite તમારા પોર્ટ્રેટને તમે પસંદ કરેલા ચોક્કસ માપમાં કાપે છે: 35 બિલ્ટ-ઇન ટેમ્પ્લેટ",
+        "name": "Snapport Lite: ફોટો ક્રોપ",
+        "description": "Snapport Lite તમારા પોતાના પોર્ટ્રેટ ફોટાને તમે પસંદ કરેલી ચોક્કસ સાઇઝમાં ક્રોપ કરે છે અને ઘરે પ્રિન્ટ માટે ઘણી કૉપી ગોઠવે છે.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3070,7 +3070,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: ઓળખ ફોટાનું માપ",
+          "name": "Snapport Lite: ફોટો ક્રોપ",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/in/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3085,7 +3085,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "gu-IN",
-          "description": "ઓળખ ફોટો, બાયોડેટાનો ફોટો કે કોઈ અરજી માટે ફોટો જોઈએ છે? Snapport Lite તમારા પોર્ટ્રેટને તમે પસંદ કરેલા ચોક્કસ માપમાં કાપે છે: 35 બિલ્ટ-ઇન ટેમ્પ્લેટ",
+          "description": "Snapport Lite તમારા પોતાના પોર્ટ્રેટ ફોટાને તમે પસંદ કરેલી ચોક્કસ સાઇઝમાં ક્રોપ કરે છે અને ઘરે પ્રિન્ટ માટે ઘણી કૉપી ગોઠવે છે.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/gu-IN.jsonld#offer-snapportlite"
           },

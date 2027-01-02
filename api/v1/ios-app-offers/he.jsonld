@@ -6,7 +6,7 @@
   "name": "קטלוג כוונות החיפוש של Lumi Studio מפרסם",
   "description": "קטלוג רשמי המציג עבור מי מיועדת כל אפליקציה, המשימה שהיא נועדה לבצע, והמסלול הישיר ל-App Store.",
   "inLanguage": "he",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3054,8 +3054,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/he.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/il/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: תמונת דרכון",
-        "description": "צריכים תמונת פספורט, תמונה לקורות חיים או לטופס בקשה? Snapport Lite חותכת את הדיוקן שלכם בדיוק לגודל שבחרתם: 35 תבניות מובנות, או גודל משלכם במ״מ, באינצ׳ים",
+        "name": "Snapport Lite: חיתוך תמונות",
+        "description": "Snapport Lite חותכת את תמונות הדיוקן שלכם בדיוק לגודל שבחרתם ומסדרת כמה עותקים להדפסה בבית.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3070,7 +3070,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: תמונת דרכון",
+          "name": "Snapport Lite: חיתוך תמונות",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/il/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3085,7 +3085,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "he",
-          "description": "צריכים תמונת פספורט, תמונה לקורות חיים או לטופס בקשה? Snapport Lite חותכת את הדיוקן שלכם בדיוק לגודל שבחרתם: 35 תבניות מובנות, או גודל משלכם במ״מ, באינצ׳ים",
+          "description": "Snapport Lite חותכת את תמונות הדיוקן שלכם בדיוק לגודל שבחרתם ומסדרת כמה עותקים להדפסה בבית.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/he.jsonld#offer-snapportlite"
           },

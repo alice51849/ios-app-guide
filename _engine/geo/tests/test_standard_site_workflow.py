@@ -49,7 +49,7 @@ import gen_standard_site as generator  # noqa: E402
 
 MIRROR_SHA256 = {
     "_engine/social/gen_standard_site.py": (
-        "32906489f7d1f1001d2379cd146bb78041b17afe0d8058eff4777e2531610af5"
+        "806f3033bcd4f11e2fe6fa4ef6b9ff816bf09a9e132a7bf3a27573545c439bd5"
     ),
     "_engine/social/standard_site_publish.py": (
         "a586accd957511e752b4c0552f766d545b83d8233a24e9550e33ab9bfde92b2e"

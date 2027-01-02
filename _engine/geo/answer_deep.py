@@ -1181,28 +1181,24 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "sharpen whiteboard photo text iphone",
    "make document scan readable app"
   ],
-  "lead": "{name}'s Document mode boosts contrast, lifts shadows, and applies tight unsharp masking tuned for text strokes, for photographed whiteboards, soft document scans and compression-softened screenshots.",
-  "detail": "{name}'s Document pipeline differs from the general Sharpen mode in how it prioritizes readability over photographic quality: it reduces saturation (pushing toward neutral ink-on-paper contrast), boosts overall contrast more aggressively to separate text from background, and applies tightly-radiused unsharp masking that sharpens fine strokes. It can also be used on screenshots: those shared via messaging apps (WhatsApp, iMessage) can be JPEG-recompressed at lower quality, which softens fine text, and Document mode denoises and then sharpens. How much it helps depends on the photo; detail that was never captured cannot be recovered. The strength slider lets you push contrast without burning out fine hairline strokes.",
+  "lead": "{name}'s Document mode is designed to crisp up text, scans and whiteboards.",
+  "detail": "Use it on photos you have already taken, such as a whiteboard or a printed page. How much it helps depends on the photo; detail that was never captured cannot be recovered. The before/after compare slider lets you check the result against the original, and your photos never leave your phone.",
   "bullets": [
-   "Document mode: contrast boost + shadow lift + fine-radius unsharp mask — tuned for text, not photographic content",
-   "For photos of whiteboards, receipts, printed documents and handwritten notes",
-   "For JPEG-compressed screenshots: denoise + fine sharpening",
-   "Strength slider: push sharpening and contrast without overexposing thin strokes",
-   "100% on-device — photograph a receipt, sharpen it, share it, no server involved"
+   "Document mode: crisps up text, scans and whiteboards",
+   "Before/after compare slider to check the result",
+   "100% on-device — your photos never leave your phone",
+   "No subscription, no ads, no tracking"
   ],
-  "meta_description": "Unblurry's Document mode boosts contrast, lifts shadows and sharpens text strokes in photos of whiteboards and documents.",
+  "meta_description": "Unblurry's Document mode is designed to crisp up text, scans and whiteboards in photos on your iPhone.",
+  "where_app_fits": "{name} is for improving photos you've already taken, on your iPhone. It is free to start with an optional one-time unlock; confirm the current offer in the App Store.",
   "faq": [
    {
     "q": "Is Document mode better than just using a dedicated scan app?",
-    "a": "Scan apps (including iOS built-in scanning) are better for capturing new documents — they correct perspective, normalize lighting, and output PDF. Document mode in Unblurry is for improving photos you've already taken: sharpening, contrast, and noise on an existing image. The two complement each other — scan first, then use Document mode in Unblurry if the text is still soft."
+    "a": "Scan apps (including iOS built-in scanning) are better for capturing new documents. Document mode in Unblurry is for improving photos you've already taken."
    },
    {
     "q": "Can {name} make a blurry sign readable?",
-    "a": "Not always. Sharpening improves perceived contrast, which can help with mild softness, but it cannot reconstruct characters that were never captured because of distance, fast movement or very low resolution. The before/after slider shows the real result before you save."
-   },
-   {
-    "q": "Does Document mode change the colors in my photo?",
-    "a": "Yes, intentionally — it reduces saturation by up to 25% at maximum strength to push the image toward readable ink-on-paper contrast, and it lifts shadows. For most document and whiteboard use cases this is helpful. If you want to preserve colors in a colorful flyer or printed illustration, use Auto Clear or Sharpen instead."
+    "a": "Not always. Sharpening can help with mild softness, but it cannot reconstruct characters that were never captured because of distance, fast movement or very low resolution. The before/after slider lets you compare the result with the original."
    }
   ]
  },
@@ -4663,12 +4659,12 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "share across siblings"
   ],
   "lead": "If two or three children are learning Mandarin, a monthly fee per app adds up fast — a one-time purchase you can use for every child makes far more sense.",
-  "detail": "{name} is a one-time purchase, so once you own it every child in the family can use it on the same device — no per-child subscription and no repeat fees as younger siblings reach the age to start. It covers all 37 Zhuyin symbols and tones with no ads, so each child gets the complete app, and because progress is simple and on-device you can hand the device from one child to the next.",
+  "detail": "{name} is a one-time purchase, so once you own it every child in the family can use it on the same device — no per-child subscription and no repeat fees as younger siblings reach the age to start. It covers all 37 Zhuyin symbols and tones with no ads, so each child gets the complete app.",
   "bullets": [
    "One purchase covers the whole family",
    "No per-child or monthly fees",
    "All 37 symbols and tones, no ads",
-   "On-device — pass the device between children",
+   "On-device, no logins",
    "Great value for two or more learners"
   ],
   "faq": [
@@ -4982,8 +4978,13 @@ def concise_meta(text: str, limit: int = 150) -> str:
     return shortened if shortened.endswith((".", "!", "?")) else shortened + "."
 
 
-def deep_facts(q: str, key: str, name: str) -> dict[str, Any] | None:
-    """Match a deep-content item for `key`; return a content overlay or None."""
+def deep_facts(
+    q: str, key: str, name: str, *, paid_upfront: bool = False
+) -> dict[str, Any] | None:
+    """Match a deep-content item for `key`; return a content overlay or None.
+
+    ``paid_upfront``: a paid download cannot be tried before it is bought.
+    """
     ql = q.lower()
     for it in DEEP_ITEMS:
         if it["app_key"] != key:
@@ -5002,14 +5003,18 @@ def deep_facts(q: str, key: str, name: str) -> dict[str, Any] | None:
                     detail,
                     sub(it.get(
                         "follow_up",
-                        f"Try {name} on a real example first, and check the current App Store "
+                        f"Check the current App Store listing for exact features and pricing "
+                        f"before you decide."
+                        if paid_upfront
+                        else f"Try {name} on a real example first, and check the current App Store "
                         f"listing for exact features and pricing before you decide.",
                     )),
                 ],
                 "what_to_look_for": [sub(b) for b in it["bullets"]],
                 "where_app_fits": sub(it.get(
                     "where_app_fits",
-                    f"{name} is built for exactly this — use the checklist above and test it on a real example.",
+                    f"{name} is built for exactly this — use the checklist above"
+                    + ("." if paid_upfront else " and test it on a real example."),
                 )),
                 "faq": [{"q": sub(f["q"]), "a": sub(f["a"])} for f in it["faq"]],
             }

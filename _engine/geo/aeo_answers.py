@@ -571,7 +571,11 @@ def default_content(question: str, key: str) -> dict[str, Any]:
         ],
         "decision_steps": [
             "Define the job you need done most often.",
-            "Test the app with real content or a realistic scenario.",
+            *(
+                ["Test the app with real content or a realistic scenario."]
+                if app.get("purchase_model") != "paid_upfront"
+                else []
+            ),
             "Check privacy labels and account requirements.",
             "Confirm export and backup options.",
             "Choose the pricing model you are comfortable maintaining.",
@@ -1238,7 +1242,7 @@ def render_page(
 </script>
 </head>
 <body><header class="top"><div class="wrap nav"><a href="{SITE}/index.html">iOS App Guide</a><nav><a href="{SITE}/answers/index.html">Answers</a> · <a href="{SITE}/tools/">Free tools</a> · <a href="{SITE}/alternatives/">Alternatives</a> · <a href="{SITE}/about.html">About</a></nav></div></header>
-<main><section class="hero wrap"><div class="breadcrumb"><a href="{SITE}/index.html">Home</a> / <a href="{SITE}/answers/index.html">Answers</a></div><div class="eyebrow">High-intent answer</div><h1>{e(shown)}</h1><p class="lead">{e(content["lead"])}</p><p>{hero_actions}</p></section>
+<main><section class="hero wrap"><div class="breadcrumb"><a href="{SITE}/index.html">Home</a> / <a href="{SITE}/answers/index.html">Answers</a></div><h1>{e(shown)}</h1><p class="lead">{e(content["lead"])}</p><p>{hero_actions}</p></section>
 <section class="wrap grid"><article class="card two answer"><h2>Short answer</h2>{paras}<h2>What to look for before choosing</h2><ul class="checklist">{look}</ul><h2>A practical decision process</h2><ol class="checklist">{steps}</ol><h2>Quick comparison</h2><table><thead><tr><th>Need</th><th>What to check</th><th>Why it matters</th></tr></thead><tbody>{comparison_rows}</tbody></table>{sources_html}{article_app_fit}</article><aside class="card side">{sidebar_html}</aside></section>
 <section class="wrap card"><h2>FAQ</h2>{faq_html}</section>{deferred_app_fit}</main><footer class="footer"><div class="wrap">Publisher-authored guide from Lumi Studio, the app developer. App names are trademarks of their owners and are used only for identification. For documents, health, school, and productivity decisions, verify official requirements where relevant.</div></footer></body></html>'''
     import paid_upfront_surfaces

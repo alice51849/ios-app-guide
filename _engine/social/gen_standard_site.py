@@ -17,7 +17,7 @@ from pathlib import Path
 import re
 import secrets
 import sys
-from typing import Any, Iterable, Mapping, Sequence
+from typing import Any, Callable, Iterable, Mapping, Sequence
 from urllib.parse import unquote, urlsplit
 
 
@@ -29,9 +29,12 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(GEO))
 sys.path.insert(0, str(ENGINE_ROOT / "social"))
 
+import android_play  # noqa: E402
 from answer_deep import DEEP_ITEMS  # noqa: E402
 from standard_site_attribution import (  # noqa: E402
+    CAMPAIGN_TOKEN,
     AttributionError,
+    attribution_status,
     document_content_hash,
     ensure_primary_app_store_url,
     legacy_text_content,
@@ -284,7 +287,12 @@ _ONE_TIME_MARKERS = ("pay once", "one-time", "one time", "one purchase",
                      "one payment")
 
 
-def _purchase_copy(model: object, app: Mapping[str, object] | None = None) -> str:
+def _purchase_copy(
+    model: object,
+    app: Mapping[str, object] | None = None,
+    *,
+    earlier: bool = False,
+) -> str:
     """Purchase sentence backed by the app's store-aligned catalog copy.
 
     ``purchase_model`` only records the IAP type; a non-consumable IAP does
@@ -296,48 +304,61 @@ def _purchase_copy(model: object, app: Mapping[str, object] | None = None) -> st
         [str((app or {}).get("tag") or "")]
         + [str(b) for b in (app or {}).get("cta_bullets") or []]
     ).lower()
+    subject = (
+        "The maintained publisher catalog describes it as" if earlier else "It is"
+    )
     one_time = any(marker in text for marker in _ONE_TIME_MARKERS)
     no_sub = "no subscription" in text
     if model == "paid_upfront":
         if no_sub:
             return (
-                "The maintained publisher catalog describes it as a paid download "
+                f"{subject} a paid download "
                 "with no recurring subscription."
             )
         return (
-            "The maintained publisher catalog describes it as a paid download; "
+            f"{subject} a paid download; "
             "confirm the current offer in the App Store."
         )
     if model == "free_with_lifetime_unlock":
         if one_time and no_sub:
             return (
-                "The maintained publisher catalog describes it as free to start "
+                f"{subject} free to start "
                 "with an optional one-time unlock and no subscription."
             )
         if one_time:
             return (
-                "The maintained publisher catalog describes it as free to start "
+                f"{subject} free to start "
                 "with an optional one-time unlock; confirm the current offer in "
                 "the App Store."
             )
         return (
-            "The maintained publisher catalog describes it as free to start "
+            f"{subject} free to start "
             "with an optional in-app purchase; confirm the current offer in "
             "the App Store."
         )
     if model == "free":
         return (
-            "The maintained publisher catalog describes it as free; confirm "
+            f"{subject} free; confirm "
             "the current offer in the App Store."
         )
-    return (
-        "The purchase model is not asserted here; use the current App Store "
-        "listing as the final source."
-    )
+    if earlier:
+        return (
+            "The purchase model is not asserted here; use the current App Store "
+            "listing as the final source."
+        )
+    return "Check the current App Store listing for how it is sold."
+
+
+def _sentence(value: str) -> str:
+    return value if value.endswith((".", "!", "?", "…", "。")) else value + "."
 
 
 def _where_app_fits(
-    name: str, app: Mapping[str, object], app_store_url: str
+    name: str,
+    app: Mapping[str, object],
+    app_store_url: str,
+    *,
+    earlier: bool = False,
 ) -> str:
     purpose = _compact(app.get("sub"))
     facts = [
@@ -345,17 +366,38 @@ def _where_app_fits(
         for value in app.get("cta_bullets", [])
         if _compact(value)
     ]
-    details = (
-        f"The maintained first-party catalog describes {name} as: {purpose}."
-        if purpose
-        else f"{name} is listed as an iOS app in the maintained catalog."
-    )
+    if earlier:
+        details = (
+            f"The maintained first-party catalog describes {name} as: {purpose}."
+            if purpose
+            else f"{name} is listed as an iOS app in the maintained catalog."
+        )
+    else:
+        details = (
+            _sentence(f"{name}: {purpose}") if purpose else f"{name} is an iOS app."
+        )
     if facts:
-        details += " Published decision facts include " + ", ".join(facts) + "."
-    details += " " + _purchase_copy(app.get("purchase_model"), app)
+        label = "Published decision facts include " if earlier else "At a glance: "
+        details += " " + label + ", ".join(facts) + "."
+    details += " " + _purchase_copy(
+        app.get("purchase_model"), app, earlier=earlier
+    )
     if app_store_url:
         details += f" Current listing: {app_store_url}"
     return details
+
+
+def _play_line(
+    key: str, play_apps: Mapping[str, Mapping[str, object]]
+) -> str:
+    """Tracked Google Play link, or "" when the app is not live on Google Play."""
+    entry = play_apps.get(key)
+    if not entry:
+        return ""
+    url = android_play.tracked_play_url(
+        android_play.play_url(entry["package"]), CAMPAIGN_TOKEN, key
+    )
+    return f"Also on Google Play: {url}"
 
 
 def _tags(key: str, app: Mapping[str, object]) -> list[str]:
@@ -384,6 +426,8 @@ def _deep_document(
     item: Mapping[str, object],
     canonical_url: str,
     site: str,
+    play_line: str = "",
+    earlier: bool = True,
 ) -> dict[str, object]:
     name = _compact(app["name"])
     disclosure = DISCLOSURE_TEMPLATE.format(name=name)
@@ -427,9 +471,10 @@ def _deep_document(
             "Where the app fits",
             _substitute(
                 item.get("where_app_fits")
-                or _where_app_fits(name, app, app_store_url),
+                or _where_app_fits(name, app, app_store_url, earlier=earlier),
                 name,
             ),
+            play_line,
             "Questions to ask before deciding",
         ]
     )
@@ -443,7 +488,11 @@ def _deep_document(
 
     sources = item.get("sources", [])
     if isinstance(sources, Sequence) and sources:
-        sections.append("Sources named in the maintained editorial record")
+        sections.append(
+            "Sources named in the maintained editorial record"
+            if earlier
+            else "Sources"
+        )
         for source in sources:
             if isinstance(source, Mapping):
                 label = _substitute(source.get("title"), name)
@@ -494,6 +543,8 @@ def _fallback_document(
     app_store_url: str,
     canonical_url: str,
     site: str,
+    play_line: str = "",
+    earlier: bool = True,
 ) -> dict[str, object]:
     name = _compact(app["name"])
     purpose = _compact(app.get("sub")) or "complete a specific iPhone task"
@@ -509,20 +560,28 @@ def _fallback_document(
     )
     title = f"{name}: a first-party guide to deciding whether it fits"
     disclosure = DISCLOSURE_TEMPLATE.format(name=name)
+    introduction = (
+        (
+            f"{name} appears in the verified live-app catalog under "
+            f"{category}. The maintained product description says it is "
+            f"designed to {purpose.rstrip('.').lower()}."
+        )
+        if earlier
+        else f"{name} is listed under {category}. " + _sentence(purpose)
+    )
     text = "\n\n".join(
-        [
+        value
+        for value in [
             disclosure,
             title,
             "Start with the job, not a ranking",
             (
-                f"{name} appears in the verified live-app catalog under "
-                f"{category}. The maintained product description says it is "
-                f"designed to {purpose.rstrip('.').lower()}. This guide does "
+                f"{introduction} This guide does "
                 "not compare invented scores, ratings, download counts, or "
                 "popularity. It gives you a transparent first-party checklist "
                 "for deciding whether the published workflow matches yours."
             ),
-            "Published decision facts",
+            "Published decision facts" if earlier else "At a glance",
             facts,
             "How to evaluate the fit",
             (
@@ -536,14 +595,15 @@ def _fallback_document(
             ),
             "Cost and privacy questions",
             (
-                _purchase_copy(app.get("purchase_model"), app)
+                _purchase_copy(app.get("purchase_model"), app, earlier=earlier)
                 + " Also check whether your intended workflow needs an "
                 "account, cloud transfer, analytics, or external services. "
                 "Only rely on privacy or offline claims that are stated in the "
                 "current product materials."
             ),
             "Where the app fits",
-            _where_app_fits(name, app, app_store_url),
+            _where_app_fits(name, app, app_store_url, earlier=earlier),
+            play_line,
             "Questions to ask before deciding",
             (
                 f"Question: Is this an independent recommendation of {name}?\n\n"
@@ -560,6 +620,7 @@ def _fallback_document(
             "Limits and availability",
             AVAILABILITY_NOTE,
         ]
+        if value
     )
     try:
         text, primary_app_store_url, legacy_app_store_link = (
@@ -594,6 +655,60 @@ def _fallback_document(
     return document
 
 
+def _settle_wording(
+    build: Callable[[str, bool], dict[str, object]],
+    key: str,
+    canonical_url: str,
+    *,
+    play_apps: Mapping[str, Mapping[str, object]],
+    published_hashes: Mapping[str, str] | None,
+) -> dict[str, object]:
+    """Current wording, except for records already published in the earlier one.
+
+    The publisher treats any text change as a republish, drains two documents a
+    day and sends backlog before new documents. A template edit applied to
+    every record at once would hold new documents back for weeks, so a record
+    whose published text still matches the earlier wording keeps it until the
+    article itself changes. Without the publish state nothing can be told
+    apart, so every record keeps the earlier wording.
+    """
+    earlier = build("", True)
+    if published_hashes is None:
+        return earlier
+    published = published_hashes.get(canonical_url)
+    if published and attribution_status(earlier, published) != "stale":
+        return earlier
+    return build(_play_line(key, play_apps), False)
+
+
+def load_published_hashes(state_path: Path) -> dict[str, str]:
+    """canonical URL -> published content hash from standard_site_state.json."""
+    try:
+        documents = json.loads(
+            Path(state_path).read_text(encoding="utf-8")
+        )["documents"]
+        return {
+            str(url): str(entry["published_hash"])
+            for url, entry in documents.items()
+            if entry.get("published_hash")
+        }
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
+        raise ManifestError(
+            f"Standard.site publish state is unreadable: {state_path}"
+        ) from error
+
+
+def load_play_apps() -> dict[str, dict]:
+    """Apps live on Google Play; an unreadable snapshot stops the manifest."""
+    try:
+        play_apps = android_play.load_snapshot()
+    except (OSError, ValueError) as error:
+        raise ManifestError("Google Play live snapshot is unreadable") from error
+    if not play_apps:
+        raise ManifestError("Google Play live snapshot is missing or empty")
+    return play_apps
+
+
 def _store_url(app_id: object) -> str:
     value = str(app_id or "").strip()
     if not re.fullmatch(r"[0-9]+", value):
@@ -620,6 +735,8 @@ def _hero_documents(
     apps: Mapping[str, Mapping[str, object]],
     appstore: Mapping[str, object],
     seen_urls: set[str],
+    play_apps: Mapping[str, Mapping[str, object]] | None = None,
+    published_hashes: Mapping[str, str] | None = None,
 ) -> list[dict[str, object]]:
     """Publish the free hero result tools (full pages only, one locale) as
     Standard.site documents so AppViews index them passively. They are extra
@@ -679,41 +796,49 @@ def _hero_documents(
             sections.extend(
                 f"{index}. {value}" for index, value in enumerate(steps, start=1)
             )
-        sections.extend(
-            [
+        def build(play_line: str, earlier: bool) -> dict[str, object]:
+            parts = [
+                *sections,
                 "Where the app fits",
-                _where_app_fits(name, app, app_store_url),
+                _where_app_fits(name, app, app_store_url, earlier=earlier),
+                play_line,
                 "Limits and availability",
                 AVAILABILITY_NOTE,
             ]
-        )
-        text = "\n\n".join(value for value in sections if value)
-        try:
-            text, primary_app_store_url, legacy_app_store_link = (
-                ensure_primary_app_store_url(
-                    text, app_id=app_store_id, fallback_route=app_store_url,
+            text = "\n\n".join(value for value in parts if value)
+            try:
+                text, primary_app_store_url, legacy_app_store_link = (
+                    ensure_primary_app_store_url(
+                        text, app_id=app_store_id, fallback_route=app_store_url,
+                    )
                 )
+            except AttributionError as error:
+                raise ManifestError(
+                    f"Invalid primary App Store URL for {key}: {error}"
+                ) from error
+            document = {
+                "app_key": key,
+                "canonical_url": canonical,
+                "path": canonical_path(canonical, site),
+                "title": title,
+                "description": description[:3000],
+                "text_content": text,
+                "app_store_id": app_store_id,
+                "primary_app_store_url": primary_app_store_url,
+                "legacy_app_store_link": legacy_app_store_link,
+                "tags": _tags(key, app) + ["free tool", "local-only"],
+                "source_query": _compact(record.get("task_id")),
+                "editorial_kind": "tool",
+            }
+            document["content_hash"] = document_content_hash(document)
+            return document
+
+        documents.append(
+            _settle_wording(
+                build, key, canonical,
+                play_apps=play_apps or {}, published_hashes=published_hashes,
             )
-        except AttributionError as error:
-            raise ManifestError(
-                f"Invalid primary App Store URL for {key}: {error}"
-            ) from error
-        document = {
-            "app_key": key,
-            "canonical_url": canonical,
-            "path": canonical_path(canonical, site),
-            "title": title,
-            "description": description[:3000],
-            "text_content": text,
-            "app_store_id": app_store_id,
-            "primary_app_store_url": primary_app_store_url,
-            "legacy_app_store_link": legacy_app_store_link,
-            "tags": _tags(key, app) + ["free tool", "local-only"],
-            "source_query": _compact(record.get("task_id")),
-            "editorial_kind": "tool",
-        }
-        document["content_hash"] = document_content_hash(document)
-        documents.append(document)
+        )
         seen_urls.add(canonical)
     return documents
 
@@ -754,10 +879,14 @@ def build_manifest(
     deep_items: Iterable[Mapping[str, object]] = DEEP_ITEMS,
     max_per_app: int = 3,
     now: datetime | None = None,
+    published_hashes: Mapping[str, str] | None = None,
+    play_apps: Mapping[str, Mapping[str, object]] | None = None,
 ) -> dict[str, object]:
     if not 1 <= max_per_app <= 4:
         raise ManifestError("max_per_app must be between 1 and 4")
     site = site.rstrip("/")
+    if play_apps is None:
+        play_apps = {} if published_hashes is None else load_play_apps()
     live_keys, live_state_sha256 = load_live_app_keys(
         pages, appstore, apps
     )
@@ -784,14 +913,22 @@ def build_manifest(
                 # the next deployed candidate keeps this app covered.
                 continue
             documents.append(
-                _deep_document(
-                    key=key,
-                    app=app,
-                    app_store_id=app_store_id,
-                    app_store_url=app_store_url,
-                    item=item,
-                    canonical_url=canonical,
-                    site=site,
+                _settle_wording(
+                    lambda play_line, earlier: _deep_document(
+                        key=key,
+                        app=app,
+                        app_store_id=app_store_id,
+                        app_store_url=app_store_url,
+                        item=item,
+                        canonical_url=canonical,
+                        site=site,
+                        play_line=play_line,
+                        earlier=earlier,
+                    ),
+                    key,
+                    canonical,
+                    play_apps=play_apps,
+                    published_hashes=published_hashes,
                 )
             )
             seen_urls.add(canonical)
@@ -809,13 +946,21 @@ def build_manifest(
                     f"Duplicate fallback canonical URL: {canonical}"
                 )
             documents.append(
-                _fallback_document(
-                    key=key,
-                    app=app,
-                    app_store_id=app_store_id,
-                    app_store_url=app_store_url,
-                    canonical_url=canonical,
-                    site=site,
+                _settle_wording(
+                    lambda play_line, earlier: _fallback_document(
+                        key=key,
+                        app=app,
+                        app_store_id=app_store_id,
+                        app_store_url=app_store_url,
+                        canonical_url=canonical,
+                        site=site,
+                        play_line=play_line,
+                        earlier=earlier,
+                    ),
+                    key,
+                    canonical,
+                    play_apps=play_apps,
+                    published_hashes=published_hashes,
                 )
             )
             seen_urls.add(canonical)
@@ -824,6 +969,7 @@ def build_manifest(
         _hero_documents(
             pages=pages, site=site, live_keys=live_keys, apps=apps,
             appstore=appstore, seen_urls=seen_urls,
+            play_apps=play_apps, published_hashes=published_hashes,
         )
     )
     documents.sort(key=lambda value: (
@@ -1022,6 +1168,16 @@ def _parser() -> argparse.ArgumentParser:
     parser.add_argument("--site", default=DEFAULT_SITE)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--max-per-app", type=int, default=3)
+    parser.add_argument(
+        "--published-state",
+        type=Path,
+        help=(
+            "standard_site_state.json; new and changed documents then use the "
+            "current wording with a Google Play link, unchanged published ones "
+            "stay as they are (without it every document keeps the earlier "
+            "wording)"
+        ),
+    )
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument(
         "--write",
@@ -1042,6 +1198,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         pages=args.pages,
         site=args.site,
         max_per_app=args.max_per_app,
+        published_hashes=(
+            load_published_hashes(args.published_state)
+            if args.published_state
+            else None
+        ),
     )
     documents = manifest["documents"]
     if args.write:

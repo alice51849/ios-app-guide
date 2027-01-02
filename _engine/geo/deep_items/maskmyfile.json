@@ -60,17 +60,17 @@
     "page_title": "Permanently Redact a PDF on iPhone and Verify the Copy",
     "meta_description": "Use OCR suggestions, manual regions, a new protected PDF and reopened-output verification to redact private details on iPhone.",
     "lead": "Drawing a temporary annotation over a PDF is not enough; a reliable workflow must apply the chosen redactions to a new output and reopen that copy for verification.",
-    "detail": "Start by importing the PDF and reviewing every page. Mask My File can use OCR and exact-text search to surface matching content, but a missed or incorrect detection remains possible, so manual drawing, region adjustment and deletion stay available. Apply the selected solid masks or supported replacements to a new protected copy rather than changing the original. Reopen the resulting PDF, zoom in, move through every page and check that hidden text or regions are not exposed before the file is marked Private Ready. If a search finds no match, the source remains editable so the user can correct the query or add a manual region.",
+    "detail": "Start by importing the PDF and reviewing every page. Mask My File can use OCR to surface matching content, but a missed or incorrect detection remains possible, so manual drawing, region adjustment and deletion stay available. Apply the selected solid masks to a new protected copy rather than changing the original. Reopen the resulting PDF, zoom in, move through every page and check that hidden text or regions are not exposed before you share the file.",
     "bullets": [
       "Review every PDF page instead of trusting OCR alone",
       "Add, resize or remove manual regions when detections are incomplete",
-      "Search for exact repeated text and inspect every match",
+      "Inspect every suggested match",
       "Generate a new protected PDF while preserving the original",
-      "Reopen, zoom and verify the output before it is marked ready"
+      "Reopen, zoom and verify the output before sharing it"
     ],
     "decision_steps": [
       "Import a sample PDF and navigate through all of its pages.",
-      "Run OCR or exact-text search, then inspect every suggested match.",
+      "Run OCR, then inspect every suggested match.",
       "Draw or adjust regions for anything the automated pass missed.",
       "Create the new protected copy without overwriting the original PDF.",
       "Reopen the output and inspect every page at readable zoom before sharing."
@@ -89,7 +89,7 @@
       },
       {
         "q": "What if OCR does not find the private text?",
-        "a": "The file remains editable. Adjust the search, draw a manual region or correct the selected area, then generate and verify a new copy."
+        "a": "Draw a manual region or correct the selected area, then generate and verify a new copy."
       },
       {
         "q": "Does the app overwrite the original PDF?",

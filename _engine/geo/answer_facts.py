@@ -31,7 +31,7 @@ except Exception:  # pragma: no cover
 try:
     from answer_deep import deep_facts as _deep_facts
 except Exception:  # pragma: no cover
-    def _deep_facts(q: str, key: str, name: str):  # type: ignore
+    def _deep_facts(q: str, key: str, name: str, *, paid_upfront: bool = False):  # type: ignore
         return None
 
 try:
@@ -1677,7 +1677,9 @@ def topic_facts(question: str, key: str, app: dict[str, Any]) -> dict[str, Any] 
     if cost:
         return cost
 
-    dp = _deep_facts(q, key, name)
+    dp = _deep_facts(
+        q, key, name, paid_upfront=app.get("purchase_model") == "paid_upfront"
+    )
     if dp:
         return dp
 

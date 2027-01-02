@@ -1726,6 +1726,10 @@ class HighIntentRouteInventoryIntegrationTests(unittest.TestCase):
             with (
                 mock.patch.object(geo_publish, "require", side_effect=execute),
                 mock.patch.object(geo_publish, "run", side_effect=fake_run),
+                # The freshness gate has its own suite. Here the site is a
+                # scratch repository without a remote, so the real gate would
+                # always block and leave an alert file in the operator's HOME.
+                mock.patch.object(geo_publish, "require_fresh") as freshness,
                 mock.patch.object(geo_publish, "PAGES", str(pages)),
                 mock.patch.object(sys, "argv", ["publish.py"]),
                 mock.patch.dict(
@@ -1738,6 +1742,7 @@ class HighIntentRouteInventoryIntegrationTests(unittest.TestCase):
             ):
                 geo_publish.main()
 
+            self.assertEqual(str(pages), freshness.call_args_list[0].args[1])
             scripts = [
                 next(
                     (

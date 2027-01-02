@@ -8,6 +8,9 @@
   ``sitemap*.xml``）一律移除，不上線；既有頁照常重產、不受影響。
 * 網站地圖只保留 HEAD 版網站地圖已有的 ``<loc>``；新增的 ``<url>``／``<sitemap>``
   條目剝除。
+* 旗標檔有 ``sitemap_baseline``（固定清單檔名，與旗標同目錄；審核員 01-02 19:3x）時，
+  網址改比這份清單、不比 HEAD：清單外又不在例外內的 ``<loc>`` 即使已進 HEAD 也剝除；
+  清單內的網址可回到網站地圖、其頁不刪。清單讀不到＝報錯（fail closed）。
 * 唯一例外：上架 14 天內新款的 App 頁，只限寫死語系 ``en-US``、``en-GB``、
   ``en-AU``（``<語系>/<key>.html``）。新款判定沿用 ``agent/rank_snapshot.new_apps``
   （指南站沒有 agent/ 時用同規則讀 ``geo/data/launch_blitz_apps.json``）。
@@ -27,6 +30,7 @@
 """
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import re
@@ -47,6 +51,10 @@ _LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>")
 _ENTRY_RE = re.compile(r"\s*<(url|sitemap)>.*?</\1>", re.S)
 _SITEMAP_NAME = re.compile(r"(^|/)sitemap[^/]*\.xml$")
 BLOCKED_LIST_CAP = 500
+# 固定清單的涵蓋範圍（同 reports/geo_measure.sitemap_urls）：根目錄 sitemap*.xml 與 resourcesync/*.xml。
+# 子目錄自己的網站地圖（apps/<款>/l/ 等）不在清單口徑內，照舊比 HEAD。
+BASELINE_MAPS = re.compile(r"^(sitemap[^/]*|resourcesync/[^/]*)\.xml$")
+SITE_URL = "https://open.cait518.cc/ios-app-guide/"
 
 
 def is_frozen(flag_path: Path = FLAG_PATH) -> bool:
@@ -57,6 +65,55 @@ def is_frozen(flag_path: Path = FLAG_PATH) -> bool:
     except (OSError, ValueError) as error:
         raise RuntimeError(f"Invalid new URL freeze flag: {flag_path}") from error
     return document.get("freeze_new_urls", True) is not False
+
+
+def fixed_baseline(flag_path: Path = FLAG_PATH) -> tuple[frozenset[str], date] | None:
+    """旗標檔指定的固定清單：(完整網址集合, 檔名裡的基線日)。沒指定回 None（沿用 HEAD）。"""
+    try:
+        name = json.loads(Path(flag_path).read_text(encoding="utf-8")).get("sitemap_baseline")
+    except FileNotFoundError:
+        return None
+    except (OSError, ValueError, AttributeError) as error:
+        raise RuntimeError(f"Invalid new URL freeze flag: {flag_path}") from error
+    if not name:
+        return None
+    try:
+        day = datetime.strptime(re.search(r"\d{8}", name).group(0), "%Y%m%d").date()
+        with gzip.open(Path(flag_path).parent / name, "rt", encoding="utf-8") as handle:
+            urls = frozenset(line.strip() for line in handle if line.strip())
+    except (OSError, EOFError, ValueError, AttributeError) as error:
+        raise RuntimeError(f"Unreadable sitemap baseline: {name}") from error
+    if not urls:
+        raise RuntimeError(f"Empty sitemap baseline: {name}")
+    return urls, day
+
+
+def admitted_paths(since: date, launch_list: Path = LAUNCH_LIST) -> set[str]:
+    """基線日之後還在例外期內的新款 en-* 頁：期滿後，已在 HEAD 的列不剝除（不准新建）。"""
+    try:
+        document = json.loads(Path(launch_list).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    out: set[str] = set()
+    for app in document.get("apps") or []:
+        try:
+            launched = date.fromisoformat(str(app.get("上架", ""))[:10])
+        except ValueError:
+            continue
+        if launched + timedelta(days=NEW_DAYS) >= since:
+            for key in (app.get("key"), app.get("名冊key")):
+                if key:
+                    out.update(f"{loc}/{str(key).lower()}.html" for loc in EXCEPTION_LOCALES)
+    return out
+
+
+def url_in_baseline(relative: str, urls: frozenset[str]) -> bool:
+    """站台相對路徑（檔案或目錄網址）在不在固定清單；``x/index.html`` 與 ``x/`` 視為同一頁。"""
+    if SITE_URL + relative in urls:
+        return True
+    return relative.rsplit("/", 1)[-1] == "index.html" and (
+        SITE_URL + relative[: -len("index.html")] in urls
+    )
 
 
 def today_tpe() -> date:
@@ -397,6 +454,7 @@ def baseline_sitemap_locs(pages: Path) -> set[str]:
 
 
 def strip_new_sitemap_entries(path: Path, baseline: set[str], allowed: set[str]) -> list[str]:
+    """``baseline``＝可保留的完整網址。"""
     text = path.read_text(encoding="utf-8")
     stripped: list[str] = []
 
@@ -489,10 +547,16 @@ def enforce(
         print(f"new-url-freeze[{stage}]: 站台目錄不是 git checkout，略過（{error}）")
         return {"frozen": True, "skipped": True}
     allowed = exception_paths(today, launch_list)
+    fixed = fixed_baseline(flag_path)
+    if fixed:
+        urls, day = fixed
+        admitted = {SITE_URL + p for p in admitted_paths(day, launch_list)}
+        # 網站地圖索引列（.xml）不在清單裡，沿用 HEAD。
+        listed = urls | {u for u in baseline if u.endswith(".xml") or u in admitted}
     blocked = []
     structural = []
     for relative in new_files:
-        if relative in allowed:
+        if relative in allowed or (fixed and url_in_baseline(relative, fixed[0])):
             continue
         if _structural(relative):
             structural.append(relative)
@@ -503,7 +567,8 @@ def enforce(
     for relative in sitemaps:
         path = pages / relative
         if path.is_file():
-            stripped += strip_new_sitemap_entries(path, baseline, allowed)
+            keep = listed if fixed and BASELINE_MAPS.match(relative) else baseline
+            stripped += strip_new_sitemap_entries(path, keep, allowed)
     document = _record(log_path or default_log_path(), today, stage, blocked, stripped, allowed)
     print(
         f"new-url-freeze[{stage}]: blocked_new_urls={len(blocked)} "

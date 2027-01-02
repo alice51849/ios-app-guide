@@ -1,6 +1,7 @@
 """K1 停新增網址守門：新網址 0、網站地圖不增、既有頁照產、14 天新款 en-* 例外。"""
 from __future__ import annotations
 
+import gzip
 import json
 import subprocess
 import sys
@@ -70,6 +71,49 @@ class NewUrlFreezeTest(unittest.TestCase):
             self.pages, stage="test", today=TODAY, flag_path=self.flag,
             launch_list=self.launch, log_path=self.log,
         )
+
+    def use_fixed_list(self, *paths):
+        name = "base_20261101.txt.gz"
+        with gzip.open(self.flag.parent / name, "wt", encoding="utf-8") as handle:
+            handle.write("".join(f"{SITE}/{p}\n" for p in paths))
+        self.flag.write_text(json.dumps(
+            {"freeze_new_urls": True, "sitemap_baseline": name}), encoding="utf-8")
+
+    def test_fixed_list_strips_off_list_rows_even_when_committed(self):
+        self.use_fixed_list("ja/listed.html")  # HEAD 的 en-US/snapport.html 不在清單
+        (self.pages / "ja" / "listed.html").write_text("back", encoding="utf-8")
+        (self.pages / "sitemap.xml").write_text(
+            sitemap("en-US/snapport.html", "ja/listed.html", "ja/off.html"), encoding="utf-8")
+        self.enforce()
+        self.assertEqual(locs(self.pages / "sitemap.xml"), {f"{SITE}/ja/listed.html"})
+        self.assertTrue((self.pages / "ja" / "listed.html").exists())
+        self.assertTrue((self.pages / "en-US" / "snapport.html").exists())  # 只剝列、不刪既有頁
+
+    def test_fixed_list_leaves_subdirectory_sitemaps_on_head_rule(self):
+        sub_map = self.pages / "apps" / "x" / "sitemap.xml"
+        sub_map.parent.mkdir(parents=True)
+        sub_map.write_text(sitemap("apps/x/l/ja/"), encoding="utf-8")
+        subprocess.run(["git", "add", "-A"], cwd=self.pages, check=True)
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid",
+                        "commit", "-qm", "sub"], cwd=self.pages, check=True)
+        self.use_fixed_list("en-US/snapport.html")
+        self.enforce()
+        self.assertEqual(locs(sub_map), {f"{SITE}/apps/x/l/ja/"})
+
+    def test_fixed_list_keeps_index_rows_and_fails_closed_when_missing(self):
+        self.use_fixed_list("en-US/snapport.html")
+        index = self.pages / "sitemap.xml"
+        index.write_text(
+            f"<sitemapindex>\n  <sitemap>\n    <loc>{SITE}/sitemap_a.xml</loc>\n  </sitemap>\n</sitemapindex>\n",
+            encoding="utf-8")
+        subprocess.run(["git", "add", "-A"], cwd=self.pages, check=True)
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid",
+                        "commit", "-qm", "idx"], cwd=self.pages, check=True)
+        self.enforce()
+        self.assertEqual(locs(index), {f"{SITE}/sitemap_a.xml"})
+        (self.flag.parent / "base_20261101.txt.gz").unlink()
+        with self.assertRaises(RuntimeError):
+            self.enforce()
 
     def test_new_url_blocked_sitemap_unchanged_existing_regenerated(self):
         before = locs(self.pages / "sitemap.xml")

@@ -6,7 +6,7 @@
   "name": "Lumi Studio – udgiverens katalog over søgeintentioner",
   "description": "Et katalog udgivet direkte af udvikleren, som viser, hvem hver app er udviklet til, hvilken opgave brugeren vil løse, og den direkte vej til App Store.",
   "inLanguage": "da",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3054,8 +3054,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/da.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/dk/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: Pasfoto 35x45",
-        "description": "Skal du bruge et pasfoto, et billede til dit CV eller til en ansøgning? Snapport Lite beskærer dit portræt til præcis den størrelse, du vælger: 35",
+        "name": "Snapport Lite: Beskær fotos",
+        "description": "Snapport Lite beskærer dine egne portrætfotos til præcis den størrelse, du vælger, og lægger flere kopier ud til udskrift derhjemme.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3070,7 +3070,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: Pasfoto 35x45",
+          "name": "Snapport Lite: Beskær fotos",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/dk/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3085,7 +3085,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "da",
-          "description": "Skal du bruge et pasfoto, et billede til dit CV eller til en ansøgning? Snapport Lite beskærer dit portræt til præcis den størrelse, du vælger: 35",
+          "description": "Snapport Lite beskærer dine egne portrætfotos til præcis den størrelse, du vælger, og lægger flere kopier ud til udskrift derhjemme.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/da.jsonld#offer-snapportlite"
           },

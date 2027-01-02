@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Vesikalık Foto — Portreleri tam ölçüde kırpın | iOS App"
+title: "Snapport Lite: Fotoğraf Kırp — Portreler istenen ölçüde | iOS App"
 lang: "tr"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/tr/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Vesikalık Foto — Portreleri tam ölçüde kırpın | iOS App
+# Snapport Lite: Fotoğraf Kırp — Portreler istenen ölçüde | iOS App
 
-iPhone Duo için optimize edildi. En yeni SDK ile geliştirilen uygulama tüm iç ekranı doldurur ve cihaz katlıyken de açıkken de düzenini otomatik olarak ayarlar. Vesikalık, özgeçmiş fotoğrafı ya da bir başvuru için fotoğraf mı lazım? Snapport Lite portrenizi seçtiğiniz ölçüye tam olarak kırpar: 35 yerleşik şablon ya da mm, inç veya piksel cinsinden kendi ölçünüz. Cihaz üzerindeki yüz algılama tepe, göz ve çene kılavuzlarını hizalar. JPEG, PNG veya PDF olarak dışa aktarın ya da 4×6 inç, A4 veya Letter boyutunda tek bir sayfaya birden çok kopya basın. Ücretsiz düzenleyin, bir kez kilidini açın - Tüm boyut şablonları ve düzenleme araçları ücretsizdir. - İlk dışa aktarım dahildir. - Tek seferlik satın alma sınırsız dışa aktarımın kilidini açar. Abonelik, reklam, izleme ve hesap yok. Fotoğraf boyutunu seçin - 28 ülke ve bölge için 35 yerleşik şablon; 2×2 inç, 35×45 mm, 33×48 mm ve 50×70 mm gibi, pasaport ve vize başvurusu fotoğrafları, özgeçmişler ve daha fazlası için. - Özel boyutu mm, inç veya piksel olarak belirleyin; DPI değerini siz seçin. Yüzünüzü hizalayın - Cihaz üzerinde yüz algılama; tepe, göz hizası ve çene için kılavuz çizgiler. - Kırpmayı ince ayarlamak için sıkıştırın, sürükleyin ve döndürün. Dışa aktarma ve baskı - JPEG, PNG veya PDF olarak dışa aktarın. - 4×6 inç, A4 veya Letter kâğıda, sayfa başına birden çok kopya ve kesim çizgileriyle baskı sayfaları. - Fotoğraflar’a veya Dosyalar’a kaydedin ya da paylaşın. Gizlilik odaklı tasarım - Fotoğraflarınız cihazınızda işlenir ve asla yüklenmez. - Çevrimdışı çalışır. İsteğe bağlı şablon güncelleme denetimi yalnızca herkese açık bir boyut listesini indirir ve kişisel veri göndermez. Bilmeniz gerekenler Fotoğraf kuralları ülkeye, kuruma ve başvuru türüne göre değişir. Snapport Lite yaygın boyutlar ve kılavuzlar sunar; fotoğrafın gereklilikleri karşılayıp karşılamadığına, fotoğrafı teslim ettiğiniz kurum karar verir. Bu yüzden göndermeden önce gereklilikleri kontrol edin. 44 dilde kullanılabilir. iPhone Duo için optimize edildi.
+iPhone Duo için optimize edildi. En yeni SDK ile geliştirilen uygulama tüm iç ekranı doldurur ve cihaz katlıyken de açıkken de düzenini otomatik olarak ayarlar. Snapport Lite, kendi portre fotoğraflarını seçtiğin ölçüye tam olarak kırpar ve evde yazdırmak için birden çok kopya yerleştirir. ÜCRETSİZ KIRP, TEK SEFERDE AÇ • Tüm boyutlar ve kırpma araçları ücretsiz, ilk dışa aktarma da dahil • Tek seferlik satın alma sınırsız dışa aktarma ve baskı sayfalarını açar: abonelik, reklam ve hesap yok BOYUT SEÇ • 2 × 2 in ve 35 × 45 mm’den 50 × 70 mm’ye kadar 12 hazır boyut • Ya da mm, inç veya piksel cinsinden kendi boyutunu ve DPI’ını belirle YÜZÜ HİZALA • Cihaz üzerinde yüz algılama; tepe, göz ve çene kılavuzları • Kırpmayı yakınlaştırarak, sürükleyerek ve döndürerek ayarla DIŞA AKTAR VE YAZDIR • JPEG, PNG veya PDF olarak dışa aktar • Tek bir 10×15, A4 veya Letter sayfaya kesim çizgileriyle birden çok kopya ÖNCE GİZLİLİK Fotoğrafların cihazında işlenir, hiçbir zaman yüklenmez. Tamamen çevrimdışı çalışır.
 
 - Fotoğraf & yardımcı
 - Başlangıçta ücretsiz · tek seferlik açma
@@ -22,7 +22,7 @@ iPhone Duo için optimize edildi. En yeni SDK ile geliştirilen uygulama tüm i�
 - Gizli / cihazda
 - App Store · Ücretsiz
 
-[Snapport Lite: Vesikalık Foto uygulamasını App Store'dan al](https://apps.apple.com/tr/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Snapport Lite: Fotoğraf Kırp uygulamasını App Store'dan al](https://apps.apple.com/tr/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Kılavuzun tamamını oku](https://open.cait518.cc/ios-app-guide/tr/snapportlite.html)
 

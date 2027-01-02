@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Fotos de carnet — Retrats a la mida exacta | iOS App"
+title: "Snapport Lite: Retalla fotos — Retrats a la mida exacta | iOS App"
 lang: "ca"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/ca/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Fotos de carnet — Retrats a la mida exacta | iOS App
+# Snapport Lite: Retalla fotos — Retrats a la mida exacta | iOS App
 
-Optimitzada per a l’iPhone Duo. Creada amb l’SDK més recent, l’app ocupa tota la pantalla interior i n’ajusta el disseny automàticament, tant amb el dispositiu plegat com obert. Necessites una foto de carnet, una foto per al currículum o per a una sol·licitud? Snapport Lite retalla el teu retrat a la mida exacta que triïs: 35 plantilles integrades o una mida personalitzada en mm, polzades o píxels. La detecció de cares al dispositiu alinea les guies de la part superior del cap, els ulls i la barbeta. Exporta en JPEG, PNG o PDF, o imprimeix diverses còpies en un sol full de 4×6 polzades, A4 o Carta. Edita gratis, desbloqueig únic - Totes les plantilles de mida i les eines d’edició són gratuïtes. - La primera exportació és inclosa. - Una compra única desbloqueja exportacions il·limitades. Sense subscripció, sense anuncis, sense seguiment i sense compte. Tria la mida de la foto - 35 plantilles integrades per a 28 països i regions, com ara 2×2 polzades, 35×45 mm, 33×48 mm i 50×70 mm, per a fotos de sol·licituds de passaport i visat, currículums i més. - Defineix una mida personalitzada en mm, polzades o píxels, amb els DPI que vulguis. Alinea la cara - Detecció facial al mateix dispositiu, amb guies per a la part superior del cap, la línia dels ulls i la barbeta. - Pessiga, arrossega i gira per ajustar l’enquadrament. Exporta i imprimeix - Exporta en JPEG, PNG o PDF. - Fulls d’impressió de 4×6 polzades, A4 o Carta, amb diverses còpies per pàgina i guies de tall. - Desa a Fotos o Arxius, o comparteix. Privadesa des del disseny - Les fotos es processen al teu dispositiu i mai no es pugen. - Funciona sense connexió. La comprovació opcional de plantilles només baixa una llista pública de mides i no envia cap dada personal. Cal saber Els requisits de les fotos varien segons el país, l’organisme i el tipus de sol·licitud. Snapport Lite ofereix mides habituals i guies; és l’organisme on presentes la foto qui decideix si compleix els requisits, així que consulta’ls abans d’enviar-la. Disponible en 44 idiomes. Optimitzada per a l'iPhone Duo.
+Optimitzada per a l’iPhone Duo. Creada amb l’SDK més recent, l’app ocupa tota la pantalla interior i n’ajusta el disseny automàticament, tant amb el dispositiu plegat com obert. Snapport Lite retalla els teus retrats a la mida exacta que triïs i hi col·loca diverses còpies per imprimir a casa. RETALL GRATUÏT, DESBLOQUEIG ÚNIC • Totes les mides i eines de retall són gratuïtes, i la primera exportació hi és inclosa • Una sola compra desbloqueja exportacions i fulls d’impressió il·limitats: sense subscripció, anuncis ni compte TRIA UNA MIDA • 12 mides a punt, des de 2 × 2 polzades i 35 × 45 mm fins a 50 × 70 mm • O defineix la teva mida en mm, polzades o píxels, amb el teu DPI ALINEA LA CARA • Detecció facial al dispositiu amb guies de capdamunt del cap, ulls i barbeta • Pessiga, arrossega i gira per afinar el retall EXPORTA I IMPRIMEIX • Exporta en JPEG, PNG o PDF • Diverses còpies en un sol full 10×15, A4 o Carta, amb guies de tall PRIVADESA PRIMER Les fotos es processen al dispositiu i mai no es pugen. Funciona del tot sense connexió.
 
 - Fotografia i utilitat
 - Inici gratuït
@@ -22,7 +22,7 @@ Optimitzada per a l’iPhone Duo. Creada amb l’SDK més recent, l’app ocupa 
 - Privat / en el dispositiu
 - App Store · Gratis
 
-[Descarrega Snapport Lite: Fotos de carnet a l’App Store](https://apps.apple.com/es/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Descarrega Snapport Lite: Retalla fotos a l’App Store](https://apps.apple.com/es/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Llegeix la guia completa](https://open.cait518.cc/ios-app-guide/ca/snapportlite.html)
 

@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Foto 3x4 — Retratos no tamanho exato | iOS App"
+title: "Snapport Lite: Recortar fotos — Retratos 3x4 e 35x45 na medida | iOS App"
 lang: "pt-BR"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/pt-BR/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Foto 3x4 — Retratos no tamanho exato | iOS App
+# Snapport Lite: Recortar fotos — Retratos 3x4 e 35x45 na medida | iOS App
 
-Otimizado para iPhone Duo. Criado com o SDK mais recente, o app ocupa toda a tela interna e ajusta o layout automaticamente, com o aparelho dobrado ou aberto. Precisa de uma foto 3x4, uma foto para o currículo ou para algum cadastro? O Snapport Lite recorta seu retrato no tamanho exato que você escolher: 35 modelos integrados ou um tamanho próprio em mm, polegadas ou pixels. A detecção de rosto no aparelho alinha as guias do topo da cabeça, dos olhos e do queixo. Exporte em JPEG, PNG ou PDF, ou imprima várias cópias em uma única folha de 4×6 pol, A4 ou Carta. Edição grátis, desbloqueio único - Todos os modelos de tamanho e ferramentas de edição são gratuitos. - A primeira exportação está incluída. - Uma compra única libera exportações ilimitadas. Sem assinatura, sem anúncios, sem rastreamento, sem conta. Escolha o tamanho da foto - 35 modelos integrados para 28 países e regiões, incluindo 2×2 pol, 35×45 mm, 33×48 mm e 50×70 mm, para fotos de pedidos de passaporte e visto, currículos e muito mais. - Defina um tamanho personalizado em mm, polegadas ou pixels, com o DPI que quiser. Alinhe o rosto - Detecção de rosto no próprio dispositivo, com guias para o topo da cabeça, a linha dos olhos e o queixo. - Faça pinça, arraste e gire para ajustar o enquadramento. Exporte e imprima - Exporte em JPEG, PNG ou PDF. - Folhas de impressão em 4×6 pol, A4 ou Carta, com várias cópias por página e guias de corte. - Salve em Fotos ou Arquivos, ou compartilhe. Privacidade desde o início - As fotos são processadas no seu dispositivo e nunca são enviadas. - Funciona offline. A verificação opcional de modelos só baixa uma lista pública de tamanhos e não envia dados pessoais. Bom saber As regras para fotos variam conforme o país, o órgão e o tipo de pedido. O Snapport Lite oferece tamanhos comuns e guias; quem decide se a foto atende aos requisitos é o órgão onde você a entrega, então confira-os antes de enviar. Disponível em 44 idiomas. Otimizado para o iPhone Duo.
+Otimizado para iPhone Duo. Criado com o SDK mais recente, o app ocupa toda a tela interna e ajusta o layout automaticamente, com o aparelho dobrado ou aberto. O Snapport Lite recorta seus próprios retratos no tamanho exato que você escolher e organiza várias cópias para imprimir em casa. RECORTE GRÁTIS, DESBLOQUEIO ÚNICO • Todos os tamanhos e ferramentas de recorte são gratuitos, e a primeira exportação está incluída • Uma compra única libera exportações e folhas de impressão ilimitadas: sem assinatura, sem anúncios, sem conta ESCOLHA UM TAMANHO • 12 tamanhos prontos, de 2 × 2 in e 35 × 45 mm até 50 × 70 mm • Ou defina seu próprio tamanho em mm, polegadas ou pixels, com seu próprio DPI ALINHE O ROSTO • Detecção facial no dispositivo com guias de topo da cabeça, olhos e queixo • Pince, arraste e gire para ajustar o recorte EXPORTE E IMPRIMA • Exporte em JPEG, PNG ou PDF • Imprima várias cópias numa folha 4×6 in, A4 ou Carta, com guias de corte PRIVACIDADE EM PRIMEIRO LUGAR Suas fotos são processadas no dispositivo e nunca enviadas. Funciona totalmente offline.
 
 - Foto e utilidade
 - Grátis para começar · desbloqueio único
@@ -22,7 +22,7 @@ Otimizado para iPhone Duo. Criado com o SDK mais recente, o app ocupa toda a tel
 - Privado / no dispositivo
 - App Store · Grátis
 
-[Baixe Snapport Lite: Foto 3x4 na App Store](https://apps.apple.com/br/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Baixe Snapport Lite: Recortar fotos na App Store](https://apps.apple.com/br/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Leia o guia completo](https://open.cait518.cc/ios-app-guide/pt-BR/snapportlite.html)
 

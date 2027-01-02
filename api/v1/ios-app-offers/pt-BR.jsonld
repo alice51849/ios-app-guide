@@ -6,7 +6,7 @@
   "name": "Catálogo de intenções de busca da publicadora Lumi Studio",
   "description": "Um catálogo publicado diretamente pela desenvolvedora que mostra para quem cada app foi criado, a tarefa que a pessoa quer concluir e o acesso direto à App Store.",
   "inLanguage": "pt-BR",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3120,8 +3120,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/pt-BR.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/br/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: Foto 3x4",
-        "description": "Precisa de uma foto 3x4, uma foto para o currículo ou para algum cadastro? O Snapport Lite recorta seu retrato no tamanho exato que você escolher: 35",
+        "name": "Snapport Lite: Recortar fotos",
+        "description": "O Snapport Lite recorta seus próprios retratos no tamanho exato que você escolher e organiza várias cópias para imprimir em casa.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3136,7 +3136,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: Foto 3x4",
+          "name": "Snapport Lite: Recortar fotos",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/br/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3151,7 +3151,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "pt-BR",
-          "description": "Precisa de uma foto 3x4, uma foto para o currículo ou para algum cadastro? O Snapport Lite recorta seu retrato no tamanho exato que você escolher: 35",
+          "description": "O Snapport Lite recorta seus próprios retratos no tamanho exato que você escolher e organiza várias cópias para imprimir em casa.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/pt-BR.jsonld#offer-snapportlite"
           },

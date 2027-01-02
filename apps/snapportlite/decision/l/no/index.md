@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Passfoto 35x45 — Portretter i eksakt størrelse | iOS App"
+title: "Snapport Lite: Beskjær bilder — Portretter i riktig størrelse | iOS App"
 lang: "no"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/no/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Passfoto 35x45 — Portretter i eksakt størrelse | iOS App
+# Snapport Lite: Beskjær bilder — Portretter i riktig størrelse | iOS App
 
-Optimalisert for iPhone Duo. Appen er bygget med den nyeste SDK-en, fyller hele den indre skjermen og tilpasser oppsettet automatisk, både sammenbrettet og utbrettet. Trenger du et passfoto, et bilde til CV-en eller til en søknad? Snapport Lite beskjærer portrettet ditt til nøyaktig den størrelsen du velger: 35 innebygde maler eller din egen størrelse i mm, tommer eller piksler. Ansiktsgjenkjenning på enheten legger hjelpelinjer for isse, øyne og hake. Eksporter som JPEG, PNG eller PDF, eller skriv ut flere kopier på ett ark i 4×6 tommer, A4 eller Letter. Rediger gratis, lås opp én gang - Alle størrelsesmaler og redigeringsverktøy er gratis å bruke. - Den første eksporten er inkludert. - Et engangskjøp låser opp ubegrensede eksporter. Ingen abonnement, ingen reklame, ingen sporing, ingen konto. Velg bildestørrelse - 35 innebygde maler for 28 land og regioner, blant annet 2×2 tommer, 35×45 mm, 33×48 mm og 50×70 mm, for bilder til pass- og visumsøknader, CV-er og mer. - Angi en egen størrelse i mm, tommer eller piksler, med valgfri DPI. Juster ansiktet - Ansiktsgjenkjenning rett på enheten med hjelpelinjer for isse, øyelinje og hake. - Knip, dra og roter for å finjustere beskjæringen. Eksporter og skriv ut - Eksporter som JPEG, PNG eller PDF. - Utskriftsark i 4×6 tommer, A4 eller Letter, med flere kopier per side og kuttelinjer. - Lagre i Bilder eller Filer, eller del. Personvern fra start - Bildene behandles på enheten og lastes aldri opp. - Fungerer uten nett. Den valgfrie sjekken av maloppdateringer laster bare ned en offentlig liste over størrelser og sender ingen personopplysninger. Greit å vite Kravene til bilder varierer mellom land, etater og søknadstyper. Snapport Lite tilbyr vanlige størrelser og hjelpelinjer; det er stedet du leverer bildet til, som avgjør om det oppfyller kravene, så sjekk dem før du sender det. Tilgjengelig på 44 språk. Optimalisert for iPhone Duo.
+Optimalisert for iPhone Duo. Appen er bygget med den nyeste SDK-en, fyller hele den indre skjermen og tilpasser oppsettet automatisk, både sammenbrettet og utbrettet. Snapport Lite beskjærer dine egne portrettbilder til nøyaktig den størrelsen du velger, og legger ut flere kopier for utskrift hjemme. GRATIS BESKJÆRING, ÉN OPPLÅSING • Alle størrelser og beskjæringsverktøy er gratis, og første eksport er inkludert • Ett kjøp låser opp ubegrenset eksport og utskriftsark: ingen abonnement, ingen reklame, ingen konto VELG STØRRELSE • 12 ferdige størrelser, fra 2 × 2 tommer og 35 × 45 mm til 50 × 70 mm • Eller angi din egen størrelse i mm, tommer eller piksler, med egen DPI PLASSER ANSIKTET • Ansiktsgjenkjenning på enheten med hjelpelinjer for isse, øyne og hake • Knip, dra og roter for å finjustere beskjæringen EKSPORT OG UTSKRIFT • Eksporter som JPEG, PNG eller PDF • Skriv ut flere kopier på ett 10×15-, A4- eller Letter-ark, med skjærelinjer PERSONVERN FØRST Bildene dine behandles på enheten og lastes aldri opp. Fungerer helt uten nett.
 
 - Foto og verktøy
 - Gratis å starte
@@ -22,7 +22,7 @@ Optimalisert for iPhone Duo. Appen er bygget med den nyeste SDK-en, fyller hele 
 - Privat / på enheten
 - App Store · Gratis
 
-[Last ned Snapport Lite: Passfoto 35x45 fra App Store](https://apps.apple.com/no/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Last ned Snapport Lite: Beskjær bilder fra App Store](https://apps.apple.com/no/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Les hele veiledningen](https://open.cait518.cc/ios-app-guide/no/snapportlite.html)
 

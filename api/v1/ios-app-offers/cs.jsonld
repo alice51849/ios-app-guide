@@ -6,7 +6,7 @@
   "name": "Katalog vyhledávacích záměrů vydavatele Lumi Studio",
   "description": "Katalog od první strany, který uvádí, pro koho je každá aplikace určena, jaký úkol má splnit a přímou cestu do App Store.",
   "inLanguage": "cs",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3054,8 +3054,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/cs.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/cz/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: Foto na doklady",
-        "description": "Potřebujete fotku na doklady, do životopisu nebo k žádosti? Snapport Lite ořízne váš portrét přesně na zvolený rozměr: 35 vestavěných šablon, nebo",
+        "name": "Snapport Lite: Oříznout foto",
+        "description": "Snapport Lite ořízne vaše vlastní portrétní fotky přesně na zvolenou velikost a rozmístí více kopií k tisku doma.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3070,7 +3070,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: Foto na doklady",
+          "name": "Snapport Lite: Oříznout foto",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/cz/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3085,7 +3085,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "cs",
-          "description": "Potřebujete fotku na doklady, do životopisu nebo k žádosti? Snapport Lite ořízne váš portrét přesně na zvolený rozměr: 35 vestavěných šablon, nebo",
+          "description": "Snapport Lite ořízne vaše vlastní portrétní fotky přesně na zvolenou velikost a rozmístí více kopií k tisku doma.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/cs.jsonld#offer-snapportlite"
           },

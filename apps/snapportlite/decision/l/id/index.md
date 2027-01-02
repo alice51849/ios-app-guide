@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Ukuran pasfoto — Potret presisi sesuai ukuran | iOS App"
+title: "Snapport Lite: Potong Foto — Potret sesuai ukuran pilihan | iOS App"
 lang: "id"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/id/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Ukuran pasfoto — Potret presisi sesuai ukuran | iOS App
+# Snapport Lite: Potong Foto — Potret sesuai ukuran pilihan | iOS App
 
-Dioptimalkan untuk iPhone Duo. Dibangun dengan SDK terbaru, aplikasi ini memenuhi seluruh layar bagian dalam dan menyesuaikan tata letaknya secara otomatis, baik saat perangkat dilipat maupun dibuka. Butuh pasfoto, foto untuk CV, atau foto untuk sebuah pengajuan? Snapport Lite memotong potret Anda tepat ke ukuran yang Anda pilih: 35 template bawaan, atau ukuran sendiri dalam mm, inci, atau piksel. Deteksi wajah di perangkat menyelaraskan garis panduan ubun-ubun, mata, dan dagu. Ekspor sebagai JPEG, PNG, atau PDF, atau cetak beberapa salinan di satu lembar 4×6 inci, A4, atau Letter. Edit gratis, buka sekali - Semua template ukuran dan alat edit bisa dipakai gratis. - Ekspor pertama sudah termasuk. - Sekali beli untuk ekspor tanpa batas. Tanpa langganan, tanpa iklan, tanpa pelacakan, tanpa akun. Pilih ukuran foto - 35 template bawaan untuk 28 negara dan wilayah, termasuk 2×2 inci, 35×45 mm, 33×48 mm, dan 50×70 mm, untuk foto pengajuan paspor dan visa, CV, dan lainnya. - Atur ukuran kustom dalam mm, inci, atau piksel, dengan DPI pilihan Anda. Sejajarkan wajah - Deteksi wajah langsung di perangkat dengan garis panduan untuk puncak kepala, garis mata, dan dagu. - Cubit, seret, dan putar untuk menyempurnakan potongan. Ekspor dan cetak - Ekspor sebagai JPEG, PNG, atau PDF. - Lembar cetak ukuran 4×6 inci, A4, atau Letter, dengan beberapa salinan per halaman dan garis potong. - Simpan ke Foto atau File, atau bagikan. Privasi sejak awal - Foto diproses di perangkat Anda dan tidak pernah diunggah. - Berfungsi offline. Pemeriksaan pembaruan template yang opsional hanya mengunduh daftar ukuran publik dan tidak mengirim data pribadi. Perlu diketahui Ketentuan foto berbeda menurut negara, instansi, dan jenis permohonan. Snapport Lite menyediakan ukuran umum dan garis panduan; apakah foto memenuhi persyaratan ditentukan oleh instansi tempat Anda menyerahkannya, jadi periksa persyaratannya sebelum mengirim. Tersedia dalam 44 bahasa. Dioptimalkan untuk iPhone Duo.
+Dioptimalkan untuk iPhone Duo. Dibangun dengan SDK terbaru, aplikasi ini memenuhi seluruh layar bagian dalam dan menyesuaikan tata letaknya secara otomatis, baik saat perangkat dilipat maupun dibuka. Snapport Lite memotong foto potret Anda sendiri ke ukuran tepat yang Anda pilih dan menata beberapa salinan untuk dicetak di rumah. POTONG GRATIS, BUKA SEKALI • Semua ukuran dan alat potong gratis, dan ekspor pertama sudah termasuk • Sekali beli membuka ekspor dan lembar cetak tanpa batas: tanpa langganan, iklan, atau akun PILIH UKURAN • 12 ukuran siap pakai, dari 2 × 2 in dan 35 × 45 mm hingga 50 × 70 mm • Atau atur ukuran sendiri dalam mm, inci, atau piksel, dengan DPI Anda sendiri SEJAJARKAN WAJAH • Deteksi wajah di perangkat dengan garis panduan ubun-ubun, mata, dan dagu • Cubit, seret, dan putar untuk menyempurnakan potongan EKSPOR DAN CETAK • Ekspor ke JPEG, PNG, atau PDF • Cetak beberapa salinan di satu lembar 4×6 in, A4, atau Letter, dengan garis potong PRIVASI UTAMA Foto Anda diproses di perangkat dan tidak pernah diunggah. Berfungsi sepenuhnya offline.
 
 - Foto & utilitas
 - Gratis untuk mulai · buka kunci sekali bayar
@@ -22,7 +22,7 @@ Dioptimalkan untuk iPhone Duo. Dibangun dengan SDK terbaru, aplikasi ini memenuh
 - Privat / di perangkat
 - App Store · Gratis
 
-[Dapatkan Snapport Lite: Ukuran pasfoto di App Store](https://apps.apple.com/id/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Dapatkan Snapport Lite: Potong Foto di App Store](https://apps.apple.com/id/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Baca panduan lengkap](https://open.cait518.cc/ios-app-guide/id/snapportlite.html)
 

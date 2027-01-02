@@ -6,7 +6,7 @@
   "name": "Lumi Studio Uitgever Zoekintentiecatalogus",
   "description": "Een catalogus van de eerste partij met informatie over voor wie elke app is ontworpen, welke taak ze proberen te voltooien en het directe App Store-pad.",
   "inLanguage": "nl-NL",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-02",
   "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
@@ -3120,8 +3120,8 @@
         "@type": "Offer",
         "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/nl-NL.jsonld#offer-snapportlite",
         "url": "https://apps.apple.com/nl/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
-        "name": "Snapport Lite: Pasfoto 35x45",
-        "description": "Een pasfoto nodig, een foto voor je cv of voor een aanvraag? Snapport Lite snijdt je portret bij tot precies het formaat dat je kiest: 35 ingebouwde",
+        "name": "Snapport Lite: Foto bijsnijden",
+        "description": "Snapport Lite snijdt je eigen portretfoto’s bij op precies de maat die je kiest en zet meerdere kopieën klaar om thuis te printen.",
         "seller": {
           "@type": "Organization",
           "@id": "https://open.cait518.cc/ios-app-guide/about.html#organization",
@@ -3136,7 +3136,7 @@
             "propertyID": "Apple App Store ID",
             "value": "6792856304"
           },
-          "name": "Snapport Lite: Pasfoto 35x45",
+          "name": "Snapport Lite: Foto bijsnijden",
           "operatingSystem": "iOS",
           "applicationCategory": "PhotographyApplication",
           "url": "https://apps.apple.com/nl/app/id6792856304?pt=118326163&ct=geo_pick&mt=8",
@@ -3151,7 +3151,7 @@
           },
           "sameAs": "https://apps.apple.com/app/id6792856304",
           "inLanguage": "nl-NL",
-          "description": "Een pasfoto nodig, een foto voor je cv of voor een aanvraag? Snapport Lite snijdt je portret bij tot precies het formaat dat je kiest: 35 ingebouwde",
+          "description": "Snapport Lite snijdt je eigen portretfoto’s bij op precies de maat die je kiest en zet meerdere kopieën klaar om thuis te printen.",
           "offers": {
             "@id": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-offers/nl-NL.jsonld#offer-snapportlite"
           },

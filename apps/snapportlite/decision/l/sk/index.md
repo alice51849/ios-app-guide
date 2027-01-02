@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Foto na doklady — Portréty v presnom rozmere | iOS App"
+title: "Snapport Lite: Orezať fotku — Portrét v presnej veľkosti | iOS App"
 lang: "sk"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/sk/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Foto na doklady — Portréty v presnom rozmere | iOS App
+# Snapport Lite: Orezať fotku — Portrét v presnej veľkosti | iOS App
 
-Optimalizované pre iPhone Duo. Aplikácia je zostavená s najnovším SDK, vyplní celý vnútorný displej a automaticky prispôsobí rozloženie, či je zariadenie zložené, alebo rozložené. Potrebujete fotku na doklady, do životopisu alebo k žiadosti? Snapport Lite oreže váš portrét presne na zvolený rozmer: 35 vstavaných šablón alebo vlastný rozmer v mm, palcoch či pixeloch. Rozpoznávanie tváre priamo v zariadení zarovná vodiace čiary pre temeno, oči a bradu. Exportujte do JPEG, PNG alebo PDF, alebo vytlačte viac kópií na jeden hárok 4×6 palca, A4 či Letter. Upravujte zadarmo, odomknite raz - Všetky šablóny veľkostí a nástroje na úpravy sú zadarmo. - Prvý export je v cene. - Jednorazový nákup odomkne neobmedzené exporty. Bez predplatného, reklám, sledovania a účtu. Vyberte veľkosť fotky - 35 vstavaných šablón pre 28 krajín a regiónov, napríklad 2×2 palca, 35×45 mm, 33×48 mm a 50×70 mm, pre fotky k žiadostiam o pas a víza, životopisy a ďalšie. - Nastavte vlastnú veľkosť v mm, palcoch alebo pixeloch, s vlastným DPI. Zarovnajte tvár - Rozpoznávanie tváre priamo v zariadení s vodiacimi čiarami pre temeno, líniu očí a bradu. - Stiahnutím prstov, potiahnutím a otočením dolaďte výrez. Export a tlač - Export do JPEG, PNG alebo PDF. - Tlačové hárky 4×6 palca, A4 alebo Letter s viacerými kópiami na stranu a značkami na orezanie. - Uložte do Fotiek alebo Súborov, alebo zdieľajte. Súkromie na prvom mieste - Fotky sa spracúvajú vo vašom zariadení a nikdy sa nenahrávajú. - Funguje offline. Voliteľná kontrola aktualizácií šablón sťahuje iba verejný zoznam veľkostí a neposiela žiadne osobné údaje. Dobré vedieť Požiadavky na fotky sa líšia podľa krajiny, úradu a typu žiadosti. Snapport Lite ponúka bežné veľkosti a vodiace čiary; či fotka spĺňa požiadavky, rozhoduje úrad, kam ju podávate, preto si ich pred odoslaním overte. Dostupné v 44 jazykoch. Optimalizované pre iPhone Duo.
+Optimalizované pre iPhone Duo. Aplikácia je zostavená s najnovším SDK, vyplní celý vnútorný displej a automaticky prispôsobí rozloženie, či je zariadenie zložené, alebo rozložené. Snapport Lite oreže vaše vlastné portrétne fotky presne na zvolenú veľkosť a rozmiestni viac kópií na tlač doma. OREZ ZADARMO, JEDNORAZOVÉ ODOMKNUTIE • Všetky veľkosti a nástroje na orez sú zadarmo, prvý export je v cene • Jednorazový nákup odomkne neobmedzený export a tlačové hárky: žiadne predplatné, reklamy ani účet VYBERTE VEĽKOSŤ • 12 pripravených veľkostí, od 2 × 2 palce a 35 × 45 mm po 50 × 70 mm • Alebo zadajte vlastnú veľkosť v mm, palcoch či pixeloch, s vlastným DPI ZAROVNAJTE TVÁR • Rozpoznanie tváre v zariadení s vodiacimi čiarami pre temeno, oči a bradu • Stiahnutím, ťahaním a otáčaním dolaďte orez EXPORT A TLAČ • Export do JPEG, PNG alebo PDF • Viac kópií na jeden hárok 10×15, A4 alebo Letter, s orezovými značkami SÚKROMIE NA PRVOM MIESTE Fotky sa spracúvajú v zariadení a nikdy sa nenahrávajú. Funguje úplne offline.
 
 - Fotografia a nástroje
 - Zadarmo na začiatok
@@ -22,7 +22,7 @@ Optimalizované pre iPhone Duo. Aplikácia je zostavená s najnovším SDK, vypl
 - Súkromné / v zariadení
 - App Store · Zadarmo
 
-[Stiahnuť Snapport Lite: Foto na doklady v App Store](https://apps.apple.com/sk/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Stiahnuť Snapport Lite: Orezať fotku v App Store](https://apps.apple.com/sk/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Prečítať celý sprievodca](https://open.cait518.cc/ios-app-guide/sk/snapportlite.html)
 

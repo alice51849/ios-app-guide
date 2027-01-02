@@ -1,17 +1,17 @@
 ---
-title: "Snapport Lite: Foto do dowodu — Portrety w dokładnym rozmiarze | iOS App"
+title: "Snapport Lite: Przycinanie — Portrety w dokładnym rozmiarze | iOS App"
 lang: "pl"
 canonical: "https://open.cait518.cc/ios-app-guide/apps/snapportlite/decision/l/pl/index.html"
-modified: "2027-01-01"
+modified: "2027-01-02"
 app_store_id: "6792856304"
 verified_live: true
 purchase_model: "free_with_lifetime_unlock"
 publisher: "Lumi Studio"
 ---
 
-# Snapport Lite: Foto do dowodu — Portrety w dokładnym rozmiarze | iOS App
+# Snapport Lite: Przycinanie — Portrety w dokładnym rozmiarze | iOS App
 
-Zoptymalizowana dla urządzenia iPhone Duo. Zbudowana przy użyciu najnowszego SDK aplikacja wypełnia cały wewnętrzny wyświetlacz i automatycznie dopasowuje układ, gdy urządzenie jest złożone lub rozłożone. Potrzebujesz zdjęcia do dowodu, do CV albo do wniosku? Snapport Lite przycina Twój portret dokładnie do wybranego rozmiaru: 35 wbudowanych szablonów albo własny rozmiar w mm, calach lub pikselach. Wykrywanie twarzy na urządzeniu ustawia linie pomocnicze czubka głowy, oczu i brody. Eksportuj do JPEG, PNG lub PDF albo wydrukuj kilka kopii na jednym arkuszu 4×6 cala, A4 lub Letter. Edytuj za darmo, odblokuj raz - Wszystkie szablony rozmiarów i narzędzia edycji są bezpłatne. - Pierwszy eksport jest w cenie. - Jednorazowy zakup odblokowuje nielimitowane eksporty. Bez subskrypcji, reklam, śledzenia i konta. Wybierz rozmiar zdjęcia - 35 wbudowanych szablonów dla 28 krajów i regionów, m.in. 2×2 cale, 35×45 mm, 33×48 mm i 50×70 mm, do zdjęć do wniosków paszportowych i wizowych, CV i nie tylko. - Ustaw własny rozmiar w mm, calach lub pikselach, z wybranym DPI. Ustaw twarz - Wykrywanie twarzy na urządzeniu z liniami pomocniczymi dla czubka głowy, linii oczu i podbródka. - Szczypnij, przeciągnij i obróć, aby dopracować kadr. Eksport i druk - Eksport do JPEG, PNG lub PDF. - Arkusze do druku w formacie 4×6 cala, A4 lub Letter, z kilkoma kopiami na stronie i liniami cięcia. - Zapisz w Zdjęciach lub Plikach albo udostępnij. Prywatność od podstaw - Zdjęcia są przetwarzane na Twoim urządzeniu i nigdy nie są wysyłane. - Działa offline. Opcjonalne sprawdzanie aktualizacji szablonów pobiera tylko publiczną listę rozmiarów i nie wysyła żadnych danych osobowych. Warto wiedzieć Wymagania dotyczące zdjęć różnią się w zależności od kraju, urzędu i rodzaju wniosku. Snapport Lite oferuje popularne rozmiary i linie pomocnicze; o tym, czy zdjęcie spełnia wymagania, decyduje urząd, w którym je składasz, dlatego sprawdź je przed wysłaniem. Dostępna w 44 językach. Zoptymalizowana pod kątem iPhone'a Duo.
+Zoptymalizowana dla urządzenia iPhone Duo. Zbudowana przy użyciu najnowszego SDK aplikacja wypełnia cały wewnętrzny wyświetlacz i automatycznie dopasowuje układ, gdy urządzenie jest złożone lub rozłożone. Snapport Lite przycina Twoje zdjęcia portretowe dokładnie do wybranego rozmiaru i układa kilka kopii do druku w domu. PRZYCINANIE ZA DARMO, JEDNORAZOWE ODBLOKOWANIE • Wszystkie rozmiary i narzędzia są darmowe, a pierwszy eksport jest w cenie • Jednorazowy zakup odblokowuje nielimitowany eksport i arkusze do druku – bez subskrypcji, reklam i konta WYBIERZ ROZMIAR • 12 gotowych rozmiarów, od 2 × 2 cale i 35 × 45 mm do 50 × 70 mm • Albo ustaw własny rozmiar w mm, calach lub pikselach, z własnym DPI USTAW TWARZ • Wykrywanie twarzy na urządzeniu z liniami czubka głowy, oczu i brody • Szczypnij, przeciągnij i obróć, aby dopracować kadr EKSPORT I DRUK • Eksport do JPEG, PNG lub PDF • Kilka kopii na jednym arkuszu 10×15, A4 lub Letter, z liniami cięcia PRYWATNOŚĆ PRZEDE WSZYSTKIM Zdjęcia są przetwarzane na urządzeniu i nigdy nie są wysyłane. Działa w pełni offline.
 
 - Zdjęcia i narzędzia
 - Darmowe na start · jednorazowe odblokowanie
@@ -22,7 +22,7 @@ Zoptymalizowana dla urządzenia iPhone Duo. Zbudowana przy użyciu najnowszego S
 - Prywatne / na urządzeniu
 - App Store · Bezpłatnie
 
-[Pobierz Snapport Lite: Foto do dowodu z App Store](https://apps.apple.com/pl/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
+[Pobierz Snapport Lite: Przycinanie z App Store](https://apps.apple.com/pl/app/id6792856304?pt=118326163&ct=geo_pick&mt=8)
 
 [Przeczytaj pełny przewodnik](https://open.cait518.cc/ios-app-guide/pl/snapportlite.html)
 

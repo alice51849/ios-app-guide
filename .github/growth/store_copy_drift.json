@@ -5554,7 +5554,7 @@
      "dropped": [],
      "live_updated": "2026-12-30",
      "live_version": "1.0.11",
-     "same": false
+     "same": true
     },
     "es-ES": {
      "added": [],
@@ -5606,7 +5606,7 @@
      "same": true
     }
    },
-   "status": "red"
+   "status": "green"
   },
   "zipbox": {
    "blocked_terms": [],
@@ -5700,11 +5700,11 @@
   "gb"
  ],
  "counts": {
-  "green": 60,
-  "red": 2,
+  "green": 61,
+  "red": 1,
   "unknown": 0
  },
  "errors": [],
- "generated_at": "2027-01-01T04:06:38Z",
+ "generated_at": "2027-01-01T16:53:09Z",
  "schema": "growth.store-copy-drift/v1"
 }

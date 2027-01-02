@@ -99,6 +99,8 @@ RELEASE_STATE_INVENTORY_GAP = "degraded_missing_route_copy"
 # 甲′（審核員 12-22 定案，reports/yi_review/log.md「12-22 18:xx」）：停增網址凍結期間，
 # 還沒有決策路由的新款最多豁免幾款；超過就整批不豁免，照舊嚴格擋部署。
 FROZEN_ROUTE_EXEMPT_LIMIT = 2
+# 業主限制:站外不出現這些款的商店搜尋詞(內含不得外露的用語),路由頁不列詞彙段。
+HIDDEN_VOCABULARY_KEYS = frozenset({"snapportlite"})
 INTENT_TYPES = frozenset(
     {"problem_aware", "alternative", "workflow", "privacy_pay_once"}
 )
@@ -1196,7 +1198,7 @@ def _build_record(
             )
             for index in route["keyword_refs"]
         ]
-        if locale == "en-US"
+        if locale == "en-US" and app["key"] not in HIDDEN_VOCABULARY_KEYS
         else []
     )
     record = {

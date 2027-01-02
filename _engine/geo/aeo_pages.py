@@ -281,10 +281,10 @@ CURATED_FALLBACK = {
     "snapportlite": {
         "key": "snapportlite",
         "gap_queries": [
-            "best free passport photo app for iphone that works offline",
-            "id photo at home without uploading to a website",
-            "passport photo app with a one-time unlock instead of per-photo fees",
-            "print-ready visa photo sheet from an iphone",
+            "best free photo cropping app for iphone that works offline",
+            "crop a portrait to size at home without uploading to a website",
+            "photo cropping app with a one-time unlock instead of per-photo fees",
+            "print-ready photo sheet from an iphone",
         ],
         "top_competitors": [
             ["passport photo maker", 0],
@@ -1045,7 +1045,7 @@ def cat_noun(key):
     if key == "dailymatelite":
         return "travel phrasebook app", "EducationalApplication"
     if key == "snapportlite":
-        return "passport photo app", "PhotoApplication"
+        return "photo cropping app", "PhotoApplication"
     if key == "mochidonestamp":
         return "last-time tracker for household tasks", "LifestyleApplication"
     if key == "hourstaglite":

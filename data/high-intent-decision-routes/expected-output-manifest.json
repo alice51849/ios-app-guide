@@ -31,7 +31,7 @@
       "relative_path": "data/high-intent-decision-routes/coverage.json"
     },
     {
-      "generated_sha256": "45e57872dbfece3f0aa1bd77e6a338b65e664ccf2e608cd4079bdf7b79c8c496",
+      "generated_sha256": "53d62d14869286701e915fea8ac8fce709a66098568f1dd20f98eb7a67e9880f",
       "kind": "json_feed",
       "relative_path": "data/high-intent-decision-routes/feed.json"
     },
@@ -276,7 +276,7 @@
       "relative_path": "en-US/decide/snapport/make-passport-photo-at-home.html"
     },
     {
-      "generated_sha256": "aa50e87a6a4fb7b2ca51a887d333bb77af1af466c5b9a4c7725c6bc74b433730",
+      "generated_sha256": "3cbeec69b0ee6b9a610a5dfc201c8427aa7105944fb458e2b75320155074e7c3",
       "kind": "route_html",
       "relative_path": "en-US/decide/snapportlite/test-passport-photo-layout-free.html"
     },
@@ -464,7 +464,7 @@
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
   },
-  "manifest_digest": "c6415ccfb5ea63b24099637a27199509e232d2b35d73acc886c18c84c6c10584",
+  "manifest_digest": "9c1bc558bb56c8ce0f1ab03a7de27642679093c638e973cf69303a2a60944ef9",
   "owner": "high_intent_decision_routes",
   "release_contract_digest": "c8758d29237bbd5bfe92ac99d4c5d052d1f17b1e1337ac23e79d18022cb47fa1",
   "release_state": "degraded_missing_route_copy",
@@ -1296,8 +1296,8 @@
       "creative_id": "snapportlite:test-passport-photo-layout-free:alternative",
       "intent_type": "alternative",
       "locale": "en-US",
-      "output_sha256": "aa50e87a6a4fb7b2ca51a887d333bb77af1af466c5b9a4c7725c6bc74b433730",
-      "record_digest": "8a68dd51c9709de35377ea7edb75e72ce24ce2affe1e326fb924a0f4209da839",
+      "output_sha256": "3cbeec69b0ee6b9a610a5dfc201c8427aa7105944fb458e2b75320155074e7c3",
+      "record_digest": "2c9bbbdbb3f957126eda450f43305c0b343c4276c8c9d8feb73ebc1661f2638b",
       "relative_path": "en-US/decide/snapportlite/test-passport-photo-layout-free.html",
       "route_id": "en-US:snapportlite:test-passport-photo-layout-free",
       "route_slug": "test-passport-photo-layout-free",
@@ -1884,5 +1884,5 @@
   ],
   "schema_version": 2,
   "site": "https://open.cait518.cc/ios-app-guide",
-  "source_contract_digest": "4b2371b70b7c4f759e8f18091985b2e7a17f8471e2656bfe954868580963c873"
+  "source_contract_digest": "20d1a9d622b5fd0ade83358b7d2372dc083419c25a75a052ddb31a16bfd2d131"
 }

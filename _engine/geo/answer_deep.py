@@ -1251,27 +1251,27 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "letter learning app no in-app purchases",
    "toddler education app no ads no data"
   ],
-  "lead": "{name} is a one-time-purchase alphabet and phonics app for ages 3–7 with no ads, no subscription, no third-party tracking, and no data collected from children.",
-  "detail": "In a market full of 'free' kids apps that monetize through ads or persistent subscription upsells, {name} takes a different approach: one purchase, then everything is yours with nothing more to pay. The app collects no personal data, has no third-party ad networks, and includes a parental gate that keeps purchase settings out of children's reach. Progress is stored only on the device and never uploaded to any server. Parents who are careful about their child's screen-time quality consistently highlight this as the main reason they chose {name} over free alternatives.",
+  "lead": "{name} has no ads and no subscription. It is free to download with the letter A and the first planet open; one purchase unlocks all 26 letters and 14 planets.",
+  "detail": "Without a purchase, your child gets every activity for the letter A and the first planet adventure. One in-app purchase then opens all 26 letters in uppercase and lowercase, 14 planet adventures with 12 game types, and a PDF worksheet you can print. The purchase screen sits behind a parent gate, and there are no recurring charges. No data is collected: progress stays on the device, and the whole app works offline.",
   "bullets": [
-   "Zero ads — no banner ads, no video ads, no sponsored content of any kind",
-   "Zero data collection — no accounts required, no analytics sent off-device",
-   "One-time purchase, no monthly or annual subscription",
-   "Parental gate protects settings and purchase screens",
-   "No external links that could route children out of the app"
+   "No ads anywhere in the app",
+   "No subscription: one purchase unlocks all 26 letters and 14 planets",
+   "Open without a purchase: every activity for the letter A and the first planet",
+   "The purchase screen sits behind a parent gate",
+   "No data collection, and the whole app works offline"
   ],
   "faq": [
    {
     "q": "Does {name} have any subscription fees after the initial purchase?",
-    "a": "No. {name} is a one-time purchase — there are no subscriptions, no monthly fees, and no additional in-app purchases. Buy once and your child can use the full app indefinitely."
+    "a": "No. {name} is free to download, and a single in-app purchase unlocks the full version. There is no subscription and there are no recurring charges."
    },
    {
     "q": "Does {name} show ads to my child?",
-    "a": "{name} contains absolutely no advertising — no banners, no video ads, no sponsored characters. The app is completely ad-free."
+    "a": "No. {name} is completely ad-free."
    },
    {
     "q": "Does {name} collect any data about my child?",
-    "a": "{name} collects no personal data. No account is required, no information is sent to external servers, and your child's progress is stored only on your device."
+    "a": "No. {name} collects no data. Progress stays on the device, and the whole app works offline."
    }
   ]
  },
@@ -1360,28 +1360,28 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "heritage language parent teaching abc",
    "app learn english phonics for chinese-speaking kids"
   ],
-  "lead": "Lumi Letters Pro is used by Chinese-heritage families worldwide to introduce English phonics in a bilingual environment — the app interface runs in Traditional Chinese while teaching English letter sounds, names, and stroke-order tracing.",
-  "detail": "For Chinese-heritage families in the US, Canada, Australia, Singapore, and the UK who speak Traditional Chinese at home but need their child to build English reading foundations, {name} bridges both needs. The parent-facing interface, instructions, and Parent Zone run in Traditional Chinese; the phonics content (letter sounds, first-word examples, challenge types) delivers English learning. The four-language support means Chinese grandparents can navigate the parent controls while the child receives native-quality English phonics instruction. There is no need for account creation or data sharing — all progress stays on the device, which matters to families concerned about children's data privacy.",
+  "lead": "{name} teaches English letter names, sounds and tracing. Traditional Chinese is one of its 44 interface languages, so parents can use the app in Chinese.",
+  "detail": "Lessons start with the letter name and letter sound, move on to beginning, ending and middle sounds, and then to picture-to-letter reading. Children play through 14 planets and 12 question types, trace all 26 letters in uppercase and lowercase along stroke guides, and collect 26 letter friends. In the Parent Zone you can follow progress across four core skills and export a PDF worksheet with the letters your child practiced. It is a one-time purchase with no ads, no subscription and no data collection, and it works fully offline.",
   "bullets": [
-   "Interface available in Traditional Chinese so Chinese-speaking parents can navigate fully",
-   "Child learns English phonics (A–Z, sounds, stroke order) through the Chinese-interface app",
-   "Four languages total: Traditional Chinese, English, Japanese, Korean",
-   "No account required; no child data sent off-device",
-   "Parent Zone (PDF worksheets, learning data, progress backup) fully in parent's language",
-   "One-time purchase — no subscription or recurring fees"
+   "44 interface languages built in, including Traditional Chinese, all in one purchase",
+   "English phonics: letter names and sounds first, then beginning, ending and middle sounds",
+   "Uppercase and lowercase tracing for all 26 letters, with stroke guides",
+   "Parent Zone: progress across four core skills and a printable PDF worksheet",
+   "One-time purchase: buy once and get everything, with no ads and no subscription",
+   "No data collection; progress is stored on the device and the app works fully offline"
   ],
   "faq": [
    {
     "q": "My family speaks Traditional Chinese at home. Can I still use {name} to teach my child English phonics?",
-    "a": "Yes — {name} supports Traditional Chinese as a full interface language. Parents navigate in Chinese while the child learns English letters, phonics sounds, and tracing. The app automatically selects the appropriate language, or you can set it manually."
+    "a": "Yes. Traditional Chinese is one of the 44 interface languages, so parents can use the app in Chinese while the child learns English letters, sounds and tracing."
    },
    {
-    "q": "Does {name} require an account or internet connection for a Chinese-heritage family to use it abroad?",
-    "a": "{name} requires no account and no internet connection during play. All content and progress is stored locally on the device — it works fully offline and collects no data."
+    "q": "Does {name} need an internet connection when we are abroad?",
+    "a": "No. {name} works fully offline, and progress is stored on the device. No data is collected."
    },
    {
     "q": "What does my child actually learn from {name} in an English phonics context?",
-    "a": "Your child learns to recognize and name all 26 letters (uppercase and lowercase), associate each letter with its phonics sound, trace letters with correct stroke order, and distinguish beginning, ending, and vowel sounds — the foundational skills for early reading in English."
+    "a": "The name and sound of each letter, tracing all 26 letters in uppercase and lowercase, matching uppercase to lowercase, and hearing the beginning, middle and ending sounds of a word."
    }
   ]
  },
@@ -1767,7 +1767,7 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "注音自學全套app一次買斷"
   ],
   "lead": "For Taiwanese-heritage parents who learned Bopomofo themselves and want to pass the same phonetic foundation to their children abroad, Lumi Bopomofo Pro delivers the complete 37-symbol curriculum — the same scope as Taiwan's Grade 1 — in a child's game format with no locked content and no ads.",
-  "detail": "Parents who grew up with Zhuyin themselves often feel strongly that their children should have the same phonetic foundation for Traditional Chinese literacy, even when living outside Taiwan. {name} is built precisely for this: it covers the same 37 symbols, all five tones, and the 聲母+介音+韻母 blending that Taiwan's curriculum teaches, in a format designed for young children who may be learning it for the first time in an English-dominant environment. Because the Pro version has no IAP prompts during play, a parent can hand the device to their child knowing no purchase screens will appear. The English + Chinese interface means Chinese-speaking parents can navigate settings while the child receives phonics instruction delivered in a culturally familiar, age-appropriate way.",
+  "detail": "If you grew up with Zhuyin, you may want your child to have the same phonetic foundation for Traditional Chinese literacy, even when living outside Taiwan. {name} covers the same 37 symbols, all five tones, and the 聲母+介音+韻母 blending that Taiwan's curriculum teaches, in a format designed for young children who may be learning it for the first time in an English-dominant environment. Because the Pro version has no IAP prompts during play, a parent can hand the device to their child knowing no purchase screens will appear. The English + Chinese interface means Chinese-speaking parents can navigate settings while the child receives phonics instruction delivered in a culturally familiar, age-appropriate way.",
   "bullets": [
    "Complete 37-symbol Zhuyin curriculum matching Taiwan's Grade 1 scope",
    "All five tones taught through the Tone Roller Coaster game — no rote memorization required",

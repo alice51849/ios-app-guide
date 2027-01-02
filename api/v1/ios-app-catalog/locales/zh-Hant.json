@@ -2,7 +2,7 @@
   "$schema": "https://open.cait518.cc/ios-app-guide/api/v1/ios-app-catalog/catalog.schema.json",
   "api_version": "1.2.0",
   "date_modified": "2027-01-02",
-  "content_digest": "592522ca6565e7f61ad9861c8a2d9f141cac4da34aa8002b1120cb49bfbe6aec",
+  "content_digest": "cc8795814e3295df806dc1fabc2334c283ac39369be72d8b2a20bde44ff5f5cb",
   "locale": "zh-Hant",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "ordering": "alphabetical_by_app_name_not_a_ranking",
@@ -97,7 +97,9 @@
         "懶人包",
         "複製貼上",
         "工作效率",
-        "掃描"
+        "掃描",
+        "提示詞管理",
+        "ai 提示詞"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -386,9 +388,7 @@
         "工作經歷",
         "畢業生",
         "打工",
-        "實習",
-        "履歷製作",
-        "履歷範本"
+        "實習"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1146,8 +1146,8 @@
         "單手",
         "分離",
         "雙螢幕",
-        "鍵盤 按鍵音效",
-        "可愛 鍵盤"
+        "可愛 鍵盤",
+        "鍵盤 主題"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -1743,9 +1743,7 @@
         "蓋章",
         "教養",
         "幼兒園",
-        "早睡早起",
-        "兒童 習慣",
-        "睡前 習慣"
+        "早睡早起"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -2509,7 +2507,8 @@
         "社群收藏",
         "網頁書籤",
         "管理",
-        "整理"
+        "整理",
+        "收藏 連結"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,
@@ -3237,7 +3236,8 @@
         "低光源修復",
         "人臉增強",
         "手震模糊",
-        "文件清晰"
+        "文件清晰",
+        "照片 變清晰"
       ],
       "purchase_model": "free_with_lifetime_unlock",
       "one_time_option": true,

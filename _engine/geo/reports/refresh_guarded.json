@@ -1,13 +1,13 @@
 {
   "complete": false,
-  "guarded": 33,
-  "attempted_rewrites": 914,
-  "share": 0.036105032822757115,
+  "guarded": 41,
+  "attempted_rewrites": 917,
+  "share": 0.04471101417666303,
   "warning": true,
   "by_reason": {
     "lead": 2,
-    "meta:description": 31,
-    "meta:og:description": 31
+    "meta:description": 39,
+    "meta:og:description": 39
   },
   "critical_conflicts": 64,
   "pages": [
@@ -852,6 +852,86 @@
           "published": "Câu trả lời thiết thực cho “My child learns the Bopomofo symbols but keeps forgetting them — how do I help?”: cách xử lý trên iPhone với Lumi Bopomofo, kèm lời khuyên trung thực, không phóng đại."
         }
       ]
+    },
+    {
+      "locale": "de-DE",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "es-ES",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "fr-FR",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "id",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "pt-BR",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "pt-PT",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "tr",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
+    },
+    {
+      "locale": "vi",
+      "slug": "my-child-recognises-the-bopomofo-symbols-but-can-t-blend-them-into-syllables-how-can-i-help",
+      "reasons": [
+        "meta:description",
+        "meta:og:description"
+      ],
+      "conflicts": [],
+      "conflict_details": []
     }
   ]
 }

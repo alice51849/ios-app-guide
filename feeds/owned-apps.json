@@ -294,7 +294,7 @@
       "record_count": 62
     },
     "bn-BD": {
-      "date_modified": "2027-01-02T07:06:28Z",
+      "date_modified": "2027-01-02T12:05:53Z",
       "formats": {
         "atom": {
           "accepted_content_types": [
@@ -304,7 +304,7 @@
           ],
           "content_type": "application/atom+xml",
           "path": "bn-BD/feed.xml",
-          "sha256": "e6de70048b79aad35599af5aa5b6e06c4b41072bf4d55acd4072fd9d61304416",
+          "sha256": "8364203905feb5152203857db5ff676f829bb17401dfd2e6daff59406173127d",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.xml"
         },
         "json_feed": {
@@ -314,7 +314,7 @@
           ],
           "content_type": "application/feed+json",
           "path": "bn-BD/feed.json",
-          "sha256": "4af91d56f222d3bcf3d05366d8f2ff7768bb80a1730b780a79ddf9c411dfed6f",
+          "sha256": "434f3aaee62ced34362770c7a18aaebb4c64726623b23683d1856194250053f1",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/feed.json"
         },
         "rss": {
@@ -325,7 +325,7 @@
           ],
           "content_type": "application/rss+xml",
           "path": "bn-BD/rss.xml",
-          "sha256": "16cbd6e2b8486542e1943f10699371494c4cf6f5c86ee417d76a86e9dedc54f4",
+          "sha256": "d7d90edff50532c3dcc44bb4cfc17a6deacf90f7aab9dfd7afd4fce56698d1d1",
           "url": "https://open.cait518.cc/ios-app-guide/bn-BD/rss.xml"
         }
       },
@@ -2254,7 +2254,7 @@
       "record_count": 62
     }
   },
-  "generation_digest": "edbc17f50f90ae6619ca4bd2d4c3169f3135ea9a743cddd85cd40ca22c179700",
+  "generation_digest": "5816df88d92397e268d315a5e59b7a2d9c222b18b78f8a3ec17887286c012014",
   "locale_count": 50,
   "notification_feed_count": 147,
   "purchase_models": {
@@ -2267,7 +2267,7 @@
   "site": "https://open.cait518.cc/ios-app-guide",
   "sitemap_sha256": "031e504ce7993cd11fd79defa89b645a54a878d33c6fc93583ad2be70c3a8599",
   "source": {
-    "catalog_content_digest": "592522ca6565e7f61ad9861c8a2d9f141cac4da34aa8002b1120cb49bfbe6aec",
+    "catalog_content_digest": "cc8795814e3295df806dc1fabc2334c283ac39369be72d8b2a20bde44ff5f5cb",
     "roster_digest": "b1f9f559921d4f751ce7fdda7d8249d65a5b5cb536b29bc3450158a62249f2a6",
     "source_files": {
       "../social/videogen/registry.py": "1ebb4f8e7de99026725f6debd1c0c76eb24aae93d604eaa0a4ea9c72bb9c9661",

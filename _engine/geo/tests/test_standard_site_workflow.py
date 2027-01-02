@@ -55,7 +55,7 @@ MIRROR_SHA256 = {
         "a586accd957511e752b4c0552f766d545b83d8233a24e9550e33ab9bfde92b2e"
     ),
     "_engine/social/tests/test_standard_site.py": (
-        "b4a217ce7255b35bab07b7bd8aa4977f48a4224500d31b6fa3b41ef993485a58"
+        "04e5ad98191855f950dee264f7e15f0f5363656ca661dcf5ba3ffc7de9b66f73"
     ),
 }
 

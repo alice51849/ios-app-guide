@@ -114,11 +114,26 @@ class StoreCopyGuardTests(unittest.TestCase):
                 continue
             data = json.loads(data_path.read_text(encoding="utf-8"))
             result = store_copy_guard.guarded_locales(key, data)
+            # Fields retire one by one (see store_copy_guard.py): once the live
+            # description is synced into data/, a row may still filter keywords.
+            # A shipped app must keep at least one active field, and each field
+            # is checked: active = the filtered value, retired = the data value.
             matched = 0
             for locale, row in guard[key].items():
-                if _sha(data[locale]["description"]) == row["old_sha256"]:
-                    matched += 1
-                    self.assertEqual(row["description"], result[locale]["description"])
+                current = data[locale]
+                active = _sha(current["description"]) == row["old_sha256"]
+                matched += active
+                self.assertEqual(
+                    row["description"] if active else current["description"],
+                    result[locale]["description"], f"{key} {locale}")
+                for field in ("keywords", "subtitle"):
+                    if field not in row:
+                        continue
+                    active = current.get(field) == row[f"old_{field}"]
+                    matched += active
+                    self.assertEqual(
+                        row[field] if active else current.get(field),
+                        result[locale].get(field), f"{key} {locale} {field}")
             self.assertGreaterEqual(matched, 1, key)
 
 

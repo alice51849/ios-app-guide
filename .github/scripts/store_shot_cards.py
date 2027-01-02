@@ -178,9 +178,9 @@ def shots_reviewed(key, variant_id, urls, path=None):
     return any(e.get("key") == key and e.get("variant") == variant_id and e.get("shots_sha") == sha for e in passed)
 
 
-def pick(data, posts, day, slot):
+def pick(data, posts, day, slot, skip=()):
     """(key, clip) for this slot: the first app in planner order with a clip in one of the slot's locales,
-    not featured in the feed this week, this pair not within 60 days. None when nothing fits."""
+    not featured in the feed this week, this pair not within 60 days, key not in `skip`. None when nothing fits."""
     locales = SLOT_LOCALES.get(slot) or SLOT_LOCALES[19]
     week_apps, _ = recent(posts, day, APP_COOLDOWN_DAYS)
     _, old_keys = recent(posts, day, PAIR_COOLDOWN_DAYS)
@@ -192,7 +192,7 @@ def pick(data, posts, day, slot):
         for locale in locales:
             clip = clips.get(f"{app}/{locale}")
             key = f"{KEY_PREFIX}{app}/{locale}"
-            if clip and clip.get("store_url") and key not in old_keys and reviewed(key, clip, day):
+            if clip and clip.get("store_url") and key not in old_keys and key not in skip and reviewed(key, clip, day):
                 return key, clip
     return None, None
 
@@ -599,15 +599,23 @@ def make(out_dir, day, slot, data=None, posts=None, fetcher=fetch):
     if plan:
         print(f"feed: queued carousel {plan['key']}")
         return plan
-    key, clip = pick(data, posts, day, slot)
-    if not clip:
-        print("feed: no app fits this slot (all featured recently)")
-        return None
-    variant = SC.choose(clip, CHANNEL, day)
-    urls = shot_urls(clip, clip["locale"])
-    if not shots_reviewed(key, variant["id"], urls):
-        print(f"feed: {key} store screenshots changed since the native review; the slot stays empty")
-        return None
+    # 2027-01-02: a pair whose live screenshots are not the reviewed ones is passed over, never sent, and the next
+    # reviewed pair is tried. Returning here instead kept the 07 slot empty every day: the same pair came first again.
+    stale = set()
+    while True:
+        key, clip = pick(data, posts, day, slot, skip=stale)
+        if not clip:
+            print("feed: no app fits this slot ("
+                  + (f"{len(stale)} held for a new screenshot review, the rest featured recently or not reviewed)"
+                     if stale else "all featured recently)"))
+            return None
+        variant = SC.choose(clip, CHANNEL, day)
+        urls = shot_urls(clip, clip["locale"])
+        if shots_reviewed(key, variant["id"], urls):
+            break
+        print(f"::warning::feed: {key} store screenshots changed since the native review (or could not be read); "
+              "needs a new review, trying the next app")
+        stale.add(key)
     if len(urls) < CARDS_MIN:
         print(f"feed: {key} has {len(urls)} store screenshots in {STOREFRONT.get(clip['locale'], 'us')}; need {CARDS_MIN}")
         return None

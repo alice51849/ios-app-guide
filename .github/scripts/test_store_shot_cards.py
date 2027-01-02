@@ -478,6 +478,45 @@ class ShotFallbackHoldTest(unittest.TestCase):
                 with mock.patch.object(S, "shot_urls", return_value=urls[::-1]):
                     self.assertIsNone(S.make(Path(tmp) / "b", day, 7, data=d, posts=[], fetcher=lambda u: shot_png()))
 
+    def test_changed_store_screenshots_pass_the_slot_to_the_next_reviewed_app(self):
+        # 2027-01-02: feed/wordmate/ja (new screenshots since its review) came first every day and kept the slot empty.
+        d = data(("wordmate", "ja"), ("wordmate", "ko"), ("battai", "zh-Hant"), ("cyca", "ja"))
+        day = dt.date(2027, 1, 2)
+        live = {loc_app: [f"https://x/{loc_app[0]}-{loc_app[1]}-{i}.jpg" for i in range(2)]
+                for loc_app in (("wordmate", "ja"), ("wordmate", "ko"), ("battai", "zh-Hant"), ("cyca", "ja"))}
+
+        def entry(app, locale, urls):
+            c = d["clips"][f"{app}/{locale}"]
+            v = S.SC.choose(c, S.CHANNEL, day)
+            return {"key": f"feed/{app}/{locale}", "variant": v["id"], "text_sha": S.shot_text_sha(c, v),
+                    "shots_sha": S.shots_sha(urls)}
+
+        stale = [entry("wordmate", "ja", ["https://x/old.jpg"]), entry("wordmate", "ko", ["https://x/old.jpg"])]
+        fresh = entry("cyca", "ja", live[("cyca", "ja")])
+        with tempfile.TemporaryDirectory() as tmp:
+            hold = Path(tmp) / "hold.json"
+            with mock.patch.object(S, "SHOT_REVIEWED", hold), \
+                    mock.patch.object(S, "compose", side_effect=lambda b, h, cl, out: Path(out)) as drawn, \
+                    mock.patch.object(S.volume_ramp, "room", return_value=(1, 0, 1)), \
+                    mock.patch.object(S, "make_queued", return_value=None), \
+                    mock.patch.object(S, "shot_urls", side_effect=lambda c, l: live[(c["app"], l)]), \
+                    mock.patch("sys.stdout", new_callable=io.StringIO) as out:
+                hold.write_text(json.dumps({"pass": stale + [fresh]}), encoding="utf-8")
+                plan = S.make(Path(tmp) / "a", day, 7, data=d, posts=[], fetcher=lambda u: shot_png())
+                self.assertEqual(plan["key"], "feed/cyca/ja")     # both stale pairs and the unreviewed battai passed over
+                self.assertIn("::warning::feed: feed/wordmate/ja store screenshots changed", out.getvalue())
+                # Nobody left with reviewed screenshots: still nothing is drawn, the gate is not loosened.
+                drawn.reset_mock()
+                hold.write_text(json.dumps({"pass": stale}), encoding="utf-8")
+                self.assertIsNone(S.make(Path(tmp) / "b", day, 7, data=d, posts=[], fetcher=lambda u: shot_png()))
+                drawn.assert_not_called()
+                self.assertIn("2 held for a new screenshot review", out.getvalue())
+                # An unreadable store page (no screenshots) is not a match either.
+                hold.write_text(json.dumps({"pass": [fresh]}), encoding="utf-8")
+                with mock.patch.object(S, "shot_urls", return_value=[]):
+                    self.assertIsNone(S.make(Path(tmp) / "c", day, 7, data=d, posts=[], fetcher=lambda u: shot_png()))
+                drawn.assert_not_called()
+
     def test_the_committed_hold_list_is_in_place_and_well_formed(self):
         doc = json.loads(REAL_HOLD.read_text(encoding="utf-8"))
         self.assertTrue(doc["pass"])

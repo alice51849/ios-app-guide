@@ -1,7 +1,7 @@
 {
  "schema": "duo-copies/v1",
  "source_repo": "00_GrowthEngine",
- "source_head": "8b3ce4e66552",
+ "source_head": "937b61545446",
  "note": "逐 byte 副本，正本在 00_GrowthEngine；用 aso/duo/sync_duo_copies.py 更新，不要手改",
  "files": {
   ".github/scripts/duo_line.py": {
@@ -30,7 +30,7 @@
   },
   ".github/data/duo_support_link_hold.json": {
    "source": "data/duo_support_link_hold.json",
-   "sha256": "0349f17cb82831db912854aedfdf49048bc133137e251dc80a95da15ff589cd3"
+   "sha256": "a592483337d2643dfb1a8eb4bc926888f088c54caa915aad18668adb324a10dd"
   }
  }
 }

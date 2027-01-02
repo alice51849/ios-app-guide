@@ -52,10 +52,10 @@ MIRROR_SHA256 = {
         "806f3033bcd4f11e2fe6fa4ef6b9ff816bf09a9e132a7bf3a27573545c439bd5"
     ),
     "_engine/social/standard_site_publish.py": (
-        "a586accd957511e752b4c0552f766d545b83d8233a24e9550e33ab9bfde92b2e"
+        "723f96ec607be7d6dff4924368638cd540966d7990098a88b139b75ba74137d1"
     ),
     "_engine/social/tests/test_standard_site.py": (
-        "04e5ad98191855f950dee264f7e15f0f5363656ca661dcf5ba3ffc7de9b66f73"
+        "9302db1e2b4725696670dd038c28e4c812d991a0d9ac11502aa527ae53f02fc4"
     ),
 }
 

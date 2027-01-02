@@ -827,6 +827,31 @@ def record_hash(record: Mapping[str, object]) -> str:
     return hashlib.sha256(encoded).hexdigest()
 
 
+@contextmanager
+def _helper_imports(parent: Path) -> Iterator[None]:
+    """Resolve the helper's own sibling modules ahead of same-named engine ones.
+
+    gen_standard_site puts geo/ on sys.path and imports geo/android_play.py;
+    the helper repository has a different android_play.py beside multi_post.py.
+    """
+    displaced = {
+        name: module
+        for name, module in list(sys.modules.items())
+        if "." not in name
+        and getattr(module, "__file__", None)
+        and (parent / f"{name}.py").is_file()
+        and Path(module.__file__).resolve() != (parent / f"{name}.py").resolve()
+    }
+    for name in displaced:
+        del sys.modules[name]
+    sys.path.insert(0, str(parent))
+    try:
+        yield
+    finally:
+        sys.path.remove(str(parent))
+        sys.modules.update(displaced)
+
+
 class ExistingBlueskyRepoClient:
     """Generic repo writes over the already-maintained Bluesky login helper."""
 
@@ -839,26 +864,20 @@ class ExistingBlueskyRepoClient:
         read_sleeper: Callable[[float], None] = time.sleep,
     ) -> None:
         helper_path = Path(helper_path)
-        parent = str(helper_path.parent)
         module_name = "_growth_standard_site_multi_post"
         spec = importlib.util.spec_from_file_location(module_name, helper_path)
         if spec is None or spec.loader is None:
             raise ConfigurationError(
                 f"Cannot load Bluesky login helper: {helper_path}"
             )
-        inserted = parent not in sys.path
-        if inserted:
-            sys.path.insert(0, parent)
         try:
-            module = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(module)
+            with _helper_imports(helper_path.parent):
+                module = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(module)
         except Exception as error:
             raise ConfigurationError(
                 f"Cannot load Bluesky login helper: {helper_path}"
             ) from error
-        finally:
-            if inserted:
-                sys.path.remove(parent)
         if not hasattr(module, "Bluesky") or not hasattr(module, "_req"):
             raise ConfigurationError(
                 "Existing Bluesky helper does not expose Bluesky/_req"

@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 import shutil
 import sys
+import tempfile
 from types import SimpleNamespace
 import unittest
 from unittest import mock
@@ -25,6 +26,44 @@ sys.path.insert(0, str(SOCIAL))
 import gen_standard_site as generator  # noqa: E402
 import standard_site_attribution as attribution  # noqa: E402
 import standard_site_publish as publisher  # noqa: E402
+
+
+class HelperImportIsolationTests(unittest.TestCase):
+    """2027-01-02: geo/android_play.py shadowed the helper repo's own copy."""
+
+    def load(self, body: str) -> publisher.ExistingBlueskyRepoClient:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        root = Path(folder.name)
+        (root / "android_play.py").write_text("HELPER_ONLY = 'helper'\n")
+        (root / "multi_post.py").write_text(body)
+        return publisher.ExistingBlueskyRepoClient(
+            "handle", "password", root / "multi_post.py"
+        )
+
+    def test_helper_gets_its_own_module_and_engine_module_is_restored(self) -> None:
+        engine_module = generator.android_play
+        self.assertIs(engine_module, sys.modules["android_play"])
+        before = list(sys.path)
+        client = self.load(
+            "import android_play\n"
+            "VALUE = android_play.HELPER_ONLY\n"
+            "def _req(*args, **kwargs): raise AssertionError('no network')\n"
+            "class Bluesky:\n"
+            "    BASE = 'https://pds.invalid/xrpc'\n"
+            "    def __init__(self, handle, password): self.did = 'did:plc:test'\n"
+        )
+        self.assertEqual("helper", client._module.VALUE)
+        self.assertIs(engine_module, sys.modules["android_play"])
+        self.assertEqual(before, sys.path)
+
+    def test_engine_module_is_restored_when_the_helper_fails(self) -> None:
+        engine_module = generator.android_play
+        before = list(sys.path)
+        with self.assertRaises(publisher.ConfigurationError):
+            self.load("import android_play\nraise RuntimeError('broken')\n")
+        self.assertIs(engine_module, sys.modules["android_play"])
+        self.assertEqual(before, sys.path)
 
 
 class FakeRepoClient:

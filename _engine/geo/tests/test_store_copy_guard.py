@@ -9,11 +9,13 @@ import re
 from pathlib import Path
 import sys
 import tempfile
+import unicodedata
 import unittest
 import unittest.mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import snapport_doc_gate  # noqa: E402
 import store_copy_guard  # noqa: E402
 
 OLD = "Line one\n\nTools\n• Old feature\n• Kept feature"
@@ -22,6 +24,32 @@ NEW = "Line one\n\nTools\n• Kept feature"
 
 def _sha(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+# Passport / visa / ID words that snapport_doc_gate misses in some store locales.
+EXTRA_DOCUMENT_WORDS = (
+    "passi- ja", "passikuv", "viisumi", "પાસપોર્ટ", "વિઝા", "ಪಾಸ್ಪೋರ್ಟ್", "ವೀಸಾ",
+    "പാസ്പോർട്ട്", "വിസ അപേക്ഷ", "ପାସପୋର୍ଟ", "ଭିସା", "ਪਾਸਪੋਰਟ", "ਵੀਜ਼ਾ",
+    "கடவுச்சீட்டு", "பாஸ்போர்ட்", "விசா", "పాస్పోర్ట్", "వీసా", "پاسپورٹ", "ویزا", "شناختی",
+    "na doklady", "cestovní pas", "o pas a", "vízum", "víza", "potni list", "vizum", "za osebno",
+    "za osobnu", "igazolványkép", "fototesser", "visumans", "visumant", "visumsøk", "wizow",
+    "do dowodu", "de buletin", "viză", "vesikalık", "vize başvuru", "на документи", "візу",
+    "ảnh thẻ", "thị thực", "व्हिसा", "tipo passe", "passaport", "visat",
+)
+# Not document words in store copy: "oči/oci" is "eyes" in cs/hr/sk/sl, and bare
+# sizes (3x4, 35x45) are what the app is allowed to name.
+NOT_DOCUMENT_WORDS = re.compile(r"oci|\d+x\d+")
+
+
+def document_words(text):
+    plain = snapport_doc_gate._normal(text)
+    composed = unicodedata.normalize("NFC", plain)
+    joined = unicodedata.normalize("NFC", text.replace("\u200c", "").replace("\u200d", "")).lower()
+    found = [m for m in snapport_doc_gate._INTENT_RE.findall(plain)
+             if not NOT_DOCUMENT_WORDS.fullmatch(m)]
+    found += [w for w in snapport_doc_gate.INTENT_SCRIPT if w in composed]
+    found += [w for w in EXTRA_DOCUMENT_WORDS if unicodedata.normalize("NFC", w) in joined]
+    return found
 
 
 class StoreCopyGuardTests(unittest.TestCase):
@@ -105,21 +133,62 @@ class StoreCopyGuardTests(unittest.TestCase):
                     trial.search(row.get("description", "")), f"{key} {locale}"
                 )
 
+    def check_shipped_rows(self, key, rows, data):
+        """Every field is active (filtered value) or retired (data value); retired copy must stay clean."""
+        result = store_copy_guard.guarded_locales(key, data)
+        matched = 0
+        for locale, row in rows.items():
+            current = data[locale]
+            retired = False
+            active = _sha(current["description"]) == row["old_sha256"]
+            matched += active
+            retired |= not active
+            self.assertEqual(
+                row["description"] if active else current["description"],
+                result[locale]["description"], f"{key} {locale}")
+            for field in ("keywords", "subtitle"):
+                if field not in row:
+                    continue
+                active = current.get(field) == row[f"old_{field}"]
+                matched += active
+                retired |= field == "subtitle" and not active
+                self.assertEqual(
+                    row[field] if active else current.get(field),
+                    result[locale].get(field), f"{key} {locale} {field}")
+            if retired:
+                # The guard no longer filters this locale's store text, so the
+                # new text itself must not bring the ID-document wording back.
+                for field in ("description", "subtitle", "promotionalText"):
+                    self.assertEqual(
+                        [], document_words(current.get(field) or ""),
+                        f"{key} {locale} {field}: ID-document wording in retired copy")
+        self.assertGreaterEqual(matched, 1, key)
+
+    def shipped(self, key):
+        path = Path(store_copy_guard.HERE).parent / "data" / f"{key}_full.json"
+        rows = store_copy_guard.load_guard().get(key)
+        if rows is None or not path.exists():
+            return None, None
+        return rows, json.loads(path.read_text(encoding="utf-8"))
+
     def test_shipped_guard_matches_current_data(self):
-        guard = store_copy_guard.load_guard()
-        root = Path(store_copy_guard.HERE).parent / "data"
         for key in ("snapport", "snapportlite"):
-            data_path = root / f"{key}_full.json"
-            if key not in guard or not data_path.exists():
-                continue
-            data = json.loads(data_path.read_text(encoding="utf-8"))
-            result = store_copy_guard.guarded_locales(key, data)
-            matched = 0
-            for locale, row in guard[key].items():
-                if _sha(data[locale]["description"]) == row["old_sha256"]:
-                    matched += 1
-                    self.assertEqual(row["description"], result[locale]["description"])
-            self.assertGreaterEqual(matched, 1, key)
+            rows, data = self.shipped(key)
+            if rows is not None:
+                self.check_shipped_rows(key, rows, data)
+
+    def test_retired_copy_drifting_back_to_document_wording_fails(self):
+        rows, data = self.shipped("snapportlite")
+        if rows is None:
+            self.skipTest("snapportlite guard or data is not present")
+        for locale, row in rows.items():
+            # The resubmit text still names passport/visa photos in every locale.
+            self.assertTrue(document_words(row["description"]), locale)
+            for field in ("description", "subtitle", "promotionalText"):
+                drifted = {**data, locale: {**data[locale], field: row["description"]}}
+                with self.subTest(locale=locale, field=field):
+                    with self.assertRaisesRegex(AssertionError, "ID-document wording"):
+                        self.check_shipped_rows("snapportlite", rows, drifted)
 
 
 class DuoClaimPausedPromoTests(unittest.TestCase):

@@ -5,7 +5,7 @@
   "creative_count": 61,
   "current_inventory": {
     "app_keys_sha256": "e3744ee6b93274a435fd1e29b7d2fe6e165eabd786b5e7626ad3bdb4befacc91",
-    "copy_sha256": "f723f0fcbee4ad189ceb29f004ee05af99883ba03116766e2f2845f8fefc9d76",
+    "copy_sha256": "cf0e4c8bb0f76208a8a6ac1b60f12085720ef6993d7db3fb587d2d71ad4b5935",
     "missing_route_app_keys": [
       "keymochi"
     ],
@@ -26,12 +26,12 @@
       "relative_path": "data/high-intent-decision-routes/conversion-contracts.schema.json"
     },
     {
-      "generated_sha256": "0256dd817fcd1cee1e7e360154bd2fdd552d9caad73b0cea565f2c93224c754a",
+      "generated_sha256": "e4b9ae1532d0f39f593d36dd7425ab640fa60bc4e29cefe4370fbab6512caea8",
       "kind": "coverage_report",
       "relative_path": "data/high-intent-decision-routes/coverage.json"
     },
     {
-      "generated_sha256": "6d2b8683356089d3d105bbfdaa6225012bdb50e64bbb09733569a8993729b189",
+      "generated_sha256": "45e57872dbfece3f0aa1bd77e6a338b65e664ccf2e608cd4079bdf7b79c8c496",
       "kind": "json_feed",
       "relative_path": "data/high-intent-decision-routes/feed.json"
     },
@@ -276,7 +276,7 @@
       "relative_path": "en-US/decide/snapport/make-passport-photo-at-home.html"
     },
     {
-      "generated_sha256": "9a246ebc6aae56c6dc41a918287ef0dd8bef15d2c7cdb9ed5ff9f2a7b7f784c8",
+      "generated_sha256": "aa50e87a6a4fb7b2ca51a887d333bb77af1af466c5b9a4c7725c6bc74b433730",
       "kind": "route_html",
       "relative_path": "en-US/decide/snapportlite/test-passport-photo-layout-free.html"
     },
@@ -459,14 +459,14 @@
   "fallback_records": 0,
   "inventory": {
     "app_keys_sha256": "f5e2c76118e53fe74b7dc510edbbdb1b97c0c0210847b9311eb82b0ec67603dc",
-    "copy_sha256": "e3e44e3bc0fab06524592b031b216703147827131cc0a179614f5f03fbe39290",
+    "copy_sha256": "cdff853d8bfedda29b6d1d225fc793b3d08eeb3a3e9406d45f9aea943fdf6515",
     "official_locales_sha256": "e26dabf9370286ad8fd12034270cfcade92b2db4f4a0eecc19324203ce84d5bd",
     "public_apps": 61,
     "relative_path": "data/verified-ios-app-finder-catalog.json"
   },
-  "manifest_digest": "8fe8dedbc804b41d546a83cc5f12f32a3736eac315f6cb9d9ed7dacaa28105f3",
+  "manifest_digest": "c6415ccfb5ea63b24099637a27199509e232d2b35d73acc886c18c84c6c10584",
   "owner": "high_intent_decision_routes",
-  "release_contract_digest": "710516b3d99ca6076ccc4668815442b868e4d33c48bf7c690714f6573d6743d9",
+  "release_contract_digest": "c8758d29237bbd5bfe92ac99d4c5d052d1f17b1e1337ac23e79d18022cb47fa1",
   "release_state": "degraded_missing_route_copy",
   "route_count": 83,
   "routes": [
@@ -1296,8 +1296,8 @@
       "creative_id": "snapportlite:test-passport-photo-layout-free:alternative",
       "intent_type": "alternative",
       "locale": "en-US",
-      "output_sha256": "9a246ebc6aae56c6dc41a918287ef0dd8bef15d2c7cdb9ed5ff9f2a7b7f784c8",
-      "record_digest": "71079fbf761d7c61f9d58cba889ebe7442f04a645115c5430c84d21fc646fdf5",
+      "output_sha256": "aa50e87a6a4fb7b2ca51a887d333bb77af1af466c5b9a4c7725c6bc74b433730",
+      "record_digest": "8a68dd51c9709de35377ea7edb75e72ce24ce2affe1e326fb924a0f4209da839",
       "relative_path": "en-US/decide/snapportlite/test-passport-photo-layout-free.html",
       "route_id": "en-US:snapportlite:test-passport-photo-layout-free",
       "route_slug": "test-passport-photo-layout-free",
@@ -1884,5 +1884,5 @@
   ],
   "schema_version": 2,
   "site": "https://open.cait518.cc/ios-app-guide",
-  "source_contract_digest": "49fa5c047c0f0ec0a0549e437ea367050ef9e50ede7eed0c1cf08e4faee56d42"
+  "source_contract_digest": "4b2371b70b7c4f759e8f18091985b2e7a17f8471e2656bfe954868580963c873"
 }

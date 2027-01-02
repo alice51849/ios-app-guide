@@ -1311,6 +1311,20 @@ LEGACY_BEST_RETITLES = {
         "best read later app": "How do I build a read-later list on iPhone that actually shrinks?",
         "best link organizer app": "How can I organize saved links on iPhone with tags automatically?",
     },
+    # 深度題庫四題：網址不變，標題改成只講 App 功能（CLAUDE 1.9：不拿自閉症、
+    # 週期衛教、新生兒當招客標題；自家頁不自稱最好）；與 answer_deep.py／deep_items 的 page_title 一致。
+    "cyca": {
+        "why is my period cycle a different number of days every month?": "How does Cyca show cycle length and variation?",
+    },
+    "lumimissionpro": {
+        "autism routine visual schedule app for home no ads pay once": "Visual routine app for home: no ads, pay once",
+    },
+    "lumimission": {
+        "what is the best chore and routine chart app for young kids": "A chore and routine chart app for young kids",
+    },
+    "sereno": {
+        "best white noise app for newborn no subscription iphone": "White noise app with baby sleep scenes and no subscription",
+    },
     # persona 答案頁（answer_personas.py 的 query 是 slug 來源，不改）：線上 1.0.7
     # 掃了直接開、掃描人人不限次數，顯示問題不再用「先顯示連結再開」說法。
     "qrcodehalo": {

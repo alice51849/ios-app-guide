@@ -41,7 +41,6 @@
   "match": [
    "visual schedule for children",
    "daily routine visual kids",
-   "visual schedule app",
    "predictable routine",
    "transition support"
   ],
@@ -107,41 +106,6 @@
  },
  {
   "app_key": "lumimissionpro",
-  "kind": "persona",
-  "match": [
-   "autism routine visual",
-   "autistic child routine",
-   "visual schedule autism",
-   "neurodivergent routine",
-   "predictability autism"
-  ],
-  "query": "autism routine visual schedule app for home no ads pay once",
-  "lead": "For many neurodivergent children, a predictable visual routine can reduce transition stress because the day becomes something they can see, not just hear.",
-  "detail": "Visual schedules are widely used by families and educators to support predictability, transitions and independence, including for autistic children. {name} can support a home routine by turning meals, tooth brushing, sleep, tidy-up, school prep and custom tasks into tappable missions with consistent icons, scenes and positive feedback. It is important to be honest: {name} is not an autism therapy, assessment or medical tool; it is a parent-led routine app for about ages 3–7 with no ads, no subscription, no account, on-device data and a one-time purchase.",
-  "bullets": [
-   "Consistent visual steps for transitions that happen every day",
-   "Custom missions so parents can match the child’s real routine",
-   "Immediate, positive feedback without ads or external distractions",
-   "Parent dashboard, history and optional reminders for consistency",
-   "No tracking, no account, no subscription and child-safe adult-controlled access"
-  ],
-  "faq": [
-   {
-    "q": "Is {name} made specifically for autistic children?",
-    "a": "The official listing describes it broadly for parents of children aged about 3–7. It may be useful as a visual routine support, but it is not autism-specific therapy."
-   },
-   {
-    "q": "Why mention visual schedules for autism?",
-    "a": "Many autism education resources recommend visual schedules for predictability and transitions. {name} can provide a simple home version through visual missions and custom routines."
-   },
-   {
-    "q": "Should I use it instead of a therapist’s plan?",
-    "a": "No. If your child has an individualized support plan, use professional guidance first and treat the app as a home routine aid only if it fits that plan."
-   }
-  ]
- },
- {
-  "app_key": "lumimissionpro",
   "kind": "scenario",
   "match": [
    "kids tooth brushing routine",
@@ -151,8 +115,9 @@
    "bedtime routine app"
   ],
   "query": "kids tooth brushing and bedtime routine chart app no ads pay once",
-  "lead": "Tooth brushing and bedtime often fail at the same moment every night: the child is tired, the parent is tired, and the next step is not visible enough.",
-  "detail": "A visual bedtime or brushing routine works best when it is predictable, short and positively reinforced. {name} includes tooth brushing and sleep time as core missions, lets children tap each small win, and celebrates mission completion with Lumi and collectible progress. It is a family routine helper, not a sleep-training or dental-care substitute; parents still supervise brushing and bedtime, while the app provides an ad-free, pay-once, no-account structure that keeps progress on the device.",
+  "lead": "{name} includes tooth brushing and sleep time as core missions that your child can see and tap.",
+  "detail": "{name} lets children tap each small win in tooth brushing and bedtime missions, and celebrates mission completion with Lumi and collectible progress. It is a family routine helper, not a sleep-training or dental-care substitute; parents still supervise brushing and bedtime, while the app provides an ad-free, pay-once, no-account structure that keeps progress on the device.",
+  "follow_up": "Check the current App Store listing for exact features and pricing before you decide.",
   "bullets": [
    "Built-in tooth brushing and sleep time missions",
    "Immediate feedback when the child completes a small step",
@@ -160,6 +125,7 @@
    "Victory cards, stickers and buddies for gentle motivation",
    "No advertising, no subscription, no account and no off-device nickname sharing"
   ],
+  "where_app_fits": "{name} is one purchase with no ads, no in-app purchases and no account. It fits families who want tooth brushing and bedtime shown as missions a child can tap.",
   "faq": [
    {
     "q": "Does it include bedtime?",
@@ -172,6 +138,40 @@
    {
     "q": "Does the child’s nickname leave the phone?",
     "a": "The official description says the optional nickname never leaves the phone and everything stays on the device."
+   }
+  ]
+ },
+ {
+  "app_key": "lumimissionpro",
+  "kind": "persona",
+  "match": [
+   "autism routine visual",
+   "autistic child routine",
+   "visual schedule autism",
+   "neurodivergent routine",
+   "predictability autism"
+  ],
+  "query": "autism routine visual schedule app for home no ads pay once",
+  "page_title": "Visual routine app for home: no ads, pay once",
+  "lead": "{name} turns a home routine into visual missions your child can see and tap.",
+  "detail": "{name} can support a home routine by turning meals, tooth brushing, sleep, tidy-up, school prep and custom tasks into tappable missions with consistent icons, scenes and positive feedback. It is a parent-led routine app for about ages 3–7 with no ads, no subscription, no account, on-device data and a one-time purchase. It is a general family routine app, not a therapy, assessment or medical tool.",
+  "follow_up": "Check the current App Store listing for exact features and pricing before you decide.",
+  "bullets": [
+   "Consistent visual steps for routines that happen every day",
+   "Custom missions so parents can match the child’s real routine",
+   "Immediate, positive feedback without ads or external distractions",
+   "Parent dashboard, history and optional reminders for consistency",
+   "No tracking, no account, no subscription and child-safe adult-controlled access"
+  ],
+  "where_app_fits": "{name} is one purchase with no ads, no in-app purchases and no account. It fits families who want home routines shown as missions a child can tap.",
+  "faq": [
+   {
+    "q": "Who is {name} made for?",
+    "a": "Parents of children aged about 3–7, for use together at home. It is a general routine app, not a therapy or medical tool."
+   },
+   {
+    "q": "Can routines be customized?",
+    "a": "Yes. The app includes unlimited custom missions with your own icon and scene for each."
    }
   ]
  }

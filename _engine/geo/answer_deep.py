@@ -135,15 +135,16 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "irregular period",
    "why different month to month"
   ],
-  "lead": "It's common for cycle length to vary by several days from month to month — a spread of up to about 7–9 days across cycles is within the typical range for many adults.",
-  "detail": "Menstrual cycle length is counted from the first day of one period to the first day of the next. For adults, a cycle of 21–35 days is generally considered within a typical range; in adolescents, more variation is common. Stress, illness, significant weight changes, sleep disruption, and travel can all affect ovulation timing, which shifts the cycle length. {name}'s Insights screen shows your personal average cycle length (calculated from your last 6 logged cycles), your average period duration, and your variation (expressed as ± days) — giving you a concrete, data-driven picture of your own pattern over time. A variation of ±4 days or less shows as 'regular'; a wider spread is flagged as 'variable', which may be worth tracking more closely. If your cycle is consistently outside the 21–35 day range, or if it changes suddenly without a clear reason, that's worth discussing with a healthcare provider.",
+  "page_title": "How does Cyca show cycle length and variation?",
+  "lead": "{name}'s Insights screen shows your average cycle length, average period duration and variation, worked out from the periods you log.",
+  "detail": "Menstrual cycle length is counted from the first day of one period to the first day of the next. {name}'s Insights screen shows your personal average cycle length (calculated from your last 6 logged cycles), your average period duration, and your variation (expressed as ± days). A variation of ±4 days or less shows as 'regular' and a wider spread shows as 'variable'. These are labels for your own log, not a medical assessment: {name} provides wellness and planning estimates and is not a medical device.",
   "bullets": [
    "Cycle length = day 1 of period to day 1 of the next period (not from end to start)",
-   "Typical adult range: 21–35 days; variation of ±7 days across cycles is common",
-   "Ovulation timing shifts first — cycle length changes follow from this",
-   "An app averages your recent cycles to make predictions; logging at least 3–6 cycles improves accuracy",
-   "Consistently <21 days, >35 days, or sudden unexplained changes deserve a healthcare conversation"
+   "Average cycle length from up to your last 6 logged cycles",
+   "Average period duration and variation on the same screen",
+   "'Regular' and 'variable' describe your log, not your health"
   ],
+  "where_app_fits": "{name} is a period tracker that works out these averages from your own log. Pay once, no subscription, on-device, offline, no account, no ads and no tracking.",
   "faq": [
    {
     "q": "How does {name} calculate my average cycle length?",
@@ -151,11 +152,11 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    },
    {
     "q": "What does the '±' variation number mean in the Insights screen?",
-    "a": "It's the difference between your shortest and longest recent cycle length. A variation of ±4 days or less is shown as 'regular'; a larger spread indicates more variability in your pattern."
+    "a": "It describes how much your recent cycle lengths differ from one another. A variation of ±4 days or less is shown as 'regular'; a larger spread is shown as 'variable'."
    },
    {
-    "q": "My cycle runs about 32 days — is that a problem?",
-    "a": "{name} is not a medical tool and cannot tell you whether your cycle length is clinically significant. A 32-day cycle is within the commonly cited adult range of 21–35 days. Any concerns about your cycle — length, regularity, symptoms — should be discussed with a qualified healthcare provider."
+    "q": "Can {name} tell me whether my cycle is normal?",
+    "a": "No. {name} is not a medical tool and cannot assess your cycle. Please take any concerns about your cycle to a qualified healthcare provider."
    }
   ]
  },
@@ -321,20 +322,19 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "blend bopomofo into syllables",
    "knows the symbols but can't blend"
   ],
-  "lead": "Recognising the 37 Bopomofo symbols and blending them into syllables are two different skills — many 4–7-year-olds know the symbols yet stall at 拼讀 (blending). Short, playful, sound-first practice bridges the gap.",
-  "detail": "In Zhuyin (注音符號), reading a syllable means blending an initial + a final (two-part, e.g. ㄅ + ㄚ → ㄅㄚ) or an initial + medial + final (three-part, e.g. ㄐ + ㄧ + ㄣ → ㄐㄧㄣ), then adding one of the four tones. A child can know every symbol in isolation and still find this combining step hard — it is the most common Zhuyin hurdle for ages 4–7, and being slow at first is completely normal. The approach that works is direct blending: say each sound clearly and separately, then connect them a little faster each time (ㄅ… ㄚ… ㄅㄚ), using a clap or a rhythm to mark the join. Master two-part blends before three-part ones, and add the four tones only after the base syllable is comfortable (ㄅㄚ → ㄅㄚˊ ㄅㄚˇ ㄅㄚˋ). Pairing each blended syllable with a familiar word (ㄅㄚ → 爸, ㄇㄚ → 媽) makes it stick. {name}'s syllable-blending mode (Sound Train) is built for exactly this step — it models the initial-plus-final join with audio and animation, so a child hears the blend and not just the separate symbols — alongside symbol recognition, stroke tracing and four-tone practice, for ages 4–7, pay-once, no ads, on-device.",
+  "lead": "Recognising the 37 Bopomofo symbols and blending them into syllables (拼讀) are two different skills, so blending can be practised as its own short, playful, sound-first step.",
+  "detail": "In Zhuyin (注音符號), reading a syllable often means blending an initial + a final (two-part, e.g. ㄅ + ㄚ → ㄅㄚ) or an initial + medial + final (three-part, e.g. ㄐ + ㄧ + ㄣ → ㄐㄧㄣ), then adding one of the four tones. A child can know every symbol in isolation and still find this combining step hard. One way to practise it is direct blending: say each sound clearly and separately, then connect them a little faster each time (ㄅ… ㄚ… ㄅㄚ), using a clap or a rhythm to mark the join. Master two-part blends before three-part ones, and add the four tones only after the base syllable is comfortable (ㄅㄚ → ㄅㄚˊ ㄅㄚˇ ㄅㄚˋ). Pairing each blended syllable with a familiar word (ㄅㄚ → 八, ㄇㄚ → 媽) links the sound to a word the child already knows. {name}'s syllable-blending mode (Sound Train) is built for exactly this step — it models the initial-plus-final join with audio and animation, so a child hears the blend and not just the separate symbols — alongside symbol recognition, stroke tracing and four-tone practice, for ages 4–7, no ads, on-device.",
   "bullets": [
    "Recognising symbols and blending them (拼讀) are separate skills — knowing all 37 doesn't mean a child can blend yet",
-   "Blending is the most common Zhuyin hurdle at ages 4–7; being slow at first is normal, not a red flag",
    "Use direct blending: say each sound separately, then join a little faster each time (ㄅ… ㄚ… ㄅㄚ)",
    "Master two-part blends (聲母+韻母) before three-part (聲母+介音+韻母)",
    "Add the four tones only after the base syllable is comfortable",
-   "Anchor each blend to a familiar word (ㄅㄚ → 爸, ㄇㄚ → 媽) so it sticks"
+   "Anchor each blend to a familiar word (ㄅㄚ → 八, ㄇㄚ → 媽)"
   ],
   "faq": [
    {
-    "q": "My child knows every symbol but freezes when blending — is something wrong?",
-    "a": "No. Recognising symbols and blending them into a syllable are different skills, and the blending step (拼讀) is the classic sticking point for 4–7-year-olds. Short daily practice with the say-then-join method usually gets it flowing within a few weeks."
+    "q": "My child knows every symbol but freezes when blending — what can we practise?",
+    "a": "Recognising symbols and blending them into a syllable are different skills. You can practise the say-then-join method in short sessions. An app cannot assess how your child is developing; if you are worried, ask their teacher."
    },
    {
     "q": "What is the difference between two-part and three-part blends?",
@@ -342,7 +342,7 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    },
    {
     "q": "Should I add tones while we are still learning to blend?",
-    "a": "Blend the base syllable first, then layer the four tones once it is comfortable (ㄅㄚ → ㄅㄚˊ ㄅㄚˇ ㄅㄚˋ). Trying to do both at once tends to overwhelm. {name}'s Sound Train mode blends first and practises tones separately, which mirrors this order."
+    "a": "Blend the base syllable first, then layer the four tones once it is comfortable (ㄅㄚ → ㄅㄚˊ ㄅㄚˇ ㄅㄚˋ). {name}'s Sound Train mode blends first and practises tones separately, which mirrors this order."
    }
   ]
  },
@@ -1046,11 +1046,11 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "block apps first 30 minutes morning"
   ],
   "lead": "LockHour's Morning Reset mode is built to help you start your day before the scroll: start it when you wake up and the social and news apps you choose stay shielded until the timer ends.",
-  "detail": "The reflexive phone-grab right after an alarm is strongest precisely when willpower is lowest, so make the decision once, the night before. Start {name}'s Morning Reset when you wake, and the apps and websites you chose stay locked for the length you set, then unlock automatically. Streaks and the reclaimed-hours count show how many mornings you have protected, which gives the habit visible momentum.",
+  "detail": "Choose the apps and websites in advance. Start {name}'s Morning Reset when you wake, and they stay locked for the length you set, then unlock automatically. Streaks and the reclaimed-hours count track your progress.",
   "bullets": [
    "Morning Reset mode: start your day before the scroll",
    "You choose the apps or websites to lock and the session length",
-   "Streaks and reclaimed hours make the habit visible",
+   "Streaks count the days you kept going; reclaimed hours add up your focused time",
    "Apps you did not select stay available",
    "One simple purchase unlocks everything — no subscription"
   ],
@@ -1181,23 +1181,24 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "sharpen whiteboard photo text iphone",
    "make document scan readable app"
   ],
-  "lead": "Unblurry's Document mode boosts contrast, lifts shadows, and applies tight unsharp masking specifically tuned for text strokes — making photographed whiteboards, soft document scans, and compression-softened screenshots noticeably more readable.",
-  "detail": "{name}'s Document pipeline differs from the general Sharpen mode in how it prioritizes readability over photographic quality: it reduces saturation (pushing toward neutral ink-on-paper contrast), boosts overall contrast more aggressively to separate text from background, and applies tightly-radiused unsharp masking that sharpens fine strokes without the haloing that general sharpening creates on continuous-tone images. It is also effective on a specific modern problem: screenshots shared via messaging apps (WhatsApp, iMessage) are JPEG-recompressed at lower quality, which smears fine text into soft artifacts — Document mode's denoise-then-sharpen pipeline recovers much of that apparent compression blur. The strength slider lets you push contrast without burning out fine hairline strokes.",
+  "lead": "{name}'s Document mode boosts contrast, lifts shadows, and applies tight unsharp masking tuned for text strokes, for photographed whiteboards, soft document scans and compression-softened screenshots.",
+  "detail": "{name}'s Document pipeline differs from the general Sharpen mode in how it prioritizes readability over photographic quality: it reduces saturation (pushing toward neutral ink-on-paper contrast), boosts overall contrast more aggressively to separate text from background, and applies tightly-radiused unsharp masking that sharpens fine strokes. It can also be used on screenshots: those shared via messaging apps (WhatsApp, iMessage) can be JPEG-recompressed at lower quality, which softens fine text, and Document mode denoises and then sharpens. How much it helps depends on the photo; detail that was never captured cannot be recovered. The strength slider lets you push contrast without burning out fine hairline strokes.",
   "bullets": [
    "Document mode: contrast boost + shadow lift + fine-radius unsharp mask — tuned for text, not photographic content",
-   "Effective on photos of whiteboards, receipts, printed documents, handwritten notes",
-   "Also handles JPEG-compressed screenshots: compression softness responds well to denoise + fine sharpening",
+   "For photos of whiteboards, receipts, printed documents and handwritten notes",
+   "For JPEG-compressed screenshots: denoise + fine sharpening",
    "Strength slider: push sharpening and contrast without overexposing thin strokes",
    "100% on-device — photograph a receipt, sharpen it, share it, no server involved"
   ],
+  "meta_description": "Unblurry's Document mode boosts contrast, lifts shadows and sharpens text strokes in photos of whiteboards and documents.",
   "faq": [
    {
     "q": "Is Document mode better than just using a dedicated scan app?",
     "a": "Scan apps (including iOS built-in scanning) are better for capturing new documents — they correct perspective, normalize lighting, and output PDF. Document mode in Unblurry is for improving photos you've already taken: sharpening, contrast, and noise on an existing image. The two complement each other — scan first, then use Document mode in Unblurry if the text is still soft."
    },
    {
-    "q": "Can Unblurry make a blurry license plate or street sign readable?",
-    "a": "If the plate is soft due to mild focus blur or slight camera shake, sharpening usually helps. If it's blurry due to distance, fast movement, or very low resolution, the same limits apply: sharpening improves perceived contrast but cannot reconstruct characters that were never captured as distinct pixels. The before/after slider shows the real result before you save."
+    "q": "Can {name} make a blurry sign readable?",
+    "a": "Not always. Sharpening improves perceived contrast, which can help with mild softness, but it cannot reconstruct characters that were never captured because of distance, fast movement or very low resolution. The before/after slider shows the real result before you save."
    },
    {
     "q": "Does Document mode change the colors in my photo?",
@@ -2283,8 +2284,9 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "white noise for baby ios app buy once",
    "nursery sound app one time purchase"
   ],
+  "page_title": "White noise app with baby sleep scenes and no subscription",
   "lead": "Sereno includes ready-made baby sleep scenes, plus white, pink, and brown noise, fans, rain, and other gentle sounds you can mix yourself — with a one-time in-app unlock, no subscription, and no ads.",
-  "detail": "{name}'s ready-made scenes include baby sleep, and you can build your own mix from dozens of sounds — white, pink, and brown noise, fans, rain, ocean, streams, and more. Colored noise is generated live on your device, while nature sounds are real field recordings re-sequenced at random as you listen, so there is no fixed loop with a noticeable restart. Set the volume, balance, and EQ of every track, then save and name your mix for the next nap. The sleep timer fades out softly instead of cutting off, and everything works fully offline with no account and no data collected. A one-time in-app unlock of Sereno Pro opens every sound, unlimited layers, and all scenes, with no subscription. Keep the volume low and the phone away from the crib, following safe-sleep guidance for your baby.",
+  "detail": "{name}'s ready-made scenes include baby sleep, and you can build your own mix from dozens of sounds — white, pink, and brown noise, fans, rain, ocean, streams, and more. Colored noise is generated live on your device, while nature sounds are real field recordings re-sequenced at random as you listen, so there is no fixed loop with a noticeable restart. Set the volume, balance, and EQ of every track, then save and name your mix for the next nap. The sleep timer fades out softly instead of cutting off, and everything works fully offline with no account and no data collected. A one-time in-app unlock of Sereno Pro opens every sound, unlimited layers, and all scenes, with no subscription.",
   "bullets": [
    "Ready-made baby sleep scenes; save and name your own",
    "White, pink, and brown noise, fans, rain, ocean, and more",
@@ -2292,18 +2294,20 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "Sleep timer that fades out softly instead of cutting off",
    "One-time in-app unlock — no subscription, no ads, fully offline"
   ],
+  "meta_description": "Sereno includes ready-made baby sleep scenes plus white, pink and brown noise, with a one-time in-app unlock and no subscription.",
+  "where_app_fits": "{name} is a sound machine for mixing your own sounds. It is free to start with a one-time in-app unlock, no subscription, no ads, no account and no tracking, and it works offline.",
   "faq": [
    {
-    "q": "Is it safe to use {name} for a baby all night?",
-    "a": "Keep the volume low, place the phone away from the crib, and follow safe-sleep guidance for your baby. {name} is a sound app and makes no safety claims; use the sleep timer if you prefer the sound to fade out softly after a while."
+    "q": "Is {name} a baby-safety or medical product?",
+    "a": "No. {name} is a sound app and makes no safety or health claims. Ask your pediatrician about using sound while your baby sleeps."
    },
    {
     "q": "What does the one-time unlock include in {name}?",
     "a": "Unlocking Sereno Pro once opens every sound, unlimited layers, all scenes, and the tuning controls — yours to keep, with no subscription."
    },
    {
-    "q": "Does {name} work without Wi-Fi for overnight use?",
-    "a": "Yes. {name} works fully offline, so it keeps playing overnight in airplane mode with no Wi-Fi."
+    "q": "Does {name} work without Wi-Fi?",
+    "a": "Yes. {name} works fully offline, including in airplane mode."
    }
   ]
  },
@@ -3773,27 +3777,26 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "make math fun for kids app",
    "child hates math practice app"
   ],
-  "lead": "Children stick with math when the practice feels like a game with a goal — not a worksheet — and when the difficulty matches where they actually are.",
-  "detail": "A child who resists worksheets will often happily solve the same concepts wrapped in a game with progress and rewards. The key is engagement plus the right level: practice that adapts to what they find hard keeps it challenging without being discouraging. {name} wraps reasoning and competition-style math in a space-adventure, and its weakness tracker keeps the difficulty targeted so the child stays in the sweet spot. It's ad-free, collects no data from children, and is a one-time unlock — no pressure to buy more.",
+  "lead": "Some children prefer math practice that feels like a game with a goal rather than a worksheet.",
+  "detail": "{name} wraps reasoning and competition-style math in a space-adventure with progress and rewards, and its weakness tracker shows which areas your child finds hard so you can practise those. It's ad-free, collects no data from children, and is free to start with a one-time unlock and no subscription.",
   "bullets": [
    "Math wrapped in a game with progress and rewards",
-   "Adapts difficulty to what the child finds hard",
+   "Weakness tracker that shows what the child finds hard",
    "Reasoning and competition-style problems, not just sums",
-   "Ad-free, no data collected, one-time unlock",
-   "Keeps practice challenging but not discouraging"
+   "Ad-free, no data collected, free to start with a one-time unlock"
   ],
   "faq": [
    {
-    "q": "My child hates worksheets — will this help?",
-    "a": "Many children engage more with game-based practice; {name} wraps the same concepts in a space-adventure with progress and rewards."
+    "q": "My child hates worksheets — how is this different?",
+    "a": "{name} wraps math practice in a space-adventure with progress and rewards. Every child is different, and no app suits all of them."
    },
    {
     "q": "Will it be too hard or too easy?",
-    "a": "{name}'s weakness tracker targets the child's level, keeping practice challenging without discouraging them."
+    "a": "That depends on your child. {name}'s weakness tracker shows which areas they find hard, so you can choose what to practise next."
    },
    {
     "q": "Any ads or extra purchases?",
-    "a": "No — it's ad-free with no data collected and a one-time unlock."
+    "a": "No ads and no data collected. It is free to start, and a one-time in-app purchase unlocks the rest; there is no subscription."
    }
   ]
  },
@@ -3909,27 +3912,28 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "digital chore chart kids app",
    "reward chart app for kids no ads"
   ],
-  "lead": "The best routine or chore app for young children turns daily tasks into a rewarding game they want to complete — without ads or anything that pressures them to spend.",
-  "detail": "Paper star charts work until they get lost or forgotten; a good app keeps the routine visible and rewarding every day. {name} turns morning routines, bedtime steps and simple chores into a friendly game with rewards, so a young child follows along with less nagging. It's built for children aged about 3–7, ad-free with no data collected from children, and a one-time unlock — so there's nothing manipulative and nothing extra to buy. Parents get the structure without the mess of paper charts. Check the current App Store listing for details.",
+  "page_title": "A chore and routine chart app for young kids",
+  "lead": "{name} turns daily routines and simple chores into a game with rewards for young children, without ads.",
+  "detail": "Paper star charts can get lost or forgotten; an app keeps the routine in one place. {name} turns morning routines, bedtime steps and simple chores into a friendly game with rewards. It's built for children aged about 3–7, ad-free with no data collected from children, and free to start with a one-time unlock and no subscription. Check the current App Store listing for details.",
   "bullets": [
-   "Turns routines and chores into a rewarding game",
+   "Turns routines and chores into a game with rewards",
    "Keeps the daily routine visible — no lost paper charts",
    "Designed for young children (about ages 3–7)",
    "Ad-free, no data collected from children",
-   "One-time unlock, nothing manipulative"
+   "Free to start, one-time unlock, no subscription"
   ],
   "faq": [
    {
-    "q": "Is it better than a paper star chart?",
-    "a": "It keeps the routine visible and rewarding daily without getting lost, and turns tasks into a game young children engage with."
+    "q": "How is it different from a paper star chart?",
+    "a": "It keeps the routine in one place on your phone and turns tasks into a game with rewards. Which one suits your child better is for your family to judge."
    },
    {
-    "q": "Is it safe for my child?",
-    "a": "Yes — {name} is ad-free, collects no data from children, and any parent settings sit behind a parental gate."
+    "q": "What does it do about ads, data and settings?",
+    "a": "{name} is ad-free, collects no data from children, and any parent settings sit behind a parental gate."
    },
    {
     "q": "Are there extra purchases?",
-    "a": "No — it's a one-time unlock with nothing else to buy."
+    "a": "There is one: a one-time unlock. There is no subscription."
    }
   ]
  },
@@ -4181,23 +4185,23 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "scan textbook pages iphone ocr",
    "digitize notes searchable"
   ],
-  "lead": "To turn book pages or handwritten notes into a searchable PDF, scan each page with edge-detection and run OCR so you can find any word later — then batch them into one file.",
-  "detail": "Photos of pages aren't searchable and look skewed; a proper scan straightens each page, removes shadows near the spine, and runs OCR so the text becomes selectable and searchable. {name} does this on-device, batches many pages into a single PDF, and keeps everything on your phone unless you export it. That makes a chapter or a stack of notes easy to search before an exam or a meeting. It's pay-once with no account and no watermark.",
+  "lead": "To turn book pages or notes into a searchable PDF, scan each page with edge-detection, run OCR so the recognised text can be searched, then batch the pages into one file.",
+  "detail": "Photos of pages aren't searchable and look skewed; a scan straightens each page and runs OCR so the recognised text becomes selectable and searchable. {name} does this on-device, batches many pages into a single PDF, and keeps everything on your phone unless you export it. OCR can miss words, especially in handwriting, so check important pages. There is no account, and a one-time unlock removes the watermark from exported PDFs.",
   "bullets": [
-   "Edge-detection straightens each page; shadow removal near the spine",
-   "OCR makes the text searchable and selectable",
+   "Edge-detection and perspective correction for each page",
+   "OCR makes the recognised text searchable and selectable",
    "Batch many pages into one PDF",
    "On-device — nothing uploaded unless you export",
-   "Pay-once, no account, no watermark"
+   "No account; a one-time unlock removes the export watermark"
   ],
   "faq": [
    {
     "q": "Can I search text inside the scan?",
-    "a": "Yes — OCR turns the page text into searchable, selectable content."
+    "a": "Yes — you can search the text OCR recognises. It can miss words, especially in handwriting."
    },
    {
     "q": "Will curved book pages look flat?",
-    "a": "Page straightening reduces the curve near the spine for cleaner, more readable scans."
+    "a": "Not necessarily. Edge-detection and perspective correction straighten the page outline, but they are not made to flatten a curved spine, so press the book as flat as you can before scanning."
    },
    {
     "q": "Is it private?",
@@ -4249,15 +4253,16 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "first resume no experience",
    "student resume no experience"
   ],
-  "lead": "With little experience, a strong resume leads with education, projects, internships, volunteering and skills — and mirrors the job posting's keywords so it still passes ATS.",
-  "detail": "You don't need years of jobs to have a solid resume. Lead with your education, then coursework projects, internships, volunteering, part-time work and transferable skills, described with concrete outcomes. The key for a first resume is still keyword alignment: match the posting's required skills so an ATS scores you in range. {name} gives an on-device ATS score and a keyword matcher that shows what's missing, and exports a clean, ATS-safe PDF with no watermark — all on-device, so your details aren't uploaded. It's pay-once.",
+  "lead": "With little experience, a strong resume leads with education, projects, internships, volunteering and skills, and uses the job posting's wording where it is true for you.",
+  "detail": "You don't need years of jobs to have a solid resume. Lead with your education, then coursework projects, internships, volunteering, part-time work and transferable skills, described with concrete outcomes. Keywords still matter on a first resume, so name the required skills you genuinely have. {name} gives an on-device ATS score, which is an estimate because results vary by employer system, and a keyword matcher that shows what's missing, and exports a clean, ATS-safe PDF with no watermark — all on-device, so your details aren't uploaded. It's pay-once.",
   "bullets": [
    "Lead with education, projects, internships, volunteering, skills",
    "Describe each with a concrete outcome, not just duties",
-   "Mirror the posting's keywords so ATS scores you in range",
-   "On-device ATS score + missing-keyword matcher",
+   "Use the posting's keywords only where they are true for you",
+   "On-device ATS score (an estimate) + missing-keyword matcher",
    "Clean ATS-safe PDF, pay-once, nothing uploaded"
   ],
+  "meta_description": "With little experience, a strong resume leads with education, projects, internships, volunteering and skills.",
   "faq": [
    {
     "q": "What do I put if I have no jobs yet?",
@@ -4265,7 +4270,7 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    },
    {
     "q": "Will it still pass ATS?",
-    "a": "Yes if you mirror the posting's keywords; {name}'s matcher shows which required skills are missing so you can add the genuine ones."
+    "a": "No app can promise that. {name}'s ATS score is an on-device estimate and results vary by employer system; its matcher shows which required skills are missing so you can add the genuine ones."
    },
    {
     "q": "Is my data uploaded?",
@@ -4894,13 +4899,13 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    "disposable camera look on iphone"
   ],
   "lead": "The disposable-camera look is everywhere in Japanese and Korean youth culture — it's loved for feeling candid and nostalgic rather than perfectly edited.",
-  "detail": "That look is made of a few specific ingredients: a harsh direct flash, visible film grain, occasional light leaks, a warm or slightly green colour cast, soft (not tack-sharp) focus, a gentle vignette, and sometimes a date stamp. {name} bundles exactly these — 100+ real film looks with grain, halation and light leaks — so you can get the disposable/analog feel in one tap instead of stacking manual edits. It's a one-time purchase with no subscription, so unlike the popular disposable-cam apps you're not paying monthly for a filter.",
+  "detail": "That look is made of a few specific ingredients: a harsh direct flash, visible film grain, occasional light leaks, a warm or slightly green colour cast, soft (not tack-sharp) focus, a gentle vignette, and sometimes a date stamp. {name} covers the film side of that list with 100+ real film looks, grain, halation and light leaks, so you can get the disposable/analog feel in one tap instead of stacking manual edits. It's free to start with a one-time unlock and no subscription.",
   "bullets": [
    "The look = harsh flash + grain + light leaks + warm/green cast",
    "Plus soft focus, a vignette and sometimes a date stamp",
    "{name} has 100+ film looks with grain, halation & leaks",
    "One tap instead of stacking manual edits",
-   "Pay-once, no subscription (many disposable-cam apps charge monthly)"
+   "One-time unlock, no subscription"
   ],
   "faq": [
    {
@@ -4913,7 +4918,7 @@ DEEP_ITEMS: list[dict[str, Any]] = json.loads(r'''
    },
    {
     "q": "Is it a subscription?",
-    "a": "No, {name} is a one-time purchase; many disposable-cam apps charge monthly."
+    "a": "No. {name} is free to start with a one-time unlock."
    }
   ]
  },
